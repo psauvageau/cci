@@ -14,6 +14,7 @@ from ._cli.cmd_submit import CommandSubmit
 from ._cli.cmd_cost_evaluation import CommandCostEvaluation
 from ._cli.cmd_list_documents import CommandListDocuments
 from ._cli.cmd_remove_document import CommandRemoveDocument
+from ._cli.cmd_citation_index import CommandCitationIndex
 
 
 from ._misc import init_logging
@@ -26,6 +27,7 @@ COMMANDS :list[Type[CliCmd]] = [
     CommandCostEvaluation,
     CommandListDocuments,
     CommandRemoveDocument,
+    CommandCitationIndex,
 ]
 
 def main()->None:

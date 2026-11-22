@@ -1,6 +1,6 @@
 {
   "name": "cci",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Search the published decisions of the Tax Court of Canada (Cour canadienne de l'impôt) through the CCI connector.",
   "keywords": ["tax", "canada", "tax-court", "case-law", "rag"],
   "userConfig": {

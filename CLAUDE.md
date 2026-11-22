@@ -77,6 +77,7 @@ Run:
 - `src/cci/decision_metadata.py` — parse the metadata of a decision page (`DecisionMetadata`).
 - `src/cci/decision_markdown.py` — convert the decision HTML to Markdown (body only).
 - `src/cci/decision_document.py` — the output format: YAML front matter + title + body.
+- `src/cci/citation_index.py` — build the plugin's citation index from the decision files.
 - `tests/fixtures/` — saved decision pages (2026 English, French, 1996) used by the tests.
 
 The pages of the TCC site only contain their content in the iframe version
@@ -96,12 +97,16 @@ To add a subcommand, use the `create-cli-command` skill (`.claude/skills/create-
 ## Claude plugin
 
 **Status: in development.** The plugin is distributed to end users, who install it in their
-Claude environment. It currently provides only the `CCI` connector:
+Claude environment. It provides the `CCI` connector and research skills:
 
 - `claude-plugin/.claude-plugin/plugin.json` — manifest (plugin `cci`); `userConfig.api_key`
   asks the user for their Pinecone API key at install and keeps it in secure storage.
 - `claude-plugin/.mcp.json` — the `CCI` HTTP MCP server, authenticated with the header
   `authorization: Bearer ${user_config.api_key}`.
+- `claude-plugin/skills/` — `research`, `case-brief`, `compare-facts`, `verify-citations`, and
+  `citation-index`, which holds the exact lookup the other skills depend on.
+- `claude-plugin/skills/citation-index/index/` — generated; do not edit by hand. Rebuild it
+  with `cci citation-index` whenever the collection changes.
 
 Validate it with `claude plugin validate ./claude-plugin`.
 
