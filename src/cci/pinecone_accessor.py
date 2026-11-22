@@ -1,63 +1,88 @@
 """
-Submit one document to a Pinecone Assistant.
+Contains functions to interact with a Pinecone assistant, including submitting files,
+listing documents, and checking for existing files.
+
 """
 import logging
 import os
 import re
 from pathlib import Path
-from typing import Generator, Iterable, Optional
-import time
+from typing import Generator, Iterable, Optional, Any, cast, Final
 
+
+import yaml
 import pinecone
+
+
+from ._timer import Timer
+
+from ._metadata import MetadataSchema
+from ._files import get_file_id, get_document_files, get_sorted_document_files
 
 _logger = logging.getLogger(__name__)
 
-_KEY_FILE = "pinecone_dan_api_key.txt"
+_JSON = dict[str, Any]
+
+
+_KEY_FILE_DAN_PERSONAL :Final[str] = "pinecone_api_key.txt"
+_KEY_FILE_DAN_ORG      :Final[str] = "pinecone_dan_api_key.txt"
+
+_KEY_FILE           :Final[str] = _KEY_FILE_DAN_ORG
+#_KEY_FILE           :Final[str] = _KEY_FILE_DAN_PERSONAL
+
+_ASSISTANT_NAME     :Final[str] = "cci"
 
 _MCP = "https://prod-1-data.ke.pinecone.io/mcp/assistants/cci"
 
 _LUDICROUSLY_HIGH_MAX_FILES = 10000000
 
-ASSISTANT_NAME = "cci"
+_MAX = 995
 
-_INVALID_ID_CHARS: re.Pattern[str] = re.compile(r"[^A-Za-z0-9_-]+")
-_MAX_ID_LEN: int = 128
+
 
 
 def submit_file(file_name:str)->None:    
     pc = pinecone.Pinecone(api_key=_get_api_key())
     _logger.info(f"Submitting file {file_name}")
 
-    assistant = _find_assistants(pc, ASSISTANT_NAME)
+    assistant = _find_assistants(pc, _ASSISTANT_NAME)
     if not assistant:
-        raise RuntimeError(f"Assistant {ASSISTANT_NAME} not found")
+        raise RuntimeError(f"Assistant {_ASSISTANT_NAME} not found")
     
     path = Path(file_name)
     if path.is_dir():
-        batch_upload_files(pc, assistant.name, _get_md_files(path), max_files=100)
+        _batch_upload_files(pc, assistant.name, get_document_files(path), max_files=_MAX, sorted=True)
     else:
-        upload_file(pc, path, assistant.name)
+        _upload_file(pc, path, assistant.name)
     
 
 
-class Timer:
-    def __init__(self)->None:
-        self.start_time = time.time()
-        self.file_count:int = 0
-
-    def increment_file_count(self)->None:
-        self.file_count += 1
-        elapsed_time = time.time() - self.start_time
-        _logger.info("Processed %d file(s). Average: %.2f seconds per file", self.file_count, elapsed_time / self.file_count if self.file_count > 0 else 0)
- 
-
+def list_files() -> list[pinecone.AssistantFileModel]:
+    """
+    Connect to Pinecone and return all the documents of the assistant
+    """
+    pc = pinecone.Pinecone(api_key=_get_api_key())
+    return _list_files(pc, _ASSISTANT_NAME)
     
 
 
 
-def batch_upload_files(pc: pinecone.Pinecone, 
+def remove_file(file_id: str) -> None:
+    """
+    Permanently delete a file from the assistant, given its id, e.g. 521584-en.
+
+    Blocks until Pinecone has finished deleting it.
+    Raise pinecone.NotFoundError if the assistant has no document with this id.
+    """
+    pc = pinecone.Pinecone(api_key=_get_api_key())
+    _logger.info("Removing %s from assistant %s", file_id, _ASSISTANT_NAME)
+    pc.assistants.delete_file(assistant_name=_ASSISTANT_NAME, file_id=file_id)
+
+
+def _batch_upload_files(pc: pinecone.Pinecone, 
                        assistant_name: str, 
                        files: Iterable[Path], 
+                       sorted: bool = True,
                        max_files: int = _LUDICROUSLY_HIGH_MAX_FILES) -> None:
     """
     Upload the files that the assistant does not have yet.
@@ -65,22 +90,27 @@ def batch_upload_files(pc: pinecone.Pinecone,
     The ids already in the assistant are listed once at the start, so each file
     is checked against that set instead of with one request per file.
     """
-    existing_ids = {file.id for file in list_files(pc, assistant_name)}
+    existing_ids = {file.id for file in _list_files(pc, assistant_name)}
     _logger.info("Assistant %s already has %d file(s)", assistant_name, len(existing_ids))
 
     count = len(existing_ids)
     _logger.info("Starting batch upload. Current count: %d", count)
 
     timer = Timer()
-    for file in files:
-        file_id = _file_id(file)
-        if file_id in existing_ids:
-            _logger.debug("Skipping %s: %s is already in assistant %s", file, file_id, assistant_name)
-            continue
 
-        _logger.info("Uploading file: %s", file)
+    file_source: Iterable[Path] = files
+    if sorted:
+        file_source = get_sorted_document_files(files)
+
+
+    for file in file_source:
+        file_id = get_file_id(file)
+        if file_id in existing_ids:
+            _logger.info("Skipping %s: %s is already in assistant %s", file, file_id, assistant_name)
+            continue
+       
         # Already checked against the set: overwrite=True avoids checking again.
-        upload_file(pc, file, assistant_name, overwrite=True)
+        _upload_file(pc, file, assistant_name, overwrite=True)
         existing_ids.add(file_id)
         timer.increment_file_count()
         count += 1
@@ -88,43 +118,45 @@ def batch_upload_files(pc: pinecone.Pinecone,
             _logger.info("Reached max_files limit: %d", max_files)
             break
 
-    
 
-
-
-
-def upload_file(
+def _upload_file(
     pc: pinecone.Pinecone,
     file_path: Path,
-    assistant_name: str = ASSISTANT_NAME,
+    assistant_name: str = _ASSISTANT_NAME,
     overwrite:bool = False
 ) -> Optional[pinecone.AssistantFileModel]:
     """
-    Upsert a document to a Pinecone assistant.
+    Upload a document to a Pinecone assistant.
 
     The file id is derived from the file name, so submitting the same document
     again replaces the previous version instead of adding a duplicate.
     Blocks until Pinecone has finished processing the file.
     """
+    file_id = get_file_id(file_path)
     if not overwrite:
-        if check_file_exists(pc, _file_id(file_path), assistant_name):
-            _logger.debug("File %s already exists in assistant %s", _file_id(file_path), assistant_name)
+        if _check_file_exists(pc, file_id, assistant_name):
+            _logger.debug("File %s already exists in assistant %s", file_id, assistant_name)
             return None
-
-
-    file_id = _file_id(file_path)
+    
+    metadata = MetadataSchema.load_and_fix(str(file_path))
+    if metadata is None:
+        return None
+        
+    
     _logger.info("Uploading %s to assistant %s as %s", file_path, assistant_name, file_id)
+
     return pc.assistants.upload_file(
         assistant_name=assistant_name,
         file_path=str(file_path),
         file_id=file_id,
+        metadata = metadata.model_dump(mode="json", exclude_none=True)
     )
 
 
-def check_file_exists(
+def _check_file_exists(
     pc: pinecone.Pinecone,
     file_id: str,
-    assistant_name: str = ASSISTANT_NAME,
+    assistant_name: str = _ASSISTANT_NAME,
 ) -> bool:
     """
     Return True if the assistant already has a file with this id, e.g. 521584-en.
@@ -141,9 +173,9 @@ def check_file_exists(
     return True
 
 
-def list_files(
+def _list_files(
     pc: pinecone.Pinecone,
-    assistant_name: str = ASSISTANT_NAME,
+    assistant_name: str = _ASSISTANT_NAME,
 ) -> list[pinecone.AssistantFileModel]:
     """
     Return all the files of the assistant (id, name, status...).
@@ -156,18 +188,11 @@ def list_files(
     return files
 
 
-def _file_id(file_path: Path) -> str:
-    """
-    Build a Pinecone file id from a file name, e.g. 521584.en.md -> 521584-en.
 
-    File ids must be 1-128 characters: letters, digits, hyphens and underscores.
-    """
-    file_id = _INVALID_ID_CHARS.sub("-", file_path.stem).strip("-")[:_MAX_ID_LEN]
-    if not file_id:
-        raise ValueError(f"Cannot derive a Pinecone file id from {file_path.name!r}")
-    return file_id
 
-    
+
+
+
     
 
 def _find_assistants(pc: pinecone.Pinecone, assistant_name: str) -> pinecone.AssistantModel | None:
@@ -186,10 +211,7 @@ def _find_assistants(pc: pinecone.Pinecone, assistant_name: str) -> pinecone.Ass
     return None
 
 
-def _get_md_files(path:Path) -> Generator[Path, None, None]:
-    for p in path.glob("*.md"):
-        if p.is_file():
-            yield p
+
 
 
 def _get_api_key()->str:

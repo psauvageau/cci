@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .cli_cmd import CliCmd
 
-from .. import submit
+from .. import pinecone_accessor
 
 _logger = logging.getLogger(__name__)
 
@@ -35,4 +35,4 @@ class CommandSubmit(CliCmd):
         Placeholder: not implemented yet.
         """
         _logger.info("Running %s command with %s", self.title, args.file_name)
-        submit.submit_file(args.file_name)
+        pinecone_accessor.submit_file(args.file_name)

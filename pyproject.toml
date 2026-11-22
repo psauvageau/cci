@@ -13,8 +13,8 @@ dependencies = [
     "requests",
     "types-requests",
     "pyyaml",
-    "pinecone"
-    
+    "pinecone",
+    "pydantic"    
 ]
 
 [project.optional-dependencies]

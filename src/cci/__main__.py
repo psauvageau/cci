@@ -9,23 +9,23 @@ from typing import  Type, Iterable, Optional, Generator, Final
 from contextlib import contextmanager
 
 from ._cli.cli_cmd import CliCmd
-from ._cli.cmd_rss import CommandRss
 from ._cli.cmd_get import CommandGet
-from ._cli.cmd_get_decision import CommandGetDecision
 from ._cli.cmd_submit import CommandSubmit
 from ._cli.cmd_cost_evaluation import CommandCostEvaluation
+from ._cli.cmd_list_documents import CommandListDocuments
+from ._cli.cmd_remove_document import CommandRemoveDocument
 
 
 from ._misc import init_logging
 
 _logger = logging.getLogger()
 
-COMMANDS :list[Type[CliCmd]] = [
-    CommandRss,
-    CommandGet,
-    CommandGetDecision,
+COMMANDS :list[Type[CliCmd]] = [    
+    CommandGet,    
     CommandSubmit,
     CommandCostEvaluation,
+    CommandListDocuments,
+    CommandRemoveDocument,
 ]
 
 def main()->None:
