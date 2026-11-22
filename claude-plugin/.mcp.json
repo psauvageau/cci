@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "CCI": {
+      "type": "http",
+      "url": "https://prod-1-data.ke.pinecone.io/mcp/assistants/cci",
+      "headers": {
+        "authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

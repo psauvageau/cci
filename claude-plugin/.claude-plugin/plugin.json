@@ -1,0 +1,15 @@
+{
+  "name": "cci",
+  "version": "0.1.0",
+  "description": "Search the published decisions of the Tax Court of Canada (Cour canadienne de l'impôt) through the CCI connector.",
+  "keywords": ["tax", "canada", "tax-court", "case-law", "rag"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Pinecone API key",
+      "description": "API key used to access the CCI assistant on Pinecone. It is stored in your system's secure credential store.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
