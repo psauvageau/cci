@@ -42,7 +42,7 @@ def init_logging(verbose:bool)->Generator[None, None, None]:
     root_logger.addHandler(file_handler)
 
     silence = ["httpcore",
-               "pinecone.client.assistants"
+               "pinecone.client.assistants",
                "httpx"]
     _silence_loggers(silence)
 
