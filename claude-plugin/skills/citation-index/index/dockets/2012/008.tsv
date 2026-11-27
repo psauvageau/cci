@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-808	2013 TCC 198	De Couto (Alco Windows Inc.) v. The Queen	2013-06-19	en	2012-808(IT)I	Randall S. Bocock	Income Tax Act	31211.en.md
-2012-816	2014 TCC 128	Bolduc v. The Queen	2014-04-30	en	2012-816(IT)G	Valerie A. Miller	Income Tax Act	71366.en.md
-2012-816	2017 TCC 203	Bolduc v. The Queen	2017-10-10	en	2012-816(IT)G	Johanne D’Auray	Income Tax Act	235935.en.md
-2012-830	2014 TCC 68	Lavoie v. The Queen	2014-03-24	en	2012-792(IT)G; 2012-830(GST)I; 2012-971(IT)G	Campbell J. Miller	Income Tax Act	68559.en.md
-2012-837	2012 TCC 374	Martel v. M.N.R.	2012-10-23	en	2012-837(EI)	Lucie Lamarre	Employment Insurance Act	31001.en.md
-2012-839	2013 TCC 87	Thurston v. The Queen	2013-03-22	en	2012-839(IT)I	Johanne D’Auray	Income Tax Act	31129.en.md
-2012-845	2014 TCC 82	Brassard v. The Queen	2014-03-17	en	2012-845(IT)I	Robert James Hogan	Income Tax Act	67309.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-808	2013 TCC 198	De Couto (Alco Windows Inc.) v. The Queen	2013-06-19	en	fr		2012-808(IT)I	Randall S. Bocock	Income Tax Act	31211.en.md
+2012-816	2014 TCC 128	Bolduc v. The Queen	2014-04-30	en	fr		2012-816(IT)G	Valerie A. Miller	Income Tax Act	71366.en.md
+2012-816	2017 TCC 203	Bolduc v. The Queen	2017-10-10	en	fr		2012-816(IT)G	Johanne D’Auray	Income Tax Act	235935.en.md
+2012-830	2014 TCC 68	Lavoie v. The Queen	2014-03-24	en	fr		2012-792(IT)G; 2012-830(GST)I; 2012-971(IT)G	Campbell J. Miller	Income Tax Act	68559.en.md
+2012-837	2012 TCC 374	Martel v. M.N.R.	2012-10-23	en	fr	fr	2012-837(EI)	Lucie Lamarre	Employment Insurance Act	31001.en.md
+2012-839	2013 TCC 87	Thurston v. The Queen	2013-03-22	en	fr		2012-839(IT)I	Johanne D’Auray	Income Tax Act	31129.en.md
+2012-845	2014 TCC 82	Brassard v. The Queen	2014-03-17	en	fr		2012-845(IT)I	Robert James Hogan	Income Tax Act	67309.en.md

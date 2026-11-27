@@ -1,3 +1,3 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2021-1613	2026 CCI 19	Pierre c. Le Roi	2026-01-28	fr	2021-1613(IT)I	Ryan Rabinovitch	Loi de l'impôt sur le revenu	521574.fr.md
-2021-1679	2024 TCC 90	Robillard v. The King	2024-10-11	en	2021-1679(IT)I	Guy R. Smith	Income Tax Act	521294.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2021-1613	2026 CCI 19	Pierre c. Le Roi	2026-01-28	fr			2021-1613(IT)I	Ryan Rabinovitch	Loi de l'impôt sur le revenu	521574.fr.md
+2021-1679	2024 TCC 90	Robillard v. The King	2024-10-11	en	fr		2021-1679(IT)I	Guy R. Smith	Income Tax Act	521294.en.md

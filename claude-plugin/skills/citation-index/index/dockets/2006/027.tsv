@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-2702	2007 TCC 732	Mann v. The Queen	2007-12-07	en	2006-2702(IT)I	Cameron Hugh McArthur	Income Tax Act	28316.en.md
-2006-2703	2007 TCC 431	Jensen v. The Queen	2007-12-07	en	2006-2703(IT)I	Cameron Hugh McArthur	Income Tax Act	28317.en.md
-2006-2708	2007 TCC 675	Dumont c. La Reine	2007-08-28	en	2006-2708(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	28347.en.md
-2006-2723	2007 TCC 31	Kraeker v. The Queen	2007-01-19	en	2006-2362(GST)I; 2006-2723(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27443.en.md
-2006-2725	2007 TCC 390	Drysdelle c. La Reine	2007-07-18	en	2006-2725(IT)I	François M. Angers	Income Tax Act	27791.en.md
-2006-2748	2008 TCC 331	Logitek Technology Ltd. v. M.N.R.	2008-07-11	en	2006-2748(CPP)	Norris Weisman	Canada Pension Plan	28772.en.md
-2006-2757	2009 TCC 548	Russell v. The Queen	2009-10-26	en	2006-2757(IT)I	Campbell J. Miller	Income Tax Act	29509.en.md
-2006-2761	2007 TCC 391	Ferme Yoanie Inc. v. M.N.R.	2007-08-09	en	2006-2761(EI)	Alain Tardif	Canada Pension Plan; Employment Insurance Act	28250.en.md
-2006-2770	2008 TCC 411	Succession Henri Coupal v. The Queen	2008-07-10	en	2006-2770(IT)G	Lucie Lamarre	Income Tax Act	28762.en.md
-2006-2782	2007 TCC 388	Zaffino v. The Queen	2007-06-29	en	2006-2782(IT)I	Eric A. Bowie	Income Tax Act	27747.en.md
-2006-2798	2009 TCC 397	Jones Development Corporation v. The Queen	2009-08-10	en	2006-2798(IT)G	Valerie A. Miller	Income Tax Act	29345.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-2702	2007 TCC 732	Mann v. The Queen	2007-12-07	en	fr		2006-2702(IT)I	Cameron Hugh McArthur	Income Tax Act	28316.en.md
+2006-2703	2007 TCC 431	Jensen v. The Queen	2007-12-07	en	fr		2006-2703(IT)I	Cameron Hugh McArthur	Income Tax Act	28317.en.md
+2006-2708	2007 TCC 675	Dumont c. La Reine	2007-08-28	en	fr	fr	2006-2708(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	28347.en.md
+2006-2723	2007 TCC 31	Kraeker v. The Queen	2007-01-19	en	fr		2006-2362(GST)I; 2006-2723(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27443.en.md
+2006-2725	2007 TCC 390	Drysdelle c. La Reine	2007-07-18	en	fr	fr	2006-2725(IT)I	François M. Angers	Income Tax Act	27791.en.md
+2006-2748	2008 TCC 331	Logitek Technology Ltd. v. M.N.R.	2008-07-11	en	fr		2006-2748(CPP)	Norris Weisman	Canada Pension Plan	28772.en.md
+2006-2757	2009 TCC 548	Russell v. The Queen	2009-10-26	en	fr		2006-2757(IT)I	Campbell J. Miller	Income Tax Act	29509.en.md
+2006-2761	2007 TCC 391	Ferme Yoanie Inc. v. M.N.R.	2007-08-09	en	fr	fr	2006-2761(EI)	Alain Tardif	Canada Pension Plan; Employment Insurance Act	28250.en.md
+2006-2770	2008 TCC 411	Succession Henri Coupal v. The Queen	2008-07-10	en	fr	fr	2006-2770(IT)G	Lucie Lamarre	Income Tax Act	28762.en.md
+2006-2782	2007 TCC 388	Zaffino v. The Queen	2007-06-29	en	fr		2006-2782(IT)I	Eric A. Bowie	Income Tax Act	27747.en.md
+2006-2798	2009 TCC 397	Jones Development Corporation v. The Queen	2009-08-10	en	fr		2006-2798(IT)G	Valerie A. Miller	Income Tax Act	29345.en.md

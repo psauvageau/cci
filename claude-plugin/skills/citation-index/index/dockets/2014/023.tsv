@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-2304	2015 TCC 59	Hughes v. The Queen	2015-03-10	en	2014-2304(GST)APP	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	108560.en.md
-2014-2339	2015 TCC 224	Andrei 95 Holdings Ltd. v. The Queen	2015-10-23	en	2014-2339(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	120693.en.md
-2014-2349	2016 TCC 209	Osaduke v. The Queen	2016-09-23	en	2014-2349(IT)I	Brent Paris	Income Tax Act	180707.en.md
-2014-2370	2016 TCC 277	Koskocan v. The Queen	2016-11-24	en	2014-2370(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	212566.en.md
-2014-2383	2016 TCC 189	1716790 Ontario Inc. v. The Queen	2016-08-31	en	2014-2383(GST)G; 2014-2385(IT)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	179878.en.md
-2014-2385	2016 TCC 189	1716790 Ontario Inc. v. The Queen	2016-08-31	en	2014-2383(GST)G; 2014-2385(IT)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	179878.en.md
-2014-2389	2017 TCC 3	101139810 Saskatchewan Ltd. v. The Queen	2017-01-26	en	2014-2389(IT)G	Réal Favreau	Income Tax Act	218345.en.md
-2014-2390	2015 TCC 334	Foster v. The Queen	2015-12-16	en	2014-2390(IT)G	Brent Paris	Income Tax Act	127230.en.md
-2014-2393	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
-2014-2393	2018 TCC 167	Thompson v. The Queen	2018-08-29	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
-2014-2393	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
-2014-2395	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
-2014-2395	2018 TCC 167	Thompson v. The Queen	2018-08-29	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
-2014-2395	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
-2014-2398	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
-2014-2398	2018 TCC 167	Thompson v. The Queen	2018-08-29	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
-2014-2398	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
-2014-2399	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
-2014-2399	2018 TCC 167	Thompson v. The Queen	2018-08-29	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
-2014-2399	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-2304	2015 TCC 59	Hughes v. The Queen	2015-03-10	en	fr		2014-2304(GST)APP	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	108560.en.md
+2014-2339	2015 TCC 224	Andrei 95 Holdings Ltd. v. The Queen	2015-10-23	en	fr		2014-2339(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	120693.en.md
+2014-2349	2016 TCC 209	Osaduke v. The Queen	2016-09-23	en	fr		2014-2349(IT)I	Brent Paris	Income Tax Act	180707.en.md
+2014-2370	2016 TCC 277	Koskocan v. The Queen	2016-11-24	en	fr	fr	2014-2370(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	212566.en.md
+2014-2383	2016 TCC 189	1716790 Ontario Inc. v. The Queen	2016-08-31	en	fr		2014-2383(GST)G; 2014-2385(IT)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	179878.en.md
+2014-2385	2016 TCC 189	1716790 Ontario Inc. v. The Queen	2016-08-31	en	fr		2014-2383(GST)G; 2014-2385(IT)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	179878.en.md
+2014-2389	2017 TCC 3	101139810 Saskatchewan Ltd. v. The Queen	2017-01-26	en	fr		2014-2389(IT)G	Réal Favreau	Income Tax Act	218345.en.md
+2014-2390	2015 TCC 334	Foster v. The Queen	2015-12-16	en	fr		2014-2390(IT)G	Brent Paris	Income Tax Act	127230.en.md
+2014-2393	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr		en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
+2014-2393	2018 TCC 167	Thompson v. The Queen	2018-08-29	en			2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
+2014-2393	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	fr		2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
+2014-2395	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr		en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
+2014-2395	2018 TCC 167	Thompson v. The Queen	2018-08-29	en			2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
+2014-2395	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	fr		2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
+2014-2398	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr		en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
+2014-2398	2018 TCC 167	Thompson v. The Queen	2018-08-29	en			2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
+2014-2398	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	fr		2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md
+2014-2399	2018 CCI 167	Thompson c. La Reine	2018-08-29	fr		en	2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Loi de l'impôt sur le revenu	422696.fr.md
+2014-2399	2018 TCC 167	Thompson v. The Queen	2018-08-29	en			2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Réal Favreau	Income Tax Act	343889.en.md
+2014-2399	2021 TCC 15	Thompson Bros. (Constr.) Ltd. v. The Queen	2021-02-26	en	fr		2014-2393(IT)G; 2014-2395(IT)G; 2014-2398(IT)G; 2014-2399(IT)G	Bruce Russell	Income Tax Act	493565.en.md

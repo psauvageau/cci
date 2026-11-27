@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-3900	2006 TCC 193	Benquesus v. The Queen	2006-03-24	en	2003-3900(IT)G	Campbell J. Miller	Income Tax Act	27253.en.md
-2003-3903	2004 TCC 589	Lejeune v. The Queen	2004-09-01	en	2003-3903(IT)I	Leslie M. Little	Income Tax Act	26008.en.md
-2003-3908	2004 TCC 153	OK Northern Computer Inc. v. M.N.R.	2004-02-18	en	2003-3908(EI)	David W. Beaubier	Employment Insurance Act	27694.en.md
-2003-3917	2004 TCC 502	Hasan v. The Queen	2004-07-16	en	2003-3917(IT)I	Leslie M. Little	Income Tax Act	26197.en.md
-2003-3931	2005 TCC 254	Biseau v. M.N.R.	2005-04-14	en	2003-3931(EI)	François M. Angers	Employment Insurance Act	25889.en.md
-2003-3934	2005 TCC 61	Funk v. The Queen	2005-01-17	en	2003-3934(IT)I	Joe E. Hershfield	Income Tax Act	26323.en.md
-2003-3938	2004 TCC 503	Bimm v. The Queen	2004-07-16	en	2003-3938(IT)I	Leslie M. Little	Income Tax Act	26271.en.md
-2003-3946	2004 TCC 291	Thompson Lash v. M.N.R.	2004-04-23	en	2003-3946(EI)	Norris Weisman	Employment Insurance Act	26101.en.md
-2003-3960	2004 TCC 435	Bertrand c. La Reine	2004-06-15	en	2003-3960(IT)I	Lucie Lamarre	Income Tax Act	26478.en.md
-2003-3965	2004 TCC 386	Hill v. The Queen	2004-05-28	en	2003-3965(IT)I	David W. Beaubier	Income Tax Act	26831.en.md
-2003-3981	2004 TCC 290	Boutin c. La Reine	2004-07-19	en	2003-3981(IT)I	Paul Bédard	Income Tax Act	26479.en.md
-2003-3982	2005 TCC 737	Schmidt v. M.N.R.	2005-11-09	en	2003-3982(CPP)	David W. Beaubier	Canada Pension Plan	27894.en.md
-2003-3985	2004 TCC 404	Bourque c. La Reine	2004-06-14	en	2003-3985(IT)I	Pierre Archambault	Income Tax Act	26480.en.md
-2003-3986	2004 TCC 388	764845 Alberta Ltd. o/a Diamond S. Consulting v. The Queen	2004-05-28	en	2003-3986(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26334.en.md
-2003-3989	2004 TCC 540	Paré c. M.R.N.	2004-10-29	en	2003-3989(EI)	Paul Bédard	Canada Pension Plan	26243.en.md
-2003-3997	2005 TCC 494	Brand v. The Queen	2005-08-22	en	2003-3997(IT)I	Leslie M. Little	Income Tax Act	26702.en.md
-2003-3999	2007 TCC 395	Tembec Inc. v. The Queen	2007-07-11	en	2003-3999(IT)G	Louise Lamarre Proulx	Income Tax Act	27764.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-3900	2006 TCC 193	Benquesus v. The Queen	2006-03-24	en	fr		2003-3900(IT)G	Campbell J. Miller	Income Tax Act	27253.en.md
+2003-3903	2004 TCC 589	Lejeune v. The Queen	2004-09-01	en	fr		2003-3903(IT)I	Leslie M. Little	Income Tax Act	26008.en.md
+2003-3908	2004 TCC 153	OK Northern Computer Inc. v. M.N.R.	2004-02-18	en	fr		2003-3908(EI)	David W. Beaubier	Employment Insurance Act	27694.en.md
+2003-3917	2004 TCC 502	Hasan v. The Queen	2004-07-16	en	fr		2003-3917(IT)I	Leslie M. Little	Income Tax Act	26197.en.md
+2003-3931	2005 TCC 254	Biseau v. M.N.R.	2005-04-14	en	fr		2003-3931(EI)	François M. Angers	Employment Insurance Act	25889.en.md
+2003-3934	2005 TCC 61	Funk v. The Queen	2005-01-17	en	fr		2003-3934(IT)I	Joe E. Hershfield	Income Tax Act	26323.en.md
+2003-3938	2004 TCC 503	Bimm v. The Queen	2004-07-16	en	fr		2003-3938(IT)I	Leslie M. Little	Income Tax Act	26271.en.md
+2003-3946	2004 TCC 291	Thompson Lash v. M.N.R.	2004-04-23	en	fr		2003-3946(EI)	Norris Weisman	Employment Insurance Act	26101.en.md
+2003-3960	2004 TCC 435	Bertrand c. La Reine	2004-06-15	en	fr	fr	2003-3960(IT)I	Lucie Lamarre	Income Tax Act	26478.en.md
+2003-3965	2004 TCC 386	Hill v. The Queen	2004-05-28	en	fr		2003-3965(IT)I	David W. Beaubier	Income Tax Act	26831.en.md
+2003-3981	2004 TCC 290	Boutin c. La Reine	2004-07-19	en	fr	fr	2003-3981(IT)I	Paul Bédard	Income Tax Act	26479.en.md
+2003-3982	2005 TCC 737	Schmidt v. M.N.R.	2005-11-09	en	fr		2003-3982(CPP)	David W. Beaubier	Canada Pension Plan	27894.en.md
+2003-3985	2004 TCC 404	Bourque c. La Reine	2004-06-14	en	fr	fr	2003-3985(IT)I	Pierre Archambault	Income Tax Act	26480.en.md
+2003-3986	2004 TCC 388	764845 Alberta Ltd. o/a Diamond S. Consulting v. The Queen	2004-05-28	en	fr		2003-3986(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26334.en.md
+2003-3989	2004 TCC 540	Paré c. M.R.N.	2004-10-29	en	fr	fr	2003-3989(EI)	Paul Bédard	Canada Pension Plan	26243.en.md
+2003-3997	2005 TCC 494	Brand v. The Queen	2005-08-22	en	fr		2003-3997(IT)I	Leslie M. Little	Income Tax Act	26702.en.md
+2003-3999	2007 TCC 395	Tembec Inc. v. The Queen	2007-07-11	en	fr	fr	2003-3999(IT)G	Louise Lamarre Proulx	Income Tax Act	27764.en.md

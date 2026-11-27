@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-4202	2005 TCC 182	Carrier c. La Reine	2005-03-14	en	2004-4202(IT)APP	Alain Tardif	Income Tax Act	25919.en.md
-2004-4204	2005 TCC 256	Simard v. The Queen	2005-05-17	en	2004-4204(GST)APP	François M. Angers	Part IX of the Excise Tax Act (GST)	27575.en.md
-2004-4207	2005 TCC 399	Blaquière v. M.N.R.	2005-06-28	en	2004-4207(EI)	Alain Tardif	Employment Insurance Act	27572.en.md
-2004-4210	2005 TCC 210	Benjamin c. M.R.N.	2005-03-22	en	2004-4210(EI)	Pierre R. Dussault	Employment Insurance Act	25070.en.md
-2004-4212	2005 TCC 406	Gruia v. The Queen	2005-06-28	en	2004-4212(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25068.en.md
-2004-4243	2005 TCC 707	MacDonald v. The Queen	2005-11-01	en	2004-4243(IT)I	Alexander A. Sarchuk	Income Tax Act	27475.en.md
-2004-4248	2007 TCC 206	C.R.I. Environnement Inc. c. La Reine	2007-05-01	en	2004-4248(IT)G	Paul Bédard	Income Tax Act	27655.en.md
-2004-4252	2005 TCC 212	Assemblage Général Inc. v. The Queen	2005-12-20	en	2004-4252(IT)APP	Paul Bédard	Income Tax Act	27446.en.md
-2004-4263	2005 TCC 581	Horsnall v. The Queen	2005-09-06	en	2004-4263(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25277.en.md
-2004-4263	2007 TCC 122	Horsnall v. The Queen	2007-02-20	en	2004-4263(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27402.en.md
-2004-4264	2005 TCC 618	Dumont v. M.N.R.	2005-10-04	en	2004-4264(EI)	Sylvio J. Savoie	Employment Insurance Act	27546.en.md
-2004-4280	2007 TCC 322	Leger v. The Queen	2007-06-27	en	2004-4280(IT)G	François M. Angers	Income Tax Act	27750.en.md
-2004-4281	2005 TCC 471	Burton v. The Queen	2005-07-29	en	2004-4281(IT)I	Judith Woods	Income Tax Act	22804.en.md
-2004-4283	2005 TCC 502	McPhee v. M.N.R.	2005-08-26	en	2004-4283(EI); 2004-4285(CPP)	Eric A. Bowie	Employment Insurance Act	26674.en.md
-2004-4285	2005 TCC 502	McPhee v. M.N.R.	2005-08-26	en	2004-4283(EI); 2004-4285(CPP)	Eric A. Bowie	Employment Insurance Act	26674.en.md
-2004-4287	2007 TCC 476	Lecuyer v. The Queen	2007-06-28	en	2004-4287(GST)G	Leslie M. Little	Part IX of the Excise Tax Act (GST)	27911.en.md
-2004-4291	2005 TCC 659	Wiley v. The Queen	2005-10-12	en	2004-4291(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27134.en.md
-2004-4293	2005 TCC 379	Fleury c. La Reine	2005-06-24	en	2004-4293(IT)I	Gerald J. Rip	Income Tax Act	25067.en.md
-2004-4298	2005 TCC 418	9050-8367 Québec Inc. v.The Queen	2005-08-16	en	2004-4298(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27549.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-4202	2005 TCC 182	Carrier c. La Reine	2005-03-14	en	fr	fr	2004-4202(IT)APP	Alain Tardif	Income Tax Act	25919.en.md
+2004-4204	2005 TCC 256	Simard v. The Queen	2005-05-17	en	fr	fr	2004-4204(GST)APP	François M. Angers	Part IX of the Excise Tax Act (GST)	27575.en.md
+2004-4207	2005 TCC 399	Blaquière v. M.N.R.	2005-06-28	en	fr	fr	2004-4207(EI)	Alain Tardif	Employment Insurance Act	27572.en.md
+2004-4210	2005 TCC 210	Benjamin c. M.R.N.	2005-03-22	en	fr	fr	2004-4210(EI)	Pierre R. Dussault	Employment Insurance Act	25070.en.md
+2004-4212	2005 TCC 406	Gruia v. The Queen	2005-06-28	en	fr		2004-4212(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25068.en.md
+2004-4243	2005 TCC 707	MacDonald v. The Queen	2005-11-01	en	fr		2004-4243(IT)I	Alexander A. Sarchuk	Income Tax Act	27475.en.md
+2004-4248	2007 TCC 206	C.R.I. Environnement Inc. c. La Reine	2007-05-01	en	fr	fr	2004-4248(IT)G	Paul Bédard	Income Tax Act	27655.en.md
+2004-4252	2005 TCC 212	Assemblage Général Inc. v. The Queen	2005-12-20	en	fr	fr	2004-4252(IT)APP	Paul Bédard	Income Tax Act	27446.en.md
+2004-4263	2005 TCC 581	Horsnall v. The Queen	2005-09-06	en	fr		2004-4263(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25277.en.md
+2004-4263	2007 TCC 122	Horsnall v. The Queen	2007-02-20	en	fr		2004-4263(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27402.en.md
+2004-4264	2005 TCC 618	Dumont v. M.N.R.	2005-10-04	en	fr	fr	2004-4264(EI)	Sylvio J. Savoie	Employment Insurance Act	27546.en.md
+2004-4280	2007 TCC 322	Leger v. The Queen	2007-06-27	en	fr		2004-4280(IT)G	François M. Angers	Income Tax Act	27750.en.md
+2004-4281	2005 TCC 471	Burton v. The Queen	2005-07-29	en	fr		2004-4281(IT)I	Judith Woods	Income Tax Act	22804.en.md
+2004-4283	2005 TCC 502	McPhee v. M.N.R.	2005-08-26	en	fr		2004-4283(EI); 2004-4285(CPP)	Eric A. Bowie	Employment Insurance Act	26674.en.md
+2004-4285	2005 TCC 502	McPhee v. M.N.R.	2005-08-26	en	fr		2004-4283(EI); 2004-4285(CPP)	Eric A. Bowie	Employment Insurance Act	26674.en.md
+2004-4287	2007 TCC 476	Lecuyer v. The Queen	2007-06-28	en	fr		2004-4287(GST)G	Leslie M. Little	Part IX of the Excise Tax Act (GST)	27911.en.md
+2004-4291	2005 TCC 659	Wiley v. The Queen	2005-10-12	en	fr		2004-4291(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27134.en.md
+2004-4293	2005 TCC 379	Fleury c. La Reine	2005-06-24	en	fr		2004-4293(IT)I	Gerald J. Rip	Income Tax Act	25067.en.md
+2004-4298	2005 TCC 418	9050-8367 Québec Inc. v.The Queen	2005-08-16	en	fr	fr	2004-4298(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27549.en.md

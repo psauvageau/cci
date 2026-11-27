@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-3605		Veilleux v. The Queen	2000-11-21	en	1999-3605-IT-I	Louise Lamarre Proulx	Income Tax Act	24393.en.md
-1999-3612		Farr Farms Transport Ltd. v. M.N.R.	2001-01-02	en	1999-3612-EI; 1999-3613-CPP; 1999-4881-EI; 1999-4883-CPP	Michael H. Porter	Employment Insurance Act	24674.en.md
-1999-3613		Farr Farms Transport Ltd. v. M.N.R.	2001-01-02	en	1999-3612-EI; 1999-3613-CPP; 1999-4881-EI; 1999-4883-CPP	Michael H. Porter	Employment Insurance Act	24674.en.md
-1999-3622		Champagne v. The Queen	2001-11-01	en	1999-3622-IT-I	Pierre Archambault	Income Tax Act	25020.en.md
-1999-3627		Godin v. M.N.R.	2000-10-23	en	1999-3627-EI	Reilley Watson	Employment Insurance Act	24289.en.md
-1999-3628	2004 TCC 374	Charland v. The Queen	2004-05-28	en	1999-3628(IT)G	Brent Paris	Income Tax Act	28384.en.md
-1999-3630		Batey v. The Queen	2000-07-13	en	1999-3630-IT-I	Cameron Hugh McArthur	Income Tax Act	22862.en.md
-1999-3633		Osman v. The Queen	2001-01-09	en	1999-3633-IT-I	Terrence O'Connor	Income Tax Act	24526.en.md
-1999-3637		Certified Verbatim Reporting Services Ltd. v. M.N.R.	2000-01-04	en	1999-3637-EI	David W. Beaubier	Employment Insurance Act	24029.en.md
-1999-3657		FitzGerald v. The Queen	2000-07-26	en	1999-3657(IT)I	Peter Dean Hamlyn	Income Tax Act	27778.en.md
-1999-3660		Whalen v. The Queen	2000-06-02	en	1999-3660(IT)I	Terrence O'Connor	Income Tax Act	25533.en.md
-1999-3662		Duchesne v. M.N.R.	2000-10-24	en	1999-3662-EI	Pierre R. Dussault	Employment Insurance Act	24432.en.md
-1999-3668		Lamarre v. The Queen	2000-08-24	en	1999-3668-IT-I	Alain Tardif	Income Tax Act	24694.en.md
-1999-3677		510492 B. C. Ltd. v. The Queen	2000-10-25	en	1999-3677-IT-G	Cameron Hugh McArthur	Income Tax Act	24514.en.md
-1999-3681		Labell v. The Queen	2000-09-07	en	1999-3681-IT-I	Lucie Lamarre	Income Tax Act	24141.en.md
-1999-3683		Julien v. The Queen	2000-06-16	en	1999-3683-IT-I	Terrence O'Connor	Income Tax Act	24244.en.md
-1999-3684		Kocur v. M.N.R.	2000-06-14	en	1999-3684-EI; 1999-3685-CPP	Peter Dean Hamlyn	Canada Pension Plan; Employment Insurance Act	22443.en.md
-1999-3685		Kocur v. M.N.R.	2000-06-14	en	1999-3684-EI; 1999-3685-CPP	Peter Dean Hamlyn	Canada Pension Plan; Employment Insurance Act	22443.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-3605		Veilleux v. The Queen	2000-11-21	en	fr		1999-3605-IT-I	Louise Lamarre Proulx	Income Tax Act	24393.en.md
+1999-3612		Farr Farms Transport Ltd. v. M.N.R.	2001-01-02	en	fr		1999-3612-EI; 1999-3613-CPP; 1999-4881-EI; 1999-4883-CPP	Michael H. Porter	Employment Insurance Act	24674.en.md
+1999-3613		Farr Farms Transport Ltd. v. M.N.R.	2001-01-02	en	fr		1999-3612-EI; 1999-3613-CPP; 1999-4881-EI; 1999-4883-CPP	Michael H. Porter	Employment Insurance Act	24674.en.md
+1999-3622		Champagne v. The Queen	2001-11-01	en	fr	fr	1999-3622-IT-I	Pierre Archambault	Income Tax Act	25020.en.md
+1999-3627		Godin v. M.N.R.	2000-10-23	en	fr		1999-3627-EI	Reilley Watson	Employment Insurance Act	24289.en.md
+1999-3628	2004 TCC 374	Charland v. The Queen	2004-05-28	en	fr	fr	1999-3628(IT)G	Brent Paris	Income Tax Act	28384.en.md
+1999-3630		Batey v. The Queen	2000-07-13	en	fr		1999-3630-IT-I	Cameron Hugh McArthur	Income Tax Act	22862.en.md
+1999-3633		Osman v. The Queen	2001-01-09	en	fr		1999-3633-IT-I	Terrence O'Connor	Income Tax Act	24526.en.md
+1999-3637		Certified Verbatim Reporting Services Ltd. v. M.N.R.	2000-01-04	en	fr		1999-3637-EI	David W. Beaubier	Employment Insurance Act	24029.en.md
+1999-3657		FitzGerald v. The Queen	2000-07-26	en	fr		1999-3657(IT)I	Peter Dean Hamlyn	Income Tax Act	27778.en.md
+1999-3660		Whalen v. The Queen	2000-06-02	en	fr		1999-3660(IT)I	Terrence O'Connor	Income Tax Act	25533.en.md
+1999-3662		Duchesne v. M.N.R.	2000-10-24	en	fr		1999-3662-EI	Pierre R. Dussault	Employment Insurance Act	24432.en.md
+1999-3668		Lamarre v. The Queen	2000-08-24	en	fr		1999-3668-IT-I	Alain Tardif	Income Tax Act	24694.en.md
+1999-3677		510492 B. C. Ltd. v. The Queen	2000-10-25	en	fr		1999-3677-IT-G	Cameron Hugh McArthur	Income Tax Act	24514.en.md
+1999-3681		Labell v. The Queen	2000-09-07	en	fr		1999-3681-IT-I	Lucie Lamarre	Income Tax Act	24141.en.md
+1999-3683		Julien v. The Queen	2000-06-16	en	fr		1999-3683-IT-I	Terrence O'Connor	Income Tax Act	24244.en.md
+1999-3684		Kocur v. M.N.R.	2000-06-14	en	fr		1999-3684-EI; 1999-3685-CPP	Peter Dean Hamlyn	Canada Pension Plan; Employment Insurance Act	22443.en.md
+1999-3685		Kocur v. M.N.R.	2000-06-14	en	fr		1999-3684-EI; 1999-3685-CPP	Peter Dean Hamlyn	Canada Pension Plan; Employment Insurance Act	22443.en.md

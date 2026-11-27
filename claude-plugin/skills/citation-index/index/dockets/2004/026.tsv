@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-2613	2005 TCC 304	Bérubé v. M.N.R.	2005-05-11	en	2004-2613(EI)	Alain Tardif	Employment Insurance Act	27512.en.md
-2004-2631	2006 TCC 470	Vienneau c. M.R.N.	2006-09-07	en	2004-2631(EI)	Sylvio J. Savoie	Employment Insurance Act	27763.en.md
-2004-2638	2008 TCC 8	Saskatchewan Wheat Pool v. The Queen	2008-01-15	en	2004-2638(IT)G	Donald G.H. Bowman	Income Tax Act	28941.en.md
-2004-2643	2005 TCC 91	Allard v. The Queen	2005-01-28	en	2004-2643(IT)I	Pierre R. Dussault	Income Tax Act	26551.en.md
-2004-2679	2005 TCC 270	Lotfi v. M.N.R.	2005-05-05	en	2004-2679(EI)	Sylvio J. Savoie	Employment Insurance Act	27523.en.md
-2004-2683	2005 TCC 291	Birkland v. M.N.R.	2005-04-25	en	2004-2683(EI)	Eric A. Bowie	Employment Insurance Act	24686.en.md
-2004-2693	2007 TCC 91	Côté-Létourneau v. The Queen	2006-05-04	en	2004-2693(IT)G	Alain Tardif	Income Tax Act	27654.en.md
-2004-2694	2005 TCC 16	Tremblay v. The Queen	2005-01-11	en	2004-2694(IT)I	Paul Bédard	Income Tax Act	25915.en.md
-2004-2695	2006 TCC 499	Shultis v. The Queen	2006-09-11	en	2004-2695(IT)I	David W. Beaubier	Income Tax Act	27261.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-2613	2005 TCC 304	Bérubé v. M.N.R.	2005-05-11	en	fr	fr	2004-2613(EI)	Alain Tardif	Employment Insurance Act	27512.en.md
+2004-2631	2006 TCC 470	Vienneau c. M.R.N.	2006-09-07	en	fr	fr	2004-2631(EI)	Sylvio J. Savoie	Employment Insurance Act	27763.en.md
+2004-2638	2008 TCC 8	Saskatchewan Wheat Pool v. The Queen	2008-01-15	en	fr		2004-2638(IT)G	Donald G.H. Bowman	Income Tax Act	28941.en.md
+2004-2643	2005 TCC 91	Allard v. The Queen	2005-01-28	en	fr	fr	2004-2643(IT)I	Pierre R. Dussault	Income Tax Act	26551.en.md
+2004-2679	2005 TCC 270	Lotfi v. M.N.R.	2005-05-05	en	fr	fr	2004-2679(EI)	Sylvio J. Savoie	Employment Insurance Act	27523.en.md
+2004-2683	2005 TCC 291	Birkland v. M.N.R.	2005-04-25	en	fr		2004-2683(EI)	Eric A. Bowie	Employment Insurance Act	24686.en.md
+2004-2693	2007 TCC 91	Côté-Létourneau v. The Queen	2006-05-04	en	fr	fr	2004-2693(IT)G	Alain Tardif	Income Tax Act	27654.en.md
+2004-2694	2005 TCC 16	Tremblay v. The Queen	2005-01-11	en	fr	fr	2004-2694(IT)I	Paul Bédard	Income Tax Act	25915.en.md
+2004-2695	2006 TCC 499	Shultis v. The Queen	2006-09-11	en	fr		2004-2695(IT)I	David W. Beaubier	Income Tax Act	27261.en.md

@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-3609	2006 TCC 528	Sauvé v. The Queen	2006-10-17	en	2003-3609(IT)I	Louise Lamarre Proulx	Income Tax Act	27268.en.md
-2003-3612	2004 TCC 149	Ahmad v. The Queen	2004-02-20	en	2003-3612(IT)I	Brent Paris	Income Tax Act	27697.en.md
-2003-3613	2004 TCC 781	Marwaha v. The Queen	2004-12-09	en	2003-3613(IT)I	Terrence O'Connor	Income Tax Act	26985.en.md
-2003-3616	2005 TCC 1	Ashley v. The Queen	2005-01-04	en	2003-3616(IT)I	Alexander A. Sarchuk	Income Tax Act	25057.en.md
-2003-3618	2004 TCC 617	Chapman v. The Queen	2004-09-09	en	2003-3618(IT)I	Judith Woods	Income Tax Act	28437.en.md
-2003-3623	2004 TCC 810	Boudreau v. M.N.R.	2004-12-30	en	2003-3623(EI)	Brent Paris	Employment Insurance Act	28465.en.md
-2003-3628	2004 TCC 313	Wellington v. The Queen	2004-04-21	en	2003-3628(IT)I	Eric A. Bowie	Income Tax Act	26924.en.md
-2003-3637	2004 TCC 248	Delaney v. The Queen	2004-04-15	en	2003-3637(IT)I	François M. Angers	Income Tax Act	26476.en.md
-2003-3638	2006 TCC 418	Fidyk v. The Queen	2006-07-21	en	2003-3638(IT)G	Georgette Anne Sheridan	Income Tax Act	30962.en.md
-2003-3645	2005 TCC 592	Charest v. M.N.R.	2005-09-23	en	2003-3645(EI)	François M. Angers	Employment Insurance Act	27513.en.md
-2003-3647	2004 TCC 442	Les Entreprises Guy Choquette Ltée v. M.N.R.	2004-06-28	en	2003-3647(EI)	Sylvio J. Savoie	Employment Insurance Act	26031.en.md
-2003-3651	2004 TCC 559	Pete v. M.N.R.	2004-08-16	en	2003-3651(EI)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	27709.en.md
-2003-3653	2005 TCC 73	Beliveau v. The Queen	2005-01-27	en	2003-3653(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	26302.en.md
-2003-3659	2004 TCC 235	Shabani v. The Queen	2004-03-31	en	2003-3659(IT)I	Eric A. Bowie	Income Tax Act	27135.en.md
-2003-3687	2004 TCC 696	Richard Essery, sole proprietor v. The Queen	2004-10-29	en	2003-3687(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	23422.en.md
-2003-3694	2005 TCC 314	Kern v. The Queen	2005-05-05	en	2003-3694(IT)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27124.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-3609	2006 TCC 528	Sauvé v. The Queen	2006-10-17	en	fr		2003-3609(IT)I	Louise Lamarre Proulx	Income Tax Act	27268.en.md
+2003-3612	2004 TCC 149	Ahmad v. The Queen	2004-02-20	en	fr		2003-3612(IT)I	Brent Paris	Income Tax Act	27697.en.md
+2003-3613	2004 TCC 781	Marwaha v. The Queen	2004-12-09	en	fr		2003-3613(IT)I	Terrence O'Connor	Income Tax Act	26985.en.md
+2003-3616	2005 TCC 1	Ashley v. The Queen	2005-01-04	en	fr		2003-3616(IT)I	Alexander A. Sarchuk	Income Tax Act	25057.en.md
+2003-3618	2004 TCC 617	Chapman v. The Queen	2004-09-09	en	fr		2003-3618(IT)I	Judith Woods	Income Tax Act	28437.en.md
+2003-3623	2004 TCC 810	Boudreau v. M.N.R.	2004-12-30	en	fr		2003-3623(EI)	Brent Paris	Employment Insurance Act	28465.en.md
+2003-3628	2004 TCC 313	Wellington v. The Queen	2004-04-21	en	fr		2003-3628(IT)I	Eric A. Bowie	Income Tax Act	26924.en.md
+2003-3637	2004 TCC 248	Delaney v. The Queen	2004-04-15	en	fr		2003-3637(IT)I	François M. Angers	Income Tax Act	26476.en.md
+2003-3638	2006 TCC 418	Fidyk v. The Queen	2006-07-21	en	fr		2003-3638(IT)G	Georgette Anne Sheridan	Income Tax Act	30962.en.md
+2003-3645	2005 TCC 592	Charest v. M.N.R.	2005-09-23	en	fr	fr	2003-3645(EI)	François M. Angers	Employment Insurance Act	27513.en.md
+2003-3647	2004 TCC 442	Les Entreprises Guy Choquette Ltée v. M.N.R.	2004-06-28	en	fr		2003-3647(EI)	Sylvio J. Savoie	Employment Insurance Act	26031.en.md
+2003-3651	2004 TCC 559	Pete v. M.N.R.	2004-08-16	en	fr		2003-3651(EI)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	27709.en.md
+2003-3653	2005 TCC 73	Beliveau v. The Queen	2005-01-27	en	fr	fr	2003-3653(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	26302.en.md
+2003-3659	2004 TCC 235	Shabani v. The Queen	2004-03-31	en	fr		2003-3659(IT)I	Eric A. Bowie	Income Tax Act	27135.en.md
+2003-3687	2004 TCC 696	Richard Essery, sole proprietor v. The Queen	2004-10-29	en	fr		2003-3687(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	23422.en.md
+2003-3694	2005 TCC 314	Kern v. The Queen	2005-05-05	en	fr		2003-3694(IT)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27124.en.md

@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2020-208	2022 TCC 75	Potash Corporation of Saskatchewan Inc. v. The Queen	2022-07-07	en	2020-208(IT)G	John R. Owen	Income Tax Act	520955.en.md
-2020-211	2024 TCC 8	Zachary v. The King	2024-01-23	en	2020-211(IT)APP	Ronald MacPhee	Income Tax Act	521209.en.md
-2020-251	2023 TCC 131	Hage Realties Inc. v. The King	2023-09-14	en	2020-251(GST)G	Sylvain Ouimet	Part IX of the Excise Tax Act (GST)	521158.en.md
-2020-259	2024 TCC 161	267 O'Connor Limited v. The King	2024-12-17	en	2020-259(GST)I	Ronald MacPhee	Part IX of the Excise Tax Act (GST)	521372.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2020-208	2022 TCC 75	Potash Corporation of Saskatchewan Inc. v. The Queen	2022-07-07	en	fr		2020-208(IT)G	John R. Owen	Income Tax Act	520955.en.md
+2020-211	2024 TCC 8	Zachary v. The King	2024-01-23	en	fr		2020-211(IT)APP	Ronald MacPhee	Income Tax Act	521209.en.md
+2020-251	2023 TCC 131	Hage Realties Inc. v. The King	2023-09-14	en	fr	fr	2020-251(GST)G	Sylvain Ouimet	Part IX of the Excise Tax Act (GST)	521158.en.md
+2020-259	2024 TCC 161	267 O'Connor Limited v. The King	2024-12-17	en			2020-259(GST)I	Ronald MacPhee	Part IX of the Excise Tax Act (GST)	521372.en.md

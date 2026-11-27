@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-400	2004 TCC 759	Brar v. The Queen	2004-11-30	en	2004-400(IT)I	Cameron Hugh McArthur	Income Tax Act	26466.en.md
-2004-415	2005 TCC 111	Primeau Métal inc. c. M.R.N.	2005-02-16	en	2004-415(EI)	Sylvio J. Savoie	Employment Insurance Act	26770.en.md
-2004-422	2004 TCC 620	Gestion Village Plein Air v. M.N.R.	2004-09-19	en	2004-422(EI)	Brent Paris	Employment Insurance Act	26422.en.md
-2004-433	2004 TCC 708	Jodoin v. The Queen	2004-11-08	en	2004-433(IT)I	Pierre Archambault	Income Tax Act	28452.en.md
-2004-446	2004 TCC 580	Prescott v. M.N.R.	2004-09-30	en	2004-446(EI)	Cameron Hugh McArthur	Employment Insurance Act	25951.en.md
-2004-448	2005 TCC 262	Strauss Enterprises Ltd. v. The Queen	2005-04-19	en	2004-448(GST)I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	27897.en.md
-2004-452	2006 TCC 516	Smith v. The Queen	2006-04-19	en	2004-452(IT)I	Leslie M. Little	Income Tax Act	28570.en.md
-2004-461	2004 TCC 387	Brown v. The Queen	2004-05-28	en	2004-461(IT)I	David W. Beaubier	Income Tax Act	28387.en.md
-2004-476	2004 TCC 545	603709 Alberta Limited c/o Humpty's Family Restaurant v. M.N.R.	2004-08-13	en	2004-476(EI)	Gerald J. Rip	Canada Pension Plan; Employment Insurance Act	26290.en.md
-2004-480	2005 TCC 134	Bonnie Jean Watson A Proprietorship o/a Bonnie's Cleaning Services v. M.N.R.	2005-02-15	en	2004-480(CPP)	Georgette Anne Sheridan	Employment Insurance Act	26834.en.md
-2004-484	2005 TCC 62	The McDonnell Consulting Corporation v. M.N.R.	2005-01-27	en	2004-484(EI)	William E. MacLatchy	Employment Insurance Act	26868.en.md
-2004-495	2005 TCC 338	Vitek v. M.N.R.	2005-05-25	en	2004-495(EI)	Terrence O'Connor	Employment Insurance Act	27906.en.md
-2004-497	2004 TCC 528	Jacques Sage s/n Constructions Jacques Sage Enr. c. M.R.N.	2004-09-01	en	2004-497(EI)	Brent Paris	Employment Insurance Act	26414.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-400	2004 TCC 759	Brar v. The Queen	2004-11-30	en	fr		2004-400(IT)I	Cameron Hugh McArthur	Income Tax Act	26466.en.md
+2004-415	2005 TCC 111	Primeau Métal inc. c. M.R.N.	2005-02-16	en	fr	fr	2004-415(EI)	Sylvio J. Savoie	Employment Insurance Act	26770.en.md
+2004-422	2004 TCC 620	Gestion Village Plein Air v. M.N.R.	2004-09-19	en	fr	fr	2004-422(EI)	Brent Paris	Employment Insurance Act	26422.en.md
+2004-433	2004 TCC 708	Jodoin v. The Queen	2004-11-08	en	fr	fr	2004-433(IT)I	Pierre Archambault	Income Tax Act	28452.en.md
+2004-446	2004 TCC 580	Prescott v. M.N.R.	2004-09-30	en	fr		2004-446(EI)	Cameron Hugh McArthur	Employment Insurance Act	25951.en.md
+2004-448	2005 TCC 262	Strauss Enterprises Ltd. v. The Queen	2005-04-19	en	fr		2004-448(GST)I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	27897.en.md
+2004-452	2006 TCC 516	Smith v. The Queen	2006-04-19	en	fr		2004-452(IT)I	Leslie M. Little	Income Tax Act	28570.en.md
+2004-461	2004 TCC 387	Brown v. The Queen	2004-05-28	en	fr		2004-461(IT)I	David W. Beaubier	Income Tax Act	28387.en.md
+2004-476	2004 TCC 545	603709 Alberta Limited c/o Humpty's Family Restaurant v. M.N.R.	2004-08-13	en	fr		2004-476(EI)	Gerald J. Rip	Canada Pension Plan; Employment Insurance Act	26290.en.md
+2004-480	2005 TCC 134	Bonnie Jean Watson A Proprietorship o/a Bonnie's Cleaning Services v. M.N.R.	2005-02-15	en	fr		2004-480(CPP)	Georgette Anne Sheridan	Employment Insurance Act	26834.en.md
+2004-484	2005 TCC 62	The McDonnell Consulting Corporation v. M.N.R.	2005-01-27	en	fr		2004-484(EI)	William E. MacLatchy	Employment Insurance Act	26868.en.md
+2004-495	2005 TCC 338	Vitek v. M.N.R.	2005-05-25	en	fr		2004-495(EI)	Terrence O'Connor	Employment Insurance Act	27906.en.md
+2004-497	2004 TCC 528	Jacques Sage s/n Constructions Jacques Sage Enr. c. M.R.N.	2004-09-01	en	fr	fr	2004-497(EI)	Brent Paris	Employment Insurance Act	26414.en.md

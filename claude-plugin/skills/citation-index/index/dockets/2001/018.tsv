@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-1801		Pinnock v. The Queen	2002-07-11	en	2001-1801(IT)I	Cameron Hugh McArthur	Income Tax Act	22635.en.md
-2001-1805	2003 TCC 128	Dechamplain v. M.N.R.	2003-03-31	en	2001-1805(EI)	Sylvio J. Savoie	Employment Insurance Act	27934.en.md
-2001-1813		Saucier v. The Queen	2002-03-07	en	2001-1813-IT-I	François M. Angers	Income Tax Act	25729.en.md
-2001-1819	2005 TCC 403	Holmes v. The Queen	2005-06-21	en	2001-1819(IT)G	Georgette Anne Sheridan	Income Tax Act	25071.en.md
-2001-1821		Benham v. The Queen	2002-06-18	en	2001-1821(IT)I	Alexander A. Sarchuk	Income Tax Act	22503.en.md
-2001-1824		Jha v. The Queen	2002-11-05	en	2001-1824(IT)I	François M. Angers	Income Tax Act	22723.en.md
-2001-1827		Boulianne v. The Queen	2002-08-23	en	2001-1827(IT)I	Louise Lamarre Proulx	Income Tax Act	22868.en.md
-2001-1833		Cline-Schuit v. The Queen	2001-09-24	en	2001-1833-IT-I	Eric A. Bowie	Income Tax Act	24253.en.md
-2001-1835	2003 TCC 211	Bains v. The Queen	2003-04-03	en	2001-1835(IT)G	Gerald J. Rip	Income Tax Act	26139.en.md
-2001-1839		Wajchendler v. The Queen	2002-05-15	en	2001-1839(IT)I	Terrence O'Connor	Income Tax Act	22535.en.md
-2001-1849		Smith v. The Queen	2002-12-24	en	2001-1849(IT)G	Terrence O'Connor	Income Tax Act	22770.en.md
-2001-1852	2003 TCC 591	Lussier v. M.N.R.	2003-09-04	en	2001-1852(EI)	Joe E. Hershfield	Employment Insurance Act	25211.en.md
-2001-1869		Shepherd v. The Queen	2002-02-28	en	2001-1869(IT)I	Gordon Teskey	Income Tax Act	22581.en.md
-2001-1876	2003 TCC 804	Paquet c. La Reine	2003-11-12	en	2001-1876(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	26726.en.md
-2001-1879		Aubé v. The Queen	2002-02-25	en	2001-1879-GST-I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25191.en.md
-2001-1882		Jacques v. The Queen	2002-05-06	en	2001-1882-IT-I	Lucie Lamarre	Income Tax Act	24826.en.md
-2001-1890		Renz v. The Queen	2002-07-10	en	2001-1890(IT)I	Leslie M. Little	Income Tax Act	22670.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-1801		Pinnock v. The Queen	2002-07-11	en	fr		2001-1801(IT)I	Cameron Hugh McArthur	Income Tax Act	22635.en.md
+2001-1805	2003 TCC 128	Dechamplain v. M.N.R.	2003-03-31	en	fr	fr	2001-1805(EI)	Sylvio J. Savoie	Employment Insurance Act	27934.en.md
+2001-1813		Saucier v. The Queen	2002-03-07	en	fr	fr	2001-1813-IT-I	François M. Angers	Income Tax Act	25729.en.md
+2001-1819	2005 TCC 403	Holmes v. The Queen	2005-06-21	en	fr		2001-1819(IT)G	Georgette Anne Sheridan	Income Tax Act	25071.en.md
+2001-1821		Benham v. The Queen	2002-06-18	en	fr		2001-1821(IT)I	Alexander A. Sarchuk	Income Tax Act	22503.en.md
+2001-1824		Jha v. The Queen	2002-11-05	en	fr		2001-1824(IT)I	François M. Angers	Income Tax Act	22723.en.md
+2001-1827		Boulianne v. The Queen	2002-08-23	en	fr	fr	2001-1827(IT)I	Louise Lamarre Proulx	Income Tax Act	22868.en.md
+2001-1833		Cline-Schuit v. The Queen	2001-09-24	en	fr		2001-1833-IT-I	Eric A. Bowie	Income Tax Act	24253.en.md
+2001-1835	2003 TCC 211	Bains v. The Queen	2003-04-03	en	fr		2001-1835(IT)G	Gerald J. Rip	Income Tax Act	26139.en.md
+2001-1839		Wajchendler v. The Queen	2002-05-15	en	fr		2001-1839(IT)I	Terrence O'Connor	Income Tax Act	22535.en.md
+2001-1849		Smith v. The Queen	2002-12-24	en	fr		2001-1849(IT)G	Terrence O'Connor	Income Tax Act	22770.en.md
+2001-1852	2003 TCC 591	Lussier v. M.N.R.	2003-09-04	en	fr		2001-1852(EI)	Joe E. Hershfield	Employment Insurance Act	25211.en.md
+2001-1869		Shepherd v. The Queen	2002-02-28	en	fr		2001-1869(IT)I	Gordon Teskey	Income Tax Act	22581.en.md
+2001-1876	2003 TCC 804	Paquet c. La Reine	2003-11-12	en	fr	fr	2001-1876(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	26726.en.md
+2001-1879		Aubé v. The Queen	2002-02-25	en	fr	fr	2001-1879-GST-I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25191.en.md
+2001-1882		Jacques v. The Queen	2002-05-06	en	fr		2001-1882-IT-I	Lucie Lamarre	Income Tax Act	24826.en.md
+2001-1890		Renz v. The Queen	2002-07-10	en	fr		2001-1890(IT)I	Leslie M. Little	Income Tax Act	22670.en.md

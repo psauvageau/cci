@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1000025074 Ontario Inc. v. The King	2024 TCC 110	1000025074 Ontario Inc. v. The King	2024-08-20	en	2023-1836(GST)I	Scott Bodie	Part IX of the Excise Tax Act (GST)	521316.en.md
-1003730 Ontario LTD. v. M.N.R.	2004 TCC 22	1003730 Ontario LTD. v. M.N.R.	2004-01-30	en	2002-1997(EI)	William E. MacLatchy	Employment Insurance Act	26389.en.md
-10038555 Canada Limited v. The King	2026 TCC 156	10038555 Canada Limited v. The King	2026-08-21	en	2026-752(GST)G	Ted Cook	Part IX of the Excise Tax Act (GST)	521691.en.md
-1010034 Ontario Limited v. The Queen	2009 TCC 123	1010034 Ontario Limited v. The Queen	2009-03-03	en	2006-3768(GST)G	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	29123.en.md
-101139810 Saskatchewan Ltd. v. The Queen	2017 TCC 3	101139810 Saskatchewan Ltd. v. The Queen	2017-01-26	en	2014-2389(IT)G	Réal Favreau	Income Tax Act	218345.en.md
-1022239 Ontario Inc. v. M.N.R.	2004 TCC 615	1022239 Ontario Inc. v. M.N.R.	2004-09-09	en	2003-4137(EI)	Judith Woods	Employment Insurance Act	26037.en.md
-1036705 Ontario Ltd. v. The Queen		1036705 Ontario Ltd. v. The Queen	2000-08-15	en	1999-2532-GST-I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	23954.en.md
-1048547 Ontario Inc. v. The King	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
-1057513 Ontario Inc. v. The Queen	2014 TCC 272	1057513 Ontario Inc. v. The Queen	2014-09-12	en	2009-3721(IT)G	Randall S. Bocock	Income Tax Act	73525.en.md
-1065438 Alberta Ltd. v. M.N.R.	2018 TCC 191	1065438 Alberta Ltd. v. M.N.R.	2018-09-19	en	2017-3177(EI); 2017-3178(CPP)	Campbell J. Miller	Employment Insurance Act	344908.en.md
-106850 Canada Inc. v. The Queen		106850 Canada Inc. v. The Queen	2001-12-05	en	2001-1784-GST-APP	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25760.en.md
-1069616 Alberta Ltd. v. The Queen	2011 TCC 431	1069616 Alberta Ltd. v. The Queen	2011-09-15	en	2011-2035(IT)G	Wyman W. Webb	Income Tax Act	30501.en.md
-1072174 Ontario Ltd. v. The Queen	2008 TCC 129	1072174 Ontario Ltd. v. The Queen	2008-04-18	en	2007-763(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	28607.en.md
-10737 Newfoundland Limited v. The Queen	2011 TCC 346	10737 Newfoundland Limited v. The Queen	2011-07-11	en	2009-2494(IT)G	Gerald J. Rip	Income Tax Act	30432.en.md
-1075752 Ontario Ltd. v. M.N.R.	2006 TCC 141	1075752 Ontario Ltd. v. M.N.R.	2006-03-10	en	2005-1814(EI)	Lucie Lamarre	Employment Insurance Act	27232.en.md
-1084767 Ontario Inc. v. M.N.R.		1084767 Ontario Inc. v. M.N.R.	2002-05-02	en	2001-3945-EI	Donald G.H. Bowman	Employment Insurance Act	24860.en.md
-1089391 Ontario Inc. v. The Queen	2020 TCC 129	1089391 Ontario Inc. v. The Queen	2020-11-19	en	2016-4905(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	488929.en.md
-1096288 Ontario Ltd. v. The Queen	2009 TCC 292	1096288 Ontario Ltd. v. The Queen	2009-05-29	en	2006-1882(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29311.en.md
-10tation Event Catering Inc. v. M.N.R.	2008 TCC 562	10tation Event Catering Inc. v. M.N.R.	2008-08-28	en	2007-4193(EI)	Norris Weisman	Employment Insurance Act	29546.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1000025074 Ontario Inc. v. The King	2024 TCC 110	1000025074 Ontario Inc. v. The King	2024-08-20	en	fr		2023-1836(GST)I	Scott Bodie	Part IX of the Excise Tax Act (GST)	521316.en.md
+1003730 Ontario LTD. v. M.N.R.	2004 TCC 22	1003730 Ontario LTD. v. M.N.R.	2004-01-30	en	fr		2002-1997(EI)	William E. MacLatchy	Employment Insurance Act	26389.en.md
+10038555 Canada Limited v. The King	2026 TCC 156	10038555 Canada Limited v. The King	2026-08-21	en			2026-752(GST)G	Ted Cook	Part IX of the Excise Tax Act (GST)	521691.en.md
+1010034 Ontario Limited v. The Queen	2009 TCC 123	1010034 Ontario Limited v. The Queen	2009-03-03	en	fr		2006-3768(GST)G	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	29123.en.md
+101139810 Saskatchewan Ltd. v. The Queen	2017 TCC 3	101139810 Saskatchewan Ltd. v. The Queen	2017-01-26	en	fr		2014-2389(IT)G	Réal Favreau	Income Tax Act	218345.en.md
+1022239 Ontario Inc. v. M.N.R.	2004 TCC 615	1022239 Ontario Inc. v. M.N.R.	2004-09-09	en	fr		2003-4137(EI)	Judith Woods	Employment Insurance Act	26037.en.md
+1036705 Ontario Ltd. v. The Queen		1036705 Ontario Ltd. v. The Queen	2000-08-15	en	fr		1999-2532-GST-I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	23954.en.md
+1048547 Ontario Inc. v. The King	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	fr		2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
+1057513 Ontario Inc. v. The Queen	2014 TCC 272	1057513 Ontario Inc. v. The Queen	2014-09-12	en	fr		2009-3721(IT)G	Randall S. Bocock	Income Tax Act	73525.en.md
+1065438 Alberta Ltd. v. M.N.R.	2018 TCC 191	1065438 Alberta Ltd. v. M.N.R.	2018-09-19	en	fr		2017-3177(EI); 2017-3178(CPP)	Campbell J. Miller	Employment Insurance Act	344908.en.md
+106850 Canada Inc. v. The Queen		106850 Canada Inc. v. The Queen	2001-12-05	en	fr		2001-1784-GST-APP	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25760.en.md
+1069616 Alberta Ltd. v. The Queen	2011 TCC 431	1069616 Alberta Ltd. v. The Queen	2011-09-15	en			2011-2035(IT)G	Wyman W. Webb	Income Tax Act	30501.en.md
+1072174 Ontario Ltd. v. The Queen	2008 TCC 129	1072174 Ontario Ltd. v. The Queen	2008-04-18	en	fr		2007-763(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	28607.en.md
+10737 Newfoundland Limited v. The Queen	2011 TCC 346	10737 Newfoundland Limited v. The Queen	2011-07-11	en	fr		2009-2494(IT)G	Gerald J. Rip	Income Tax Act	30432.en.md
+1075752 Ontario Ltd. v. M.N.R.	2006 TCC 141	1075752 Ontario Ltd. v. M.N.R.	2006-03-10	en	fr		2005-1814(EI)	Lucie Lamarre	Employment Insurance Act	27232.en.md
+1084767 Ontario Inc. v. M.N.R.		1084767 Ontario Inc. v. M.N.R.	2002-05-02	en	fr		2001-3945-EI	Donald G.H. Bowman	Employment Insurance Act	24860.en.md
+1089391 Ontario Inc. v. The Queen	2020 TCC 129	1089391 Ontario Inc. v. The Queen	2020-11-19	en	fr		2016-4905(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	488929.en.md
+1096288 Ontario Ltd. v. The Queen	2009 TCC 292	1096288 Ontario Ltd. v. The Queen	2009-05-29	en	fr		2006-1882(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29311.en.md
+10tation Event Catering Inc. v. M.N.R.	2008 TCC 562	10tation Event Catering Inc. v. M.N.R.	2008-08-28	en	fr		2007-4193(EI)	Norris Weisman	Employment Insurance Act	29546.en.md

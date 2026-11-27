@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2021-2717	2024 TCC 67	Campagna v. The King	2024-05-10	en	2021-2717(IT)G; 2022-203(IT)G; 2022-636(IT)	David E. Graham	Income Tax Act	521268.en.md
-2021-2721	2026 TCC 3	Ingredion Canada Corporation v. The King	2026-01-07	en	2021-2721(IT)G; 2021-994(IT)G; 2025-1787(IT)G	John Sorensen	Income Tax Act	521565.en.md
-2021-2764	2023 TCC 72	University of New Brunswick v. M.N.R.	2023-05-25	en	2021-2764(EI); 2021-2765(CPP)	Randall S. Bocock	Canada Pension Plan	521101.en.md
-2021-2765	2023 TCC 72	University of New Brunswick v. M.N.R.	2023-05-25	en	2021-2764(EI); 2021-2765(CPP)	Randall S. Bocock	Canada Pension Plan	521101.en.md
-2021-2767	2024 TCC 52	Defreitas v. The King	2024-04-30	en	2021-2767(GST)I	Ronald MacPhee	Part IX of the Excise Tax Act (GST)	521256.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2021-2717	2024 TCC 67	Campagna v. The King	2024-05-10	en	fr		2021-2717(IT)G; 2022-203(IT)G; 2022-636(IT)	David E. Graham	Income Tax Act	521268.en.md
+2021-2721	2026 TCC 3	Ingredion Canada Corporation v. The King	2026-01-07	en			2021-2721(IT)G; 2021-994(IT)G; 2025-1787(IT)G	John Sorensen	Income Tax Act	521565.en.md
+2021-2764	2023 TCC 72	University of New Brunswick v. M.N.R.	2023-05-25	en	fr		2021-2764(EI); 2021-2765(CPP)	Randall S. Bocock	Canada Pension Plan	521101.en.md
+2021-2765	2023 TCC 72	University of New Brunswick v. M.N.R.	2023-05-25	en	fr		2021-2764(EI); 2021-2765(CPP)	Randall S. Bocock	Canada Pension Plan	521101.en.md
+2021-2767	2024 TCC 52	Defreitas v. The King	2024-04-30	en	fr		2021-2767(GST)I	Ronald MacPhee	Part IX of the Excise Tax Act (GST)	521256.en.md

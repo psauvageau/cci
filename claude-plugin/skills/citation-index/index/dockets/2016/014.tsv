@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-1418	2016 TCC 283	Arsove v. The Queen	2016-12-06	en	2016-1418(IT)I	Lucie Lamarre	Income Tax Act	212905.en.md
-2016-1437	2018 TCC 194	Lawyers' Professional Indemnity Company v. The Queen	2018-09-26	en	2016-1437(IT)G	Steven K. D'Arcy	Income Tax Act	345259.en.md
-2016-1443	2017 TCC 132	Zheng v. The Queen	2017-07-13	en	2016-1443(GST)I	Bruce Russell	Part IX of the Excise Tax Act (GST)	233059.en.md
-2016-1457	2016 TCC 222	Les immeubles Caris Ltée v. The Queen	2016-10-11	en	2016-1457(GST)APP	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	181151.en.md
-2016-1473	2019 TCC 134	Stellarbridge Management Inc. v. The Queen	2019-06-13	en	2016-1473(IT)G	Dominique Lafleur	Income Tax Act	417157.en.md
-2016-1477	2019 TCC 91	Jefferson v. The Queen	2019-05-24	en	2016-1477(IT)G	Brent Paris	Income Tax Act	405370.en.md
-2016-1480	2018 TCC 158	Pangaea One Acquisition Holdings XII S.À.R.L. v. The Queen	2018-07-31	en	2016-1480(IT)G	Guy R. Smith	Income Tax Act	317256.en.md
-2016-1496	2026 TCC 187	2028604 Ontario Ltd. v. The King	2026-10-28	en	2016-1496(GST)G	Perry Derksen	Part IX of the Excise Tax Act (GST)	521727.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-1418	2016 TCC 283	Arsove v. The Queen	2016-12-06	en	fr		2016-1418(IT)I	Lucie Lamarre	Income Tax Act	212905.en.md
+2016-1437	2018 TCC 194	Lawyers' Professional Indemnity Company v. The Queen	2018-09-26	en	fr		2016-1437(IT)G	Steven K. D'Arcy	Income Tax Act	345259.en.md
+2016-1443	2017 TCC 132	Zheng v. The Queen	2017-07-13	en	fr		2016-1443(GST)I	Bruce Russell	Part IX of the Excise Tax Act (GST)	233059.en.md
+2016-1457	2016 TCC 222	Les immeubles Caris Ltée v. The Queen	2016-10-11	en	fr	fr	2016-1457(GST)APP	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	181151.en.md
+2016-1473	2019 TCC 134	Stellarbridge Management Inc. v. The Queen	2019-06-13	en	fr		2016-1473(IT)G	Dominique Lafleur	Income Tax Act	417157.en.md
+2016-1477	2019 TCC 91	Jefferson v. The Queen	2019-05-24	en	fr		2016-1477(IT)G	Brent Paris	Income Tax Act	405370.en.md
+2016-1480	2018 TCC 158	Pangaea One Acquisition Holdings XII S.À.R.L. v. The Queen	2018-07-31	en	fr		2016-1480(IT)G	Guy R. Smith	Income Tax Act	317256.en.md
+2016-1496	2026 TCC 187	2028604 Ontario Ltd. v. The King	2026-10-28	en			2016-1496(GST)G	Perry Derksen	Part IX of the Excise Tax Act (GST)	521727.en.md

@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-2801	2004 TCC 24	Bastien c. La Reine	2004-01-16	en	2002-2801(IT)I	Pierre R. Dussault	Income Tax Act	25646.en.md
-2002-2803		Mashford v. The Queen	2002-12-23	en	2002-2803(IT)I	Leslie M. Little	Income Tax Act	22765.en.md
-2002-2806	2006 TCC 240	CCLI (1994) Inc. v. The Queen	2005-04-21	en	2002-2806(IT)G	Campbell J. Miller	Income Tax Act	27087.en.md
-2002-2807	2003 TCC 412	Davitt v. M.N.R.	2003-06-18	en	2002-2807(CPP)	Cameron Hugh McArthur	Canada Pension Plan	26203.en.md
-2002-2821	2005 TCC 373	Quali-T-Tube ULC Inc. c. La Reine	2005-08-04	en	2002-2821(IT)G	Brent Paris	Income Tax Act	27890.en.md
-2002-2828	2003 TCC 571	Francis v. M.N.R.	2003-10-03	en	2002-2828(EI)	Judith Woods	Employment Insurance Act	28100.en.md
-2002-2839	2003 TCC 640	Clayton v. The Queen	2003-09-08	en	2002-2839(IT)I	Lucie Lamarre	Income Tax Act	25069.en.md
-2002-2842	2006 TCC 185	Hopmeyer v. The Queen	2006-03-30	en	2002-2842(IT)G	Louise Lamarre Proulx	Income Tax Act	26030.en.md
-2002-2844	2003 TCC 390	Mulvenna v. M.N.R.	2003-06-16	en	2002-2844(EI)	Campbell J. Miller	Employment Insurance Act	25204.en.md
-2002-2851	2005 TCC 405	West Windsor Urgent Care Centre Inc. v. The Queen	2005-11-16	en	2002-2851(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	26678.en.md
-2002-2852	2003 TCC 353	Duce v. The Queen	2003-05-20	en	2002-2852(IT)I	David W. Beaubier	Income Tax Act	25072.en.md
-2002-2862	2003 TCC 127	Gautron c. La Reine	2003-03-12	en	2002-2862(IT)I	Lucie Lamarre	Income Tax Act	26947.en.md
-2002-2867	2004 TCC 473	Status-One Investments Inc. c. La Reine	2004-07-27	en	2002-2867(IT)G	Gerald J. Rip	Income Tax Act	25944.en.md
-2002-2867	2005 TCC 766	Status-One Investments Inc. v. The Queen	2005-12-23	en	2002-2867(IT)G	Gerald J. Rip	Income Tax Act	27896.en.md
-2002-2869	2003 TCC 96	Boulay v. The Queen	2003-03-05	en	2002-2869(IT)I	Campbell J. Miller	Income Tax Act	27018.en.md
-2002-2870	2003 TCC 290	Zitko v. The Queen	2003-04-25	en	2002-2870(IT)I	Campbell J. Miller	Income Tax Act	26084.en.md
-2002-2882	2003 TCC 720	Mah v. The Queen	2003-10-03	en	2002-2882(IT)G	Gerald J. Rip	Income Tax Act	26615.en.md
-2002-2888	2004 TCC 582	Pourvoirie Au Pays de Réal Massé Inc. v. M.N.R.	2004-08-25	en	2002-2888(EI)	Lucie Lamarre	Employment Insurance Act	22785.en.md
-2002-2889		Claussen v. The Queen	2003-01-13	en	2002-2889(IT)I	Eric A. Bowie	Income Tax Act	22780.en.md
-2002-2897	2004 TCC 308	Ouellet c. La Reine	2004-04-22	en	2002-2897(IT)I	Louise Lamarre Proulx	Income Tax Act	26723.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-2801	2004 TCC 24	Bastien c. La Reine	2004-01-16	en	fr	fr	2002-2801(IT)I	Pierre R. Dussault	Income Tax Act	25646.en.md
+2002-2803		Mashford v. The Queen	2002-12-23	en	fr		2002-2803(IT)I	Leslie M. Little	Income Tax Act	22765.en.md
+2002-2806	2006 TCC 240	CCLI (1994) Inc. v. The Queen	2005-04-21	en	fr		2002-2806(IT)G	Campbell J. Miller	Income Tax Act	27087.en.md
+2002-2807	2003 TCC 412	Davitt v. M.N.R.	2003-06-18	en	fr		2002-2807(CPP)	Cameron Hugh McArthur	Canada Pension Plan	26203.en.md
+2002-2821	2005 TCC 373	Quali-T-Tube ULC Inc. c. La Reine	2005-08-04	en	fr	fr	2002-2821(IT)G	Brent Paris	Income Tax Act	27890.en.md
+2002-2828	2003 TCC 571	Francis v. M.N.R.	2003-10-03	en	fr		2002-2828(EI)	Judith Woods	Employment Insurance Act	28100.en.md
+2002-2839	2003 TCC 640	Clayton v. The Queen	2003-09-08	en	fr		2002-2839(IT)I	Lucie Lamarre	Income Tax Act	25069.en.md
+2002-2842	2006 TCC 185	Hopmeyer v. The Queen	2006-03-30	en	fr		2002-2842(IT)G	Louise Lamarre Proulx	Income Tax Act	26030.en.md
+2002-2844	2003 TCC 390	Mulvenna v. M.N.R.	2003-06-16	en	fr		2002-2844(EI)	Campbell J. Miller	Employment Insurance Act	25204.en.md
+2002-2851	2005 TCC 405	West Windsor Urgent Care Centre Inc. v. The Queen	2005-11-16	en	fr		2002-2851(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	26678.en.md
+2002-2852	2003 TCC 353	Duce v. The Queen	2003-05-20	en	fr		2002-2852(IT)I	David W. Beaubier	Income Tax Act	25072.en.md
+2002-2862	2003 TCC 127	Gautron c. La Reine	2003-03-12	en	fr	fr	2002-2862(IT)I	Lucie Lamarre	Income Tax Act	26947.en.md
+2002-2867	2004 TCC 473	Status-One Investments Inc. c. La Reine	2004-07-27	en	fr	fr	2002-2867(IT)G	Gerald J. Rip	Income Tax Act	25944.en.md
+2002-2867	2005 TCC 766	Status-One Investments Inc. v. The Queen	2005-12-23	en	fr	fr	2002-2867(IT)G	Gerald J. Rip	Income Tax Act	27896.en.md
+2002-2869	2003 TCC 96	Boulay v. The Queen	2003-03-05	en	fr		2002-2869(IT)I	Campbell J. Miller	Income Tax Act	27018.en.md
+2002-2870	2003 TCC 290	Zitko v. The Queen	2003-04-25	en	fr		2002-2870(IT)I	Campbell J. Miller	Income Tax Act	26084.en.md
+2002-2882	2003 TCC 720	Mah v. The Queen	2003-10-03	en	fr		2002-2882(IT)G	Gerald J. Rip	Income Tax Act	26615.en.md
+2002-2888	2004 TCC 582	Pourvoirie Au Pays de Réal Massé Inc. v. M.N.R.	2004-08-25	en	fr	fr	2002-2888(EI)	Lucie Lamarre	Employment Insurance Act	22785.en.md
+2002-2889		Claussen v. The Queen	2003-01-13	en	fr		2002-2889(IT)I	Eric A. Bowie	Income Tax Act	22780.en.md
+2002-2897	2004 TCC 308	Ouellet c. La Reine	2004-04-22	en	fr	fr	2002-2897(IT)I	Louise Lamarre Proulx	Income Tax Act	26723.en.md

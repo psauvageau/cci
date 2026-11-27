@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-1305	2004 TCC 21	Neal v. The Queen	2004-01-08	en	2003-1305(IT)I	Eric A. Bowie	Income Tax Act	25601.en.md
-2003-1308	2004 TCC 234	Deschenes c. M.R.N.	2004-04-13	en	2003-1308(EI)	Sylvio J. Savoie	Employment Insurance Act	26922.en.md
-2003-1311	2004 TCC 612	Board of Education of Red Coat Trail v. M.N.R.	2004-09-16	en	2003-1311(EI)	David W. Beaubier	Employment Insurance Act	25943.en.md
-2003-1312	2003 TCC 610	Wainberg v. The Queen	2003-09-02	en	2003-1312(IT)I	Eric A. Bowie	Income Tax Act	25182.en.md
-2003-1315	2005 TCC 316	Boast v. The Queen	2005-05-05	en	2003-1315(IT)G	Donald G.H. Bowman	Income Tax Act	27099.en.md
-2003-1321	2005 TCC 725	Arnold v. The Queen	2005-11-09	en	2003-1321(IT)I	Diane Campbell	Income Tax Act	26633.en.md
-2003-1327	2006 TCC 15	Samson v. The Queen	2006-01-19	en	2003-1327(IT)G	Lucie Lamarre	Income Tax Act	27161.en.md
-2003-1331	2005 TCC 225	Giannakouras v. The Queen	2005-03-29	en	2003-1331(IT)G	Ronald D. Bell	Income Tax Act	25557.en.md
-2003-1332	2003 TCC 774	Richard c. La Reine	2003-10-24	en	2003-1332(IT)I	Lucie Lamarre	Income Tax Act	26796.en.md
-2003-1337	2003 TCC 870	Kanata Ballet School Ltd. v. M.N.R.	2003-11-26	en	2003-1337(EI)	Lucie Lamarre	Employment Insurance Act	28185.en.md
-2003-1338	2004 TCC 90	Chomistek v. The Queen	2004-02-11	en	2003-1338(IT)I	David W. Beaubier	Income Tax Act	27691.en.md
-2003-1339	2004 TCC 232	Dolbec c. M.R.N.	2004-04-13	en	2003-1339(EI)	Sylvio J. Savoie	Employment Insurance Act	26942.en.md
-2003-1342	2004 TCC 555	Space Place NW Storage Ltd. v. M.N.R.	2004-08-11	en	2003-1342(CPP)	Michael J. Bonner	Canada Pension Plan	26291.en.md
-2003-1361	2004 TCC 7	Patenaude v. The Queen	2004-01-09	en	2003-1361(IT)I	Brent Paris	Income Tax Act	25628.en.md
-2003-1372	2004 TCC 607	Down Under Mechanical Inc. v. M.N.R.	2004-09-17	en	2003-1372(EI); 2003-1373(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	28435.en.md
-2003-1373	2004 TCC 607	Down Under Mechanical Inc. v. M.N.R.	2004-09-17	en	2003-1372(EI); 2003-1373(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	28435.en.md
-2003-1383	2004 TCC 371	Beauchamp v. The Queen	2004-05-14	en	2003-1383(IT)I	Alain Tardif	Income Tax Act	28341.en.md
-2003-1395	2004 TCC 278	Guillemette c. M.R.N.	2004-04-19	en	2003-1395(EI)	Sylvio J. Savoie	Employment Insurance Act	26097.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-1305	2004 TCC 21	Neal v. The Queen	2004-01-08	en	fr		2003-1305(IT)I	Eric A. Bowie	Income Tax Act	25601.en.md
+2003-1308	2004 TCC 234	Deschenes c. M.R.N.	2004-04-13	en	fr	fr	2003-1308(EI)	Sylvio J. Savoie	Employment Insurance Act	26922.en.md
+2003-1311	2004 TCC 612	Board of Education of Red Coat Trail v. M.N.R.	2004-09-16	en	fr		2003-1311(EI)	David W. Beaubier	Employment Insurance Act	25943.en.md
+2003-1312	2003 TCC 610	Wainberg v. The Queen	2003-09-02	en	fr		2003-1312(IT)I	Eric A. Bowie	Income Tax Act	25182.en.md
+2003-1315	2005 TCC 316	Boast v. The Queen	2005-05-05	en	fr		2003-1315(IT)G	Donald G.H. Bowman	Income Tax Act	27099.en.md
+2003-1321	2005 TCC 725	Arnold v. The Queen	2005-11-09	en	fr		2003-1321(IT)I	Diane Campbell	Income Tax Act	26633.en.md
+2003-1327	2006 TCC 15	Samson v. The Queen	2006-01-19	en	fr		2003-1327(IT)G	Lucie Lamarre	Income Tax Act	27161.en.md
+2003-1331	2005 TCC 225	Giannakouras v. The Queen	2005-03-29	en	fr		2003-1331(IT)G	Ronald D. Bell	Income Tax Act	25557.en.md
+2003-1332	2003 TCC 774	Richard c. La Reine	2003-10-24	en	fr	fr	2003-1332(IT)I	Lucie Lamarre	Income Tax Act	26796.en.md
+2003-1337	2003 TCC 870	Kanata Ballet School Ltd. v. M.N.R.	2003-11-26	en	fr		2003-1337(EI)	Lucie Lamarre	Employment Insurance Act	28185.en.md
+2003-1338	2004 TCC 90	Chomistek v. The Queen	2004-02-11	en	fr		2003-1338(IT)I	David W. Beaubier	Income Tax Act	27691.en.md
+2003-1339	2004 TCC 232	Dolbec c. M.R.N.	2004-04-13	en	fr	fr	2003-1339(EI)	Sylvio J. Savoie	Employment Insurance Act	26942.en.md
+2003-1342	2004 TCC 555	Space Place NW Storage Ltd. v. M.N.R.	2004-08-11	en	fr		2003-1342(CPP)	Michael J. Bonner	Canada Pension Plan	26291.en.md
+2003-1361	2004 TCC 7	Patenaude v. The Queen	2004-01-09	en	fr	fr	2003-1361(IT)I	Brent Paris	Income Tax Act	25628.en.md
+2003-1372	2004 TCC 607	Down Under Mechanical Inc. v. M.N.R.	2004-09-17	en	fr		2003-1372(EI); 2003-1373(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	28435.en.md
+2003-1373	2004 TCC 607	Down Under Mechanical Inc. v. M.N.R.	2004-09-17	en	fr		2003-1372(EI); 2003-1373(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	28435.en.md
+2003-1383	2004 TCC 371	Beauchamp v. The Queen	2004-05-14	en	fr	fr	2003-1383(IT)I	Alain Tardif	Income Tax Act	28341.en.md
+2003-1395	2004 TCC 278	Guillemette c. M.R.N.	2004-04-19	en	fr	fr	2003-1395(EI)	Sylvio J. Savoie	Employment Insurance Act	26097.en.md

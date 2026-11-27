@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-2303	2016 TCC 157	Belzile v. M.N.R.	2016-05-06	en	2015-2303(EI)	Patrick J. Boyle	Employment Insurance Act	145575.en.md
-2015-2308	2017 TCC 21	Life Choice Ltd. v. The Queen	2017-01-31	en	2015-2308(IT)I	Patrick J. Boyle	Income Tax Act	218483.en.md
-2015-2318	2023 TCC 121	Tweneboah v. The King	2023-08-16	en	2015-2318(IT)G	David E. Spiro	Income Tax Act	521141.en.md
-2015-2330	2017 TCC 179	Flavor Net Inc. v. The Queen	2017-09-12	en	2015-2330(IT)I	Johanne D’Auray	Income Tax Act	234967.en.md
-2015-2353	2016 TCC 70	Nazih v. The Queen	2016-03-22	en	2015-2353(IT)I	Guy R. Smith	Income Tax Act	143106.en.md
-2015-2355	2018 TCC 7	Murji v. The Queen	2018-01-09	en	2015-2200(IT)I; 2015-2355(IT)G	Réal Favreau	Income Tax Act	304841.en.md
-2015-2361	2016 TCC 20	Shabitai v. The Queen	2016-01-29	en	2015-2361(IT)APP	Réal Favreau	Income Tax Act	135325.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-2303	2016 TCC 157	Belzile v. M.N.R.	2016-05-06	en	fr		2015-2303(EI)	Patrick J. Boyle	Employment Insurance Act	145575.en.md
+2015-2308	2017 TCC 21	Life Choice Ltd. v. The Queen	2017-01-31	en	fr		2015-2308(IT)I	Patrick J. Boyle	Income Tax Act	218483.en.md
+2015-2318	2023 TCC 121	Tweneboah v. The King	2023-08-16	en	fr		2015-2318(IT)G	David E. Spiro	Income Tax Act	521141.en.md
+2015-2330	2017 TCC 179	Flavor Net Inc. v. The Queen	2017-09-12	en	fr		2015-2330(IT)I	Johanne D’Auray	Income Tax Act	234967.en.md
+2015-2353	2016 TCC 70	Nazih v. The Queen	2016-03-22	en	fr	fr	2015-2353(IT)I	Guy R. Smith	Income Tax Act	143106.en.md
+2015-2355	2018 TCC 7	Murji v. The Queen	2018-01-09	en	fr		2015-2200(IT)I; 2015-2355(IT)G	Réal Favreau	Income Tax Act	304841.en.md
+2015-2361	2016 TCC 20	Shabitai v. The Queen	2016-01-29	en	fr	fr	2015-2361(IT)APP	Réal Favreau	Income Tax Act	135325.en.md

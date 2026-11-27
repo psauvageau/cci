@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-123	2015 TCC 301	Okeke v. The Queen	2015-12-01	en	2015-123(IT)I	Valerie A. Miller	Income Tax Act	127046.en.md
-2015-125	2017 TCC 6	Joel Theatrical Rigging Contractors (1980) Ltd. v. The Queen	2017-01-17	en	2015-125(IT)I	Don R. Sommerfeldt	Income Tax Act	218140.en.md
-2015-128	2015 TCC 279	Reny v. The Queen	2015-11-18	en	2015-128(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	126634.en.md
-2015-129	2019 TCC 132	Aquilini Estate v. The Queen	2019-06-12	en	2015-129(IT)G	Frank J. Pizzitelli	Income Tax Act	417187.en.md
-2015-146	2016 TCC 35	Raymond v. The Queen	2016-02-10	en	2015-1106(IT)I; 2015-146(IT)I; 2015-158(GST)I	Valerie A. Miller	Income Tax Act	142452.en.md
-2015-150	2016 TCC 143	Russell v. M.N.R.	2016-06-23	en	2015-150(EI)	Henry A. Visser	Employment Insurance Act	144723.en.md
-2015-158	2016 TCC 35	Raymond v. The Queen	2016-02-10	en	2015-1106(IT)I; 2015-146(IT)I; 2015-158(GST)I	Valerie A. Miller	Income Tax Act	142452.en.md
-2015-198	2015 TCC 323	Emotion Picture Studios Inc. v. The Queen	2015-12-11	en	2015-198(IT)I	Campbell J. Miller	Income Tax Act	127183.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-123	2015 TCC 301	Okeke v. The Queen	2015-12-01	en	fr		2015-123(IT)I	Valerie A. Miller	Income Tax Act	127046.en.md
+2015-125	2017 TCC 6	Joel Theatrical Rigging Contractors (1980) Ltd. v. The Queen	2017-01-17	en	fr		2015-125(IT)I	Don R. Sommerfeldt	Income Tax Act	218140.en.md
+2015-128	2015 TCC 279	Reny v. The Queen	2015-11-18	en	fr	fr	2015-128(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	126634.en.md
+2015-129	2019 TCC 132	Aquilini Estate v. The Queen	2019-06-12	en	fr		2015-129(IT)G	Frank J. Pizzitelli	Income Tax Act	417187.en.md
+2015-146	2016 TCC 35	Raymond v. The Queen	2016-02-10	en	fr		2015-1106(IT)I; 2015-146(IT)I; 2015-158(GST)I	Valerie A. Miller	Income Tax Act	142452.en.md
+2015-150	2016 TCC 143	Russell v. M.N.R.	2016-06-23	en	fr		2015-150(EI)	Henry A. Visser	Employment Insurance Act	144723.en.md
+2015-158	2016 TCC 35	Raymond v. The Queen	2016-02-10	en	fr		2015-1106(IT)I; 2015-146(IT)I; 2015-158(GST)I	Valerie A. Miller	Income Tax Act	142452.en.md
+2015-198	2015 TCC 323	Emotion Picture Studios Inc. v. The Queen	2015-12-11	en	fr		2015-198(IT)I	Campbell J. Miller	Income Tax Act	127183.en.md

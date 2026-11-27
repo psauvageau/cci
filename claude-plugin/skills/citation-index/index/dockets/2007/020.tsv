@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-2004	2009 TCC 403	Dachkov v. The Queen	2009-08-11	en	2007-2004(IT)G	Cameron Hugh McArthur	Income Tax Act	29551.en.md
-2007-2033	2008 TCC 307	Knights of Columbus v. The Queen	2008-05-16	en	2007-2033(IT)G	Campbell J. Miller	Income Tax Act	28678.en.md
-2007-2041	2008 TCC 521	Donald L. Mancell Personal Law Corporation v. M.N.R.	2008-09-18	en	2007-2041(CPP)	Brent Paris	Canada Pension Plan	28888.en.md
-2007-2045	2007 TCC 717	Therrien v. The Queen	2007-11-19	en	2007-2045(IT)I	Louise Lamarre Proulx	Income Tax Act	28350.en.md
-2007-2048	2008 TCC 428	Carroll Pontiac Buick Limited v. The Queen	2008-07-25	en	2007-2048(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	28789.en.md
-2007-2051	2011 TCC 424	Pepin v. The Queen	2011-09-16	en	2007-2051(IT)G	Réal Favreau	Income Tax Act	30502.en.md
-2007-2054	2008 TCC 301	725685 Alberta Ltd. v. The Queen	2008-06-05	en	2007-2054(IT)I	Brent Paris	Income Tax Act	28657.en.md
-2007-2067	2008 TCC 80	Kelowna Christian Center Society v. M.N.R.	2008-02-04	en	2007-2067(EI)	Judith Woods	Canada Pension Plan; Employment Insurance Act	28495.en.md
-2007-2072	2007 TCC 644	Larochelle c. La Reine	2007-10-02	en	2007-2072(IT)I	Alain Tardif	Income Tax Act	28099.en.md
-2007-2083	2009 TCC 456	Coutre v. The Queen	2009-09-15	en	2007-2083(IT)G	Cameron Hugh McArthur	Income Tax Act	29400.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-2004	2009 TCC 403	Dachkov v. The Queen	2009-08-11	en	fr	fr	2007-2004(IT)G	Cameron Hugh McArthur	Income Tax Act	29551.en.md
+2007-2033	2008 TCC 307	Knights of Columbus v. The Queen	2008-05-16	en	fr		2007-2033(IT)G	Campbell J. Miller	Income Tax Act	28678.en.md
+2007-2041	2008 TCC 521	Donald L. Mancell Personal Law Corporation v. M.N.R.	2008-09-18	en	fr		2007-2041(CPP)	Brent Paris	Canada Pension Plan	28888.en.md
+2007-2045	2007 TCC 717	Therrien v. The Queen	2007-11-19	en	fr	fr	2007-2045(IT)I	Louise Lamarre Proulx	Income Tax Act	28350.en.md
+2007-2048	2008 TCC 428	Carroll Pontiac Buick Limited v. The Queen	2008-07-25	en	fr		2007-2048(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	28789.en.md
+2007-2051	2011 TCC 424	Pepin v. The Queen	2011-09-16	en	fr	fr	2007-2051(IT)G	Réal Favreau	Income Tax Act	30502.en.md
+2007-2054	2008 TCC 301	725685 Alberta Ltd. v. The Queen	2008-06-05	en	fr		2007-2054(IT)I	Brent Paris	Income Tax Act	28657.en.md
+2007-2067	2008 TCC 80	Kelowna Christian Center Society v. M.N.R.	2008-02-04	en	fr		2007-2067(EI)	Judith Woods	Canada Pension Plan; Employment Insurance Act	28495.en.md
+2007-2072	2007 TCC 644	Larochelle c. La Reine	2007-10-02	en	fr	fr	2007-2072(IT)I	Alain Tardif	Income Tax Act	28099.en.md
+2007-2083	2009 TCC 456	Coutre v. The Queen	2009-09-15	en	fr		2007-2083(IT)G	Cameron Hugh McArthur	Income Tax Act	29400.en.md

@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3303		Graumann v. The Queen	2002-09-12	en	2001-3303(IT)I	Campbell J. Miller	Income Tax Act	22699.en.md
-2001-3321	2003 TCC 875	9089-4114 Québec Inc. c. M.R.N.	2003-12-09	en	2001-3321(EI)	Sylvio J. Savoie	Employment Insurance Act	26367.en.md
-2001-3328	2003 TCC 309	Bolduc c. La Reine	2003-05-16	en	2001-3328(IT)I	Alain Tardif	Income Tax Act	27010.en.md
-2001-3337	2006 TCC 503	Brasserie Futuriste de Laval Inc. c. La Reine	2006-10-19	en	2001-3337(GST)G	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27327.en.md
-2001-3338	2006 TCC 268	Braisher v. The Queen	2006-05-03	en	2001-3338(IT)G	Cameron Hugh McArthur	Income Tax Act	27310.en.md
-2001-3358	2005 TCC 605	Beaulieu c. La Reine	2005-10-18	en	2001-3358(GST)G	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	26709.en.md
-2001-3359	2003 TCC 533	Gee v. The Queen	2003-07-31	en	2001-3359(IT)G	Gerald J. Rip	Income Tax Act	26991.en.md
-2001-3361		Alexander Nix Group Inc. v. The Queen	2002-08-26	en	2001-3361(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	22636.en.md
-2001-3384	2003 TCC 92	Pomerleau c. La Reine	2003-02-26	en	2001-3384(IT)I	Louise Lamarre Proulx	Income Tax Act	26755.en.md
-2001-3385	2004 TCC 258	800537 Ontario Inc. v. The Queen	2004-06-21	en	2001-3385(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26337.en.md
-2001-3388		Baier v. The Queen	2002-07-25	en	2001-3388(IT)I	Michael J. Bonner	Income Tax Act	22691.en.md
-2001-3392	2004 TCC 709	Les Centres Jeunesse des Laurentides Et Al v. The Queen	2004-10-27	en	2001-3392(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	28453.en.md
-2001-3392	2006 TCC 429	Les Centres Jeunesse des Laurentides c. La Reine	2006-07-27	en	2001-3392(GST)G; 2001-4061(GST)G; 2002-1843(GST)G; 2002-1845(GST)G; 2002-345(GST)G	Raynald Chartrand	Part IX of the Excise Tax Act (GST)	28039.en.md
-2001-3398	2003 TCC 58	Cloutier v. The Queen	2003-02-24	en	2001-3398(IT)I	François M. Angers	Income Tax Act	22801.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3303		Graumann v. The Queen	2002-09-12	en	fr		2001-3303(IT)I	Campbell J. Miller	Income Tax Act	22699.en.md
+2001-3321	2003 TCC 875	9089-4114 Québec Inc. c. M.R.N.	2003-12-09	en	fr	fr	2001-3321(EI)	Sylvio J. Savoie	Employment Insurance Act	26367.en.md
+2001-3328	2003 TCC 309	Bolduc c. La Reine	2003-05-16	en	fr	fr	2001-3328(IT)I	Alain Tardif	Income Tax Act	27010.en.md
+2001-3337	2006 TCC 503	Brasserie Futuriste de Laval Inc. c. La Reine	2006-10-19	en	fr	fr	2001-3337(GST)G	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27327.en.md
+2001-3338	2006 TCC 268	Braisher v. The Queen	2006-05-03	en	fr		2001-3338(IT)G	Cameron Hugh McArthur	Income Tax Act	27310.en.md
+2001-3358	2005 TCC 605	Beaulieu c. La Reine	2005-10-18	en	fr		2001-3358(GST)G	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	26709.en.md
+2001-3359	2003 TCC 533	Gee v. The Queen	2003-07-31	en	fr		2001-3359(IT)G	Gerald J. Rip	Income Tax Act	26991.en.md
+2001-3361		Alexander Nix Group Inc. v. The Queen	2002-08-26	en	fr		2001-3361(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	22636.en.md
+2001-3384	2003 TCC 92	Pomerleau c. La Reine	2003-02-26	en	fr	fr	2001-3384(IT)I	Louise Lamarre Proulx	Income Tax Act	26755.en.md
+2001-3385	2004 TCC 258	800537 Ontario Inc. v. The Queen	2004-06-21	en	fr		2001-3385(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26337.en.md
+2001-3388		Baier v. The Queen	2002-07-25	en	fr		2001-3388(IT)I	Michael J. Bonner	Income Tax Act	22691.en.md
+2001-3392	2004 TCC 709	Les Centres Jeunesse des Laurentides Et Al v. The Queen	2004-10-27	en	fr	fr	2001-3392(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	28453.en.md
+2001-3392	2006 TCC 429	Les Centres Jeunesse des Laurentides c. La Reine	2006-07-27	en	fr	fr	2001-3392(GST)G; 2001-4061(GST)G; 2002-1843(GST)G; 2002-1845(GST)G; 2002-345(GST)G	Raynald Chartrand	Part IX of the Excise Tax Act (GST)	28039.en.md
+2001-3398	2003 TCC 58	Cloutier v. The Queen	2003-02-24	en	fr		2001-3398(IT)I	François M. Angers	Income Tax Act	22801.en.md

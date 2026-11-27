@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-4412	2016 TCC 255	Shannon v. The Queen	2016-11-08	en	2016-4412(IT)G	David E. Graham	Income Tax Act	182067.en.md
-2016-4414	2019 TCC 288	Girmay v. The Queen	2019-12-27	en	2016-4414(IT)I	Ronald MacPhee	Income Tax Act	458814.en.md
-2016-4417	2021 TCC 13	Goldman v. The Queen	2021-02-25	en	2016-4417(IT)G	David E. Graham	Income Tax Act	493426.en.md
-2016-4459	2020 TCC 48	Hamel v. The Queen	2020-07-09	en	2016-4459(IT)G	Johanne D’Auray	Income Tax Act	482298.en.md
-2016-4465	2017 TCC 225	CWAY Logistics Ltd. v. The Queen	2017-11-10	en	2016-4465(GST)I	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	301133.en.md
-2016-4491	2019 TCC 278	Béton mobile du Québec Inc. v. The Queen	2019-12-11	en	2015-3425(IT)G; 2016-4491(IT)G	Dominique Lafleur	Income Tax Act	454380.en.md
-2016-4498	2018 TCC 231	Applewood Holdings Inc. v. The Queen	2018-11-15	en	2016-4498(GST)G	Frank J. Pizzitelli	Part IX of the Excise Tax Act (GST)	350287.en.md
-2016-4498	2019 TCC 34	Applewood Holdings Inc. v. The Queen	2019-02-06	en	2016-4498(GST)G	Frank J. Pizzitelli	Part IX of the Excise Tax Act (GST)	363221.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-4412	2016 TCC 255	Shannon v. The Queen	2016-11-08	en	fr		2016-4412(IT)G	David E. Graham	Income Tax Act	182067.en.md
+2016-4414	2019 TCC 288	Girmay v. The Queen	2019-12-27	en	fr		2016-4414(IT)I	Ronald MacPhee	Income Tax Act	458814.en.md
+2016-4417	2021 TCC 13	Goldman v. The Queen	2021-02-25	en	fr		2016-4417(IT)G	David E. Graham	Income Tax Act	493426.en.md
+2016-4459	2020 TCC 48	Hamel v. The Queen	2020-07-09	en	fr	fr	2016-4459(IT)G	Johanne D’Auray	Income Tax Act	482298.en.md
+2016-4465	2017 TCC 225	CWAY Logistics Ltd. v. The Queen	2017-11-10	en	fr		2016-4465(GST)I	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	301133.en.md
+2016-4491	2019 TCC 278	Béton mobile du Québec Inc. v. The Queen	2019-12-11	en	fr	fr	2015-3425(IT)G; 2016-4491(IT)G	Dominique Lafleur	Income Tax Act	454380.en.md
+2016-4498	2018 TCC 231	Applewood Holdings Inc. v. The Queen	2018-11-15	en	fr		2016-4498(GST)G	Frank J. Pizzitelli	Part IX of the Excise Tax Act (GST)	350287.en.md
+2016-4498	2019 TCC 34	Applewood Holdings Inc. v. The Queen	2019-02-06	en			2016-4498(GST)G	Frank J. Pizzitelli	Part IX of the Excise Tax Act (GST)	363221.en.md

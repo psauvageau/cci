@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2022-2602	2025 TCC 43	Malone v. The King	2025-03-27	en	2022-1008(IT)I; 2022-2602(IT)I; 2024-96(IT)I	Randall S. Bocock	Income Tax Act	521421.en.md
-2022-2614	2026 TCC 124	Zhen Zhen Fashion Company Ltd. v. The King	2026-06-30	en	2022-2614(GST)I	Andrew Miller	Part IX of the Excise Tax Act (GST)	521664.en.md
-2022-2644	2024 TCC 17	Ahmadi v. The King	2024-02-07	en	2022-2644(GST)I	David E. Spiro	Part IX of the Excise Tax Act (GST)	521211.en.md
-2022-2696	2025 CCI 149	Sinon c. Le Roi	2025-10-27	fr	2022-2696(IT)G	Ryan Rabinovitch	Loi de l'impôt sur le revenu	521525.fr.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2022-2602	2025 TCC 43	Malone v. The King	2025-03-27	en			2022-1008(IT)I; 2022-2602(IT)I; 2024-96(IT)I	Randall S. Bocock	Income Tax Act	521421.en.md
+2022-2614	2026 TCC 124	Zhen Zhen Fashion Company Ltd. v. The King	2026-06-30	en			2022-2614(GST)I	Andrew Miller	Part IX of the Excise Tax Act (GST)	521664.en.md
+2022-2644	2024 TCC 17	Ahmadi v. The King	2024-02-07	en	fr		2022-2644(GST)I	David E. Spiro	Part IX of the Excise Tax Act (GST)	521211.en.md
+2022-2696	2025 CCI 149	Sinon c. Le Roi	2025-10-27	fr			2022-2696(IT)G	Ryan Rabinovitch	Loi de l'impôt sur le revenu	521525.fr.md

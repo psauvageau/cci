@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-1623	2013 TCC 93	Select Travel Inc. v. The Queen	2013-03-28	en	2012-1623(IT)I	Randall S. Bocock	Income Tax Act	31125.en.md
-2012-1637	2016 TCC 242	Perras v. M.N.R.	2016-10-27	en	2012-1637(EI)	Alain Tardif	Employment Insurance Act	181673.en.md
-2012-1640	2013 TCC 374	Thériault v. M.N.R.	2013-11-27	en	2012-1640(EI)	Georgette Anne Sheridan	Employment Insurance Act	64957.en.md
-2012-1641	2013 TCC 359	Hann v. M.N.R.	2013-11-07	en	2012-1641(EI)	Réal Favreau	Employment Insurance Act	64595.en.md
-2012-1642	2013 TCC 37	Sklodowski v. The Queen	2013-01-31	en	2012-1642(IT)I	Campbell J. Miller	Income Tax Act	31076.en.md
-2012-1648	2014 TCC 89	Gestion Maryse Benny Inc. v. M.N.R.	2014-04-07	en	2012-1648(EI)	Lucie Lamarre	Employment Insurance Act	67366.en.md
-2012-1649	2013 TCC 16	Farah v. The Queen	2013-01-09	en	2012-1649(IT)I	Lucie Lamarre	Income Tax Act	31058.en.md
-2012-1652	2013 TCC 204	Alimoradi v. The Queen	2013-06-25	en	2012-1652(GST)I; 2012-1653(GST)I; 2012-1654(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	31218.en.md
-2012-1653	2013 TCC 204	Alimoradi v. The Queen	2013-06-25	en	2012-1652(GST)I; 2012-1653(GST)I; 2012-1654(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	31218.en.md
-2012-1654	2013 TCC 204	Alimoradi v. The Queen	2013-06-25	en	2012-1652(GST)I; 2012-1653(GST)I; 2012-1654(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	31218.en.md
-2012-1655	2012 TCC 347	Sutcliffe v. The Queen	2012-10-02	en	2012-1655(IT)I	Judith Woods	Income Tax Act	30974.en.md
-2012-1659	2012 TCC 453	Walkowiak v. The Queen	2012-12-18	en	2012-1659(IT)I	Patrick J. Boyle	Income Tax Act	31044.en.md
-2012-1662	2012 TCC 335	Lee v. The Queen	2012-09-21	en	2012-1662(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	30958.en.md
-2012-1675	2013 TCC 19	Zhang v. The Queen	2013-01-18	en	2012-1675(IT)I	Judith Woods	Income Tax Act	31061.en.md
-2012-1676	2013 TCC 196	Tcheng v. The Queen	2013-06-21	en	2012-1676(IT)I; 2012-3383(IT)I	Rommel G. Masse	Income Tax Act	31215.en.md
-2012-1677	2012 TCC 276	Tcheng v. The Queen	2012-07-18	en	2012-1677(IT)APP	Lucie Lamarre	Income Tax Act	30903.en.md
-2012-1679	2012 TCC 275	Ming Yee v. The Queen	2012-07-18	en	2012-1679(IT)APP	Lucie Lamarre	Income Tax Act	30904.en.md
-2012-1687	2013 TCC 127	Ahmad v. The Queen	2013-04-26	en	2012-1687(IT)I	Gerald J. Rip	Income Tax Act	31151.en.md
-2012-1697	2013 TCC 78	Karn v. The Queen	2013-03-07	en	2012-1697(IT)I	Diane Campbell	Income Tax Act	31117.en.md
-2012-1698	2013 TCC 121	Simon Fraser University v. The Queen	2013-04-22	en	2012-1698(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	31144.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-1623	2013 TCC 93	Select Travel Inc. v. The Queen	2013-03-28	en	fr		2012-1623(IT)I	Randall S. Bocock	Income Tax Act	31125.en.md
+2012-1637	2016 TCC 242	Perras v. M.N.R.	2016-10-27	en	fr	fr	2012-1637(EI)	Alain Tardif	Employment Insurance Act	181673.en.md
+2012-1640	2013 TCC 374	Thériault v. M.N.R.	2013-11-27	en	fr	fr	2012-1640(EI)	Georgette Anne Sheridan	Employment Insurance Act	64957.en.md
+2012-1641	2013 TCC 359	Hann v. M.N.R.	2013-11-07	en	fr	fr	2012-1641(EI)	Réal Favreau	Employment Insurance Act	64595.en.md
+2012-1642	2013 TCC 37	Sklodowski v. The Queen	2013-01-31	en	fr		2012-1642(IT)I	Campbell J. Miller	Income Tax Act	31076.en.md
+2012-1648	2014 TCC 89	Gestion Maryse Benny Inc. v. M.N.R.	2014-04-07	en	fr	fr	2012-1648(EI)	Lucie Lamarre	Employment Insurance Act	67366.en.md
+2012-1649	2013 TCC 16	Farah v. The Queen	2013-01-09	en	fr	fr	2012-1649(IT)I	Lucie Lamarre	Income Tax Act	31058.en.md
+2012-1652	2013 TCC 204	Alimoradi v. The Queen	2013-06-25	en	fr		2012-1652(GST)I; 2012-1653(GST)I; 2012-1654(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	31218.en.md
+2012-1653	2013 TCC 204	Alimoradi v. The Queen	2013-06-25	en	fr		2012-1652(GST)I; 2012-1653(GST)I; 2012-1654(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	31218.en.md
+2012-1654	2013 TCC 204	Alimoradi v. The Queen	2013-06-25	en	fr		2012-1652(GST)I; 2012-1653(GST)I; 2012-1654(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	31218.en.md
+2012-1655	2012 TCC 347	Sutcliffe v. The Queen	2012-10-02	en	fr		2012-1655(IT)I	Judith Woods	Income Tax Act	30974.en.md
+2012-1659	2012 TCC 453	Walkowiak v. The Queen	2012-12-18	en	fr		2012-1659(IT)I	Patrick J. Boyle	Income Tax Act	31044.en.md
+2012-1662	2012 TCC 335	Lee v. The Queen	2012-09-21	en	fr		2012-1662(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	30958.en.md
+2012-1675	2013 TCC 19	Zhang v. The Queen	2013-01-18	en	fr		2012-1675(IT)I	Judith Woods	Income Tax Act	31061.en.md
+2012-1676	2013 TCC 196	Tcheng v. The Queen	2013-06-21	en	fr	fr	2012-1676(IT)I; 2012-3383(IT)I	Rommel G. Masse	Income Tax Act	31215.en.md
+2012-1677	2012 TCC 276	Tcheng v. The Queen	2012-07-18	en	fr	fr	2012-1677(IT)APP	Lucie Lamarre	Income Tax Act	30903.en.md
+2012-1679	2012 TCC 275	Ming Yee v. The Queen	2012-07-18	en	fr	fr	2012-1679(IT)APP	Lucie Lamarre	Income Tax Act	30904.en.md
+2012-1687	2013 TCC 127	Ahmad v. The Queen	2013-04-26	en	fr		2012-1687(IT)I	Gerald J. Rip	Income Tax Act	31151.en.md
+2012-1697	2013 TCC 78	Karn v. The Queen	2013-03-07	en	fr		2012-1697(IT)I	Diane Campbell	Income Tax Act	31117.en.md
+2012-1698	2013 TCC 121	Simon Fraser University v. The Queen	2013-04-22	en	fr		2012-1698(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	31144.en.md

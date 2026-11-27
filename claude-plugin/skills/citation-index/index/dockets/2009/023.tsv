@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-2302	2013 TCC 181	The Estate of Charles Pilfold v. The Queen	2013-06-10	en	2009-2302(IT)G	Campbell J. Miller	Income Tax Act	31198.en.md
-2009-2304	2010 TCC 591	Hamilton v. The Queen	2010-11-17	en	2009-2304(IT)I	Patrick J. Boyle	Income Tax Act	30079.en.md
-2009-2311	2014 TCC 349	Belval v. The Queen	2014-11-21	en	2009-2311(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	99605.en.md
-2009-2324	2011 TCC 233	Bailey v. The Queen	2011-04-28	en	2009-2324(GST)G	Patrick J. Boyle	Part IX of the Excise Tax Act (GST)	30330.en.md
-2009-2331	2011 TCC 318	Fiducie Famille Gauthier v. The Queen	2011-06-23	en	2009-2331(IT)G	Pierre Archambault	Income Tax Act	30418.en.md
-2009-2337	2012 TCC 139	Mullen v. The Queen	2012-04-30	en	2009-1944(IT)I; 2009-2337(IT)G	Valerie A. Miller	Income Tax Act	30787.en.md
-2009-2342	2011 TCC 495	Turnnir v. The Queen	2011-10-20	en	2009-2342(IT)G	Valerie A. Miller	Income Tax Act	30563.en.md
-2009-2348	2010 TCC 301	Beninger v. The Queen	2010-06-30	en	2009-2348(IT)I	Pierre Archambault	Income Tax Act	29881.en.md
-2009-2356	2010 TCC 131	Mesamour v. The Queen	2010-03-05	en	2009-2356(IT)I	Réal Favreau	Income Tax Act	29671.en.md
-2009-2398	2010 TCC 231	Connolly v. The Queen	2010-04-30	en	2009-2398(IT)I	Joe E. Hershfield	Income Tax Act	29778.en.md
-2009-2399	2010 TCC 76	Renaud v. The Queen	2010-02-19	en	2009-2399(IT)I	Diane Campbell	Income Tax Act	29655.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-2302	2013 TCC 181	The Estate of Charles Pilfold v. The Queen	2013-06-10	en	fr		2009-2302(IT)G	Campbell J. Miller	Income Tax Act	31198.en.md
+2009-2304	2010 TCC 591	Hamilton v. The Queen	2010-11-17	en	fr		2009-2304(IT)I	Patrick J. Boyle	Income Tax Act	30079.en.md
+2009-2311	2014 TCC 349	Belval v. The Queen	2014-11-21	en	fr	fr	2009-2311(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	99605.en.md
+2009-2324	2011 TCC 233	Bailey v. The Queen	2011-04-28	en	fr	fr	2009-2324(GST)G	Patrick J. Boyle	Part IX of the Excise Tax Act (GST)	30330.en.md
+2009-2331	2011 TCC 318	Fiducie Famille Gauthier v. The Queen	2011-06-23	en	fr	fr	2009-2331(IT)G	Pierre Archambault	Income Tax Act	30418.en.md
+2009-2337	2012 TCC 139	Mullen v. The Queen	2012-04-30	en	fr		2009-1944(IT)I; 2009-2337(IT)G	Valerie A. Miller	Income Tax Act	30787.en.md
+2009-2342	2011 TCC 495	Turnnir v. The Queen	2011-10-20	en	fr		2009-2342(IT)G	Valerie A. Miller	Income Tax Act	30563.en.md
+2009-2348	2010 TCC 301	Beninger v. The Queen	2010-06-30	en	fr		2009-2348(IT)I	Pierre Archambault	Income Tax Act	29881.en.md
+2009-2356	2010 TCC 131	Mesamour v. The Queen	2010-03-05	en	fr	fr	2009-2356(IT)I	Réal Favreau	Income Tax Act	29671.en.md
+2009-2398	2010 TCC 231	Connolly v. The Queen	2010-04-30	en	fr		2009-2398(IT)I	Joe E. Hershfield	Income Tax Act	29778.en.md
+2009-2399	2010 TCC 76	Renaud v. The Queen	2010-02-19	en	fr		2009-2399(IT)I	Diane Campbell	Income Tax Act	29655.en.md

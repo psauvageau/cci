@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-3506		Todd v. The Queen	2001-07-06	en	2000-3506-IT-I; 2001-1922-IT-I	David W. Beaubier	Income Tax Act	24320.en.md
-2000-3509		Academy of Artisans v. M.N.R.	2001-04-17	en	2000-3509-EI; 2000-4053-CPP	Donald G.H. Bowman	Employment Insurance Act	24693.en.md
-2000-3526		Houle v. The Queen	2002-01-18	en	2000-3526-IT-I	Alain Tardif	Income Tax Act	24367.en.md
-2000-3531		Suchon v. The Queen	2001-10-10	en	2000-3531-IT-I	Theodore E. Margeson	Income Tax Act	25309.en.md
-2000-3532	2004 TCC 341	Tacto Neuro Sensory Devices Inc./Appareils Neurosensoriels Tacto Inc. v. The Queen	2004-05-27	en	2000-3532(IT)G	Paul Bédard	Income Tax Act	25883.en.md
-2000-3534		Nobert v. The Queen	2002-03-19	en	2000-3534-IT-I	Alain Tardif	Income Tax Act	24256.en.md
-2000-3549		Nathalie Bélanger et Carol Rioux v. The Queen	2001-12-19	en	2000-3549-GST-I	Alain Tardif	Part IX of the Excise Tax Act (GST)	25380.en.md
-2000-3555		Pension Positive Inc. v. The Queen	2001-08-15	en	2000-3555-GST-I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24261.en.md
-2000-3557		Chamberlin v. The Queen	2002-09-04	en	2000-3557-IT-G	David W. Beaubier	Income Tax Act	28479.en.md
-2000-3565		Alcayaga v. The Queen	2001-07-03	en	2000-3565-IT-I	Gordon Teskey	Income Tax Act	25759.en.md
-2000-3566		Erdmann v. The Queen	2001-01-30	en	2000-2977-IT-I; 2000-3566-GST-I	David W. Beaubier	Income Tax Act	24568.en.md
-2000-3570		Collin v. The Queen	2002-01-14	en	2000-3570-IT-I; 2000-3571-IT-I	Alain Tardif	Income Tax Act	25338.en.md
-2000-3571		Collin v. The Queen	2002-01-14	en	2000-3570-IT-I; 2000-3571-IT-I	Alain Tardif	Income Tax Act	25338.en.md
-2000-3574		Urpesz v. The Queen	2001-05-22	en	2000-3574-IT-I	Donald G.H. Bowman	Income Tax Act	24388.en.md
-2000-3576		Mintenko v. The Queen	2001-02-13	en	2000-2763-IT-I; 2000-3576-IT-I; 2000-3577-IT-I	David W. Beaubier	Income Tax Act	24737.en.md
-2000-3577		Mintenko v. The Queen	2001-02-13	en	2000-2763-IT-I; 2000-3576-IT-I; 2000-3577-IT-I	David W. Beaubier	Income Tax Act	24737.en.md
-2000-3586		Frank v. The Queen	2001-05-22	en	2000-3586-IT-I	Gordon Teskey	Income Tax Act	22599.en.md
-2000-3591		Fatt v. M.N.R.	2001-04-12	en	2000-3591-EI; 2000-3592-CPP	Dwayne W. Rowe	Employment Insurance Act	24430.en.md
-2000-3592		Fatt v. M.N.R.	2001-04-12	en	2000-3591-EI; 2000-3592-CPP	Dwayne W. Rowe	Employment Insurance Act	24430.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-3506		Todd v. The Queen	2001-07-06	en	fr		2000-3506-IT-I; 2001-1922-IT-I	David W. Beaubier	Income Tax Act	24320.en.md
+2000-3509		Academy of Artisans v. M.N.R.	2001-04-17	en	fr		2000-3509-EI; 2000-4053-CPP	Donald G.H. Bowman	Employment Insurance Act	24693.en.md
+2000-3526		Houle v. The Queen	2002-01-18	en	fr		2000-3526-IT-I	Alain Tardif	Income Tax Act	24367.en.md
+2000-3531		Suchon v. The Queen	2001-10-10	en	fr		2000-3531-IT-I	Theodore E. Margeson	Income Tax Act	25309.en.md
+2000-3532	2004 TCC 341	Tacto Neuro Sensory Devices Inc./Appareils Neurosensoriels Tacto Inc. v. The Queen	2004-05-27	en	fr		2000-3532(IT)G	Paul Bédard	Income Tax Act	25883.en.md
+2000-3534		Nobert v. The Queen	2002-03-19	en	fr		2000-3534-IT-I	Alain Tardif	Income Tax Act	24256.en.md
+2000-3549		Nathalie Bélanger et Carol Rioux v. The Queen	2001-12-19	en	fr	fr	2000-3549-GST-I	Alain Tardif	Part IX of the Excise Tax Act (GST)	25380.en.md
+2000-3555		Pension Positive Inc. v. The Queen	2001-08-15	en	fr		2000-3555-GST-I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24261.en.md
+2000-3557		Chamberlin v. The Queen	2002-09-04	en	fr		2000-3557-IT-G	David W. Beaubier	Income Tax Act	28479.en.md
+2000-3565		Alcayaga v. The Queen	2001-07-03	en	fr		2000-3565-IT-I	Gordon Teskey	Income Tax Act	25759.en.md
+2000-3566		Erdmann v. The Queen	2001-01-30	en	fr		2000-2977-IT-I; 2000-3566-GST-I	David W. Beaubier	Income Tax Act	24568.en.md
+2000-3570		Collin v. The Queen	2002-01-14	en	fr	fr	2000-3570-IT-I; 2000-3571-IT-I	Alain Tardif	Income Tax Act	25338.en.md
+2000-3571		Collin v. The Queen	2002-01-14	en	fr	fr	2000-3570-IT-I; 2000-3571-IT-I	Alain Tardif	Income Tax Act	25338.en.md
+2000-3574		Urpesz v. The Queen	2001-05-22	en	fr		2000-3574-IT-I	Donald G.H. Bowman	Income Tax Act	24388.en.md
+2000-3576		Mintenko v. The Queen	2001-02-13	en	fr		2000-2763-IT-I; 2000-3576-IT-I; 2000-3577-IT-I	David W. Beaubier	Income Tax Act	24737.en.md
+2000-3577		Mintenko v. The Queen	2001-02-13	en	fr		2000-2763-IT-I; 2000-3576-IT-I; 2000-3577-IT-I	David W. Beaubier	Income Tax Act	24737.en.md
+2000-3586		Frank v. The Queen	2001-05-22	en			2000-3586-IT-I	Gordon Teskey	Income Tax Act	22599.en.md
+2000-3591		Fatt v. M.N.R.	2001-04-12	en	fr		2000-3591-EI; 2000-3592-CPP	Dwayne W. Rowe	Employment Insurance Act	24430.en.md
+2000-3592		Fatt v. M.N.R.	2001-04-12	en	fr		2000-3591-EI; 2000-3592-CPP	Dwayne W. Rowe	Employment Insurance Act	24430.en.md

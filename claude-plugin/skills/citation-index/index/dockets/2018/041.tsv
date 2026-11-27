@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2018-4115	2020 TCC 114	Saunders v. The Queen	2020-10-20	en	2018-4115(IT)I	Susan Wong	Income Tax Act	487237.en.md
-2018-4119	2019 TCC 115	Gauthier v. The Queen	2019-05-13	en	2018-4119(IT)APP	Guy R. Smith	Income Tax Act	407383.en.md
-2018-4122	2022 TCC 76	Triassi v. The Queen	2022-07-14	en	2018-4122(IT)G	Réal Favreau	Income Tax Act	520950.en.md
-2018-4136	2019 TCC 159	Ismail v. The Queen	2019-07-31	en	2018-4136(IT)I	Siobhan Monaghan	Income Tax Act	419335.en.md
-2018-4166	2026 TCC 22	Marleau v. The King	2026-01-29	en	2018-4166(IT)G	Bruce Russell	Income Tax Act	521575.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2018-4115	2020 TCC 114	Saunders v. The Queen	2020-10-20	en	fr		2018-4115(IT)I	Susan Wong	Income Tax Act	487237.en.md
+2018-4119	2019 TCC 115	Gauthier v. The Queen	2019-05-13	en	fr	fr	2018-4119(IT)APP	Guy R. Smith	Income Tax Act	407383.en.md
+2018-4122	2022 TCC 76	Triassi v. The Queen	2022-07-14	en	fr		2018-4122(IT)G	Réal Favreau	Income Tax Act	520950.en.md
+2018-4136	2019 TCC 159	Ismail v. The Queen	2019-07-31	en	fr		2018-4136(IT)I	Siobhan Monaghan	Income Tax Act	419335.en.md
+2018-4166	2026 TCC 22	Marleau v. The King	2026-01-29	en			2018-4166(IT)G	Bruce Russell	Income Tax Act	521575.en.md

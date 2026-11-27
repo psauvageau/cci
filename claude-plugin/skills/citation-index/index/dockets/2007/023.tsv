@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-2303	2009 TCC 538	Shaw-Almex Industries Limited v. The Queen	2009-11-04	en	2007-2303(IT)G	Lucie Lamarre	Income Tax Act	29515.en.md
-2007-2305	2008 TCC 254	Kanavaros v. The Queen	2008-05-22	en	2007-2305(GST)I	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	28672.en.md
-2007-2344	2009 TCC 263	Blanchette v. The Queen	2007-12-14	en	2007-2344(IT)I	Gaston Jorré	Income Tax Act	29238.en.md
-2007-2354	2010 TCC 148	SLX Management Inc. v. The Queen	2010-03-12	en	2007-2354(IT)G	Eugene P. Rossiter	Income Tax Act	29682.en.md
-2007-2360	2008 TCC 50	Les Immeubles Anchorage Inc. v. M.N.R.	2008-02-05	en	2007-2360(EI)	Réal Favreau	Employment Insurance Act	29769.en.md
-2007-2376	2008 TCC 648	Hillier v. The Queen	2008-11-27	en	2007-2376(IT)G	Wyman W. Webb	Income Tax Act	28986.en.md
-2007-2386	2008 TCC 163	Grant v. The Queen	2008-03-20	en	2007-2386(IT)I	Campbell J. Miller	Income Tax Act	28557.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-2303	2009 TCC 538	Shaw-Almex Industries Limited v. The Queen	2009-11-04	en	fr		2007-2303(IT)G	Lucie Lamarre	Income Tax Act	29515.en.md
+2007-2305	2008 TCC 254	Kanavaros v. The Queen	2008-05-22	en	fr		2007-2305(GST)I	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	28672.en.md
+2007-2344	2009 TCC 263	Blanchette v. The Queen	2007-12-14	en	fr	fr	2007-2344(IT)I	Gaston Jorré	Income Tax Act	29238.en.md
+2007-2354	2010 TCC 148	SLX Management Inc. v. The Queen	2010-03-12	en	fr		2007-2354(IT)G	Eugene P. Rossiter	Income Tax Act	29682.en.md
+2007-2360	2008 TCC 50	Les Immeubles Anchorage Inc. v. M.N.R.	2008-02-05	en	fr		2007-2360(EI)	Réal Favreau	Employment Insurance Act	29769.en.md
+2007-2376	2008 TCC 648	Hillier v. The Queen	2008-11-27	en	fr		2007-2376(IT)G	Wyman W. Webb	Income Tax Act	28986.en.md
+2007-2386	2008 TCC 163	Grant v. The Queen	2008-03-20	en	fr		2007-2386(IT)I	Campbell J. Miller	Income Tax Act	28557.en.md

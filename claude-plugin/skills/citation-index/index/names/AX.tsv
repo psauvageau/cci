@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-Axa Canada Inc. c. La Reine	2006 TCC 334	Axa Canada Inc. c. La Reine	2006-01-11	en	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27115.en.md
-Axa Canada Inc. v. The Queen	2006 TCC 4	Axa Canada Inc. v. The Queen	2006-01-11	en	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27125.en.md
-Axamit Versa Inc. v. The King	2022 TCC 163	Axamit Versa Inc. v. The King	2022-12-15	en	2019-2139(GST)I	Jean Marc Gagnon	Part IX of the Excise Tax Act (GST)	521030.en.md
-Axelrod v. The King	2022 TCC 157	Axelrod v. The King	2022-12-12	en	2017-1012(GST)I	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521026.en.md
-Axford v. The Queen		Axford v. The Queen	2002-11-12	en	2001-190(IT)G	Cameron Hugh McArthur	Income Tax Act; Part IX of the Excise Tax Act (GST)	22725.en.md
-Axios Inc. v. M.N.R.	2003 TCC 320	Axios Inc. v. M.N.R.	2003-06-10	en	2002-4023(EI)	Jerome F. Somers	Canada Pension Plan; Employment Insurance Act	26204.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+Axa Canada Inc. c. La Reine	2006 TCC 334	Axa Canada Inc. c. La Reine	2006-01-11	en	fr	fr	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27115.en.md
+Axa Canada Inc. v. The Queen	2006 TCC 4	Axa Canada Inc. v. The Queen	2006-01-11	en	fr	fr	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27125.en.md
+Axamit Versa Inc. v. The King	2022 TCC 163	Axamit Versa Inc. v. The King	2022-12-15	en	fr	fr	2019-2139(GST)I	Jean Marc Gagnon	Part IX of the Excise Tax Act (GST)	521030.en.md
+Axelrod v. The King	2022 TCC 157	Axelrod v. The King	2022-12-12	en	fr		2017-1012(GST)I	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521026.en.md
+Axford v. The Queen		Axford v. The Queen	2002-11-12	en	fr		2001-190(IT)G	Cameron Hugh McArthur	Income Tax Act; Part IX of the Excise Tax Act (GST)	22725.en.md
+Axios Inc. v. M.N.R.	2003 TCC 320	Axios Inc. v. M.N.R.	2003-06-10	en	fr		2002-4023(EI)	Jerome F. Somers	Canada Pension Plan; Employment Insurance Act	26204.en.md

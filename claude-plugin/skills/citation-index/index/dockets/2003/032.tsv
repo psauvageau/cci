@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-3205	2006 TCC 305	Lefebvre v. The Queen	2006-06-05	en	2003-3205(IT)I	Cameron Hugh McArthur	Income Tax Act	27111.en.md
-2003-3213	2004 TCC 198	Deschamps v. The Queen	2004-03-04	en	2003-3213(IT)APP	Louise Lamarre Proulx	Income Tax Act	28313.en.md
-2003-3229	2004 TCC 527	Zainul and Shazma Holdings Ltd. o/a Holiday Inn Hinton v. The Queen	2004-07-27	en	2003-3229(IT)I	Terrence O'Connor	Income Tax Act	26013.en.md
-2003-3231	2004 TCC 314	Schreiner v. The Queen	2004-05-18	en	2003-3231(IT)I	Georgette Anne Sheridan	Income Tax Act	25876.en.md
-2003-3232	2005 TCC 324	Morin v. The Queen	2005-05-13	en	2002-3824(IT)G; 2003-3232(IT)G	Diane Campbell	Income Tax Act	27838.en.md
-2003-3244	2004 TCC 822	Goulet c. M.R.N.	2004-12-21	en	2003-3244(EI)	Sylvio J. Savoie	Employment Insurance Act	26020.en.md
-2003-3250	2004 TCC 698	Ray v. M.N.R.	2004-11-08	en	2003-3250(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	26485.en.md
-2003-3253	2004 TCC 410	Melvin v. M.N.R.	2004-06-22	en	2003-3253(EI)	François M. Angers	Employment Insurance Act	26578.en.md
-2003-3254	2004 TCC 73	Premay Equipment Ltd. v. The Queen	2004-02-11	en	2003-3254(IT)I	David W. Beaubier	Income Tax Act	25682.en.md
-2003-3262	2015 TCC 119	Kruger Incorporated v. The Queen	2015-05-26	en	2003-3262(IT)G	Gerald J. Rip	Income Tax Act	109840.en.md
-2003-3262	2016 TCC 14	Kruger Incorporated v. The Queen	2016-01-18	en	2003-3262(IT)G	Gerald J. Rip	Income Tax Act	127711.en.md
-2003-3267	2004 TCC 192	Blanche's Home Care Inc. v. The Queen	2004-03-09	en	2003-3267(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26933.en.md
-2003-3271	2005 TCC 492	Hauser v. The Queen	2005-08-05	en	2003-3271(IT)G	Gerald J. Rip	Income Tax Act	27874.en.md
-2003-3282	2004 TCC 203	Safeloop.Com Inc. v. The Queen	2004-03-05	en	2003-3282(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25697.en.md
-2003-3283	2004 TCC 546	Phinney v. The Queen	2004-08-12	en	2003-3283(IT)I	Judith Woods	Income Tax Act	28427.en.md
-2003-3288	2004 TCC 273	Tremblay v. The Queen	2004-04-27	en	2003-3288(IT)I	François M. Angers	Income Tax Act	26903.en.md
-2003-3289	2005 TCC 211	Robitaille v. The Queen	2005-03-23	en	2003-3289(IT)I	Lucie Lamarre	Income Tax Act	27569.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-3205	2006 TCC 305	Lefebvre v. The Queen	2006-06-05	en	fr		2003-3205(IT)I	Cameron Hugh McArthur	Income Tax Act	27111.en.md
+2003-3213	2004 TCC 198	Deschamps v. The Queen	2004-03-04	en	fr	fr	2003-3213(IT)APP	Louise Lamarre Proulx	Income Tax Act	28313.en.md
+2003-3229	2004 TCC 527	Zainul and Shazma Holdings Ltd. o/a Holiday Inn Hinton v. The Queen	2004-07-27	en	fr		2003-3229(IT)I	Terrence O'Connor	Income Tax Act	26013.en.md
+2003-3231	2004 TCC 314	Schreiner v. The Queen	2004-05-18	en	fr		2003-3231(IT)I	Georgette Anne Sheridan	Income Tax Act	25876.en.md
+2003-3232	2005 TCC 324	Morin v. The Queen	2005-05-13	en	fr		2002-3824(IT)G; 2003-3232(IT)G	Diane Campbell	Income Tax Act	27838.en.md
+2003-3244	2004 TCC 822	Goulet c. M.R.N.	2004-12-21	en	fr	fr	2003-3244(EI)	Sylvio J. Savoie	Employment Insurance Act	26020.en.md
+2003-3250	2004 TCC 698	Ray v. M.N.R.	2004-11-08	en	fr		2003-3250(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	26485.en.md
+2003-3253	2004 TCC 410	Melvin v. M.N.R.	2004-06-22	en	fr		2003-3253(EI)	François M. Angers	Employment Insurance Act	26578.en.md
+2003-3254	2004 TCC 73	Premay Equipment Ltd. v. The Queen	2004-02-11	en	fr		2003-3254(IT)I	David W. Beaubier	Income Tax Act	25682.en.md
+2003-3262	2015 TCC 119	Kruger Incorporated v. The Queen	2015-05-26	en	fr		2003-3262(IT)G	Gerald J. Rip	Income Tax Act	109840.en.md
+2003-3262	2016 TCC 14	Kruger Incorporated v. The Queen	2016-01-18	en	fr		2003-3262(IT)G	Gerald J. Rip	Income Tax Act	127711.en.md
+2003-3267	2004 TCC 192	Blanche's Home Care Inc. v. The Queen	2004-03-09	en	fr		2003-3267(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26933.en.md
+2003-3271	2005 TCC 492	Hauser v. The Queen	2005-08-05	en	fr		2003-3271(IT)G	Gerald J. Rip	Income Tax Act	27874.en.md
+2003-3282	2004 TCC 203	Safeloop.Com Inc. v. The Queen	2004-03-05	en	fr		2003-3282(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25697.en.md
+2003-3283	2004 TCC 546	Phinney v. The Queen	2004-08-12	en	fr		2003-3283(IT)I	Judith Woods	Income Tax Act	28427.en.md
+2003-3288	2004 TCC 273	Tremblay v. The Queen	2004-04-27	en	fr	fr	2003-3288(IT)I	François M. Angers	Income Tax Act	26903.en.md
+2003-3289	2005 TCC 211	Robitaille v. The Queen	2005-03-23	en	fr	fr	2003-3289(IT)I	Lucie Lamarre	Income Tax Act	27569.en.md

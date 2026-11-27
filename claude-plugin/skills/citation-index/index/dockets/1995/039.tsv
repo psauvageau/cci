@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1995-3901		Pictou v. The Queen	2000-05-29	en	95-3811-GST-G; 95-3901-GST-G; 95-3940-GST-G; 97-1137-GST-G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23046.en.md
-1995-3937	2007 TCC 724	Hasiuk v. The Queen	2007-11-30	en	95-3937(IT)G	Terrence O'Connor	Income Tax Act	28868.en.md
-1995-3940		Pictou v. The Queen	2000-05-29	en	95-3811-GST-G; 95-3901-GST-G; 95-3940-GST-G; 97-1137-GST-G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23046.en.md
-1995-3945		Brouillette v. The Queen	1998-02-17	en	95-3945(IT)I	Pierre R. Dussault	Income Tax Act	25386.en.md
-1995-3996		Dionne v. The Queen	1997-11-10	en	95-3996-IT-G; 95-3997-IT-G; 95-3998-IT-G	Cameron Hugh McArthur	Income Tax Act	23557.en.md
-1995-3997		Dionne v. The Queen	1997-11-10	en	95-3996-IT-G; 95-3997-IT-G; 95-3998-IT-G	Cameron Hugh McArthur	Income Tax Act	23557.en.md
-1995-3998		Dionne v. The Queen	1997-11-10	en	95-3996-IT-G; 95-3997-IT-G; 95-3998-IT-G	Cameron Hugh McArthur	Income Tax Act	23557.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1995-3901		Pictou v. The Queen	2000-05-29	en	fr		95-3811-GST-G; 95-3901-GST-G; 95-3940-GST-G; 97-1137-GST-G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23046.en.md
+1995-3937	2007 TCC 724	Hasiuk v. The Queen	2007-11-30	en	fr		95-3937(IT)G	Terrence O'Connor	Income Tax Act	28868.en.md
+1995-3940		Pictou v. The Queen	2000-05-29	en	fr		95-3811-GST-G; 95-3901-GST-G; 95-3940-GST-G; 97-1137-GST-G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23046.en.md
+1995-3945		Brouillette v. The Queen	1998-02-17	en	fr	fr	95-3945(IT)I	Pierre R. Dussault	Income Tax Act	25386.en.md
+1995-3996		Dionne v. The Queen	1997-11-10	en	fr		95-3996-IT-G; 95-3997-IT-G; 95-3998-IT-G	Cameron Hugh McArthur	Income Tax Act	23557.en.md
+1995-3997		Dionne v. The Queen	1997-11-10	en	fr		95-3996-IT-G; 95-3997-IT-G; 95-3998-IT-G	Cameron Hugh McArthur	Income Tax Act	23557.en.md
+1995-3998		Dionne v. The Queen	1997-11-10	en	fr		95-3996-IT-G; 95-3997-IT-G; 95-3998-IT-G	Cameron Hugh McArthur	Income Tax Act	23557.en.md

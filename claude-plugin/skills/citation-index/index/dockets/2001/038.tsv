@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3800	2004 TCC 240	Reagh v. The Queen	2004-04-14	en	2001-3800(IT)G	François M. Angers	Income Tax Act	26376.en.md
-2001-3809	2003 TCC 226	Jones v. The Queen	2003-04-08	en	2001-3809(IT)I	Gerald J. Rip	Income Tax Act	26171.en.md
-2001-3816		Benmergui v. The Queen	2003-01-24	en	2001-3816(IT)I	Theodore E. Margeson	Income Tax Act	25456.en.md
-2001-3819		Michaud v. The Queen	2002-09-18	en	2001-3819(IT)I	Lucie Lamarre	Income Tax Act	24779.en.md
-2001-3820	2003 TCC 195	Mullen v. The Queen	2003-04-01	en	2001-3820(IT)I	Murray A. Mogan	Income Tax Act	22830.en.md
-2001-3832	2003 TCC 531	Lenester Sales Ltd. v. The Queen	2003-07-31	en	2001-3832(IT)G	Donald G.H. Bowman	Income Tax Act	25128.en.md
-2001-3839	2003 TCC 101	Loewen v. The Queen	2003-03-14	en	2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	26605.en.md
-2001-3839	2006 TCC 498	Loewen v. The Queen	2006-09-08	en	2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	27279.en.md
-2001-3839	2006 TCC 586	Loewen v. The Queen	2006-10-25	en	2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	28552.en.md
-2001-3839	2007 TCC 153	Loewen v. The Queen	2007-03-15	en	2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	27382.en.md
-2001-3839	2007 TCC 703	Loewen v. The Queen	2007-11-20	en	2001-3839(IT)G	Eric A. Bowie	Income Tax Act	28551.en.md
-2001-3846	2003 TCC 129	Lord v. M.N.R.	2003-03-31	en	2001-3846(EI)	Sylvio J. Savoie	Employment Insurance Act	27935.en.md
-2001-3847		Joncas v. The Queen	2002-08-14	en	2001-3847-IT-I	François M. Angers	Income Tax Act	25580.en.md
-2001-3861		410812 Ontario Limited v. The Queen	2002-04-09	en	2001-3861-GST-I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	25842.en.md
-2001-3871		Deslauriers v. The Queen	2002-10-09	en	2001-3871(IT)I	Lucie Lamarre	Income Tax Act	24782.en.md
-2001-3876	2003 TCC 794	Caron v. The Queen	2003-10-30	en	2001-3876(IT)I	Louise Lamarre Proulx	Income Tax Act	25290.en.md
-2001-3885	2003 TCC 789	Paquet c. La Reine	2003-11-12	en	2001-3885(IT)G	Alain Tardif	Income Tax Act	26725.en.md
-2001-3886		Venkat v. The Queen	2002-06-13	en	2001-3886(GST)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22507.en.md
-2001-3891	2004 TCC 244	Sandnes v. The Queen	2004-03-25	en	2001-3891(IT)G	Campbell J. Miller	Income Tax Act	25939.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3800	2004 TCC 240	Reagh v. The Queen	2004-04-14	en	fr		2001-3800(IT)G	François M. Angers	Income Tax Act	26376.en.md
+2001-3809	2003 TCC 226	Jones v. The Queen	2003-04-08	en	fr		2001-3809(IT)I	Gerald J. Rip	Income Tax Act	26171.en.md
+2001-3816		Benmergui v. The Queen	2003-01-24	en	fr		2001-3816(IT)I	Theodore E. Margeson	Income Tax Act	25456.en.md
+2001-3819		Michaud v. The Queen	2002-09-18	en	fr	fr	2001-3819(IT)I	Lucie Lamarre	Income Tax Act	24779.en.md
+2001-3820	2003 TCC 195	Mullen v. The Queen	2003-04-01	en	fr		2001-3820(IT)I	Murray A. Mogan	Income Tax Act	22830.en.md
+2001-3832	2003 TCC 531	Lenester Sales Ltd. v. The Queen	2003-07-31	en	fr		2001-3832(IT)G	Donald G.H. Bowman	Income Tax Act	25128.en.md
+2001-3839	2003 TCC 101	Loewen v. The Queen	2003-03-14	en	fr		2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	26605.en.md
+2001-3839	2006 TCC 498	Loewen v. The Queen	2006-09-08	en	fr		2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	27279.en.md
+2001-3839	2006 TCC 586	Loewen v. The Queen	2006-10-25	en	fr		2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	28552.en.md
+2001-3839	2007 TCC 153	Loewen v. The Queen	2007-03-15	en	fr		2001-3839(IT)G	Donald G.H. Bowman	Income Tax Act	27382.en.md
+2001-3839	2007 TCC 703	Loewen v. The Queen	2007-11-20	en	fr		2001-3839(IT)G	Eric A. Bowie	Income Tax Act	28551.en.md
+2001-3846	2003 TCC 129	Lord v. M.N.R.	2003-03-31	en	fr	fr	2001-3846(EI)	Sylvio J. Savoie	Employment Insurance Act	27935.en.md
+2001-3847		Joncas v. The Queen	2002-08-14	en	fr	fr	2001-3847-IT-I	François M. Angers	Income Tax Act	25580.en.md
+2001-3861		410812 Ontario Limited v. The Queen	2002-04-09	en	fr		2001-3861-GST-I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	25842.en.md
+2001-3871		Deslauriers v. The Queen	2002-10-09	en	fr	fr	2001-3871(IT)I	Lucie Lamarre	Income Tax Act	24782.en.md
+2001-3876	2003 TCC 794	Caron v. The Queen	2003-10-30	en	fr		2001-3876(IT)I	Louise Lamarre Proulx	Income Tax Act	25290.en.md
+2001-3885	2003 TCC 789	Paquet c. La Reine	2003-11-12	en	fr	fr	2001-3885(IT)G	Alain Tardif	Income Tax Act	26725.en.md
+2001-3886		Venkat v. The Queen	2002-06-13	en	fr		2001-3886(GST)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22507.en.md
+2001-3891	2004 TCC 244	Sandnes v. The Queen	2004-03-25	en	fr		2001-3891(IT)G	Campbell J. Miller	Income Tax Act	25939.en.md

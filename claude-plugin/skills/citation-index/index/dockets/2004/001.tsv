@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-101	2006 TCC 112	Lelièvre v. M.N.R.	2006-03-10	en	2004-101(EI)	Alain Tardif	Employment Insurance Act	27150.en.md
-2004-102	2006 TCC 109	Lelievre v. M.N.R.	2006-03-10	en	2004-102(EI)	Alain Tardif	Employment Insurance Act	27147.en.md
-2004-104	2004 TCC 530	Gagnon v. The Queen	2004-07-29	en	2004-104(IT)I	Gerald J. Rip	Income Tax Act	26218.en.md
-2004-109	2007 TCC 645	Bastien c. La Reine	2006-10-24	en	2004-109(IT)G	François M. Angers	Income Tax Act	28302.en.md
-2004-110	2007 TCC 642	Bastien v. The Queen	2006-10-24	en	2004-110(IT)G	François M. Angers	Income Tax Act	28303.en.md
-2004-115	2005 TCC 11	Castonguay c. M.R.N.	2005-01-13	en	2004-115(EI)	Paul Bédard	Employment Insurance Act	25968.en.md
-2004-122	2008 TCC 500	Tremblay v. The Queen	2008-09-10	en	2004-122(IT)G	Leslie M. Little	Income Tax Act	28871.en.md
-2004-122	2009 TCC 437	Tremblay v. The Queen	2009-09-04	en	2004-122(IT)G	Leslie M. Little	Income Tax Act	29380.en.md
-2004-125	2004 TCC 739	Arseneau v. The Queen	2004-11-23	en	2004-125(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	27370.en.md
-2004-128	2005 TCC 425	National Bank Life Insurance Company v. The Queen	2005-07-07	en	2004-128(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27559.en.md
-2004-153	2005 TCC 3	Startec Refrigeration Services Ltd. v. The Queen	2005-01-14	en	2004-153(GST)I	Gordon Teskey	Part IX of the Excise Tax Act (GST)	26873.en.md
-2004-159	2005 TCC 370	Sherman Hines Photographic Ltd. v. M.N.R.	2005-06-07	en	2004-159(EI); 2004-160(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27895.en.md
-2004-160	2005 TCC 370	Sherman Hines Photographic Ltd. v. M.N.R.	2005-06-07	en	2004-159(EI); 2004-160(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27895.en.md
-2004-175	2005 TCC 366	Yoon v. The Queen	2005-07-22	en	2004-175(IT)G	Terrence O'Connor	Income Tax Act	25785.en.md
-2004-180	2005 TCC 117	Stratégie Financière Impact Inc. v. M.N.R.	2005-02-16	en	2004-180(EI)	Sylvio J. Savoie	Employment Insurance Act	27548.en.md
-2004-186	2004 TCC 538	Drolet c. La Reine	2004-08-17	en	2004-186(IT)I	Paul Bédard	Income Tax Act	26483.en.md
-2004-193	2004 TCC 626	Lecerf v. The Queen	2004-09-28	en	2004-193(IT)I	David W. Beaubier	Income Tax Act	25089.en.md
-2004-198	2007 TCC 237	Janda v. The Queen	2006-06-27	en	2004-198(IT)G	Joe E. Hershfield	Income Tax Act	27643.en.md
-2004-199	2005 TCC 204	Rockwood Motor Products Division of 958000 Ontario Inc. v. The Queen	2005-03-24	en	2004-199(GST)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26043.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-101	2006 TCC 112	Lelièvre v. M.N.R.	2006-03-10	en	fr	fr	2004-101(EI)	Alain Tardif	Employment Insurance Act	27150.en.md
+2004-102	2006 TCC 109	Lelievre v. M.N.R.	2006-03-10	en	fr	fr	2004-102(EI)	Alain Tardif	Employment Insurance Act	27147.en.md
+2004-104	2004 TCC 530	Gagnon v. The Queen	2004-07-29	en	fr		2004-104(IT)I	Gerald J. Rip	Income Tax Act	26218.en.md
+2004-109	2007 TCC 645	Bastien c. La Reine	2006-10-24	en	fr	fr	2004-109(IT)G	François M. Angers	Income Tax Act	28302.en.md
+2004-110	2007 TCC 642	Bastien v. The Queen	2006-10-24	en	fr	fr	2004-110(IT)G	François M. Angers	Income Tax Act	28303.en.md
+2004-115	2005 TCC 11	Castonguay c. M.R.N.	2005-01-13	en	fr	fr	2004-115(EI)	Paul Bédard	Employment Insurance Act	25968.en.md
+2004-122	2008 TCC 500	Tremblay v. The Queen	2008-09-10	en	fr		2004-122(IT)G	Leslie M. Little	Income Tax Act	28871.en.md
+2004-122	2009 TCC 437	Tremblay v. The Queen	2009-09-04	en	fr		2004-122(IT)G	Leslie M. Little	Income Tax Act	29380.en.md
+2004-125	2004 TCC 739	Arseneau v. The Queen	2004-11-23	en	fr		2004-125(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	27370.en.md
+2004-128	2005 TCC 425	National Bank Life Insurance Company v. The Queen	2005-07-07	en	fr	fr	2004-128(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27559.en.md
+2004-153	2005 TCC 3	Startec Refrigeration Services Ltd. v. The Queen	2005-01-14	en	fr		2004-153(GST)I	Gordon Teskey	Part IX of the Excise Tax Act (GST)	26873.en.md
+2004-159	2005 TCC 370	Sherman Hines Photographic Ltd. v. M.N.R.	2005-06-07	en	fr		2004-159(EI); 2004-160(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27895.en.md
+2004-160	2005 TCC 370	Sherman Hines Photographic Ltd. v. M.N.R.	2005-06-07	en	fr		2004-159(EI); 2004-160(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27895.en.md
+2004-175	2005 TCC 366	Yoon v. The Queen	2005-07-22	en	fr		2004-175(IT)G	Terrence O'Connor	Income Tax Act	25785.en.md
+2004-180	2005 TCC 117	Stratégie Financière Impact Inc. v. M.N.R.	2005-02-16	en	fr	fr	2004-180(EI)	Sylvio J. Savoie	Employment Insurance Act	27548.en.md
+2004-186	2004 TCC 538	Drolet c. La Reine	2004-08-17	en	fr	fr	2004-186(IT)I	Paul Bédard	Income Tax Act	26483.en.md
+2004-193	2004 TCC 626	Lecerf v. The Queen	2004-09-28	en	fr		2004-193(IT)I	David W. Beaubier	Income Tax Act	25089.en.md
+2004-198	2007 TCC 237	Janda v. The Queen	2006-06-27	en	fr		2004-198(IT)G	Joe E. Hershfield	Income Tax Act	27643.en.md
+2004-199	2005 TCC 204	Rockwood Motor Products Division of 958000 Ontario Inc. v. The Queen	2005-03-24	en	fr		2004-199(GST)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26043.en.md

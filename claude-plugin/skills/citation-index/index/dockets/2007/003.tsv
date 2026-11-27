@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-307	2011 TCC 269	Dugan v. The Queen	2010-05-24	en	2006-3571(IT)I; 2007-1205(IT)I; 2007-1217(IT)I; 2007-1831(IT)I; 2007-2222(IT)I; 2007-307(IT)I	Joe E. Hershfield	Income Tax Act	30364.en.md
-2007-329	2011 TCC 251	Strother v. The Queen	2011-06-20	en	2007-329(IT)G; 2009‑2247(IT)G; 2009‑2248(IT)G	Gerald J. Rip	Income Tax Act	30353.en.md
-2007-333	2009 TCC 4	Moreau v. M.N.R.	2009-01-06	en	2007-333(EI)	Paul Bédard	Employment Insurance Act	30454.en.md
-2007-342	2008 TCC 126	Denhaan v. The Queen	2008-02-28	en	2007-342(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	28517.en.md
-2007-355	2007 TCC 474	Persaud v. The Queen	2007-08-15	en	2007-355(IT)I	Wyman W. Webb	Income Tax Act	27864.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-307	2011 TCC 269	Dugan v. The Queen	2010-05-24	en	fr		2006-3571(IT)I; 2007-1205(IT)I; 2007-1217(IT)I; 2007-1831(IT)I; 2007-2222(IT)I; 2007-307(IT)I	Joe E. Hershfield	Income Tax Act	30364.en.md
+2007-329	2011 TCC 251	Strother v. The Queen	2011-06-20	en	fr		2007-329(IT)G; 2009‑2247(IT)G; 2009‑2248(IT)G	Gerald J. Rip	Income Tax Act	30353.en.md
+2007-333	2009 TCC 4	Moreau v. M.N.R.	2009-01-06	en	fr	fr	2007-333(EI)	Paul Bédard	Employment Insurance Act	30454.en.md
+2007-342	2008 TCC 126	Denhaan v. The Queen	2008-02-28	en	fr		2007-342(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	28517.en.md
+2007-355	2007 TCC 474	Persaud v. The Queen	2007-08-15	en	fr		2007-355(IT)I	Wyman W. Webb	Income Tax Act	27864.en.md

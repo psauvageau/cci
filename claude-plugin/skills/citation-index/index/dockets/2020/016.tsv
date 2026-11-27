@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2020-1605	2021 TCC 72	Hammond v. The Queen	2021-11-03	en	2020-1605(IT)G; 2020-1606(IT)G	Gabrielle St-Hilaire	Income Tax Act	515520.en.md
-2020-1606	2021 TCC 72	Hammond v. The Queen	2021-11-03	en	2020-1605(IT)G; 2020-1606(IT)G	Gabrielle St-Hilaire	Income Tax Act	515520.en.md
-2020-1614	2024 TCC 108	Bryan v. The King	2024-08-13	en	2020-1614(GST)G	Susan Wong	Part IX of the Excise Tax Act (GST)	521313.en.md
-2020-1619	2024 TCC 80	Tanga v. The King	2024-05-31	en	2020-1619(IT)G	Jean Marc Gagnon	Income Tax Act	521285.en.md
-2020-1626	2025 TCC 55	994552 N.W.T. Ltd. v. The King	2025-04-17	en	2020-1626(IT)G	Randall S. Bocock	Income Tax Act	521430.en.md
-2020-1663	2023 TCC 35	Anne-Marie Chagnon Inc. v. The King	2023-03-24	en	2020-1663(IT)I	Guy R. Smith	Income Tax Act	521068.en.md
-2020-1671	2026 TCC 191	Decimo Bosa Family Trust v. The King	2026-11-03	en	2020-1671(IT)G	Laurie Goldbach	Income Tax Act	521733.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2020-1605	2021 TCC 72	Hammond v. The Queen	2021-11-03	en	fr	fr	2020-1605(IT)G; 2020-1606(IT)G	Gabrielle St-Hilaire	Income Tax Act	515520.en.md
+2020-1606	2021 TCC 72	Hammond v. The Queen	2021-11-03	en	fr	fr	2020-1605(IT)G; 2020-1606(IT)G	Gabrielle St-Hilaire	Income Tax Act	515520.en.md
+2020-1614	2024 TCC 108	Bryan v. The King	2024-08-13	en			2020-1614(GST)G	Susan Wong	Part IX of the Excise Tax Act (GST)	521313.en.md
+2020-1619	2024 TCC 80	Tanga v. The King	2024-05-31	en	fr	fr	2020-1619(IT)G	Jean Marc Gagnon	Income Tax Act	521285.en.md
+2020-1626	2025 TCC 55	994552 N.W.T. Ltd. v. The King	2025-04-17	en			2020-1626(IT)G	Randall S. Bocock	Income Tax Act	521430.en.md
+2020-1663	2023 TCC 35	Anne-Marie Chagnon Inc. v. The King	2023-03-24	en	fr	fr	2020-1663(IT)I	Guy R. Smith	Income Tax Act	521068.en.md
+2020-1671	2026 TCC 191	Decimo Bosa Family Trust v. The King	2026-11-03	en			2020-1671(IT)G	Laurie Goldbach	Income Tax Act	521733.en.md

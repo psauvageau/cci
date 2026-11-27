@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-2600	2007 TCC 741	Wise v. The Queen	2007-12-13	en	2007-2600(IT)I	Leslie M. Little	Income Tax Act	28328.en.md
-2007-2602	2008 TCC 79	King v. The Queen	2008-02-08	en	2007-2602(IT)I	François M. Angers	Income Tax Act	28653.en.md
-2007-2603	2008 TCC 600	ROD ROY SKI SCHOOLS LTD v. M.N.R.	2008-11-14	en	2007-2603(EI)	Cameron Hugh McArthur	Employment Insurance Act	28963.en.md
-2007-2609	2010 TCC 155	Roberge Transport Inc. v. The Queen	2010-03-17	en	2007-2609(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	29685.en.md
-2007-2616	2008 TCC 24	Albayate v. The Queen	2008-01-14	en	2007-2616(IT)I	Leslie M. Little	Income Tax Act	28378.en.md
-2007-2621	2009 TCC 455	Benoit v. M.N.R.	2009-09-14	en	2007-2621(EI)	Lucie Lamarre	Employment Insurance Act	29398.en.md
-2007-2623	2009 TCC 130	Ville de Gatineau v. The Queen	2009-03-04	en	2007-2623(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	29131.en.md
-2007-2624	2008 TCC 85	Berthelot v. M.N.R.	2008-02-07	en	2007-2624(EI)	Lucie Lamarre	Employment Insurance Act	28493.en.md
-2007-2632	2008 TCC 41	Pascual v. The Queen	2008-01-24	en	2007-2632(IT)I	Wyman W. Webb	Income Tax Act	28422.en.md
-2007-2652	2011 TCC 371	Turbide v. The Queen	2011-07-27	en	2007-2652(IT)G	Gaston Jorré	Income Tax Act	30459.en.md
-2007-2654	2008 TCC 226	Gale v. The Queen	2008-04-24	en	2007-2654(IT)I	Leslie M. Little	Income Tax Act	28616.en.md
-2007-2655	2008 TCC 456	Pai v. M.N.R.	2008-08-12	en	2007-2655(EI)	Dwayne W. Rowe	Employment Insurance Act	28831.en.md
-2007-2659	2009 TCC 408	Ekamant Canada Inc. v. The Queen	2009-03-18	en	2007-2659(IT)G	Pierre Archambault	Income Tax Act	29352.en.md
-2007-2665	2009 TCC 160	Nielsen Development Co. Ltd. v. The Queen	2009-01-21	en	2007-2665(IT)G	Eugene P. Rossiter	Income Tax Act	30629.en.md
-2007-2677	2011 TCC 130	Rail v. The Queen	2011-03-01	en	2007-2677(IT)G	Cameron Hugh McArthur	Income Tax Act	30240.en.md
-2007-2678	2009 TCC 477	1143132 Ontario Limited v. The Queen	2009-09-25	en	2007-2678(IT)G	Gaston Jorré	Income Tax Act	29426.en.md
-2007-2679	2009 TCC 63	Camions DM Inc. v. The Queen	2009-03-06	en	2007-2679(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	29128.en.md
-2007-2690	2007 TCC 606	Anthony v. The Queen	2007-10-10	en	2007-2690(IT)G	Wyman W. Webb	Income Tax Act	28776.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-2600	2007 TCC 741	Wise v. The Queen	2007-12-13	en	fr		2007-2600(IT)I	Leslie M. Little	Income Tax Act	28328.en.md
+2007-2602	2008 TCC 79	King v. The Queen	2008-02-08	en	fr		2007-2602(IT)I	François M. Angers	Income Tax Act	28653.en.md
+2007-2603	2008 TCC 600	ROD ROY SKI SCHOOLS LTD v. M.N.R.	2008-11-14	en	fr		2007-2603(EI)	Cameron Hugh McArthur	Employment Insurance Act	28963.en.md
+2007-2609	2010 TCC 155	Roberge Transport Inc. v. The Queen	2010-03-17	en	fr		2007-2609(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	29685.en.md
+2007-2616	2008 TCC 24	Albayate v. The Queen	2008-01-14	en	fr		2007-2616(IT)I	Leslie M. Little	Income Tax Act	28378.en.md
+2007-2621	2009 TCC 455	Benoit v. M.N.R.	2009-09-14	en	fr	fr	2007-2621(EI)	Lucie Lamarre	Employment Insurance Act	29398.en.md
+2007-2623	2009 TCC 130	Ville de Gatineau v. The Queen	2009-03-04	en	fr		2007-2623(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	29131.en.md
+2007-2624	2008 TCC 85	Berthelot v. M.N.R.	2008-02-07	en	fr	fr	2007-2624(EI)	Lucie Lamarre	Employment Insurance Act	28493.en.md
+2007-2632	2008 TCC 41	Pascual v. The Queen	2008-01-24	en	fr		2007-2632(IT)I	Wyman W. Webb	Income Tax Act	28422.en.md
+2007-2652	2011 TCC 371	Turbide v. The Queen	2011-07-27	en	fr	fr	2007-2652(IT)G	Gaston Jorré	Income Tax Act	30459.en.md
+2007-2654	2008 TCC 226	Gale v. The Queen	2008-04-24	en	fr		2007-2654(IT)I	Leslie M. Little	Income Tax Act	28616.en.md
+2007-2655	2008 TCC 456	Pai v. M.N.R.	2008-08-12	en	fr		2007-2655(EI)	Dwayne W. Rowe	Employment Insurance Act	28831.en.md
+2007-2659	2009 TCC 408	Ekamant Canada Inc. v. The Queen	2009-03-18	en	fr	fr	2007-2659(IT)G	Pierre Archambault	Income Tax Act	29352.en.md
+2007-2665	2009 TCC 160	Nielsen Development Co. Ltd. v. The Queen	2009-01-21	en	fr		2007-2665(IT)G	Eugene P. Rossiter	Income Tax Act	30629.en.md
+2007-2677	2011 TCC 130	Rail v. The Queen	2011-03-01	en	fr	fr	2007-2677(IT)G	Cameron Hugh McArthur	Income Tax Act	30240.en.md
+2007-2678	2009 TCC 477	1143132 Ontario Limited v. The Queen	2009-09-25	en	fr		2007-2678(IT)G	Gaston Jorré	Income Tax Act	29426.en.md
+2007-2679	2009 TCC 63	Camions DM Inc. v. The Queen	2009-03-06	en	fr	fr	2007-2679(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	29128.en.md
+2007-2690	2007 TCC 606	Anthony v. The Queen	2007-10-10	en	fr		2007-2690(IT)G	Wyman W. Webb	Income Tax Act	28776.en.md

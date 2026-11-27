@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-804	2013 TCC 313	Legault v. The Queen	2013-10-02	en	2013-804(GST)APP	Paul Bédard	Part IX of the Excise Tax Act (GST)	63088.en.md
-2013-828	2017 TCC 18	Barrick Gold Corporation v. The Queen	2017-02-01	en	2013-828(IT)G	Brent Paris	Income Tax Act	218484.en.md
-2013-868	2016 TCC 29	Brathwaite v. The Queen	2016-02-18	en	2013-868(IT)G; 2014-1150(IT)G	Dwayne W. Rowe	Income Tax Act	135306.en.md
-2013-882	2014 TCC 341	Vekkal v. The Queen	2014-11-18	en	2013-882(IT)I	Robert James Hogan	Income Tax Act	99522.en.md
-2013-886	2014 TCC 346	Rasuli v. The Queen	2014-11-18	en	2013-886(IT)I	Robert James Hogan	Income Tax Act	99511.en.md
-2013-897	2016 TCC 10	Green v. The Queen	2016-01-11	en	2013-897(IT)G	Brent Paris	Income Tax Act	127577.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-804	2013 TCC 313	Legault v. The Queen	2013-10-02	en	fr	fr	2013-804(GST)APP	Paul Bédard	Part IX of the Excise Tax Act (GST)	63088.en.md
+2013-828	2017 TCC 18	Barrick Gold Corporation v. The Queen	2017-02-01	en	fr		2013-828(IT)G	Brent Paris	Income Tax Act	218484.en.md
+2013-868	2016 TCC 29	Brathwaite v. The Queen	2016-02-18	en	fr		2013-868(IT)G; 2014-1150(IT)G	Dwayne W. Rowe	Income Tax Act	135306.en.md
+2013-882	2014 TCC 341	Vekkal v. The Queen	2014-11-18	en	fr		2013-882(IT)I	Robert James Hogan	Income Tax Act	99522.en.md
+2013-886	2014 TCC 346	Rasuli v. The Queen	2014-11-18	en	fr		2013-886(IT)I	Robert James Hogan	Income Tax Act	99511.en.md
+2013-897	2016 TCC 10	Green v. The Queen	2016-01-11	en	fr		2013-897(IT)G	Brent Paris	Income Tax Act	127577.en.md

@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2008-510	2010 TCC 147	Pan v. The Queen	2010-03-15	en	2008-510(IT)I	Brent Paris	Income Tax Act	29686.en.md
-2008-512	2008 TCC 436	Dougherty v. The Queen	2008-07-31	en	2008-512(IT)I	Terrence O'Connor	Income Tax Act	28792.en.md
-2008-514	2010 TCC 313	Poulin v. The Queen	2010-06-15	en	2008-514(IT)G	Alain Tardif	Income Tax Act	29849.en.md
-2008-515	2010 TCC 284	Komutel inc. v. The Queen	2010-06-15	en	2008-515(IT)G	Alain Tardif	Income Tax Act	29848.en.md
-2008-518	2010 TCC 106	Woods v. The Queen	2010-02-24	en	2008-518(IT)G	Patrick J. Boyle	Income Tax Act	29661.en.md
-2008-522	2008 TCC 593	Lirette v. The Queen	2008-10-29	en	2008-522(IT)I	Wyman W. Webb	Income Tax Act	28936.en.md
-2008-522	2010 TCC 633	Estate of the Late Cely Lirette v. The Queen	2010-12-09	en	2008-522(IT)I; 2008-523(IT)I	Valerie A. Miller	Income Tax Act	30117.en.md
-2008-523	2010 TCC 633	Estate of the Late Cely Lirette v. The Queen	2010-12-09	en	2008-522(IT)I; 2008-523(IT)I	Valerie A. Miller	Income Tax Act	30117.en.md
-2008-527	2009 TCC 45	Norman F. Einarsson Law Corporation v. M.N.R.	2009-01-26	en	2008-527(EI)	Dwayne W. Rowe	Employment Insurance Act	29033.en.md
-2008-550	2009 TCC 552	Morgan v. The Queen	2009-10-28	en	2008-550(IT)I	Valerie A. Miller	Income Tax Act	29499.en.md
-2008-557	2008 TCC 525	Meszaros v. M.N.R.	2008-09-17	en	2008-557(EI)	Campbell J. Miller	Employment Insurance Act	28886.en.md
-2008-562	2009 TCC 35	Huang v. M.N.R.	2009-01-26	en	2008-562(EI)	Dwayne W. Rowe	Employment Insurance Act	29037.en.md
-2008-581	2009 TCC 501	Lavoie v. The Queen	2009-10-05	en	2008-581(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	29449.en.md
-2008-586	2010 TCC 538	Wescast Industries Inc. v. The Queen	2010-10-21	en	2008-586(IT)G	Eric A. Bowie	Income Tax Act	30031.en.md
-2008-597	2009 TCC 581	Sljivar v. The Queen	2009-11-10	en	2008-597(IT)G	Gerald J. Rip	Income Tax Act	29519.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2008-510	2010 TCC 147	Pan v. The Queen	2010-03-15	en	fr		2008-510(IT)I	Brent Paris	Income Tax Act	29686.en.md
+2008-512	2008 TCC 436	Dougherty v. The Queen	2008-07-31	en	fr		2008-512(IT)I	Terrence O'Connor	Income Tax Act	28792.en.md
+2008-514	2010 TCC 313	Poulin v. The Queen	2010-06-15	en	fr	fr	2008-514(IT)G	Alain Tardif	Income Tax Act	29849.en.md
+2008-515	2010 TCC 284	Komutel inc. v. The Queen	2010-06-15	en	fr	fr	2008-515(IT)G	Alain Tardif	Income Tax Act	29848.en.md
+2008-518	2010 TCC 106	Woods v. The Queen	2010-02-24	en	fr		2008-518(IT)G	Patrick J. Boyle	Income Tax Act	29661.en.md
+2008-522	2008 TCC 593	Lirette v. The Queen	2008-10-29	en	fr		2008-522(IT)I	Wyman W. Webb	Income Tax Act	28936.en.md
+2008-522	2010 TCC 633	Estate of the Late Cely Lirette v. The Queen	2010-12-09	en	fr		2008-522(IT)I; 2008-523(IT)I	Valerie A. Miller	Income Tax Act	30117.en.md
+2008-523	2010 TCC 633	Estate of the Late Cely Lirette v. The Queen	2010-12-09	en	fr		2008-522(IT)I; 2008-523(IT)I	Valerie A. Miller	Income Tax Act	30117.en.md
+2008-527	2009 TCC 45	Norman F. Einarsson Law Corporation v. M.N.R.	2009-01-26	en	fr		2008-527(EI)	Dwayne W. Rowe	Employment Insurance Act	29033.en.md
+2008-550	2009 TCC 552	Morgan v. The Queen	2009-10-28	en	fr		2008-550(IT)I	Valerie A. Miller	Income Tax Act	29499.en.md
+2008-557	2008 TCC 525	Meszaros v. M.N.R.	2008-09-17	en	fr		2008-557(EI)	Campbell J. Miller	Employment Insurance Act	28886.en.md
+2008-562	2009 TCC 35	Huang v. M.N.R.	2009-01-26	en	fr		2008-562(EI)	Dwayne W. Rowe	Employment Insurance Act	29037.en.md
+2008-581	2009 TCC 501	Lavoie v. The Queen	2009-10-05	en	fr		2008-581(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	29449.en.md
+2008-586	2010 TCC 538	Wescast Industries Inc. v. The Queen	2010-10-21	en	fr		2008-586(IT)G	Eric A. Bowie	Income Tax Act	30031.en.md
+2008-597	2009 TCC 581	Sljivar v. The Queen	2009-11-10	en	fr		2008-597(IT)G	Gerald J. Rip	Income Tax Act	29519.en.md

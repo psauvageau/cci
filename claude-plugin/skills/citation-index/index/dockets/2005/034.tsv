@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-3406	2006 TCC 380	Bellefleur c. La Reine	2006-07-11	en	2005-3406(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27619.en.md
-2005-3422	2006 TCC 124	Laurin c. La Reine	2006-03-17	en	2005-3422(IT)I	Alain Tardif	Income Tax Act	27160.en.md
-2005-3433	2006 TCC 307	Ouellet v. M.N.R.	2006-05-31	en	2005-3433(EI)	Louise Lamarre Proulx	Employment Insurance Act	27106.en.md
-2005-3450	2007 TCC 298	Tucker v. The Queen	2007-05-17	en	2005-3450(IT)G	Gerald J. Rip	Income Tax Act	27603.en.md
-2005-3454	2007 TCC 87	Olson v. The Queen	2007-02-20	en	2005-3454(IT)G	David W. Beaubier	Income Tax Act	26668.en.md
-2005-3463	2006 TCC 257	Déziel v. The Queen	2006-05-04	en	2005-3463(IT)I	Alain Tardif	Income Tax Act	27576.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-3406	2006 TCC 380	Bellefleur c. La Reine	2006-07-11	en	fr	fr	2005-3406(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27619.en.md
+2005-3422	2006 TCC 124	Laurin c. La Reine	2006-03-17	en	fr	fr	2005-3422(IT)I	Alain Tardif	Income Tax Act	27160.en.md
+2005-3433	2006 TCC 307	Ouellet v. M.N.R.	2006-05-31	en	fr	fr	2005-3433(EI)	Louise Lamarre Proulx	Employment Insurance Act	27106.en.md
+2005-3450	2007 TCC 298	Tucker v. The Queen	2007-05-17	en	fr		2005-3450(IT)G	Gerald J. Rip	Income Tax Act	27603.en.md
+2005-3454	2007 TCC 87	Olson v. The Queen	2007-02-20	en	fr		2005-3454(IT)G	David W. Beaubier	Income Tax Act	26668.en.md
+2005-3463	2006 TCC 257	Déziel v. The Queen	2006-05-04	en	fr	fr	2005-3463(IT)I	Alain Tardif	Income Tax Act	27576.en.md

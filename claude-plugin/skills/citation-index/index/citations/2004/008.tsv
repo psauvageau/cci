@@ -1,28 +1,28 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004 TCC 800	2004 TCC 800	Leonard v. M.N.R.	2004-12-09	en	2003-4096(EI)	Georgette Anne Sheridan	Employment Insurance Act	22788.en.md
-2004 TCC 801	2004 TCC 801	Joseph v. The Queen	2004-12-21	en	2004-1293(IT)I	Theodore E. Margeson	Income Tax Act	26395.en.md
-2004 TCC 802	2004 TCC 802	Lim c. La Reine	2004-12-08	en	2003-3033(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25926.en.md
-2004 TCC 805	2004 TCC 805	Couillard c. La Reine	2004-12-09	en	2003-3326(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	26033.en.md
-2004 TCC 806	2004 TCC 806	Scavuzzo v. The Queen	2004-12-17	en	2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	26841.en.md
-2004 TCC 807	2004 TCC 807	Brandy Lake Auto Service Limited v. M.N.R.	2004-12-10	en	2004-2706(EI)	Judith Woods	Employment Insurance Act	26912.en.md
-2004 TCC 808	2004 TCC 808	Buma v. The Queen	2004-12-09	en	2004-720(IT)I	Georgette Anne Sheridan	Income Tax Act	27435.en.md
-2004 TCC 809	2004 TCC 809	Moussa Reza Alavian Esmat Roboby v. The Queen	2004-12-14	en	2001-3710(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25159.en.md
-2004 TCC 810	2004 TCC 810	Boudreau v. M.N.R.	2004-12-30	en	2003-3623(EI)	Brent Paris	Employment Insurance Act	28465.en.md
-2004 TCC 811	2004 TCC 811	Dawson v. The Queen	2005-01-12	en	2000-3255(IT)G; 2000-3601(IT)I	Diane Campbell	Income Tax Act	28466.en.md
-2004 TCC 812	2004 TCC 812	Melnychuk v. The Queen	2004-12-30	en	2004-1996(IT)I	Brent Paris	Income Tax Act	26786.en.md
-2004 TCC 816	2004 TCC 816	Crane Canada Inc. Plumbing Division v. The Queen	2004-12-14	en	2003-2000(GST)G	Gerald J. Rip	Part IX of the Excise Tax Act (GST)	28467.en.md
-2004 TCC 817	2004 TCC 817	Lequin c. M.R.N.	2004-12-21	en	2004-1906(EI)	Sylvio J. Savoie	Employment Insurance Act	26066.en.md
-2004 TCC 819	2004 TCC 819	Somexpo Inc. c. M.R.N.	2004-12-21	en	2003-230(EI)	Sylvio J. Savoie	Employment Insurance Act	26027.en.md
-2004 TCC 822	2004 TCC 822	Goulet c. M.R.N.	2004-12-21	en	2003-3244(EI)	Sylvio J. Savoie	Employment Insurance Act	26020.en.md
-2004 TCC 823	2004 TCC 823	Pacific National Exhibition v. The Queen	2004-12-21	en	2004-3011(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	27077.en.md
-2004 TCC 824	2004 TCC 824	Cook v. The Queen	2004-12-22	en	2004-642(IT)I	Leslie M. Little	Income Tax Act	27397.en.md
-2004 TCC 825	2004 TCC 825	Perrault c. La Reine	2004-12-17	en	2004-1535(IT)I	Alain Tardif	Income Tax Act	26034.en.md
-2004 TCC 826	2004 TCC 826	Commission de la Construction du Quebec v. M.N.R.	2004-12-17	en	2002-2743(EI)	Louise Lamarre Proulx	Employment Insurance Act	26388.en.md
-2004 TCC 829	2004 TCC 829	Norejko v. The Queen	2005-01-06	en	2004-2800(IT)I	Terrence O'Connor	Income Tax Act	28468.en.md
-2004 TCC 834	2004 TCC 834	The Estate Of The Late Vankoughnett v. M.N.R.	2004-12-21	en	2004-200(EI)	Terrence O'Connor	Employment Insurance Act	28469.en.md
-2004 TCC 835	2004 TCC 835	Windsor v. The Queen	2004-12-21	en	2003-3586(IT)I	Terrence O'Connor	Income Tax Act	27083.en.md
-2004 TCC 838	2004 TCC 838	Williams v. The Queen	2004-12-21	en	2002-3018(IT)G	Theodore E. Margeson	Income Tax Act	26397.en.md
-2004 TCC 839	2004 TCC 839	Williams v. M.N.R.	2005-01-12	en	2004-881(EI); 2004-882(CPP)	Diane Campbell	Canada Pension Plan; Employment Insurance Act	28470.en.md
-2004 TCC 840	2004 TCC 840	Gaudreau v. The Queen	2004-12-22	en	2002-1826(IT)G	Lucie Lamarre	Income Tax Act	26394.en.md
-2004 TCC 842	2004 TCC 842	McGowan v. The Queen	2004-12-23	en	2002-3007(IT)G	Judith Woods	Income Tax Act	23129.en.md
-2004 TCC 844	2004 TCC 844	9117-4623 Quebec Inc. v. M.N.R.	2004-12-21	en	2003-4399(EI)	Sylvio J. Savoie	Employment Insurance Act	26355.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004 TCC 800	2004 TCC 800	Leonard v. M.N.R.	2004-12-09	en	fr		2003-4096(EI)	Georgette Anne Sheridan	Employment Insurance Act	22788.en.md
+2004 TCC 801	2004 TCC 801	Joseph v. The Queen	2004-12-21	en	fr		2004-1293(IT)I	Theodore E. Margeson	Income Tax Act	26395.en.md
+2004 TCC 802	2004 TCC 802	Lim c. La Reine	2004-12-08	en	fr	fr	2003-3033(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25926.en.md
+2004 TCC 805	2004 TCC 805	Couillard c. La Reine	2004-12-09	en	fr	fr	2003-3326(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	26033.en.md
+2004 TCC 806	2004 TCC 806	Scavuzzo v. The Queen	2004-12-17	en	fr		2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	26841.en.md
+2004 TCC 807	2004 TCC 807	Brandy Lake Auto Service Limited v. M.N.R.	2004-12-10	en	fr		2004-2706(EI)	Judith Woods	Employment Insurance Act	26912.en.md
+2004 TCC 808	2004 TCC 808	Buma v. The Queen	2004-12-09	en	fr		2004-720(IT)I	Georgette Anne Sheridan	Income Tax Act	27435.en.md
+2004 TCC 809	2004 TCC 809	Moussa Reza Alavian Esmat Roboby v. The Queen	2004-12-14	en	fr		2001-3710(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25159.en.md
+2004 TCC 810	2004 TCC 810	Boudreau v. M.N.R.	2004-12-30	en	fr		2003-3623(EI)	Brent Paris	Employment Insurance Act	28465.en.md
+2004 TCC 811	2004 TCC 811	Dawson v. The Queen	2005-01-12	en	fr		2000-3255(IT)G; 2000-3601(IT)I	Diane Campbell	Income Tax Act	28466.en.md
+2004 TCC 812	2004 TCC 812	Melnychuk v. The Queen	2004-12-30	en	fr		2004-1996(IT)I	Brent Paris	Income Tax Act	26786.en.md
+2004 TCC 816	2004 TCC 816	Crane Canada Inc. Plumbing Division v. The Queen	2004-12-14	en	fr		2003-2000(GST)G	Gerald J. Rip	Part IX of the Excise Tax Act (GST)	28467.en.md
+2004 TCC 817	2004 TCC 817	Lequin c. M.R.N.	2004-12-21	en	fr		2004-1906(EI)	Sylvio J. Savoie	Employment Insurance Act	26066.en.md
+2004 TCC 819	2004 TCC 819	Somexpo Inc. c. M.R.N.	2004-12-21	en	fr	fr	2003-230(EI)	Sylvio J. Savoie	Employment Insurance Act	26027.en.md
+2004 TCC 822	2004 TCC 822	Goulet c. M.R.N.	2004-12-21	en	fr	fr	2003-3244(EI)	Sylvio J. Savoie	Employment Insurance Act	26020.en.md
+2004 TCC 823	2004 TCC 823	Pacific National Exhibition v. The Queen	2004-12-21	en	fr		2004-3011(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	27077.en.md
+2004 TCC 824	2004 TCC 824	Cook v. The Queen	2004-12-22	en	fr		2004-642(IT)I	Leslie M. Little	Income Tax Act	27397.en.md
+2004 TCC 825	2004 TCC 825	Perrault c. La Reine	2004-12-17	en	fr	fr	2004-1535(IT)I	Alain Tardif	Income Tax Act	26034.en.md
+2004 TCC 826	2004 TCC 826	Commission de la Construction du Quebec v. M.N.R.	2004-12-17	en	fr	fr	2002-2743(EI)	Louise Lamarre Proulx	Employment Insurance Act	26388.en.md
+2004 TCC 829	2004 TCC 829	Norejko v. The Queen	2005-01-06	en	fr		2004-2800(IT)I	Terrence O'Connor	Income Tax Act	28468.en.md
+2004 TCC 834	2004 TCC 834	The Estate Of The Late Vankoughnett v. M.N.R.	2004-12-21	en	fr		2004-200(EI)	Terrence O'Connor	Employment Insurance Act	28469.en.md
+2004 TCC 835	2004 TCC 835	Windsor v. The Queen	2004-12-21	en	fr		2003-3586(IT)I	Terrence O'Connor	Income Tax Act	27083.en.md
+2004 TCC 838	2004 TCC 838	Williams v. The Queen	2004-12-21	en	fr		2002-3018(IT)G	Theodore E. Margeson	Income Tax Act	26397.en.md
+2004 TCC 839	2004 TCC 839	Williams v. M.N.R.	2005-01-12	en	fr		2004-881(EI); 2004-882(CPP)	Diane Campbell	Canada Pension Plan; Employment Insurance Act	28470.en.md
+2004 TCC 840	2004 TCC 840	Gaudreau v. The Queen	2004-12-22	en	fr		2002-1826(IT)G	Lucie Lamarre	Income Tax Act	26394.en.md
+2004 TCC 842	2004 TCC 842	McGowan v. The Queen	2004-12-23	en	fr		2002-3007(IT)G	Judith Woods	Income Tax Act	23129.en.md
+2004 TCC 844	2004 TCC 844	9117-4623 Quebec Inc. v. M.N.R.	2004-12-21	en	fr	fr	2003-4399(EI)	Sylvio J. Savoie	Employment Insurance Act	26355.en.md

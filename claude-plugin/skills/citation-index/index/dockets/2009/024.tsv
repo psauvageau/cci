@@ -1,24 +1,24 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-2409	2010 TCC 225	Harold Isaac OP Sunrise Electrical v. M.N.R.	2010-05-03	en	2009-2409(EI)	Patrick J. Boyle	Employment Insurance Act	29779.en.md
-2009-2418	2010 TCC 194	Colavecchia v. The Queen	2010-04-09	en	2009-2418(IT)I	Theodore E. Margeson	Income Tax Act	29741.en.md
-2009-2420	2010 TCC 232	Allott v. The Queen	2010-05-03	en	2009-2420(IT)I	Steven K. D'Arcy	Income Tax Act	30051.en.md
-2009-2421	2013 TCC 339	Ironside v. The Queen	2013-10-25	en	2009-2421(IT)G	Diane Campbell	Income Tax Act	64463.en.md
-2009-2424	2010 TCC 128	Rhodenizer v. The Queen	2010-03-05	en	2009-2424(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	29674.en.md
-2009-2427	2010 TCC 434	Murphy v. The Queen	2010-08-20	en	2009-2427(IT)I	Cameron Hugh McArthur	Income Tax Act	29946.en.md
-2009-2430	2010 TCC 636	Cameco Corporation v. The Queen	2010-12-30	en	2009-2430(IT)G	Gerald J. Rip	Income Tax Act	30151.en.md
-2009-2430	2011 TCC 356	Cameco Corporation v. The Queen	2011-07-20	en	2009-2430(IT)G	Gerald J. Rip	Income Tax Act	30446.en.md
-2009-2430	2014 TCC 367	Cameco Corporation v. The Queen	2014-12-02	en	2009-2430(IT)G	Frank J. Pizzitelli	Income Tax Act	100047.en.md
-2009-2430	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
-2009-2430	2018 TCC 195	Cameco Corporation v. The Queen	2018-09-26	en	2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	344951.en.md
-2009-2430	2019 TCC 92	Cameco Corporation v. The Queen	2019-04-29	en	2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	405306.en.md
-2009-2442	2009 TCC 444	Chu v. The Queen	2009-09-11	en	2009-2442(IT)APP	Joe E. Hershfield	Income Tax Act	29395.en.md
-2009-2443	2010 TCC 407	Fahey v. The Queen	2010-07-30	en	2009-1136(IT)I; 2009-2443(IT)I	Patrick J. Boyle	Income Tax Act	29929.en.md
-2009-2452	2010 TCC 24	3735851 Canada Inc. v. The Queen	2010-01-13	en	2009-2452(IT)G	Judith Woods	Income Tax Act	29603.en.md
-2009-2455	2010 TCC 461	Choi v. M.N.R.	2010-09-14	en	2009-2455(EI)	Joe E. Hershfield	Employment Insurance Act	29983.en.md
-2009-2458	2010 TCC 394	White v. The Queen	2010-07-27	en	2009-2458(IT)I	Leslie M. Little	Income Tax Act	29943.en.md
-2009-2462	2011 TCC 412	Miller v. The Queen	2011-09-01	en	2009-2462(IT)G	Leslie M. Little	Income Tax Act	30499.en.md
-2009-2464	2011 TCC 440	Tawa Developments Inc. v. The Queen	2011-09-22	en	2009-2464(IT)G	Robert James Hogan	Income Tax Act	30521.en.md
-2009-2465	2011 TCC 462	Jema International Travel Clinic Inc. v. The Queen	2011-09-29	en	2009-2465(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	30531.en.md
-2009-2472	2010 TCC 60	Myles v. The Queen	2010-02-02	en	2009-2472(IT)I	Georgette Anne Sheridan	Income Tax Act	29627.en.md
-2009-2492	2013 TCC 214	Ducharme v. M.R.N.	2013-07-02	en	2009-2492(EI)	Paul Bédard	Employment Insurance Act	31225.en.md
-2009-2494	2011 TCC 346	10737 Newfoundland Limited v. The Queen	2011-07-11	en	2009-2494(IT)G	Gerald J. Rip	Income Tax Act	30432.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-2409	2010 TCC 225	Harold Isaac OP Sunrise Electrical v. M.N.R.	2010-05-03	en	fr		2009-2409(EI)	Patrick J. Boyle	Employment Insurance Act	29779.en.md
+2009-2418	2010 TCC 194	Colavecchia v. The Queen	2010-04-09	en	fr		2009-2418(IT)I	Theodore E. Margeson	Income Tax Act	29741.en.md
+2009-2420	2010 TCC 232	Allott v. The Queen	2010-05-03	en	fr		2009-2420(IT)I	Steven K. D'Arcy	Income Tax Act	30051.en.md
+2009-2421	2013 TCC 339	Ironside v. The Queen	2013-10-25	en	fr		2009-2421(IT)G	Diane Campbell	Income Tax Act	64463.en.md
+2009-2424	2010 TCC 128	Rhodenizer v. The Queen	2010-03-05	en	fr	fr	2009-2424(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	29674.en.md
+2009-2427	2010 TCC 434	Murphy v. The Queen	2010-08-20	en	fr		2009-2427(IT)I	Cameron Hugh McArthur	Income Tax Act	29946.en.md
+2009-2430	2010 TCC 636	Cameco Corporation v. The Queen	2010-12-30	en			2009-2430(IT)G	Gerald J. Rip	Income Tax Act	30151.en.md
+2009-2430	2011 TCC 356	Cameco Corporation v. The Queen	2011-07-20	en			2009-2430(IT)G	Gerald J. Rip	Income Tax Act	30446.en.md
+2009-2430	2014 TCC 367	Cameco Corporation v. The Queen	2014-12-02	en	fr		2009-2430(IT)G	Frank J. Pizzitelli	Income Tax Act	100047.en.md
+2009-2430	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	fr		2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
+2009-2430	2018 TCC 195	Cameco Corporation v. The Queen	2018-09-26	en	fr		2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	344951.en.md
+2009-2430	2019 TCC 92	Cameco Corporation v. The Queen	2019-04-29	en	fr		2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	405306.en.md
+2009-2442	2009 TCC 444	Chu v. The Queen	2009-09-11	en	fr		2009-2442(IT)APP	Joe E. Hershfield	Income Tax Act	29395.en.md
+2009-2443	2010 TCC 407	Fahey v. The Queen	2010-07-30	en	fr		2009-1136(IT)I; 2009-2443(IT)I	Patrick J. Boyle	Income Tax Act	29929.en.md
+2009-2452	2010 TCC 24	3735851 Canada Inc. v. The Queen	2010-01-13	en	fr		2009-2452(IT)G	Judith Woods	Income Tax Act	29603.en.md
+2009-2455	2010 TCC 461	Choi v. M.N.R.	2010-09-14	en	fr		2009-2455(EI)	Joe E. Hershfield	Employment Insurance Act	29983.en.md
+2009-2458	2010 TCC 394	White v. The Queen	2010-07-27	en	fr		2009-2458(IT)I	Leslie M. Little	Income Tax Act	29943.en.md
+2009-2462	2011 TCC 412	Miller v. The Queen	2011-09-01	en	fr		2009-2462(IT)G	Leslie M. Little	Income Tax Act	30499.en.md
+2009-2464	2011 TCC 440	Tawa Developments Inc. v. The Queen	2011-09-22	en	fr		2009-2464(IT)G	Robert James Hogan	Income Tax Act	30521.en.md
+2009-2465	2011 TCC 462	Jema International Travel Clinic Inc. v. The Queen	2011-09-29	en	fr		2009-2465(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	30531.en.md
+2009-2472	2010 TCC 60	Myles v. The Queen	2010-02-02	en	fr		2009-2472(IT)I	Georgette Anne Sheridan	Income Tax Act	29627.en.md
+2009-2492	2013 TCC 214	Ducharme v. M.R.N.	2013-07-02	en	fr	fr	2009-2492(EI)	Paul Bédard	Employment Insurance Act	31225.en.md
+2009-2494	2011 TCC 346	10737 Newfoundland Limited v. The Queen	2011-07-11	en	fr		2009-2494(IT)G	Gerald J. Rip	Income Tax Act	30432.en.md

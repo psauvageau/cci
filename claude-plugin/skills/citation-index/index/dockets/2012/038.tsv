@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-3804	2023 TCC 69	Jamieson v. The King	2023-05-18	en	2012-3804(IT)G	Joanna Hill	Income Tax Act	521098.en.md
-2012-3805	2014 TCC 109	Wagg v. M.N.R.	2014-04-08	en	2012-3805(EI); 2012-3827(EI)	Judith Woods	Employment Insurance Act	70951.en.md
-2012-3807	2013 TCC 202	Berty v. The Queen	2013-06-25	en	2012-3807(IT)I	Paul Bédard	Income Tax Act	31219.en.md
-2012-3827	2014 TCC 109	Wagg v. M.N.R.	2014-04-08	en	2012-3805(EI); 2012-3827(EI)	Judith Woods	Employment Insurance Act	70951.en.md
-2012-3849	2013 TCC 302	Kwangwari v. The Queen	2013-09-09	en	2012-3849(IT)I	Lucie Lamarre	Income Tax Act	63017.en.md
-2012-3854	2015 TCC 238	Alexander College Corp. v. The Queen	2015-10-02	en	2012-3854(GST)G	Kathleen T. Lyons	Part IX of the Excise Tax Act (GST)	120325.en.md
-2012-3867	2015 TCC 317	Hines v. The Queen	2015-12-07	en	2012-3867(IT)G	Kathleen T. Lyons	Income Tax Act	127048.en.md
-2012-3872	2018 TCC 149	Mahdi v. The Queen	2018-07-23	en	2012-3872(IT)G	Randall S. Bocock	Income Tax Act	316765.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-3804	2023 TCC 69	Jamieson v. The King	2023-05-18	en	fr		2012-3804(IT)G	Joanna Hill	Income Tax Act	521098.en.md
+2012-3805	2014 TCC 109	Wagg v. M.N.R.	2014-04-08	en	fr		2012-3805(EI); 2012-3827(EI)	Judith Woods	Employment Insurance Act	70951.en.md
+2012-3807	2013 TCC 202	Berty v. The Queen	2013-06-25	en	fr		2012-3807(IT)I	Paul Bédard	Income Tax Act	31219.en.md
+2012-3827	2014 TCC 109	Wagg v. M.N.R.	2014-04-08	en	fr		2012-3805(EI); 2012-3827(EI)	Judith Woods	Employment Insurance Act	70951.en.md
+2012-3849	2013 TCC 302	Kwangwari v. The Queen	2013-09-09	en	fr		2012-3849(IT)I	Lucie Lamarre	Income Tax Act	63017.en.md
+2012-3854	2015 TCC 238	Alexander College Corp. v. The Queen	2015-10-02	en	fr		2012-3854(GST)G	Kathleen T. Lyons	Part IX of the Excise Tax Act (GST)	120325.en.md
+2012-3867	2015 TCC 317	Hines v. The Queen	2015-12-07	en	fr		2012-3867(IT)G	Kathleen T. Lyons	Income Tax Act	127048.en.md
+2012-3872	2018 TCC 149	Mahdi v. The Queen	2018-07-23	en	fr		2012-3872(IT)G	Randall S. Bocock	Income Tax Act	316765.en.md

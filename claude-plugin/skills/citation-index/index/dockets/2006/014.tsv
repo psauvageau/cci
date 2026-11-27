@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-1400	2008 TCC 114	Dimaria v. The Queen	2008-03-07	en	2006-1400(IT)G	Eugene P. Rossiter	Income Tax Act	28528.en.md
-2006-1405	2009 TCC 450	Garron Family Trust v. The Queen	2009-09-10	en	2006-1405(IT)G	Judith Woods	Income Tax Act	29381.en.md
-2006-1406	2007 TCC 416	Lewis v. The Queen	2007-07-12	en	2006-1406(IT)I	Eugene P. Rossiter	Income Tax Act	28116.en.md
-2006-1418	2007 TCC 78	Allan A. Greber Professional Corporation v. M.N.R.	2007-02-16	en	2006-1418(CPP)	Michael H. Porter	Canada Pension Plan	28211.en.md
-2006-1430	2007 TCC 396	Verpaelst v. The Queen	2007-07-19	en	2006-1430(IT)I	Alain Tardif	Income Tax Act	27797.en.md
-2006-1432	2009 TCC 39	Toronto District School Board v. The Queen	2009-01-20	en	2006-1432(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	29020.en.md
-2006-1435	2006 TCC 627	Little c. The Queen	2006-11-29	en	2006-1435(IT)I	Cameron Hugh McArthur	Income Tax Act	27410.en.md
-2006-1438	2007 TCC 755	Grimard c. La Reine	2007-10-12	en	2006-1438(IT)G	Pierre Archambault	Income Tax Act	28353.en.md
-2006-1441	2006 TCC 637	Turcotte v. M.N.R.	2006-12-14	en	2006-1441(EI)	Sylvio J. Savoie	Employment Insurance Act	27428.en.md
-2006-1455	2007 TCC 547	Lang v. M.N.R.	2007-09-14	en	2006-1455(EI)	Donald G.H. Bowman	Canada Pension Plan; Employment Insurance Act	28262.en.md
-2006-1462	2007 TCC 22	Robertson v. The Queen	2007-01-16	en	2006-1462(IT)I	Georgette Anne Sheridan	Income Tax Act	27442.en.md
-2006-1463	2007 TCC 320	Brenda Thompson O/A Sweeping Beauties v. M.N.R.	2007-07-17	en	2006-1463(EI)	David W. Beaubier	Employment Insurance Act	27722.en.md
-2006-1469	2007 TCC 470	Syrek v. The Queen	2007-08-17	en	2006-1469(IT)I	Leslie M. Little	Income Tax Act	27884.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-1400	2008 TCC 114	Dimaria v. The Queen	2008-03-07	en	fr		2006-1400(IT)G	Eugene P. Rossiter	Income Tax Act	28528.en.md
+2006-1405	2009 TCC 450	Garron Family Trust v. The Queen	2009-09-10	en	fr		2006-1405(IT)G	Judith Woods	Income Tax Act	29381.en.md
+2006-1406	2007 TCC 416	Lewis v. The Queen	2007-07-12	en	fr		2006-1406(IT)I	Eugene P. Rossiter	Income Tax Act	28116.en.md
+2006-1418	2007 TCC 78	Allan A. Greber Professional Corporation v. M.N.R.	2007-02-16	en	fr		2006-1418(CPP)	Michael H. Porter	Canada Pension Plan	28211.en.md
+2006-1430	2007 TCC 396	Verpaelst v. The Queen	2007-07-19	en	fr	fr	2006-1430(IT)I	Alain Tardif	Income Tax Act	27797.en.md
+2006-1432	2009 TCC 39	Toronto District School Board v. The Queen	2009-01-20	en	fr		2006-1432(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	29020.en.md
+2006-1435	2006 TCC 627	Little c. The Queen	2006-11-29	en	fr		2006-1435(IT)I	Cameron Hugh McArthur	Income Tax Act	27410.en.md
+2006-1438	2007 TCC 755	Grimard c. La Reine	2007-10-12	en	fr	fr	2006-1438(IT)G	Pierre Archambault	Income Tax Act	28353.en.md
+2006-1441	2006 TCC 637	Turcotte v. M.N.R.	2006-12-14	en	fr	fr	2006-1441(EI)	Sylvio J. Savoie	Employment Insurance Act	27428.en.md
+2006-1455	2007 TCC 547	Lang v. M.N.R.	2007-09-14	en	fr		2006-1455(EI)	Donald G.H. Bowman	Canada Pension Plan; Employment Insurance Act	28262.en.md
+2006-1462	2007 TCC 22	Robertson v. The Queen	2007-01-16	en	fr		2006-1462(IT)I	Georgette Anne Sheridan	Income Tax Act	27442.en.md
+2006-1463	2007 TCC 320	Brenda Thompson O/A Sweeping Beauties v. M.N.R.	2007-07-17	en	fr		2006-1463(EI)	David W. Beaubier	Employment Insurance Act	27722.en.md
+2006-1469	2007 TCC 470	Syrek v. The Queen	2007-08-17	en	fr		2006-1469(IT)I	Leslie M. Little	Income Tax Act	27884.en.md

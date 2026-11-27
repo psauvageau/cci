@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1996-1905		Lewis v. M.N.R.	2000-07-13	en	96-1638-UI; 96-1655-UI; 96-1718-UI; 96-1741-UI; 96-1742-UI; 96-1767-UI; 96-1905-UI; 96-2096-UI; 96-2097-UI; 96-2099-UI; 96-2100-UI; 96-2101-UI; 96-2102-UI; 96-2124-UI; 96-2126-UI; 96-2167-UI; 96-2190-UI; 96-2216-UI; 96-2236-UI; 96-2252-UI; 96-2257-UI; 96-2304-UI; 96-2314-UI; 96-2315-UI; 96-2316-UI; 96-2398-UI; 96-2437-UI; 96-2442-UI; 96-2483-UI; 97-119-UI; 97-1204-UI; 97-1206-UI; 97-1465-UI; 97-1673-UI; 97-1674-UI; 97-191-UI; 97-2065-UI; 97-212-UI; 97-213-UI; 97-331-UI; 97-510-UI; 97-520-UI; 97-522-UI; 97-551-UI; 97-552-UI; 97-578-UI; 97-579-UI; 97-5-UI; 97-626-UI; 97-670-UI; 97-703-UI; 97-704-UI; 97-706-UI; 97-993-UI	Stephen Cuddihy	Employment Insurance Act	24483.en.md
-1996-1912		Insalaco v. M.N.R.	1998-03-23	en	96-1435-UI; 96-1437-UI; 96-1912-UI; 96-1915-UI; 96-2118-UI; 96-2119-UI	Stephen Cuddihy	Employment Insurance Act	23962.en.md
-1996-1915		Insalaco v. M.N.R.	1998-03-23	en	96-1435-UI; 96-1437-UI; 96-1912-UI; 96-1915-UI; 96-2118-UI; 96-2119-UI	Stephen Cuddihy	Employment Insurance Act	23962.en.md
-1996-1916		603418 Ontario Inc. v. M.N.R.	1998-09-10	en	96-1916-UI	Murray A. Mogan	Employment Insurance Act	23523.en.md
-1996-1925		Fillion v. The Queen	1998-10-27	en	96-1925-IT-I	Louise Lamarre Proulx	Income Tax Act	23549.en.md
-1996-1933		Persaud v. M.N.R.	1998-01-07	en	96-1933-UI; 96-1987-UI; 96-1988-UI	Donald G.H. Bowman	Employment Insurance Act	23671.en.md
-1996-1938		Bourget v. M.N.R.	1998-04-03	en	96-1938-UI; 96-1939-UI	Alain Tardif	Employment Insurance Act	22889.en.md
-1996-1939		Bourget v. M.N.R.	1998-04-03	en	96-1938-UI; 96-1939-UI	Alain Tardif	Employment Insurance Act	22889.en.md
-1996-1942		Johnston v. M.N.R.	1998-08-13	en	96-1942-UI	Michael H. Porter	Employment Insurance Act	23589.en.md
-1996-1944		Lachance Kirouac v. The Queen	1998-06-17	en	96-1944-IT-G	Pierre Archambault	Income Tax Act	23593.en.md
-1996-1968		Roy v. M.N.R.	1997-10-28	en	96-1968-UI	Alain Tardif	Employment Insurance Act	23455.en.md
-1996-1987		Persaud v. M.N.R.	1998-01-07	en	96-1933-UI; 96-1987-UI; 96-1988-UI	Donald G.H. Bowman	Employment Insurance Act	23671.en.md
-1996-1988		Persaud v. M.N.R.	1998-01-07	en	96-1933-UI; 96-1987-UI; 96-1988-UI	Donald G.H. Bowman	Employment Insurance Act	23671.en.md
-1996-1998		Marcil v. The Queen	2000-02-16	en	96-1998-IT-I	Pierre Archambault	Income Tax Act	24664.en.md
-1996-1998		Marcil v. The Queen	2000-09-15	en	96-1998-IT-I	R. P. Guenette	Income Tax Act	28821.en.md
-1996-1999		Saunders v. The Queen	1998-02-05	en	96-1999-IT-I; 96-2000-IT-I	Donald G.H. Bowman	Income Tax Act	23256.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1996-1905		Lewis v. M.N.R.	2000-07-13	en	fr		96-1638-UI; 96-1655-UI; 96-1718-UI; 96-1741-UI; 96-1742-UI; 96-1767-UI; 96-1905-UI; 96-2096-UI; 96-2097-UI; 96-2099-UI; 96-2100-UI; 96-2101-UI; 96-2102-UI; 96-2124-UI; 96-2126-UI; 96-2167-UI; 96-2190-UI; 96-2216-UI; 96-2236-UI; 96-2252-UI; 96-2257-UI; 96-2304-UI; 96-2314-UI; 96-2315-UI; 96-2316-UI; 96-2398-UI; 96-2437-UI; 96-2442-UI; 96-2483-UI; 97-119-UI; 97-1204-UI; 97-1206-UI; 97-1465-UI; 97-1673-UI; 97-1674-UI; 97-191-UI; 97-2065-UI; 97-212-UI; 97-213-UI; 97-331-UI; 97-510-UI; 97-520-UI; 97-522-UI; 97-551-UI; 97-552-UI; 97-578-UI; 97-579-UI; 97-5-UI; 97-626-UI; 97-670-UI; 97-703-UI; 97-704-UI; 97-706-UI; 97-993-UI	Stephen Cuddihy	Employment Insurance Act	24483.en.md
+1996-1912		Insalaco v. M.N.R.	1998-03-23	en	fr		96-1435-UI; 96-1437-UI; 96-1912-UI; 96-1915-UI; 96-2118-UI; 96-2119-UI	Stephen Cuddihy	Employment Insurance Act	23962.en.md
+1996-1915		Insalaco v. M.N.R.	1998-03-23	en	fr		96-1435-UI; 96-1437-UI; 96-1912-UI; 96-1915-UI; 96-2118-UI; 96-2119-UI	Stephen Cuddihy	Employment Insurance Act	23962.en.md
+1996-1916		603418 Ontario Inc. v. M.N.R.	1998-09-10	en	fr		96-1916-UI	Murray A. Mogan	Employment Insurance Act	23523.en.md
+1996-1925		Fillion v. The Queen	1998-10-27	en	fr		96-1925-IT-I	Louise Lamarre Proulx	Income Tax Act	23549.en.md
+1996-1933		Persaud v. M.N.R.	1998-01-07	en	fr		96-1933-UI; 96-1987-UI; 96-1988-UI	Donald G.H. Bowman	Employment Insurance Act	23671.en.md
+1996-1938		Bourget v. M.N.R.	1998-04-03	en	fr		96-1938-UI; 96-1939-UI	Alain Tardif	Employment Insurance Act	22889.en.md
+1996-1939		Bourget v. M.N.R.	1998-04-03	en	fr		96-1938-UI; 96-1939-UI	Alain Tardif	Employment Insurance Act	22889.en.md
+1996-1942		Johnston v. M.N.R.	1998-08-13	en	fr		96-1942-UI	Michael H. Porter	Employment Insurance Act	23589.en.md
+1996-1944		Lachance Kirouac v. The Queen	1998-06-17	en	fr		96-1944-IT-G	Pierre Archambault	Income Tax Act	23593.en.md
+1996-1968		Roy v. M.N.R.	1997-10-28	en	fr		96-1968-UI	Alain Tardif	Employment Insurance Act	23455.en.md
+1996-1987		Persaud v. M.N.R.	1998-01-07	en	fr		96-1933-UI; 96-1987-UI; 96-1988-UI	Donald G.H. Bowman	Employment Insurance Act	23671.en.md
+1996-1988		Persaud v. M.N.R.	1998-01-07	en	fr		96-1933-UI; 96-1987-UI; 96-1988-UI	Donald G.H. Bowman	Employment Insurance Act	23671.en.md
+1996-1998		Marcil v. The Queen	2000-02-16	en	fr		96-1998-IT-I	Pierre Archambault	Income Tax Act	24664.en.md
+1996-1998		Marcil v. The Queen	2000-09-15	en	fr		96-1998-IT-I	R. P. Guenette	Income Tax Act	28821.en.md
+1996-1999		Saunders v. The Queen	1998-02-05	en	fr		96-1999-IT-I; 96-2000-IT-I	Donald G.H. Bowman	Income Tax Act	23256.en.md

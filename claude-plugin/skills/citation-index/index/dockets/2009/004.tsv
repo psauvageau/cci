@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-404	2010 TCC 593	Ferre v. The Queen	2010-11-18	en	2009-404(IT)I	Brent Paris	Income Tax Act	30083.en.md
-2009-411	2009 TCC 314	Algoma Central Corporation v. The Queen	2009-06-10	en	2009-411(IT)G	Diane Campbell	Income Tax Act	29590.en.md
-2009-411	2011 TCC 514	Algoma Central Corporation v. The Queen	2011-11-03	en	2009-411(IT)G	Judith Woods	Income Tax Act	30586.en.md
-2009-416	2009 TCC 605	Mattu v. The Queen	2009-11-27	en	2009-416(IT)I	Leslie M. Little	Income Tax Act	29554.en.md
-2009-450	2012 TCC 35	Kundi v. The Queen	2012-01-25	en	2009-450(IT)I	Gaston Jorré	Income Tax Act	30678.en.md
-2009-452	2011 TCC 311	Poirier v. The Queen	2011-06-21	en	2009-452(IT)G	Gaston Jorré	Income Tax Act	30396.en.md
-2009-452	2012 CCI 130	Poirier c. La Reine	2011-06-21	fr	2009-452(IT)G	Louise Rochon	Loi de l'impôt sur le revenu	30781.fr.md
-2009-456	2009 TCC 624	Niemeijer v. The Queen	2009-12-14	en	2009-456(IT)I	Leslie M. Little	Income Tax Act	29573.en.md
-2009-480	2009 TCC 532	Seabrook v. The Queen	2009-10-21	en	2009-480(IT)I	Leslie M. Little	Income Tax Act	29492.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-404	2010 TCC 593	Ferre v. The Queen	2010-11-18	en	fr		2009-404(IT)I	Brent Paris	Income Tax Act	30083.en.md
+2009-411	2009 TCC 314	Algoma Central Corporation v. The Queen	2009-06-10	en	fr		2009-411(IT)G	Diane Campbell	Income Tax Act	29590.en.md
+2009-411	2011 TCC 514	Algoma Central Corporation v. The Queen	2011-11-03	en			2009-411(IT)G	Judith Woods	Income Tax Act	30586.en.md
+2009-416	2009 TCC 605	Mattu v. The Queen	2009-11-27	en	fr		2009-416(IT)I	Leslie M. Little	Income Tax Act	29554.en.md
+2009-450	2012 TCC 35	Kundi v. The Queen	2012-01-25	en	fr		2009-450(IT)I	Gaston Jorré	Income Tax Act	30678.en.md
+2009-452	2011 TCC 311	Poirier v. The Queen	2011-06-21	en	fr	fr	2009-452(IT)G	Gaston Jorré	Income Tax Act	30396.en.md
+2009-452	2012 CCI 130	Poirier c. La Reine	2011-06-21	fr			2009-452(IT)G	Louise Rochon	Loi de l'impôt sur le revenu	30781.fr.md
+2009-456	2009 TCC 624	Niemeijer v. The Queen	2009-12-14	en	fr		2009-456(IT)I	Leslie M. Little	Income Tax Act	29573.en.md
+2009-480	2009 TCC 532	Seabrook v. The Queen	2009-10-21	en	fr		2009-480(IT)I	Leslie M. Little	Income Tax Act	29492.en.md

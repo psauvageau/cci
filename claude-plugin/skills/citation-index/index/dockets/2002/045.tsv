@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-4525	2006 TCC 36	Bleau v. The Queen	2005-09-07	en	2002-4525(IT)G	Pierre Archambault	Income Tax Act	27119.en.md
-2002-4566	2003 TCC 363	Nistor v. The Queen	2003-09-17	en	2002-4566(IT)I	Leslie M. Little	Income Tax Act	25165.en.md
-2002-4570	2003 TCC 261	Trickovic v. The Queen	2003-04-14	en	2002-4570(IT)I	Lucie Lamarre	Income Tax Act	22834.en.md
-2002-4572	2003 TCC 326	McNeil v. The Queen	2003-05-16	en	2002-4572(IT)I	Joe E. Hershfield	Income Tax Act	26123.en.md
-2002-4573	2004 TCC 564	Kolyn v. M.N.R.	2004-09-02	en	2002-4573(EI)	Leslie M. Little	Employment Insurance Act	25974.en.md
-2002-4576	2003 TCC 655	Succession Gustave Mercure c. La Reine	2003-09-11	en	2002-4576(IT)I	Louise Lamarre Proulx	Income Tax Act	26658.en.md
-2002-4580	2003 TCC 367	Leah v. The Queen	2003-06-27	en	2002-4580(IT)I	Leslie M. Little	Income Tax Act	26003.en.md
-2002-4586	2004 TCC 217	O'Connor v. The Queen	2004-03-16	en	2002-4586(IT)I	Eric A. Bowie	Income Tax Act	25809.en.md
-2002-4595	2003 TCC 331	Atkin v. The Queen	2003-05-21	en	2002-4595(IT)I	Leslie M. Little	Income Tax Act	26110.en.md
-2002-4599	2005 TCC 139	Moss v. The Queen	2005-02-16	en	2002-4599(IT)I	Georgette Anne Sheridan	Income Tax Act	26184.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-4525	2006 TCC 36	Bleau v. The Queen	2005-09-07	en	fr	fr	2002-4525(IT)G	Pierre Archambault	Income Tax Act	27119.en.md
+2002-4566	2003 TCC 363	Nistor v. The Queen	2003-09-17	en	fr		2002-4566(IT)I	Leslie M. Little	Income Tax Act	25165.en.md
+2002-4570	2003 TCC 261	Trickovic v. The Queen	2003-04-14	en	fr		2002-4570(IT)I	Lucie Lamarre	Income Tax Act	22834.en.md
+2002-4572	2003 TCC 326	McNeil v. The Queen	2003-05-16	en	fr		2002-4572(IT)I	Joe E. Hershfield	Income Tax Act	26123.en.md
+2002-4573	2004 TCC 564	Kolyn v. M.N.R.	2004-09-02	en	fr		2002-4573(EI)	Leslie M. Little	Employment Insurance Act	25974.en.md
+2002-4576	2003 TCC 655	Succession Gustave Mercure c. La Reine	2003-09-11	en	fr	fr	2002-4576(IT)I	Louise Lamarre Proulx	Income Tax Act	26658.en.md
+2002-4580	2003 TCC 367	Leah v. The Queen	2003-06-27	en	fr		2002-4580(IT)I	Leslie M. Little	Income Tax Act	26003.en.md
+2002-4586	2004 TCC 217	O'Connor v. The Queen	2004-03-16	en	fr		2002-4586(IT)I	Eric A. Bowie	Income Tax Act	25809.en.md
+2002-4595	2003 TCC 331	Atkin v. The Queen	2003-05-21	en	fr		2002-4595(IT)I	Leslie M. Little	Income Tax Act	26110.en.md
+2002-4599	2005 TCC 139	Moss v. The Queen	2005-02-16	en	fr		2002-4599(IT)I	Georgette Anne Sheridan	Income Tax Act	26184.en.md

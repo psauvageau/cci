@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-407	2007 TCC 582	Drake v. The Queen	2007-05-31	en	2006-407(IT)I	Gerald J. Rip	Income Tax Act	29731.en.md
-2006-410	2009 TCC 587	Maréchaux v. The Queen	2009-11-12	en	2006-410(IT)G	Judith Woods	Income Tax Act	29517.en.md
-2006-415	2007 TCC 228	Mellish v. The Queen	2007-04-19	en	2006-415(IT)I	Terrence O'Connor	Income Tax Act	27405.en.md
-2006-419	2006 TCC 695	Xu v. The Queen	2006-12-21	en	2006-419(IT)G	Murray A. Mogan	Income Tax Act	28546.en.md
-2006-421	2009 TCC 118	Husky Oil Limited v. The Queen	2009-02-24	en	2006-421(IT)G	Robert James Hogan	Income Tax Act	29115.en.md
-2006-428	2006 TCC 576	Duo Communications Du Canada Ltée v. The Queen	2006-11-24	en	2006-428(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	27364.en.md
-2006-429	2007 TCC 182	Côté c. La Reine	2007-04-02	en	2006-429(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	27634.en.md
-2006-434	2006 TCC 623	POS America Inc. v. M.N.R.	2006-12-22	en	2006-434(EI)	David W. Beaubier	Employment Insurance Act	28201.en.md
-2006-439	2009 TCC 81	Neumann v. The Queen	2009-02-11	en	2006-439(IT)G	Brent Paris	Income Tax Act	29095.en.md
-2006-442	2006 TCC 594	Mastracci v. The Queen	2006-11-06	en	2006-442(IT)I	Georgette Anne Sheridan	Income Tax Act	28407.en.md
-2006-444	2006 TCC 531	Picard c. La Reine	2006-09-29	en	2006-444(IT)I	Louise Lamarre Proulx	Income Tax Act	27298.en.md
-2006-445	2007 TCC 599	3087-8730 Québec Inc. c. La Reine	2007-09-26	en	2006-445(IT)G	François M. Angers	Income Tax Act	28485.en.md
-2006-459	2007 TCC 288	Johnson v. The Queen	2007-03-26	en	2006-459(IT)G	Brent Paris	Income Tax Act	27658.en.md
-2006-476	2007 TCC 155	Westborough Place Inc. v. The Queen	2007-03-19	en	2006-476(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	27343.en.md
-2006-477	2007 TCC 128	Rioux c. La Reine	2007-05-02	en	2006-477(IT)I	Alain Tardif	Income Tax Act	27649.en.md
-2006-478	2006 TCC 691	Gebhardt v. The Queen	2006-12-21	en	2006-478(IT)I	Terrence O'Connor	Income Tax Act	27407.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-407	2007 TCC 582	Drake v. The Queen	2007-05-31	en	fr		2006-407(IT)I	Gerald J. Rip	Income Tax Act	29731.en.md
+2006-410	2009 TCC 587	Maréchaux v. The Queen	2009-11-12	en	fr		2006-410(IT)G	Judith Woods	Income Tax Act	29517.en.md
+2006-415	2007 TCC 228	Mellish v. The Queen	2007-04-19	en	fr		2006-415(IT)I	Terrence O'Connor	Income Tax Act	27405.en.md
+2006-419	2006 TCC 695	Xu v. The Queen	2006-12-21	en	fr		2006-419(IT)G	Murray A. Mogan	Income Tax Act	28546.en.md
+2006-421	2009 TCC 118	Husky Oil Limited v. The Queen	2009-02-24	en	fr		2006-421(IT)G	Robert James Hogan	Income Tax Act	29115.en.md
+2006-428	2006 TCC 576	Duo Communications Du Canada Ltée v. The Queen	2006-11-24	en	fr	fr	2006-428(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	27364.en.md
+2006-429	2007 TCC 182	Côté c. La Reine	2007-04-02	en	fr	fr	2006-429(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	27634.en.md
+2006-434	2006 TCC 623	POS America Inc. v. M.N.R.	2006-12-22	en	fr		2006-434(EI)	David W. Beaubier	Employment Insurance Act	28201.en.md
+2006-439	2009 TCC 81	Neumann v. The Queen	2009-02-11	en	fr		2006-439(IT)G	Brent Paris	Income Tax Act	29095.en.md
+2006-442	2006 TCC 594	Mastracci v. The Queen	2006-11-06	en	fr		2006-442(IT)I	Georgette Anne Sheridan	Income Tax Act	28407.en.md
+2006-444	2006 TCC 531	Picard c. La Reine	2006-09-29	en	fr	fr	2006-444(IT)I	Louise Lamarre Proulx	Income Tax Act	27298.en.md
+2006-445	2007 TCC 599	3087-8730 Québec Inc. c. La Reine	2007-09-26	en	fr	fr	2006-445(IT)G	François M. Angers	Income Tax Act	28485.en.md
+2006-459	2007 TCC 288	Johnson v. The Queen	2007-03-26	en	fr		2006-459(IT)G	Brent Paris	Income Tax Act	27658.en.md
+2006-476	2007 TCC 155	Westborough Place Inc. v. The Queen	2007-03-19	en	fr		2006-476(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	27343.en.md
+2006-477	2007 TCC 128	Rioux c. La Reine	2007-05-02	en	fr	fr	2006-477(IT)I	Alain Tardif	Income Tax Act	27649.en.md
+2006-478	2006 TCC 691	Gebhardt v. The Queen	2006-12-21	en	fr		2006-478(IT)I	Terrence O'Connor	Income Tax Act	27407.en.md

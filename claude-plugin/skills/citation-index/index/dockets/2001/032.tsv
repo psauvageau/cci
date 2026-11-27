@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3210		Beame v. The Queen	2002-12-11	en	2001-3210(IT)G	David W. Beaubier	Income Tax Act	22760.en.md
-2001-3217		Picard c. M.R.N.	2002-08-22	fr	2001-3217(EI)	Jerome F. Somers	Loi sur l'assurance-emploi	24948.fr.md
-2001-3218	2003 TCC 463	Smith v. The Queen	2003-07-04	en	2001-3218(IT)I	Eric A. Bowie	Income Tax Act	25981.en.md
-2001-3222		Smith v. The Queen	2002-12-24	en	2001-3222(IT)I	Leslie M. Little	Income Tax Act	25472.en.md
-2001-3229		Boulanger v. The Queen	2002-09-06	en	2001-3229(IT)I	Louise Lamarre Proulx	Income Tax Act	24778.en.md
-2001-3234	2003 TCC 534	City of Montreal v. The Queen	2003-07-30	en	2001-3234(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25157.en.md
-2001-3241		Sylvain v. The Queen	2002-07-30	en	2001-3241(IT)I	Cameron Hugh McArthur	Income Tax Act	22651.en.md
-2001-3252		Pepin v. The Queen	2002-09-04	en	2001-3252(IT)I	Louise Lamarre Proulx	Income Tax Act	24777.en.md
-2001-3255		Hewko v. The Queen	2002-07-02	en	2001-3255-IT-I	Eric A. Bowie	Income Tax Act	25052.en.md
-2001-3255		Hewko v. The Queen	2002-10-28	en	2001-3255(IT)I	Eric A. Bowie	Income Tax Act	22710.en.md
-2001-3264	2004 TCC 335	Pieper v. The Queen	2004-05-14	en	2001-3264(IT)I	Terrence O'Connor	Income Tax Act	28337.en.md
-2001-3265		Mccann v. The Queen	2002-06-11	en	2001-3265(IT)I	Donald G.H. Bowman	Income Tax Act	22531.en.md
-2001-3288	2003 TCC 178	Landry v. M.N.R.	2003-06-10	en	2001-3288(EI)	Jerome F. Somers	Employment Insurance Act	27955.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3210		Beame v. The Queen	2002-12-11	en	fr		2001-3210(IT)G	David W. Beaubier	Income Tax Act	22760.en.md
+2001-3217		Picard c. M.R.N.	2002-08-22	fr			2001-3217(EI)	Jerome F. Somers	Loi sur l'assurance-emploi	24948.fr.md
+2001-3218	2003 TCC 463	Smith v. The Queen	2003-07-04	en	fr		2001-3218(IT)I	Eric A. Bowie	Income Tax Act	25981.en.md
+2001-3222		Smith v. The Queen	2002-12-24	en	fr		2001-3222(IT)I	Leslie M. Little	Income Tax Act	25472.en.md
+2001-3229		Boulanger v. The Queen	2002-09-06	en	fr	fr	2001-3229(IT)I	Louise Lamarre Proulx	Income Tax Act	24778.en.md
+2001-3234	2003 TCC 534	City of Montreal v. The Queen	2003-07-30	en	fr	fr	2001-3234(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25157.en.md
+2001-3241		Sylvain v. The Queen	2002-07-30	en	fr		2001-3241(IT)I	Cameron Hugh McArthur	Income Tax Act	22651.en.md
+2001-3252		Pepin v. The Queen	2002-09-04	en	fr	fr	2001-3252(IT)I	Louise Lamarre Proulx	Income Tax Act	24777.en.md
+2001-3255		Hewko v. The Queen	2002-07-02	en	fr		2001-3255-IT-I	Eric A. Bowie	Income Tax Act	25052.en.md
+2001-3255		Hewko v. The Queen	2002-10-28	en	fr		2001-3255(IT)I	Eric A. Bowie	Income Tax Act	22710.en.md
+2001-3264	2004 TCC 335	Pieper v. The Queen	2004-05-14	en	fr		2001-3264(IT)I	Terrence O'Connor	Income Tax Act	28337.en.md
+2001-3265		Mccann v. The Queen	2002-06-11	en	fr		2001-3265(IT)I	Donald G.H. Bowman	Income Tax Act	22531.en.md
+2001-3288	2003 TCC 178	Landry v. M.N.R.	2003-06-10	en	fr	fr	2001-3288(EI)	Jerome F. Somers	Employment Insurance Act	27955.en.md

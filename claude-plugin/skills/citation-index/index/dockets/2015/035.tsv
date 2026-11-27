@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-3501	2018 TCC 260	Mueller v. The Queen	2018-12-18	en	2015-3501(IT)G	Randall S. Bocock	Income Tax Act	356485.en.md
-2015-3513	2019 TCC 157	Prairielane Holdings Ltd. v. The Queen	2019-07-26	en	2015-3513(IT)G	Ronald MacPhee	Income Tax Act	419326.en.md
-2015-3545	2018 TCC 239	Jayco, Inc. v. The Queen	2018-11-28	en	2015-3545(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	351197.en.md
-2015-3545	2018 TCC 34	Jayco, Inc. v. The Queen	2018-02-16	en	2015-3545(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	306562.en.md
-2015-3548	2017 TCC 235	DaCosta v. The Queen	2017-11-24	en	2015-3548(IT)G; 2015-3549(IT)G	David E. Graham	Income Tax Act	304602.en.md
-2015-3549	2017 TCC 235	DaCosta v. The Queen	2017-11-24	en	2015-3548(IT)G; 2015-3549(IT)G	David E. Graham	Income Tax Act	304602.en.md
-2015-3552	2016 TCC 48	Commet v. The Queen	2016-02-23	en	2015-3552(IT)I	Valerie A. Miller	Income Tax Act	142651.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-3501	2018 TCC 260	Mueller v. The Queen	2018-12-18	en	fr		2015-3501(IT)G	Randall S. Bocock	Income Tax Act	356485.en.md
+2015-3513	2019 TCC 157	Prairielane Holdings Ltd. v. The Queen	2019-07-26	en	fr		2015-3513(IT)G	Ronald MacPhee	Income Tax Act	419326.en.md
+2015-3545	2018 TCC 239	Jayco, Inc. v. The Queen	2018-11-28	en			2015-3545(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	351197.en.md
+2015-3545	2018 TCC 34	Jayco, Inc. v. The Queen	2018-02-16	en	fr		2015-3545(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	306562.en.md
+2015-3548	2017 TCC 235	DaCosta v. The Queen	2017-11-24	en	fr		2015-3548(IT)G; 2015-3549(IT)G	David E. Graham	Income Tax Act	304602.en.md
+2015-3549	2017 TCC 235	DaCosta v. The Queen	2017-11-24	en	fr		2015-3548(IT)G; 2015-3549(IT)G	David E. Graham	Income Tax Act	304602.en.md
+2015-3552	2016 TCC 48	Commet v. The Queen	2016-02-23	en	fr		2015-3552(IT)I	Valerie A. Miller	Income Tax Act	142651.en.md

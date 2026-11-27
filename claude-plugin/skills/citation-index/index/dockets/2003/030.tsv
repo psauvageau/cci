@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-3005	2004 TCC 748	McGeachie v. M.N.R.	2004-11-09	en	2003-3005(EI)	Alexander A. Sarchuk	Employment Insurance Act	26502.en.md
-2003-3010	2004 TCC 365	Kayll v. The Queen	2004-05-12	en	2003-3010(IT)I	David W. Beaubier	Income Tax Act	25856.en.md
-2003-3021	2006 TCC 334	Axa Canada Inc. c. La Reine	2006-01-11	en	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27115.en.md
-2003-3021	2006 TCC 4	Axa Canada Inc. v. The Queen	2006-01-11	en	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27125.en.md
-2003-3024	2004 TCC 737	Harris v. The Queen	2004-11-23	en	2003-3024(IT)I	Terrence O'Connor	Income Tax Act	26494.en.md
-2003-3025	2004 TCC 128	Lobo v. The Queen	2004-04-27	en	2003-3025(IT)I	Alexander A. Sarchuk	Income Tax Act	26608.en.md
-2003-3029	2004 TCC 354	Yassa v. M.N.R.	2004-05-20	en	2003-3029(EI)	Sylvio J. Savoie	Employment Insurance Act	26830.en.md
-2003-3033	2004 TCC 802	Lim c. La Reine	2004-12-08	en	2003-3033(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25926.en.md
-2003-3037	2004 TCC 782	Marwaha v. The Queen	2004-12-09	en	2003-3037(IT)I	Terrence O'Connor	Income Tax Act	26436.en.md
-2003-3047	2005 TCC 590	DePedrina v. The Queen	2005-09-01	en	2003-3047(IT)G	Judith Woods	Income Tax Act	26779.en.md
-2003-3050	2004 TCC 755	758997 Alberta Ltd. v. The Queen	2004-11-16	en	2003-3050(IT)G	Cameron Hugh McArthur	Income Tax Act	26506.en.md
-2003-3065	2005 TCC 250	MacIver v. The Queen	2005-04-13	en	2003-3065(IT)G	Joe E. Hershfield	Income Tax Act	26792.en.md
-2003-3065	2007 TCC 554	MacIver v. The Queen	2007-09-25	en	2003-3065(IT)G	Diane Campbell	Income Tax Act	28003.en.md
-2003-3069	2008 TCC 43	Brace v. The Queen	2008-02-25	en	2003-3069(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28510.en.md
-2003-3080	2004 TCC 513	Delorme c. La Reine	2004-09-22	en	2003-3080(IT)I	Brent Paris	Income Tax Act	26468.en.md
-2003-3091	2004 TCC 305	Visa Jewellery & ThaiSilk Co. v. The Queen	2004-04-19	en	2003-2444(GST)I; 2003-3091(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	28334.en.md
-2003-3093	2004 TCC 85	Landry v. M.N.R.	2004-02-13	en	2003-3093(EI)	François M. Angers	Employment Insurance Act	27706.en.md
-2003-3095	2004 TCC 542	Berger v. The Queen	2004-08-04	en	2003-3095(GST)G	Alban Garon	Part IX of the Excise Tax Act (GST)	28426.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-3005	2004 TCC 748	McGeachie v. M.N.R.	2004-11-09	en	fr		2003-3005(EI)	Alexander A. Sarchuk	Employment Insurance Act	26502.en.md
+2003-3010	2004 TCC 365	Kayll v. The Queen	2004-05-12	en	fr		2003-3010(IT)I	David W. Beaubier	Income Tax Act	25856.en.md
+2003-3021	2006 TCC 334	Axa Canada Inc. c. La Reine	2006-01-11	en	fr	fr	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27115.en.md
+2003-3021	2006 TCC 4	Axa Canada Inc. v. The Queen	2006-01-11	en	fr	fr	2003-3021(IT)G	Louise Lamarre Proulx	Income Tax Act	27125.en.md
+2003-3024	2004 TCC 737	Harris v. The Queen	2004-11-23	en	fr		2003-3024(IT)I	Terrence O'Connor	Income Tax Act	26494.en.md
+2003-3025	2004 TCC 128	Lobo v. The Queen	2004-04-27	en	fr		2003-3025(IT)I	Alexander A. Sarchuk	Income Tax Act	26608.en.md
+2003-3029	2004 TCC 354	Yassa v. M.N.R.	2004-05-20	en	fr		2003-3029(EI)	Sylvio J. Savoie	Employment Insurance Act	26830.en.md
+2003-3033	2004 TCC 802	Lim c. La Reine	2004-12-08	en	fr	fr	2003-3033(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25926.en.md
+2003-3037	2004 TCC 782	Marwaha v. The Queen	2004-12-09	en	fr		2003-3037(IT)I	Terrence O'Connor	Income Tax Act	26436.en.md
+2003-3047	2005 TCC 590	DePedrina v. The Queen	2005-09-01	en	fr		2003-3047(IT)G	Judith Woods	Income Tax Act	26779.en.md
+2003-3050	2004 TCC 755	758997 Alberta Ltd. v. The Queen	2004-11-16	en	fr		2003-3050(IT)G	Cameron Hugh McArthur	Income Tax Act	26506.en.md
+2003-3065	2005 TCC 250	MacIver v. The Queen	2005-04-13	en	fr		2003-3065(IT)G	Joe E. Hershfield	Income Tax Act	26792.en.md
+2003-3065	2007 TCC 554	MacIver v. The Queen	2007-09-25	en	fr		2003-3065(IT)G	Diane Campbell	Income Tax Act	28003.en.md
+2003-3069	2008 TCC 43	Brace v. The Queen	2008-02-25	en	fr		2003-3069(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28510.en.md
+2003-3080	2004 TCC 513	Delorme c. La Reine	2004-09-22	en	fr		2003-3080(IT)I	Brent Paris	Income Tax Act	26468.en.md
+2003-3091	2004 TCC 305	Visa Jewellery & ThaiSilk Co. v. The Queen	2004-04-19	en	fr		2003-2444(GST)I; 2003-3091(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	28334.en.md
+2003-3093	2004 TCC 85	Landry v. M.N.R.	2004-02-13	en	fr	fr	2003-3093(EI)	François M. Angers	Employment Insurance Act	27706.en.md
+2003-3095	2004 TCC 542	Berger v. The Queen	2004-08-04	en	fr	fr	2003-3095(GST)G	Alban Garon	Part IX of the Excise Tax Act (GST)	28426.en.md

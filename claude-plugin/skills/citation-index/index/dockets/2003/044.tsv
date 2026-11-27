@@ -1,24 +1,24 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-4400	2004 TCC 389	Herring v. The Queen	2004-05-27	en	2003-4400(IT)I	Terrence O'Connor	Income Tax Act	26790.en.md
-2003-4404	2007 TCC 88	Cormier v. The Queen	2007-02-19	en	2003-4404(IT)G	François M. Angers	Income Tax Act	25616.en.md
-2003-4409	2005 TCC 118	Calinisan v. The Queen	2005-02-28	en	2003-4409(IT)I	Leslie M. Little	Income Tax Act	27445.en.md
-2003-4411	2004 TCC 676	Paradis v. The Queen	2004-10-19	en	2003-4411(IT)I	Lucie Lamarre	Income Tax Act	25930.en.md
-2003-4420	2004 TCC 716	Balcer v. The Queen	2004-10-27	en	2003-4420(IT)I	Louise Lamarre Proulx	Income Tax Act	26979.en.md
-2003-4423	2006 TCC 1	Tehrani v. The Queen	2006-02-08	en	2003-4423(IT)G	Lucie Lamarre	Income Tax Act	27563.en.md
-2003-4423	2006 TCC 131	Tehrani v. The Queen	2006-03-08	en	2003-4423(IT)G	Lucie Lamarre	Income Tax Act	25062.en.md
-2003-4429	2005 TCC 34	Brampton Vee World Motors Limited v. The Queen	2005-01-07	en	2003-4429(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	27012.en.md
-2003-4429	2006 TCC 453	Brampton Vee World Motors Limited v. The Queen	2006-08-09	en	2003-4429(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	27207.en.md
-2003-4433	2005 TCC 133	2530-8552 Québec Inc. c. M.R.N.	2005-03-18	en	2003-4433(EI)	Alain Tardif	Employment Insurance Act	26788.en.md
-2003-4443	2004 TCC 587	Lefrançois c. La Reine	2004-09-07	en	2003-4443(IT)I	Alain Tardif	Income Tax Act	26482.en.md
-2003-4459	2004 TCC 673	Bursey-Monger v. M.N.R.	2004-10-29	en	2003-4459(EI)	Brent Paris	Employment Insurance Act	26486.en.md
-2003-4461	2004 TCC 677	Monger c. M.R.N.	2004-10-29	en	2003-4461(EI)	Brent Paris	Employment Insurance Act	26363.en.md
-2003-4468	2007 TCC 722	Boivin c. La Reine	2006-08-16	en	2003-4468(IT)I	François M. Angers	Income Tax Act	28514.en.md
-2003-4470	2004 TCC 593	Bégin c. La Reine	2004-10-15	en	2003-4470(IT)I	Pierre Archambault	Income Tax Act	26294.en.md
-2003-4474	2004 TCC 349	Zaina v. The Queen	2004-05-12	en	2003-4474(IT)I	David W. Beaubier	Income Tax Act	26332.en.md
-2003-4476	2004 TCC 317	Kuresh v. The Queen	2004-05-18	en	2003-4476(IT)I	Georgette Anne Sheridan	Income Tax Act	25864.en.md
-2003-4477	2007 TCC 43	Mercer v. The Queen	2007-01-19	en	2003-4477(IT)I	Campbell J. Miller	Income Tax Act	27505.en.md
-2003-4482	2004 TCC 421	Aessie v. The Queen	2004-06-14	en	2003-4482(IT)I	David W. Beaubier	Income Tax Act	26423.en.md
-2003-4485	2004 TCC 197	Burleigh v. The Queen	2004-03-05	en	2003-4485(IT)G	Donald G.H. Bowman	Income Tax Act	25784.en.md
-2003-4491	2005 TCC 143	Newmont Canada Limited v. The Queen	2005-03-31	en	2003-4491(IT)G	Georgette Anne Sheridan	Income Tax Act	25884.en.md
-2003-4491	2011 TCC 148	Newmont Canada Corporation v. The Queen	2011-03-08	en	2003-4491(IT)G	Steven K. D'Arcy	Income Tax Act	30253.en.md
-2003-4495	2004 TCC 568	Cyr Chevrier c. M.R.N.	2004-10-29	en	2003-4495(EI)	Paul Bédard	Canada Pension Plan	22790.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-4400	2004 TCC 389	Herring v. The Queen	2004-05-27	en	fr		2003-4400(IT)I	Terrence O'Connor	Income Tax Act	26790.en.md
+2003-4404	2007 TCC 88	Cormier v. The Queen	2007-02-19	en	fr		2003-4404(IT)G	François M. Angers	Income Tax Act	25616.en.md
+2003-4409	2005 TCC 118	Calinisan v. The Queen	2005-02-28	en	fr		2003-4409(IT)I	Leslie M. Little	Income Tax Act	27445.en.md
+2003-4411	2004 TCC 676	Paradis v. The Queen	2004-10-19	en	fr		2003-4411(IT)I	Lucie Lamarre	Income Tax Act	25930.en.md
+2003-4420	2004 TCC 716	Balcer v. The Queen	2004-10-27	en	fr		2003-4420(IT)I	Louise Lamarre Proulx	Income Tax Act	26979.en.md
+2003-4423	2006 TCC 1	Tehrani v. The Queen	2006-02-08	en	fr		2003-4423(IT)G	Lucie Lamarre	Income Tax Act	27563.en.md
+2003-4423	2006 TCC 131	Tehrani v. The Queen	2006-03-08	en	fr		2003-4423(IT)G	Lucie Lamarre	Income Tax Act	25062.en.md
+2003-4429	2005 TCC 34	Brampton Vee World Motors Limited v. The Queen	2005-01-07	en	fr		2003-4429(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	27012.en.md
+2003-4429	2006 TCC 453	Brampton Vee World Motors Limited v. The Queen	2006-08-09	en	fr		2003-4429(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	27207.en.md
+2003-4433	2005 TCC 133	2530-8552 Québec Inc. c. M.R.N.	2005-03-18	en	fr	fr	2003-4433(EI)	Alain Tardif	Employment Insurance Act	26788.en.md
+2003-4443	2004 TCC 587	Lefrançois c. La Reine	2004-09-07	en	fr	fr	2003-4443(IT)I	Alain Tardif	Income Tax Act	26482.en.md
+2003-4459	2004 TCC 673	Bursey-Monger v. M.N.R.	2004-10-29	en	fr	fr	2003-4459(EI)	Brent Paris	Employment Insurance Act	26486.en.md
+2003-4461	2004 TCC 677	Monger c. M.R.N.	2004-10-29	en	fr	fr	2003-4461(EI)	Brent Paris	Employment Insurance Act	26363.en.md
+2003-4468	2007 TCC 722	Boivin c. La Reine	2006-08-16	en	fr	fr	2003-4468(IT)I	François M. Angers	Income Tax Act	28514.en.md
+2003-4470	2004 TCC 593	Bégin c. La Reine	2004-10-15	en	fr	fr	2003-4470(IT)I	Pierre Archambault	Income Tax Act	26294.en.md
+2003-4474	2004 TCC 349	Zaina v. The Queen	2004-05-12	en	fr		2003-4474(IT)I	David W. Beaubier	Income Tax Act	26332.en.md
+2003-4476	2004 TCC 317	Kuresh v. The Queen	2004-05-18	en	fr		2003-4476(IT)I	Georgette Anne Sheridan	Income Tax Act	25864.en.md
+2003-4477	2007 TCC 43	Mercer v. The Queen	2007-01-19	en	fr		2003-4477(IT)I	Campbell J. Miller	Income Tax Act	27505.en.md
+2003-4482	2004 TCC 421	Aessie v. The Queen	2004-06-14	en	fr		2003-4482(IT)I	David W. Beaubier	Income Tax Act	26423.en.md
+2003-4485	2004 TCC 197	Burleigh v. The Queen	2004-03-05	en	fr		2003-4485(IT)G	Donald G.H. Bowman	Income Tax Act	25784.en.md
+2003-4491	2005 TCC 143	Newmont Canada Limited v. The Queen	2005-03-31	en	fr		2003-4491(IT)G	Georgette Anne Sheridan	Income Tax Act	25884.en.md
+2003-4491	2011 TCC 148	Newmont Canada Corporation v. The Queen	2011-03-08	en	fr		2003-4491(IT)G	Steven K. D'Arcy	Income Tax Act	30253.en.md
+2003-4495	2004 TCC 568	Cyr Chevrier c. M.R.N.	2004-10-29	en	fr	fr	2003-4495(EI)	Paul Bédard	Canada Pension Plan	22790.en.md

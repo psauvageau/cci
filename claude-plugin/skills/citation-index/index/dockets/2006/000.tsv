@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-10	2006 TCC 464	Haley v. The Queen	2006-09-19	en	2006-10(IT)I	Lucie Lamarre	Income Tax Act	27624.en.md
-2006-13	2007 TCC 585	Domart Energy Services Ltd. v. M.N.R.	2007-04-02	en	2006-13(EI)	Patrick J. Boyle	Employment Insurance Act	28273.en.md
-2006-18	2006 TCC 656	Snow White Enterprises Inc. v. M.N.R.	2006-12-13	en	2006-18(EI)	Michael H. Porter	Employment Insurance Act	29068.en.md
-2006-40	2007 TCC 142	Gagalka v. The Queen	2007-03-12	en	2006-40(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	28534.en.md
-2006-46	2008 TCC 459	Dechant v. Human Resources	2008-08-12	en	2006-46(OAS)	Leslie M. Little	Old Age Security Act	28830.en.md
-2006-59	2008 TCC 203	Jattan v. The Queen	2008-04-10	en	2006-59(IT)G	David W. Beaubier	Income Tax Act	28594.en.md
-2006-78	2006 TCC 485	Qureshi v. The Queen	2006-09-07	en	2006-78(GST)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26089.en.md
-2006-82	2007 TCC 636	Shoppers Drug Mart Limited v. The Queen	2007-10-11	en	2006-82(IT)G	Donald G.H. Bowman	Income Tax Act	28132.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-10	2006 TCC 464	Haley v. The Queen	2006-09-19	en	fr		2006-10(IT)I	Lucie Lamarre	Income Tax Act	27624.en.md
+2006-13	2007 TCC 585	Domart Energy Services Ltd. v. M.N.R.	2007-04-02	en	fr		2006-13(EI)	Patrick J. Boyle	Employment Insurance Act	28273.en.md
+2006-18	2006 TCC 656	Snow White Enterprises Inc. v. M.N.R.	2006-12-13	en	fr		2006-18(EI)	Michael H. Porter	Employment Insurance Act	29068.en.md
+2006-40	2007 TCC 142	Gagalka v. The Queen	2007-03-12	en	fr		2006-40(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	28534.en.md
+2006-46	2008 TCC 459	Dechant v. Human Resources	2008-08-12	en	fr		2006-46(OAS)	Leslie M. Little	Old Age Security Act	28830.en.md
+2006-59	2008 TCC 203	Jattan v. The Queen	2008-04-10	en	fr		2006-59(IT)G	David W. Beaubier	Income Tax Act	28594.en.md
+2006-78	2006 TCC 485	Qureshi v. The Queen	2006-09-07	en	fr		2006-78(GST)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26089.en.md
+2006-82	2007 TCC 636	Shoppers Drug Mart Limited v. The Queen	2007-10-11	en	fr		2006-82(IT)G	Donald G.H. Bowman	Income Tax Act	28132.en.md

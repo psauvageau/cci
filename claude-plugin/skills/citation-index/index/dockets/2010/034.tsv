@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-3405	2011 TCC 532	Stogrin v. The Queen	2011-11-22	en	2010-3405(IT)I	Robert James Hogan	Income Tax Act	30610.en.md
-2010-3418	2011 TCC 170	Sutherland v. The Queen	2011-03-16	en	2010-3418(IT)APP	Wyman W. Webb	Income Tax Act	30271.en.md
-2010-3469	2014 TCC 123	Elmansour v. The Queen	2013-03-25	en	2010-3469(IT)G	Johanne D’Auray	Income Tax Act	71344.en.md
-2010-3477	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
-2010-3488	2011 TCC 438	Chabaud c. La Reine	2011-09-20	en	2010-3488(IT)I	Pierre Archambault	Income Tax Act	30508.en.md
-2010-3493	2011 TCC 564	General Electric Canada Company v. The Queen	2011-12-19	en	2010-3493(IT)G	Diane Campbell	Income Tax Act	30644.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-3405	2011 TCC 532	Stogrin v. The Queen	2011-11-22	en	fr		2010-3405(IT)I	Robert James Hogan	Income Tax Act	30610.en.md
+2010-3418	2011 TCC 170	Sutherland v. The Queen	2011-03-16	en	fr		2010-3418(IT)APP	Wyman W. Webb	Income Tax Act	30271.en.md
+2010-3469	2014 TCC 123	Elmansour v. The Queen	2013-03-25	en	fr		2010-3469(IT)G	Johanne D’Auray	Income Tax Act	71344.en.md
+2010-3477	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	fr		2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
+2010-3488	2011 TCC 438	Chabaud c. La Reine	2011-09-20	en	fr	fr	2010-3488(IT)I	Pierre Archambault	Income Tax Act	30508.en.md
+2010-3493	2011 TCC 564	General Electric Canada Company v. The Queen	2011-12-19	en			2010-3493(IT)G	Diane Campbell	Income Tax Act	30644.en.md

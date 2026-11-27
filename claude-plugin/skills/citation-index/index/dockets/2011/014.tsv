@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-1404	2013 TCC 4	Devon Canada Corporation v. The Queen	2013-01-08	en	2011-1404(IT)G	Robert James Hogan	Income Tax Act	31050.en.md
-2011-1404	2013 TCC 415	Devon Canada Corporation v. The Queen	2014-03-03	en	2011-1404(IT)G	Robert James Hogan	Income Tax Act	65428.en.md
-2011-1407	2013 TCC 13	Bergeron v. The Queen	2013-01-18	en	2011-1407(IT)G	Patrick J. Boyle	Income Tax Act	31062.en.md
-2011-1424	2013 TCC 51	Manning v. The Queen	2013-02-08	en	2011-1424(IT)I	Johanne D’Auray	Income Tax Act	31089.en.md
-2011-1432	2011 TCC 529	Stephan v. M.N.R.	2011-11-28	en	2011-1432(EI)	Wyman W. Webb	Employment Insurance Act	30625.en.md
-2011-1434	2013 TCC 79	Sicurella v. The Queen	2013-03-11	en	2011-1434(IT)I	Rommel G. Masse	Income Tax Act	31120.en.md
-2011-1435	2012 TCC 132	Samqo Transport v. M.N.R.	2012-05-02	en	2011-1435(EI)	Patrick J. Boyle	Employment Insurance Act	30791.en.md
-2011-1452	2011 TCC 423	SIP Distribution Inc. v. M.N.R.	2011-09-13	en	2011-1452(EI); 2011-1453(CPP)	Wyman W. Webb	Employment Insurance Act	30497.en.md
-2011-1453	2011 TCC 423	SIP Distribution Inc. v. M.N.R.	2011-09-13	en	2011-1452(EI); 2011-1453(CPP)	Wyman W. Webb	Employment Insurance Act	30497.en.md
-2011-1456	2012 TCC 16	Tidd v. The Queen	2012-01-10	en	2011-1456(IT)I	Valerie A. Miller	Income Tax Act	30663.en.md
-2011-1462	2013 TCC 67	Mignardi v. The Queen	2013-03-06	en	2011-1462(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	31115.en.md
-2011-1464	2014 TCC 210	Bilodeau v. The Queen	2014-06-30	en	2011-1464(IT)G	Gaston Jorré	Income Tax Act	72347.en.md
-2011-1480	2013 TCC 88	Larivière v. The Queen	2013-03-27	en	2011-1480(IT)I	Réal Favreau	Income Tax Act	31124.en.md
-2011-1497	2012 TCC 98	Roanex homes Ltd. v. The Queen	2012-03-28	en	2011-1497(GST)G	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	30759.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-1404	2013 TCC 4	Devon Canada Corporation v. The Queen	2013-01-08	en	fr		2011-1404(IT)G	Robert James Hogan	Income Tax Act	31050.en.md
+2011-1404	2013 TCC 415	Devon Canada Corporation v. The Queen	2014-03-03	en	fr		2011-1404(IT)G	Robert James Hogan	Income Tax Act	65428.en.md
+2011-1407	2013 TCC 13	Bergeron v. The Queen	2013-01-18	en	fr	fr	2011-1407(IT)G	Patrick J. Boyle	Income Tax Act	31062.en.md
+2011-1424	2013 TCC 51	Manning v. The Queen	2013-02-08	en	fr		2011-1424(IT)I	Johanne D’Auray	Income Tax Act	31089.en.md
+2011-1432	2011 TCC 529	Stephan v. M.N.R.	2011-11-28	en	fr		2011-1432(EI)	Wyman W. Webb	Employment Insurance Act	30625.en.md
+2011-1434	2013 TCC 79	Sicurella v. The Queen	2013-03-11	en	fr	fr	2011-1434(IT)I	Rommel G. Masse	Income Tax Act	31120.en.md
+2011-1435	2012 TCC 132	Samqo Transport v. M.N.R.	2012-05-02	en	fr		2011-1435(EI)	Patrick J. Boyle	Employment Insurance Act	30791.en.md
+2011-1452	2011 TCC 423	SIP Distribution Inc. v. M.N.R.	2011-09-13	en	fr		2011-1452(EI); 2011-1453(CPP)	Wyman W. Webb	Employment Insurance Act	30497.en.md
+2011-1453	2011 TCC 423	SIP Distribution Inc. v. M.N.R.	2011-09-13	en	fr		2011-1452(EI); 2011-1453(CPP)	Wyman W. Webb	Employment Insurance Act	30497.en.md
+2011-1456	2012 TCC 16	Tidd v. The Queen	2012-01-10	en	fr		2011-1456(IT)I	Valerie A. Miller	Income Tax Act	30663.en.md
+2011-1462	2013 TCC 67	Mignardi v. The Queen	2013-03-06	en	fr		2011-1462(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	31115.en.md
+2011-1464	2014 TCC 210	Bilodeau v. The Queen	2014-06-30	en	fr	fr	2011-1464(IT)G	Gaston Jorré	Income Tax Act	72347.en.md
+2011-1480	2013 TCC 88	Larivière v. The Queen	2013-03-27	en	fr	fr	2011-1480(IT)I	Réal Favreau	Income Tax Act	31124.en.md
+2011-1497	2012 TCC 98	Roanex homes Ltd. v. The Queen	2012-03-28	en			2011-1497(GST)G	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	30759.en.md

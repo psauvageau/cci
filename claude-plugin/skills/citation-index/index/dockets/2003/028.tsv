@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-2825	2004 TCC 5	Bellavance c. La Reine	2004-01-05	en	2003-2825(IT)I	François M. Angers	Income Tax Act	27479.en.md
-2003-2840	2004 TCC 50	McKinley v. The Queen	2004-02-09	en	2003-2840(IT)I	Leslie M. Little	Income Tax Act	25676.en.md
-2003-2843	2004 TCC 297	Strong v. The Queen	2004-06-01	en	2003-2843(IT)I	Cameron Hugh McArthur	Income Tax Act	28389.en.md
-2003-2845	2005 TCC 755	Corkum v. The Queen	2005-11-22	en	2003-2845(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	26715.en.md
-2003-2858	2004 TCC 262	Randone c. M.R.N.	2004-04-14	en	2003-2858(EI)	François M. Angers	Employment Insurance Act	26765.en.md
-2003-2860	2004 TCC 591	Einboden v. The Queen	2004-09-10	en	2003-2860(IT)I	Joe E. Hershfield	Income Tax Act	28432.en.md
-2003-2864	2008 TCC 202	Raphael v The Queen	2008-04-21	en	2003-2864(IT)G	Cameron Hugh McArthur	Income Tax Act	28883.en.md
-2003-2867	2004 TCC 272	Ouellet v. M.N.R.	2004-04-27	en	2003-2867(EI)	François M. Angers	Employment Insurance Act	26108.en.md
-2003-2879	2005 TCC 481	Mennillo c. La Reine	2005-08-11	en	2003-2879(IT)G	Louise Lamarre Proulx	Income Tax Act	26567.en.md
-2003-2882	2004 TCC 482	Les Graphiques BusCom Inc. c. M.R.N.	2004-07-16	en	2003-2882(EI)	Sylvio J. Savoie	Canada Pension Plan	26385.en.md
-2003-2892	2008 TCC 426	Douglas Zeller and Leon Paroian Trustees of the Estate of Margorie Zeller v. The Queen	2008-07-30	en	2003-2892(IT)G	Diane Campbell	Income Tax Act	28793.en.md
-2003-2892	2009 TCC 135	Douglas Zeller and Leon Paroian Trustees of the Estate of Margorie Zeller v. The Queen	2009-03-04	en	2003-2892(IT)G	Diane Campbell	Income Tax Act	29124.en.md
-2003-2893	2005 TCC 127	Wojciech Stasieczek and Zbigniew Turkiewicz v. The Queen	2005-02-11	en	2003-2893(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26199.en.md
-2003-2895	2005 TCC 185	Moran v. The Queen	2005-03-10	en	2003-2895(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	27485.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-2825	2004 TCC 5	Bellavance c. La Reine	2004-01-05	en	fr	fr	2003-2825(IT)I	François M. Angers	Income Tax Act	27479.en.md
+2003-2840	2004 TCC 50	McKinley v. The Queen	2004-02-09	en	fr		2003-2840(IT)I	Leslie M. Little	Income Tax Act	25676.en.md
+2003-2843	2004 TCC 297	Strong v. The Queen	2004-06-01	en	fr		2003-2843(IT)I	Cameron Hugh McArthur	Income Tax Act	28389.en.md
+2003-2845	2005 TCC 755	Corkum v. The Queen	2005-11-22	en	fr		2003-2845(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	26715.en.md
+2003-2858	2004 TCC 262	Randone c. M.R.N.	2004-04-14	en	fr	fr	2003-2858(EI)	François M. Angers	Employment Insurance Act	26765.en.md
+2003-2860	2004 TCC 591	Einboden v. The Queen	2004-09-10	en	fr		2003-2860(IT)I	Joe E. Hershfield	Income Tax Act	28432.en.md
+2003-2864	2008 TCC 202	Raphael v The Queen	2008-04-21	en	fr		2003-2864(IT)G	Cameron Hugh McArthur	Income Tax Act	28883.en.md
+2003-2867	2004 TCC 272	Ouellet v. M.N.R.	2004-04-27	en	fr	fr	2003-2867(EI)	François M. Angers	Employment Insurance Act	26108.en.md
+2003-2879	2005 TCC 481	Mennillo c. La Reine	2005-08-11	en	fr		2003-2879(IT)G	Louise Lamarre Proulx	Income Tax Act	26567.en.md
+2003-2882	2004 TCC 482	Les Graphiques BusCom Inc. c. M.R.N.	2004-07-16	en	fr	fr	2003-2882(EI)	Sylvio J. Savoie	Canada Pension Plan	26385.en.md
+2003-2892	2008 TCC 426	Douglas Zeller and Leon Paroian Trustees of the Estate of Margorie Zeller v. The Queen	2008-07-30	en	fr		2003-2892(IT)G	Diane Campbell	Income Tax Act	28793.en.md
+2003-2892	2009 TCC 135	Douglas Zeller and Leon Paroian Trustees of the Estate of Margorie Zeller v. The Queen	2009-03-04	en	fr		2003-2892(IT)G	Diane Campbell	Income Tax Act	29124.en.md
+2003-2893	2005 TCC 127	Wojciech Stasieczek and Zbigniew Turkiewicz v. The Queen	2005-02-11	en	fr		2003-2893(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26199.en.md
+2003-2895	2005 TCC 185	Moran v. The Queen	2005-03-10	en	fr		2003-2895(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	27485.en.md

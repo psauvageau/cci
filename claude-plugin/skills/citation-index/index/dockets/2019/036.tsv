@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2019-3604	2025 TCC 129	Paveit Construction Inc. v. The King	2025-09-25	en	2019-3604(IT)I	John Sorensen	Income Tax Act	521502.en.md
-2019-3605	2022 TCC 39	Shell Canada Limited v. The Queen	2022-03-31	en	2019-3605(IT)G	Don R. Sommerfeldt	Income Tax Act	520917.en.md
-2019-3607	2020 TCC 119	Richard A. Bureau Barrister & Solicitor Incorporated v. The Queen	2020-11-05	en	2019-3607(GST)APP	Bruce Russell	Part IX of the Excise Tax Act (GST)	488197.en.md
-2019-3661	2024 CCI 46	Lévesque St-Cyr c. Le Roi	2024-07-16	fr	2019-3661(IT)I	Patrick J. Boyle	Loi de l'impôt sur le revenu	521248.fr.md
-2019-3682	2021 TCC 16	Jungen v. The Queen	2021-03-02	en	2019-3682(IT)I	Bruce Russell	Income Tax Act	493856.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2019-3604	2025 TCC 129	Paveit Construction Inc. v. The King	2025-09-25	en			2019-3604(IT)I	John Sorensen	Income Tax Act	521502.en.md
+2019-3605	2022 TCC 39	Shell Canada Limited v. The Queen	2022-03-31	en	fr		2019-3605(IT)G	Don R. Sommerfeldt	Income Tax Act	520917.en.md
+2019-3607	2020 TCC 119	Richard A. Bureau Barrister & Solicitor Incorporated v. The Queen	2020-11-05	en	fr		2019-3607(GST)APP	Bruce Russell	Part IX of the Excise Tax Act (GST)	488197.en.md
+2019-3661	2024 CCI 46	Lévesque St-Cyr c. Le Roi	2024-07-16	fr			2019-3661(IT)I	Patrick J. Boyle	Loi de l'impôt sur le revenu	521248.fr.md
+2019-3682	2021 TCC 16	Jungen v. The Queen	2021-03-02	en	fr		2019-3682(IT)I	Bruce Russell	Income Tax Act	493856.en.md

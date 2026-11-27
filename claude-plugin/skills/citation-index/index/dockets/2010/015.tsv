@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-1500	2011 TCC 106	208539 Alberta Ltd v. The Queen	2011-02-17	en	2010-1500(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	30214.en.md
-2010-1506	2011 TCC 321	Alert Carpet Cleaning (Niagara) Inc. v. M.N.R.	2011-06-24	en	2010-1506(EI)	Joe E. Hershfield	Employment Insurance Act	30406.en.md
-2010-1520	2011 TCC 201	Madison v. The Queen	2011-04-06	en	2010-1520(IT)I	Theodore E. Margeson	Income Tax Act	30296.en.md
-2010-1522	2012 TCC 345	Basi v. The Queen	2012-10-03	en	2010-1522(IT)G	Wyman W. Webb	Income Tax Act	30976.en.md
-2010-1529	2011 TCC 181	M.P.N. Holdings Ltd. v. The Queen	2011-03-31	en	2010-1529(IT)APP	Georgette Anne Sheridan	Income Tax Act	30292.en.md
-2010-1542	2012 TCC 299	Lapierre v. The Queen	2012-09-11	en	2010-1542(IT)G	François M. Angers	Income Tax Act	30952.en.md
-2010-1560	2012 TCC 70	M.A.P. v. M.N.R.	2012-03-02	en	2010-1560(EI)	Lucie Lamarre	Employment Insurance Act	30734.en.md
-2010-1565	2013 TCC 236	Salisbury House of Canada Ltd. et al. v. The Queen	2013-07-23	en	2010-1565(GST)G	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	31248.en.md
-2010-1566	2010 TCC 628	Demerais v. The Queen	2010-12-06	en	2010-1566(IT)I	Georgette Anne Sheridan	Income Tax Act	30106.en.md
-2010-1572	2010 TCC 652	this is it design inc v. The Queen	2010-12-22	en	2010-1572(IT)I	Wyman W. Webb	Income Tax Act	30139.en.md
-2010-1587	2011 TCC 279	Nicholls v. The Queen	2011-05-19	en	2010-1587(IT)G	Judith Woods	Income Tax Act	30371.en.md
-2010-1587	2011 TCC 291	Nicholls v. The Queen	2011-06-07	en	2010-1587(IT)G	Leslie M. Little	Income Tax Act	30378.en.md
-2010-1587	2013 TCC 166	Nicholls v. The Queen	2013-06-24	en	2010-1587(IT)G	Robert James Hogan	Income Tax Act	31217.en.md
-2010-1597	2011 TCC 64	Yakubowicz v. The Queen	2011-02-03	en	2010-1597(IT)I	Patrick J. Boyle	Income Tax Act	30188.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-1500	2011 TCC 106	208539 Alberta Ltd v. The Queen	2011-02-17	en	fr		2010-1500(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	30214.en.md
+2010-1506	2011 TCC 321	Alert Carpet Cleaning (Niagara) Inc. v. M.N.R.	2011-06-24	en	fr		2010-1506(EI)	Joe E. Hershfield	Employment Insurance Act	30406.en.md
+2010-1520	2011 TCC 201	Madison v. The Queen	2011-04-06	en	fr		2010-1520(IT)I	Theodore E. Margeson	Income Tax Act	30296.en.md
+2010-1522	2012 TCC 345	Basi v. The Queen	2012-10-03	en	fr		2010-1522(IT)G	Wyman W. Webb	Income Tax Act	30976.en.md
+2010-1529	2011 TCC 181	M.P.N. Holdings Ltd. v. The Queen	2011-03-31	en	fr		2010-1529(IT)APP	Georgette Anne Sheridan	Income Tax Act	30292.en.md
+2010-1542	2012 TCC 299	Lapierre v. The Queen	2012-09-11	en	fr	fr	2010-1542(IT)G	François M. Angers	Income Tax Act	30952.en.md
+2010-1560	2012 TCC 70	M.A.P. v. M.N.R.	2012-03-02	en	fr		2010-1560(EI)	Lucie Lamarre	Employment Insurance Act	30734.en.md
+2010-1565	2013 TCC 236	Salisbury House of Canada Ltd. et al. v. The Queen	2013-07-23	en	fr		2010-1565(GST)G	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	31248.en.md
+2010-1566	2010 TCC 628	Demerais v. The Queen	2010-12-06	en	fr		2010-1566(IT)I	Georgette Anne Sheridan	Income Tax Act	30106.en.md
+2010-1572	2010 TCC 652	this is it design inc v. The Queen	2010-12-22	en	fr		2010-1572(IT)I	Wyman W. Webb	Income Tax Act	30139.en.md
+2010-1587	2011 TCC 279	Nicholls v. The Queen	2011-05-19	en			2010-1587(IT)G	Judith Woods	Income Tax Act	30371.en.md
+2010-1587	2011 TCC 291	Nicholls v. The Queen	2011-06-07	en			2010-1587(IT)G	Leslie M. Little	Income Tax Act	30378.en.md
+2010-1587	2013 TCC 166	Nicholls v. The Queen	2013-06-24	en	fr		2010-1587(IT)G	Robert James Hogan	Income Tax Act	31217.en.md
+2010-1597	2011 TCC 64	Yakubowicz v. The Queen	2011-02-03	en	fr		2010-1597(IT)I	Patrick J. Boyle	Income Tax Act	30188.en.md

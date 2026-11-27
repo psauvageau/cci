@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-3505	2012 TCC 310	Twomey v. The Queen	2012-08-30	en	2010-3505(IT)G	Frank J. Pizzitelli	Income Tax Act	30938.en.md
-2010-3524	2019 TCC 22	Stewart v. The Queen	2019-01-22	en	2010-3524(IT)G; 2010-3525(IT)G	Steven K. D'Arcy	Income Tax Act	361653.en.md
-2010-3525	2019 TCC 22	Stewart v. The Queen	2019-01-22	en	2010-3524(IT)G; 2010-3525(IT)G	Steven K. D'Arcy	Income Tax Act	361653.en.md
-2010-3531	2012 TCC 160	Aecon Construction Group Inc. v. The Queen	2012-06-08	en	2010-3531(IT)G	François M. Angers	Income Tax Act	30826.en.md
-2010-3541	2011 TCC 314	Ladell v. The Queen	2011-06-22	en	2010-3541(IT)I	Lucie Lamarre	Income Tax Act	30414.en.md
-2010-3546	2011 TCC 285	Burchat v. The Queen	2011-06-02	en	2010-3546(IT)I	Wyman W. Webb	Income Tax Act	30375.en.md
-2010-3552	2011 TCC 325	Tharle v. The Queen	2011-06-27	en	2010-3552(IT)I	Leslie M. Little	Income Tax Act	30416.en.md
-2010-3553	2012 TCC 362	Boissonneault Groupe Immobilier Inc. v. The Queen	2012-10-16	en	2010-3553(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	30988.en.md
-2010-3554	2012 TCC 203	B2C Intelligence Group Inc. v. M.N.R.	2012-06-08	en	2010-3554(CPP)	Patrick J. Boyle	Canada Pension Plan	30835.en.md
-2010-3562	2012 TCC 373	D'Amore v. The Queen	2012-10-22	en	2010-3562(IT)G; 2010-3563(GST)I	Campbell J. Miller	Income Tax Act	31000.en.md
-2010-3563	2012 TCC 373	D'Amore v. The Queen	2012-10-22	en	2010-3562(IT)G; 2010-3563(GST)I	Campbell J. Miller	Income Tax Act	31000.en.md
-2010-3570	2011 TCC 322	Studer v. The Queen	2011-07-04	en	2010-3570(IT)I	Georgette Anne Sheridan	Income Tax Act	30423.en.md
-2010-3571	2016 TCC 104	Davies v. The Queen	2016-04-27	en	2010-3571(IT)G; 2014-2450(IT)G	Randall S. Bocock	Income Tax Act	143873.en.md
-2010-3585	2011 TCC 222	Johnston v. M.N.R.	2011-04-20	en	2010-3585(EI)	Judith Woods	Employment Insurance Act	30313.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-3505	2012 TCC 310	Twomey v. The Queen	2012-08-30	en	fr		2010-3505(IT)G	Frank J. Pizzitelli	Income Tax Act	30938.en.md
+2010-3524	2019 TCC 22	Stewart v. The Queen	2019-01-22	en	fr		2010-3524(IT)G; 2010-3525(IT)G	Steven K. D'Arcy	Income Tax Act	361653.en.md
+2010-3525	2019 TCC 22	Stewart v. The Queen	2019-01-22	en	fr		2010-3524(IT)G; 2010-3525(IT)G	Steven K. D'Arcy	Income Tax Act	361653.en.md
+2010-3531	2012 TCC 160	Aecon Construction Group Inc. v. The Queen	2012-06-08	en	fr		2010-3531(IT)G	François M. Angers	Income Tax Act	30826.en.md
+2010-3541	2011 TCC 314	Ladell v. The Queen	2011-06-22	en	fr		2010-3541(IT)I	Lucie Lamarre	Income Tax Act	30414.en.md
+2010-3546	2011 TCC 285	Burchat v. The Queen	2011-06-02	en	fr		2010-3546(IT)I	Wyman W. Webb	Income Tax Act	30375.en.md
+2010-3552	2011 TCC 325	Tharle v. The Queen	2011-06-27	en	fr		2010-3552(IT)I	Leslie M. Little	Income Tax Act	30416.en.md
+2010-3553	2012 TCC 362	Boissonneault Groupe Immobilier Inc. v. The Queen	2012-10-16	en	fr	fr	2010-3553(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	30988.en.md
+2010-3554	2012 TCC 203	B2C Intelligence Group Inc. v. M.N.R.	2012-06-08	en	fr		2010-3554(CPP)	Patrick J. Boyle	Canada Pension Plan	30835.en.md
+2010-3562	2012 TCC 373	D'Amore v. The Queen	2012-10-22	en	fr		2010-3562(IT)G; 2010-3563(GST)I	Campbell J. Miller	Income Tax Act	31000.en.md
+2010-3563	2012 TCC 373	D'Amore v. The Queen	2012-10-22	en	fr		2010-3562(IT)G; 2010-3563(GST)I	Campbell J. Miller	Income Tax Act	31000.en.md
+2010-3570	2011 TCC 322	Studer v. The Queen	2011-07-04	en	fr		2010-3570(IT)I	Georgette Anne Sheridan	Income Tax Act	30423.en.md
+2010-3571	2016 TCC 104	Davies v. The Queen	2016-04-27	en	fr		2010-3571(IT)G; 2014-2450(IT)G	Randall S. Bocock	Income Tax Act	143873.en.md
+2010-3585	2011 TCC 222	Johnston v. M.N.R.	2011-04-20	en	fr		2010-3585(EI)	Judith Woods	Employment Insurance Act	30313.en.md

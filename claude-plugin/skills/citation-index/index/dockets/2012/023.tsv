@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-2330	2014 TCC 127	Sarrazin c. La Reine	2014-04-30	en	2012-2330(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	71968.en.md
-2012-2336	2013 TCC 276	Foley v. The Queen	2013-09-06	en	2012-2336(EA)I	Frank J. Pizzitelli	Excise Act, 2001	62731.en.md
-2012-2348	2016 TCC 103	Wynter v. The Queen	2016-04-22	en	2012-2348(IT)G	Dwayne W. Rowe	Income Tax Act	143777.en.md
-2012-2361	2014 TCC 33	MacKay D.D.S. v. The Queen	2014-01-20	en	2012-2361(IT)G	Judith Woods	Income Tax Act	66681.en.md
-2012-2372	2014 TCC 169	Stamatopoulos v. The Queen	2014-09-29	en	2012-2372(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	71769.en.md
-2012-2383	2018 TCC 52	Peck v. The Queen	2018-03-12	en	2012-2383(IT)G	John R. Owen	Income Tax Act	307386.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-2330	2014 TCC 127	Sarrazin c. La Reine	2014-04-30	en	fr	fr	2012-2330(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	71968.en.md
+2012-2336	2013 TCC 276	Foley v. The Queen	2013-09-06	en	fr		2012-2336(EA)I	Frank J. Pizzitelli	Excise Act, 2001	62731.en.md
+2012-2348	2016 TCC 103	Wynter v. The Queen	2016-04-22	en	fr		2012-2348(IT)G	Dwayne W. Rowe	Income Tax Act	143777.en.md
+2012-2361	2014 TCC 33	MacKay D.D.S. v. The Queen	2014-01-20	en	fr		2012-2361(IT)G	Judith Woods	Income Tax Act	66681.en.md
+2012-2372	2014 TCC 169	Stamatopoulos v. The Queen	2014-09-29	en	fr	fr	2012-2372(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	71769.en.md
+2012-2383	2018 TCC 52	Peck v. The Queen	2018-03-12	en	fr		2012-2383(IT)G	John R. Owen	Income Tax Act	307386.en.md

@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2008-2117	2009 TCC 229	Iszcenko v. The Queen	2009-04-27	en	2008-2117(IT)I	Robert James Hogan	Income Tax Act	29207.en.md
-2008-2126	2012 TCC 144	Jamieson v. The Queen	2011-11-30	en	2008-2126(IT)G	Diane Campbell	Income Tax Act	30792.en.md
-2008-2139	2012 TCC 80	McClarty Family Trust v. The Queen	2012-03-21	en	2008-2139(IT)G	François M. Angers	Income Tax Act	30858.en.md
-2008-2161	2009 TCC 152	Martin v. The Queen	2009-04-24	en	2008-2161(IT)I	Alain Tardif	Income Tax Act	29202.en.md
-2008-2163	2012 TCC 31	McEwen v. The Queen	2012-01-30	en	2008-2163(IT)G	Wyman W. Webb	Income Tax Act	30690.en.md
-2008-2177	2010 TCC 517	Lessard v. M.N.R.	2010-10-14	en	2008-2177(EI)	Alain Tardif	Employment Insurance Act	30019.en.md
-2008-2182	2009 TCC 128	Maritime Harbours Society v. The Queen	2009-02-27	en	2008-2182(CPP)	Wyman W. Webb	Canada Pension Plan	29384.en.md
-2008-2192	2009 TCC 71	Hyska v. The Queen	2009-02-02	en	2008-2192(IT)I	Judith Woods	Income Tax Act	29072.en.md
-2008-2199	2010 TCC 505	Louiseville Automobile Limitée v. The Queen	2010-03-19	en	2008-2199(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	72981.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2008-2117	2009 TCC 229	Iszcenko v. The Queen	2009-04-27	en	fr		2008-2117(IT)I	Robert James Hogan	Income Tax Act	29207.en.md
+2008-2126	2012 TCC 144	Jamieson v. The Queen	2011-11-30	en	fr		2008-2126(IT)G	Diane Campbell	Income Tax Act	30792.en.md
+2008-2139	2012 TCC 80	McClarty Family Trust v. The Queen	2012-03-21	en	fr		2008-2139(IT)G	François M. Angers	Income Tax Act	30858.en.md
+2008-2161	2009 TCC 152	Martin v. The Queen	2009-04-24	en	fr	fr	2008-2161(IT)I	Alain Tardif	Income Tax Act	29202.en.md
+2008-2163	2012 TCC 31	McEwen v. The Queen	2012-01-30	en	fr		2008-2163(IT)G	Wyman W. Webb	Income Tax Act	30690.en.md
+2008-2177	2010 TCC 517	Lessard v. M.N.R.	2010-10-14	en	fr	fr	2008-2177(EI)	Alain Tardif	Employment Insurance Act	30019.en.md
+2008-2182	2009 TCC 128	Maritime Harbours Society v. The Queen	2009-02-27	en	fr		2008-2182(CPP)	Wyman W. Webb	Canada Pension Plan	29384.en.md
+2008-2192	2009 TCC 71	Hyska v. The Queen	2009-02-02	en	fr		2008-2192(IT)I	Judith Woods	Income Tax Act	29072.en.md
+2008-2199	2010 TCC 505	Louiseville Automobile Limitée v. The Queen	2010-03-19	en	fr	fr	2008-2199(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	72981.en.md

@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-700	2007 TCC 114	Morisset v. The Queen	2007-02-22	en	2005-700(IT)G	Brent Paris	Income Tax Act	22422.en.md
-2005-714	2006 TCC 52	Khan v. The Queen	2006-01-25	en	2005-714(IT)I	Georgette Anne Sheridan	Income Tax Act	25474.en.md
-2005-716	2005 TCC 775	Harper v. The Queen	2005-12-13	en	2005-716(IT)I	David W. Beaubier	Income Tax Act	26666.en.md
-2005-744	2005 TCC 577	Kishi v. The Queen	2005-09-06	en	2005-744(IT)I	Cameron Hugh McArthur	Income Tax Act	26836.en.md
-2005-745	2008 TCC 539	Gestion André Pomerleau Inc. v. The Queen	2008-10-20	en	2005-745(IT)G	François M. Angers	Income Tax Act	28924.en.md
-2005-753	2005 TCC 559	Hrooshkin v. The Queen	2005-09-20	en	2005-753(IT)I	David W. Beaubier	Income Tax Act	26935.en.md
-2005-758	2006 TCC 304	Hsu v. The Queen	2006-05-30	en	2005-758(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	27100.en.md
-2005-760	2006 TCC 136	3092-8949 Québec Inc. v. The Queen	2006-03-17	en	2005-760(GST)I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27169.en.md
-2005-761	2006 TCC 658	Enviroway Detergent Mfg. Inc. v. M.N.R.	2006-12-22	en	2005-761(CPP)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	27388.en.md
-2005-766	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
-2005-767	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
-2005-768	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
-2005-769	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
-2005-770	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
-2005-771	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
-2005-785	2005 TCC 488	Nauss v. The Queen	2005-08-29	en	2005-785(IT)I	Donald G.H. Bowman	Income Tax Act	27447.en.md
-2005-789	2006 TCC 197	Landry v. The Queen	2006-04-21	en	2005-789(IT)I	Paul Bédard	Income Tax Act	26764.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-700	2007 TCC 114	Morisset v. The Queen	2007-02-22	en	fr	fr	2005-700(IT)G	Brent Paris	Income Tax Act	22422.en.md
+2005-714	2006 TCC 52	Khan v. The Queen	2006-01-25	en	fr		2005-714(IT)I	Georgette Anne Sheridan	Income Tax Act	25474.en.md
+2005-716	2005 TCC 775	Harper v. The Queen	2005-12-13	en	fr		2005-716(IT)I	David W. Beaubier	Income Tax Act	26666.en.md
+2005-744	2005 TCC 577	Kishi v. The Queen	2005-09-06	en	fr		2005-744(IT)I	Cameron Hugh McArthur	Income Tax Act	26836.en.md
+2005-745	2008 TCC 539	Gestion André Pomerleau Inc. v. The Queen	2008-10-20	en	fr	fr	2005-745(IT)G	François M. Angers	Income Tax Act	28924.en.md
+2005-753	2005 TCC 559	Hrooshkin v. The Queen	2005-09-20	en	fr		2005-753(IT)I	David W. Beaubier	Income Tax Act	26935.en.md
+2005-758	2006 TCC 304	Hsu v. The Queen	2006-05-30	en	fr		2005-758(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	27100.en.md
+2005-760	2006 TCC 136	3092-8949 Québec Inc. v. The Queen	2006-03-17	en	fr	fr	2005-760(GST)I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27169.en.md
+2005-761	2006 TCC 658	Enviroway Detergent Mfg. Inc. v. M.N.R.	2006-12-22	en	fr		2005-761(CPP)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	27388.en.md
+2005-766	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	fr		2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
+2005-767	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	fr		2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
+2005-768	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	fr		2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
+2005-769	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	fr		2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
+2005-770	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	fr		2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
+2005-771	2011 TCC 429	Heaney v. The Queen	2011-10-03	en	fr		2005-766(IT)G; 2005-767(GST)I; 2005-768(IT)G; 2005-769(GST)I; 2005-770(IT)G; 2005-771(GST)I	Diane Campbell	Income Tax Act	30529.en.md
+2005-785	2005 TCC 488	Nauss v. The Queen	2005-08-29	en	fr		2005-785(IT)I	Donald G.H. Bowman	Income Tax Act	27447.en.md
+2005-789	2006 TCC 197	Landry v. The Queen	2006-04-21	en	fr	fr	2005-789(IT)I	Paul Bédard	Income Tax Act	26764.en.md

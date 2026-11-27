@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-2400	2014 TCC 60	Zailo v. The Queen	2014-02-26	en	2013-2400(IT)I	Eugene P. Rossiter	Income Tax Act	67062.en.md
-2013-2415	2024 TCC 41	Brereton v. The King	2024-04-09	en	2013-2415(IT)I	Martin Lambert	Income Tax Act	521246.en.md
-2013-2420	2019 TCC 205	Paletta v. The Queen	2022-04-05	en	2013-225(IT)G; 2013-2420(IT)G; 2013-4837(IT)G	Robert James Hogan	Income Tax Act	422693.en.md
-2013-2423	2015 TCC 10	Ho v. The Queen	2015-01-16	en	2013-2423(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	100540.en.md
-2013-2443	2014 TCC 203	Grand Oak Lawn and Landscape v. M.N.R.	2014-06-19	en	2013-2443(EI)	Diane Campbell	Employment Insurance Act	72958.en.md
-2013-2464	2014 TCC 172	Saindon v. M.N.R.	2014-05-23	en	2013-2464(CPP)	Robert James Hogan	Canada Pension Plan	71806.en.md
-2013-2467	2014 TCC 173	Settee v. M.N.R.	2014-05-26	en	2013-2467(CPP); 2013-2468(EI)	Robert James Hogan	Canada Pension Plan	71807.en.md
-2013-2468	2014 TCC 173	Settee v. M.N.R.	2014-05-26	en	2013-2467(CPP); 2013-2468(EI)	Robert James Hogan	Canada Pension Plan	71807.en.md
-2013-2493	2018 TCC 230	Lee v. The Queen	2018-11-15	en	2013-2493(IT)G	John R. Owen	Income Tax Act	350286.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-2400	2014 TCC 60	Zailo v. The Queen	2014-02-26	en	fr		2013-2400(IT)I	Eugene P. Rossiter	Income Tax Act	67062.en.md
+2013-2415	2024 TCC 41	Brereton v. The King	2024-04-09	en	fr		2013-2415(IT)I	Martin Lambert	Income Tax Act	521246.en.md
+2013-2420	2019 TCC 205	Paletta v. The Queen	2022-04-05	en	fr		2013-225(IT)G; 2013-2420(IT)G; 2013-4837(IT)G	Robert James Hogan	Income Tax Act	422693.en.md
+2013-2423	2015 TCC 10	Ho v. The Queen	2015-01-16	en	fr		2013-2423(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	100540.en.md
+2013-2443	2014 TCC 203	Grand Oak Lawn and Landscape v. M.N.R.	2014-06-19	en	fr		2013-2443(EI)	Diane Campbell	Employment Insurance Act	72958.en.md
+2013-2464	2014 TCC 172	Saindon v. M.N.R.	2014-05-23	en	fr		2013-2464(CPP)	Robert James Hogan	Canada Pension Plan	71806.en.md
+2013-2467	2014 TCC 173	Settee v. M.N.R.	2014-05-26	en	fr		2013-2467(CPP); 2013-2468(EI)	Robert James Hogan	Canada Pension Plan	71807.en.md
+2013-2468	2014 TCC 173	Settee v. M.N.R.	2014-05-26	en	fr		2013-2467(CPP); 2013-2468(EI)	Robert James Hogan	Canada Pension Plan	71807.en.md
+2013-2493	2018 TCC 230	Lee v. The Queen	2018-11-15	en	fr		2013-2493(IT)G	John R. Owen	Income Tax Act	350286.en.md

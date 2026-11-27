@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-3300	2003 TCC 275	Theriault v. M.N.R.	2003-04-23	en	2002-3300(EI)	Alain Tardif	Employment Insurance Act	27959.en.md
-2002-3303	2003 TCC 639	2679965 Canada Inc. (Produits de Piscine Vogue) v. M.N.R.	2003-08-26	en	2002-3303(EI)	Louise Lamarre Proulx	Employment Insurance Act	28112.en.md
-2002-3304	2004 TCC 469	Beaudin c. La Reine	2004-07-16	en	2002-3304(IT)G	Alain Tardif	Income Tax Act	26432.en.md
-2002-3310	2003 TCC 413	Ankrah v. The Queen	2003-07-18	en	2002-3310(IT)I	Judith Woods	Income Tax Act	25539.en.md
-2002-3322	2003 TCC 423	Quinn v. The Queen	2003-09-11	en	2002-3322(IT)I	Judith Woods	Income Tax Act	25799.en.md
-2002-3335	2003 TCC 201	Heart Drop 2000 Distributors Inc. v. The Queen	2003-04-04	en	2002-3335(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	26138.en.md
-2002-3342	2003 TCC 474	Carson v. M.N.R.	2003-07-16	en	2002-3342(EI)	Michael H. Porter	Employment Insurance Act	28013.en.md
-2002-3348	2003 TCC 457	Totten v. The Queen	2003-07-28	en	2002-3348(IT)I	Campbell J. Miller	Income Tax Act	25633.en.md
-2002-3350	2003 TCC 404	Robitaille v. M.N.R.	2003-06-10	en	2002-3350(EI)	Jerome F. Somers	Employment Insurance Act	27990.en.md
-2002-3369	2003 TCC 410	Hall v. The Queen	2003-06-17	en	2002-3369(IT)I	Cameron Hugh McArthur	Income Tax Act	25466.en.md
-2002-3372	2003 TCC 817	Western Warieties Wholesale (1994) Ltd. v. M.N.R.	2003-11-17	en	2002-3372(EI)	Campbell J. Miller	Employment Insurance Act	28157.en.md
-2002-3384	2003 TCC 628	Burwell v. M.N.R.	2003-09-11	en	2002-3384(EI)	Campbell J. Miller	Employment Insurance Act	28110.en.md
-2002-3391	2003 TCC 493	Hope v. The Queen	2003-07-15	en	2002-3391(IT)I	Leslie M. Little	Income Tax Act	25853.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-3300	2003 TCC 275	Theriault v. M.N.R.	2003-04-23	en	fr	fr	2002-3300(EI)	Alain Tardif	Employment Insurance Act	27959.en.md
+2002-3303	2003 TCC 639	2679965 Canada Inc. (Produits de Piscine Vogue) v. M.N.R.	2003-08-26	en	fr	fr	2002-3303(EI)	Louise Lamarre Proulx	Employment Insurance Act	28112.en.md
+2002-3304	2004 TCC 469	Beaudin c. La Reine	2004-07-16	en	fr	fr	2002-3304(IT)G	Alain Tardif	Income Tax Act	26432.en.md
+2002-3310	2003 TCC 413	Ankrah v. The Queen	2003-07-18	en	fr		2002-3310(IT)I	Judith Woods	Income Tax Act	25539.en.md
+2002-3322	2003 TCC 423	Quinn v. The Queen	2003-09-11	en	fr		2002-3322(IT)I	Judith Woods	Income Tax Act	25799.en.md
+2002-3335	2003 TCC 201	Heart Drop 2000 Distributors Inc. v. The Queen	2003-04-04	en	fr		2002-3335(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	26138.en.md
+2002-3342	2003 TCC 474	Carson v. M.N.R.	2003-07-16	en	fr		2002-3342(EI)	Michael H. Porter	Employment Insurance Act	28013.en.md
+2002-3348	2003 TCC 457	Totten v. The Queen	2003-07-28	en	fr		2002-3348(IT)I	Campbell J. Miller	Income Tax Act	25633.en.md
+2002-3350	2003 TCC 404	Robitaille v. M.N.R.	2003-06-10	en	fr	fr	2002-3350(EI)	Jerome F. Somers	Employment Insurance Act	27990.en.md
+2002-3369	2003 TCC 410	Hall v. The Queen	2003-06-17	en	fr		2002-3369(IT)I	Cameron Hugh McArthur	Income Tax Act	25466.en.md
+2002-3372	2003 TCC 817	Western Warieties Wholesale (1994) Ltd. v. M.N.R.	2003-11-17	en	fr		2002-3372(EI)	Campbell J. Miller	Employment Insurance Act	28157.en.md
+2002-3384	2003 TCC 628	Burwell v. M.N.R.	2003-09-11	en	fr		2002-3384(EI)	Campbell J. Miller	Employment Insurance Act	28110.en.md
+2002-3391	2003 TCC 493	Hope v. The Queen	2003-07-15	en	fr		2002-3391(IT)I	Leslie M. Little	Income Tax Act	25853.en.md

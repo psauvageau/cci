@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2008-2213	2010 TCC 353	Envision Credit Union v. The Queen	2010-06-29	en	2008-2213(IT)G	Wyman W. Webb	Income Tax Act	29880.en.md
-2008-2213	2010 TCC 576	Envision Credit Union v. The Queen	2010-11-17	en	2008-2213(IT)G	Wyman W. Webb	Income Tax Act	30078.en.md
-2008-2227	2010 TCC 458	Christian v. The Queen	2010-09-14	en	2008-2227(IT)G	Réal Favreau	Income Tax Act	29978.en.md
-2008-2230	2009 TCC 316	Bentley v. The Queen	2009-03-18	en	2008-2230(IT)I	Gaston Jorré	Income Tax Act	29260.en.md
-2008-2232	2010 TCC 89	1259066 Ontario Limited v. The Queen	2010-02-16	en	2008-2232(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	29651.en.md
-2008-2245	2010 TCC 294	Keus v. The Queen	2010-06-07	en	2008-2245(IT)I	Valerie A. Miller	Income Tax Act	29837.en.md
-2008-2256	2009 TCC 215	Archibald v. The Queen	2009-04-22	en	2008-2256(IT)I	Judith Woods	Income Tax Act	29190.en.md
-2008-2264	2009 TCC 235	Pham v. M.N.R.	2009-04-28	en	2008-2264(EI)APP	Robert James Hogan	Employment Insurance Act	29210.en.md
-2008-2264	2010 TCC 311	Pham v. M.N.R.	2010-06-07	en	2008-2264(EI)	Robert James Hogan	Employment Insurance Act	29836.en.md
-2008-2279	2009 TCC 375	Hutchings v. The Queen	2009-07-21	en	2008-2279(IT)I	David W. Beaubier	Income Tax Act	29458.en.md
-2008-2288	2009 TCC 209	Sévère v. The Queen	2009-05-07	en	2008-2288(IT)I	Alain Tardif	Income Tax Act	29219.en.md
-2008-2292	2010 TCC 519	Doiron v. The Queen	2010-10-15	en	2008-2292(IT)G	Cameron Hugh McArthur	Income Tax Act	30016.en.md
-2008-2295	2009 TCC 129	Maison Belfield v. M.N.R.	2009-03-11	en	2008-2295(EI)	Gerald J. Rip	Employment Insurance Act	29134.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2008-2213	2010 TCC 353	Envision Credit Union v. The Queen	2010-06-29	en			2008-2213(IT)G	Wyman W. Webb	Income Tax Act	29880.en.md
+2008-2213	2010 TCC 576	Envision Credit Union v. The Queen	2010-11-17	en	fr		2008-2213(IT)G	Wyman W. Webb	Income Tax Act	30078.en.md
+2008-2227	2010 TCC 458	Christian v. The Queen	2010-09-14	en	fr		2008-2227(IT)G	Réal Favreau	Income Tax Act	29978.en.md
+2008-2230	2009 TCC 316	Bentley v. The Queen	2009-03-18	en	fr		2008-2230(IT)I	Gaston Jorré	Income Tax Act	29260.en.md
+2008-2232	2010 TCC 89	1259066 Ontario Limited v. The Queen	2010-02-16	en	fr		2008-2232(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	29651.en.md
+2008-2245	2010 TCC 294	Keus v. The Queen	2010-06-07	en	fr		2008-2245(IT)I	Valerie A. Miller	Income Tax Act	29837.en.md
+2008-2256	2009 TCC 215	Archibald v. The Queen	2009-04-22	en	fr		2008-2256(IT)I	Judith Woods	Income Tax Act	29190.en.md
+2008-2264	2009 TCC 235	Pham v. M.N.R.	2009-04-28	en	fr		2008-2264(EI)APP	Robert James Hogan	Employment Insurance Act	29210.en.md
+2008-2264	2010 TCC 311	Pham v. M.N.R.	2010-06-07	en	fr		2008-2264(EI)	Robert James Hogan	Employment Insurance Act	29836.en.md
+2008-2279	2009 TCC 375	Hutchings v. The Queen	2009-07-21	en	fr		2008-2279(IT)I	David W. Beaubier	Income Tax Act	29458.en.md
+2008-2288	2009 TCC 209	Sévère v. The Queen	2009-05-07	en	fr	fr	2008-2288(IT)I	Alain Tardif	Income Tax Act	29219.en.md
+2008-2292	2010 TCC 519	Doiron v. The Queen	2010-10-15	en	fr		2008-2292(IT)G	Cameron Hugh McArthur	Income Tax Act	30016.en.md
+2008-2295	2009 TCC 129	Maison Belfield v. M.N.R.	2009-03-11	en	fr		2008-2295(EI)	Gerald J. Rip	Employment Insurance Act	29134.en.md

@@ -1,28 +1,28 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-3604	2012 TCC 348	Peragine v. The Queen	2012-10-04	en	2009-3604(IT)G	Wyman W. Webb	Income Tax Act	30977.en.md
-2009-3608	2010 TCC 547	Perron v. The Queen	2010-10-28	en	2009-3608(IT)I	Réal Favreau	Income Tax Act	30046.en.md
-2009-3609	2011 TCC 488	Milani v. The Queen	2011-10-19	en	2009-3609(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	30555.en.md
-2009-3612	2010 TCC 277	MacIntyre v. The Queen	2010-05-18	en	2009-3612(IT)I	Patrick J. Boyle	Income Tax Act	29811.en.md
-2009-3619	2014 TCC 244	Klemen v. The Queen	2014-07-29	en	2009-3619(GST)G; 2010-128(IT)G	Robert James Hogan	Income Tax Act	72944.en.md
-2009-3619	2014 TCC 369	Klemen v. The Queen	2014-12-16	en	2009-3619(GST)G; 2010-128(IT)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	100119.en.md
-2009-3623	2013 TCC 312	Lacroix v. The Queen	2013-10-02	en	2009-3623(IT)I	Paul Bédard	Income Tax Act	63240.en.md
-2009-3624	2012 TCC 114	SWS Communication Inc. v. The Queen	2012-04-04	en	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30985.en.md
-2009-3624	2012 TCC 377	SWS Communication Inc. v. The Queen	2012-10-25	en	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	31002.en.md
-2009-3625	2012 TCC 114	SWS Communication Inc. v. The Queen	2012-04-04	en	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30985.en.md
-2009-3625	2012 TCC 377	SWS Communication Inc. v. The Queen	2012-10-25	en	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	31002.en.md
-2009-3629	2010 CCI 345	Dwane D Traverse Faisant Affaire Sous Le Nom De JT Trucking Co v. M.N.R.	2010-11-08	en	2009-3461(EI); 2009-3629(CPP)	Paul Bédard	Employment Insurance Act	30318.en.md
-2009-3634	2011 TCC 524	Poisson v. The Queen	2011-11-04	en	2009-3634(IT)G	Johanne D’Auray	Income Tax Act	30601.en.md
-2009-3634	2012 TCC 53	Poisson v. The Queen	2012-02-20	en	2009-3634(IT)G	Johanne D’Auray	Income Tax Act	30713.en.md
-2009-3640	2010 TCC 469	A OK Payday Loans Inc v. The Queen	2010-09-14	en	2009-3640(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29980.en.md
-2009-3652	2010 TCC 280	Bernier v. M.N.R	2010-06-14	en	2009-3652(EI)	François M. Angers	Employment Insurance Act	29845.en.md
-2009-3654	2011 TCC 479	Leverman v. The Queen	2011-10-13	en	2009-3654(IT)G	Lucie Lamarre	Income Tax Act	30547.en.md
-2009-3659	2011 TCC 42	Brickman v. The Queen	2011-02-01	en	2009-3659(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	30185.en.md
-2009-3667	2012 TCC 289	Mathew v. The Queen	2012-08-02	en	2009-3667(IT)G	Brent Paris	Income Tax Act	30915.en.md
-2009-3678	2010 TCC 608	Forrester v. The Queen	2010-12-22	en	2009-3678(IT)I	François M. Angers	Income Tax Act	30138.en.md
-2009-3679	2011 TCC 65	1770200 Ontario Inc. v. M.N.R.	2011-02-21	en	2009-3679(EI)	Valerie A. Miller	Employment Insurance Act	30223.en.md
-2009-3683	2010 TCC 252	Lund v. The Queen	2010-05-07	en	2009-3683(IT)I	Wyman W. Webb	Income Tax Act	29800.en.md
-2009-3686	2010 TCC 250	On Masse Inc. v. M.N.R.	2010-05-07	en	2009-3686(CPP)	Wyman W. Webb	Canada Pension Plan	29802.en.md
-2009-3689	2010 TCC 410	Clause v. The Queen	2010-08-23	en	2009-3689(IT)I	Patrick J. Boyle	Income Tax Act	29951.en.md
-2009-3692	2010 TCC 153	Long v. The Queen	2010-03-18	en	2009-3692(IT)I	Georgette Anne Sheridan	Income Tax Act	29690.en.md
-2009-3693	2012 TCC 302	Gill v. The Queen	2012-09-06	en	2009-3693(IT)G	Robert James Hogan	Income Tax Act	30946.en.md
-2009-3698	2010 TCC 316	Baird v. The Queen	2010-06-23	en	2009-3698(IT)I	Patrick J. Boyle	Income Tax Act	29875.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-3604	2012 TCC 348	Peragine v. The Queen	2012-10-04	en	fr		2009-3604(IT)G	Wyman W. Webb	Income Tax Act	30977.en.md
+2009-3608	2010 TCC 547	Perron v. The Queen	2010-10-28	en	fr	fr	2009-3608(IT)I	Réal Favreau	Income Tax Act	30046.en.md
+2009-3609	2011 TCC 488	Milani v. The Queen	2011-10-19	en	fr	fr	2009-3609(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	30555.en.md
+2009-3612	2010 TCC 277	MacIntyre v. The Queen	2010-05-18	en	fr		2009-3612(IT)I	Patrick J. Boyle	Income Tax Act	29811.en.md
+2009-3619	2014 TCC 244	Klemen v. The Queen	2014-07-29	en	fr		2009-3619(GST)G; 2010-128(IT)G	Robert James Hogan	Income Tax Act	72944.en.md
+2009-3619	2014 TCC 369	Klemen v. The Queen	2014-12-16	en	fr		2009-3619(GST)G; 2010-128(IT)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	100119.en.md
+2009-3623	2013 TCC 312	Lacroix v. The Queen	2013-10-02	en	fr	fr	2009-3623(IT)I	Paul Bédard	Income Tax Act	63240.en.md
+2009-3624	2012 TCC 114	SWS Communication Inc. v. The Queen	2012-04-04	en	fr		2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30985.en.md
+2009-3624	2012 TCC 377	SWS Communication Inc. v. The Queen	2012-10-25	en	fr	fr	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	31002.en.md
+2009-3625	2012 TCC 114	SWS Communication Inc. v. The Queen	2012-04-04	en	fr		2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30985.en.md
+2009-3625	2012 TCC 377	SWS Communication Inc. v. The Queen	2012-10-25	en	fr	fr	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	31002.en.md
+2009-3629	2010 CCI 345	Dwane D Traverse Faisant Affaire Sous Le Nom De JT Trucking Co v. M.N.R.	2010-11-08	en	fr		2009-3461(EI); 2009-3629(CPP)	Paul Bédard	Employment Insurance Act	30318.en.md
+2009-3634	2011 TCC 524	Poisson v. The Queen	2011-11-04	en	fr	fr	2009-3634(IT)G	Johanne D’Auray	Income Tax Act	30601.en.md
+2009-3634	2012 TCC 53	Poisson v. The Queen	2012-02-20	en	fr	fr	2009-3634(IT)G	Johanne D’Auray	Income Tax Act	30713.en.md
+2009-3640	2010 TCC 469	A OK Payday Loans Inc v. The Queen	2010-09-14	en	fr		2009-3640(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29980.en.md
+2009-3652	2010 TCC 280	Bernier v. M.N.R	2010-06-14	en	fr	fr	2009-3652(EI)	François M. Angers	Employment Insurance Act	29845.en.md
+2009-3654	2011 TCC 479	Leverman v. The Queen	2011-10-13	en			2009-3654(IT)G	Lucie Lamarre	Income Tax Act	30547.en.md
+2009-3659	2011 TCC 42	Brickman v. The Queen	2011-02-01	en	fr		2009-3659(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	30185.en.md
+2009-3667	2012 TCC 289	Mathew v. The Queen	2012-08-02	en	fr		2009-3667(IT)G	Brent Paris	Income Tax Act	30915.en.md
+2009-3678	2010 TCC 608	Forrester v. The Queen	2010-12-22	en	fr		2009-3678(IT)I	François M. Angers	Income Tax Act	30138.en.md
+2009-3679	2011 TCC 65	1770200 Ontario Inc. v. M.N.R.	2011-02-21	en	fr		2009-3679(EI)	Valerie A. Miller	Employment Insurance Act	30223.en.md
+2009-3683	2010 TCC 252	Lund v. The Queen	2010-05-07	en	fr		2009-3683(IT)I	Wyman W. Webb	Income Tax Act	29800.en.md
+2009-3686	2010 TCC 250	On Masse Inc. v. M.N.R.	2010-05-07	en	fr		2009-3686(CPP)	Wyman W. Webb	Canada Pension Plan	29802.en.md
+2009-3689	2010 TCC 410	Clause v. The Queen	2010-08-23	en	fr		2009-3689(IT)I	Patrick J. Boyle	Income Tax Act	29951.en.md
+2009-3692	2010 TCC 153	Long v. The Queen	2010-03-18	en	fr		2009-3692(IT)I	Georgette Anne Sheridan	Income Tax Act	29690.en.md
+2009-3693	2012 TCC 302	Gill v. The Queen	2012-09-06	en	fr		2009-3693(IT)G	Robert James Hogan	Income Tax Act	30946.en.md
+2009-3698	2010 TCC 316	Baird v. The Queen	2010-06-23	en	fr		2009-3698(IT)I	Patrick J. Boyle	Income Tax Act	29875.en.md

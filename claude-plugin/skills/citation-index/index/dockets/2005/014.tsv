@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-1404	2006 TCC 28	Tourigny v. The Queen	2006-01-18	en	2005-1404(IT)I	Louise Lamarre Proulx	Income Tax Act	27528.en.md
-2005-1413	2006 TCC 154	Collins v. The Queen	2006-03-15	en	2005-1413(IT)I	Eric A. Bowie	Income Tax Act	25987.en.md
-2005-1416	2006 TCC 267	Eurochem Dist. Inc. v. M.N.R.	2006-05-03	en	2005-1416(EI)	Lucie Lamarre	Employment Insurance Act	27092.en.md
-2005-1424	2007 TCC 730	Cascades Inc. v. The Queen	2007-12-06	en	2005-1424(IT)G	Lucie Lamarre	Income Tax Act	28296.en.md
-2005-1427	2006 TCC 444	3868478 Canada Inc. v. M.N.R.	2006-08-04	en	2005-1427(EI)	Donald G.H. Bowman	Employment Insurance Act	27262.en.md
-2005-1448	2008 TCC 167	CGU Holdings Canada Ltd. v. The Queen	2008-03-25	en	2005-1448(IT)G	Joe E. Hershfield	Income Tax Act	28560.en.md
-2005-1452	2005 TCC 594	Novielli v. M.N.R.	2005-09-02	en	2005-1452(EI)	Michael J. Bonner	Canada Pension Plan; Employment Insurance Act	26784.en.md
-2005-1455	2006 TCC 372	Passucci v. The Queen	2006-07-05	en	2005-1455(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27456.en.md
-2005-1467	2006 TCC 221	9070-2945 Québec Inc. v. The Queen	2006-04-07	en	2005-1467(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27441.en.md
-2005-1469	2007 TCC 306	Y S I's Yacht Sales International Ltd v. The Queen	2007-05-23	en	2005-1469(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	27659.en.md
-2005-1474	2005 TCC 727	Globtek Inc. v. The Queen	2005-11-08	en	2005-1474(IT)G	Eric A. Bowie	Income Tax Act	26621.en.md
-2005-1474	2006 TCC 16	Globtek Inc. v. The Queen	2006-01-11	en	2005-1474(IT)G	David W. Beaubier	Income Tax Act	26430.en.md
-2005-1484	2005 TCC 696	McKenzie v. The Queen	2005-10-26	en	2005-1484(IT)I	David W. Beaubier	Income Tax Act	26597.en.md
-2005-1488	2005 TCC 527	Yankson v. The Queen	2005-08-25	en	2005-1488(IT)I	Gerald J. Rip	Income Tax Act	26694.en.md
-2005-1488	2005 TCC 751	Yankson v. The Queen	2005-11-22	en	2005-1488(IT)I	Gerald J. Rip	Income Tax Act	26682.en.md
-2005-1495	2006 TCC 56	Gagnon v. The Queen	2006-02-28	en	2005-1495(IT)I	Paul Bédard	Income Tax Act	27522.en.md
-2005-1497	2007 TCC 753	Ko v. The Queen	2007-03-19	en	2005-1497(IT)G	Murray A. Mogan	Income Tax Act	28345.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-1404	2006 TCC 28	Tourigny v. The Queen	2006-01-18	en	fr	fr	2005-1404(IT)I	Louise Lamarre Proulx	Income Tax Act	27528.en.md
+2005-1413	2006 TCC 154	Collins v. The Queen	2006-03-15	en	fr		2005-1413(IT)I	Eric A. Bowie	Income Tax Act	25987.en.md
+2005-1416	2006 TCC 267	Eurochem Dist. Inc. v. M.N.R.	2006-05-03	en	fr		2005-1416(EI)	Lucie Lamarre	Employment Insurance Act	27092.en.md
+2005-1424	2007 TCC 730	Cascades Inc. v. The Queen	2007-12-06	en	fr	fr	2005-1424(IT)G	Lucie Lamarre	Income Tax Act	28296.en.md
+2005-1427	2006 TCC 444	3868478 Canada Inc. v. M.N.R.	2006-08-04	en	fr		2005-1427(EI)	Donald G.H. Bowman	Employment Insurance Act	27262.en.md
+2005-1448	2008 TCC 167	CGU Holdings Canada Ltd. v. The Queen	2008-03-25	en	fr		2005-1448(IT)G	Joe E. Hershfield	Income Tax Act	28560.en.md
+2005-1452	2005 TCC 594	Novielli v. M.N.R.	2005-09-02	en	fr		2005-1452(EI)	Michael J. Bonner	Canada Pension Plan; Employment Insurance Act	26784.en.md
+2005-1455	2006 TCC 372	Passucci v. The Queen	2006-07-05	en	fr		2005-1455(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27456.en.md
+2005-1467	2006 TCC 221	9070-2945 Québec Inc. v. The Queen	2006-04-07	en	fr	fr	2005-1467(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27441.en.md
+2005-1469	2007 TCC 306	Y S I's Yacht Sales International Ltd v. The Queen	2007-05-23	en	fr		2005-1469(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	27659.en.md
+2005-1474	2005 TCC 727	Globtek Inc. v. The Queen	2005-11-08	en	fr		2005-1474(IT)G	Eric A. Bowie	Income Tax Act	26621.en.md
+2005-1474	2006 TCC 16	Globtek Inc. v. The Queen	2006-01-11	en	fr		2005-1474(IT)G	David W. Beaubier	Income Tax Act	26430.en.md
+2005-1484	2005 TCC 696	McKenzie v. The Queen	2005-10-26	en	fr		2005-1484(IT)I	David W. Beaubier	Income Tax Act	26597.en.md
+2005-1488	2005 TCC 527	Yankson v. The Queen	2005-08-25	en	fr		2005-1488(IT)I	Gerald J. Rip	Income Tax Act	26694.en.md
+2005-1488	2005 TCC 751	Yankson v. The Queen	2005-11-22	en	fr		2005-1488(IT)I	Gerald J. Rip	Income Tax Act	26682.en.md
+2005-1495	2006 TCC 56	Gagnon v. The Queen	2006-02-28	en	fr	fr	2005-1495(IT)I	Paul Bédard	Income Tax Act	27522.en.md
+2005-1497	2007 TCC 753	Ko v. The Queen	2007-03-19	en	fr		2005-1497(IT)G	Murray A. Mogan	Income Tax Act	28345.en.md

@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1996-705		Taylor v. The Queen	1998-07-27	en	96-705-GST-G; 96-706-GST-G	Alban Garon	Part IX of the Excise Tax Act (GST)	22965.en.md
-1996-706		Taylor v. The Queen	1998-07-27	en	96-705-GST-G; 96-706-GST-G	Alban Garon	Part IX of the Excise Tax Act (GST)	22965.en.md
-1996-718		Global Communications Ltd. v. The Queen	1999-09-27	en	96-718-IT-G	David W. Beaubier	Income Tax Act	23188.en.md
-1996-733		Flynn, Rivard, general partnership v. The Queen	1998-02-11	en	96-733-GST-I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	23037.en.md
-1996-748		Brown v. The Queen	1998-06-16	en	96-748-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23065.en.md
-1996-763		Aub� v. M.N.R.	1998-12-04	en	96-763-UI	Pierre R. Dussault	Employment Insurance Act	24607.en.md
-1996-767		Latourelle v. M.N.R.	1998-01-05	en	96-767-UI; 96-768-UI	Louise Lamarre Proulx	Employment Insurance Act	24613.en.md
-1996-768		Latourelle v. M.N.R.	1998-01-05	en	96-767-UI; 96-768-UI	Louise Lamarre Proulx	Employment Insurance Act	24613.en.md
-1996-770		Ferracuti v. The Queen	1998-10-02	en	96-770-IT-G	Cameron Hugh McArthur	Income Tax Act	23137.en.md
-1996-773		Frappier v. The Queen	1998-02-18	en	96-773-IT-G	Donald G.H. Bowman	Income Tax Act	23140.en.md
-1996-774		Hayden v. The Queen	1998-05-08	en	96-1623-IT-I; 96-774-IT-I	Gerald J. Rip	Income Tax Act	24626.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1996-705		Taylor v. The Queen	1998-07-27	en	fr		96-705-GST-G; 96-706-GST-G	Alban Garon	Part IX of the Excise Tax Act (GST)	22965.en.md
+1996-706		Taylor v. The Queen	1998-07-27	en	fr		96-705-GST-G; 96-706-GST-G	Alban Garon	Part IX of the Excise Tax Act (GST)	22965.en.md
+1996-718		Global Communications Ltd. v. The Queen	1999-09-27	en	fr		96-718-IT-G	David W. Beaubier	Income Tax Act	23188.en.md
+1996-733		Flynn, Rivard, general partnership v. The Queen	1998-02-11	en	fr		96-733-GST-I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	23037.en.md
+1996-748		Brown v. The Queen	1998-06-16	en	fr		96-748-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23065.en.md
+1996-763		Aub� v. M.N.R.	1998-12-04	en	fr		96-763-UI	Pierre R. Dussault	Employment Insurance Act	24607.en.md
+1996-767		Latourelle v. M.N.R.	1998-01-05	en	fr		96-767-UI; 96-768-UI	Louise Lamarre Proulx	Employment Insurance Act	24613.en.md
+1996-768		Latourelle v. M.N.R.	1998-01-05	en	fr		96-767-UI; 96-768-UI	Louise Lamarre Proulx	Employment Insurance Act	24613.en.md
+1996-770		Ferracuti v. The Queen	1998-10-02	en	fr		96-770-IT-G	Cameron Hugh McArthur	Income Tax Act	23137.en.md
+1996-773		Frappier v. The Queen	1998-02-18	en	fr		96-773-IT-G	Donald G.H. Bowman	Income Tax Act	23140.en.md
+1996-774		Hayden v. The Queen	1998-05-08	en	fr		96-1623-IT-I; 96-774-IT-I	Gerald J. Rip	Income Tax Act	24626.en.md

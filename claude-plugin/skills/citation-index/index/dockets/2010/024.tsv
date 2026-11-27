@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-2409	2011 TCC 179	Franck v. The Queen	2011-03-24	en	2010-2409(IT)I	Robert James Hogan	Income Tax Act	30280.en.md
-2010-2410	2011 TCC 197	Ostlund v. The Queen	2011-04-01	en	2010-2410(IT)I	Georgette Anne Sheridan	Income Tax Act	30295.en.md
-2010-2412	2011 TCC 300	177398 Canada Ltd. v. M.N.R.	2011-05-13	en	2010-2412(EI); 2010-2413(CPP)	Diane Campbell	Employment Insurance Act	30385.en.md
-2010-2413	2011 TCC 300	177398 Canada Ltd. v. M.N.R.	2011-05-13	en	2010-2412(EI); 2010-2413(CPP)	Diane Campbell	Employment Insurance Act	30385.en.md
-2010-2419	2012 TCC 117	Lagacé v. The Queen	2012-04-05	en	2010-2419(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30769.en.md
-2010-2423	2015 TCC 168	Agence Océanica inc. v. M.N.R.	2015-06-29	en	2010-2423(EI)	Gaston Jorré	Employment Insurance Act	110424.en.md
-2010-2433	2011 TCC 272	Nicholls v. The Queen	2011-05-19	en	2010-2433(IT)APP	Leslie M. Little	Income Tax Act	30363.en.md
-2010-2433	2011 TCC 39	Nicholls v. The Queen	2011-01-21	en	2010-2433(IT)APP	Valerie A. Miller	Income Tax Act	30171.en.md
-2010-2445	2014 TCC 281	9016-9202 Quebec Inc. v. The Queen	2014-09-25	en	2010-2326(IT)G; 2010-2332(IT)G; 2010-2375(IT)G; 2010-2445(IT)G	Réal Favreau	Income Tax Act	97819.en.md
-2010-2460	2011 TCC 264	Kearse v. The Queen	2011-05-13	en	2010-2460(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	30354.en.md
-2010-2461	2013 TCC 169	627148 Ontario Ltd. (Daily Care Health Services) v. M.N.R.	2013-05-28	en	2010-2461(CPP)	Valerie A. Miller	Canada Pension Plan	31188.en.md
-2010-2487	2011 TCC 174	Vollmer v. The Queen	2011-03-21	en	2010-2487(IT)I	Leslie M. Little	Income Tax Act	30279.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-2409	2011 TCC 179	Franck v. The Queen	2011-03-24	en	fr		2010-2409(IT)I	Robert James Hogan	Income Tax Act	30280.en.md
+2010-2410	2011 TCC 197	Ostlund v. The Queen	2011-04-01	en	fr		2010-2410(IT)I	Georgette Anne Sheridan	Income Tax Act	30295.en.md
+2010-2412	2011 TCC 300	177398 Canada Ltd. v. M.N.R.	2011-05-13	en	fr		2010-2412(EI); 2010-2413(CPP)	Diane Campbell	Employment Insurance Act	30385.en.md
+2010-2413	2011 TCC 300	177398 Canada Ltd. v. M.N.R.	2011-05-13	en	fr		2010-2412(EI); 2010-2413(CPP)	Diane Campbell	Employment Insurance Act	30385.en.md
+2010-2419	2012 TCC 117	Lagacé v. The Queen	2012-04-05	en	fr		2010-2419(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30769.en.md
+2010-2423	2015 TCC 168	Agence Océanica inc. v. M.N.R.	2015-06-29	en	fr	fr	2010-2423(EI)	Gaston Jorré	Employment Insurance Act	110424.en.md
+2010-2433	2011 TCC 272	Nicholls v. The Queen	2011-05-19	en	fr		2010-2433(IT)APP	Leslie M. Little	Income Tax Act	30363.en.md
+2010-2433	2011 TCC 39	Nicholls v. The Queen	2011-01-21	en	fr		2010-2433(IT)APP	Valerie A. Miller	Income Tax Act	30171.en.md
+2010-2445	2014 TCC 281	9016-9202 Quebec Inc. v. The Queen	2014-09-25	en	fr	fr	2010-2326(IT)G; 2010-2332(IT)G; 2010-2375(IT)G; 2010-2445(IT)G	Réal Favreau	Income Tax Act	97819.en.md
+2010-2460	2011 TCC 264	Kearse v. The Queen	2011-05-13	en	fr		2010-2460(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	30354.en.md
+2010-2461	2013 TCC 169	627148 Ontario Ltd. (Daily Care Health Services) v. M.N.R.	2013-05-28	en	fr		2010-2461(CPP)	Valerie A. Miller	Canada Pension Plan	31188.en.md
+2010-2487	2011 TCC 174	Vollmer v. The Queen	2011-03-21	en	fr		2010-2487(IT)I	Leslie M. Little	Income Tax Act	30279.en.md

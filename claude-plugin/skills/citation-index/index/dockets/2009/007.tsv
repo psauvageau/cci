@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-705	2012 TCC 179	Grossett v. The Queen	2012-06-07	en	2009-705(IT)I	Brent Paris	Income Tax Act	30834.en.md
-2009-715	2013 TCC 124	371501 B.C. Ltd. v. The Queen	2013-04-24	en	2009-715(IT)I	Gerald J. Rip	Income Tax Act	31150.en.md
-2009-716	2009 TCC 322	Hamelin v. The Queen	2009-06-17	en	2009-716(IT)APP	Lucie Lamarre	Income Tax Act	29454.en.md
-2009-719	2012 TCC 157	Roper v. The Queen	2012-05-11	en	2009-719(IT)G	Wyman W. Webb	Income Tax Act	30803.en.md
-2009-721	2010 TCC 274	Brochu v. The Queen	2010-05-18	en	2009-721(IT)I	Patrick J. Boyle	Income Tax Act	29808.en.md
-2009-758	2010 TCC 569	Humphries v. The Queen	2010-11-04	en	2009-758(EI)	Valerie A. Miller	Employment Insurance Act	30058.en.md
-2009-769	2010 TCC 387	Guled v. The Queen	2010-07-19	en	2009-769(IT)I	Wyman W. Webb	Income Tax Act	29901.en.md
-2009-782	2011 TCC 436	Zouaimia v. The Queen	2011-09-29	en	2009-782(IT)G	Réal Favreau	Income Tax Act	30524.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-705	2012 TCC 179	Grossett v. The Queen	2012-06-07	en	fr		2009-705(IT)I	Brent Paris	Income Tax Act	30834.en.md
+2009-715	2013 TCC 124	371501 B.C. Ltd. v. The Queen	2013-04-24	en	fr		2009-715(IT)I	Gerald J. Rip	Income Tax Act	31150.en.md
+2009-716	2009 TCC 322	Hamelin v. The Queen	2009-06-17	en	fr	fr	2009-716(IT)APP	Lucie Lamarre	Income Tax Act	29454.en.md
+2009-719	2012 TCC 157	Roper v. The Queen	2012-05-11	en	fr		2009-719(IT)G	Wyman W. Webb	Income Tax Act	30803.en.md
+2009-721	2010 TCC 274	Brochu v. The Queen	2010-05-18	en	fr	fr	2009-721(IT)I	Patrick J. Boyle	Income Tax Act	29808.en.md
+2009-758	2010 TCC 569	Humphries v. The Queen	2010-11-04	en	fr		2009-758(EI)	Valerie A. Miller	Employment Insurance Act	30058.en.md
+2009-769	2010 TCC 387	Guled v. The Queen	2010-07-19	en	fr		2009-769(IT)I	Wyman W. Webb	Income Tax Act	29901.en.md
+2009-782	2011 TCC 436	Zouaimia v. The Queen	2011-09-29	en	fr	fr	2009-782(IT)G	Réal Favreau	Income Tax Act	30524.en.md

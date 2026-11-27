@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-4504	2006 TCC 225	Lake City Casinos Limited v. M.N.R.	2006-04-20	en	2003-4504(EI)	Joe E. Hershfield	Employment Insurance Act	26932.en.md
-2003-4543	2007 TCC 725	Gros-Louis c. La Reine	2006-10-24	en	2003-4543(IT)G	François M. Angers	Income Tax Act	28301.en.md
-2003-4544	2004 TCC 624	Paper Mill Recycling Inc. v. The Queen	2004-09-21	en	2003-4544(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	25214.en.md
-2003-4546	2004 TCC 451	Calistar Construction Services Ltd. v. The Queen	2004-06-28	en	2003-4546(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	26220.en.md
-2003-4549	2004 TCC 567	Latulippe c. M.R.N.	2004-08-19	en	2003-4549(EI)	Alain Tardif	Canada Pension Plan	26130.en.md
-2003-4552	2007 TCC 667	Heppner v. The Queen	2007-09-24	en	2003-4552(IT)G	Judith Woods	Income Tax Act	28086.en.md
-2003-4552	2010 TCC 97	Heppner v. The Queen	2010-02-17	en	2003-4552(IT)G	Bruce Preston	Income Tax Act	29702.en.md
-2003-4555	2007 TCC 712	Mrkalj v. The Queen	2007-07-11	en	2003-4555(IT)G	Cameron Hugh McArthur	Income Tax Act	28179.en.md
-2003-4555	2009 TCC 637	Mrkalj v. The Queen	2009-12-21	en	2003-4555(IT)G; 2003-4557(IT)G	Cameron Hugh McArthur	Income Tax Act	29595.en.md
-2003-4557	2009 TCC 637	Mrkalj v. The Queen	2009-12-21	en	2003-4555(IT)G; 2003-4557(IT)G	Cameron Hugh McArthur	Income Tax Act	29595.en.md
-2003-4561	2004 TCC 205	Marchand c. La Reine	2004-04-15	en	2003-4561(IT)I	Paul Bédard	Income Tax Act	26604.en.md
-2003-4582	2007 TCC 625	Estate of Rolland Bastien v. The Queen	2006-10-24	en	2003-4582(IT)G	François M. Angers	Income Tax Act	28547.en.md
-2003-4584	2004 TCC 740	Smith v. The Queen	2004-11-25	en	2003-4584(IT)I	Terrence O'Connor	Income Tax Act	22527.en.md
-2003-4586	2004 TCC 319	Lutz v. M.N.R.	2004-04-29	en	2003-4586(EI)	David W. Beaubier	Employment Insurance Act	26095.en.md
-2003-4599	2006 TCC 249	Béland v. M.N.R.	2006-06-01	en	2003-4599(EI)	François M. Angers	Employment Insurance Act	27096.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-4504	2006 TCC 225	Lake City Casinos Limited v. M.N.R.	2006-04-20	en	fr		2003-4504(EI)	Joe E. Hershfield	Employment Insurance Act	26932.en.md
+2003-4543	2007 TCC 725	Gros-Louis c. La Reine	2006-10-24	en	fr	fr	2003-4543(IT)G	François M. Angers	Income Tax Act	28301.en.md
+2003-4544	2004 TCC 624	Paper Mill Recycling Inc. v. The Queen	2004-09-21	en	fr		2003-4544(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	25214.en.md
+2003-4546	2004 TCC 451	Calistar Construction Services Ltd. v. The Queen	2004-06-28	en	fr		2003-4546(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	26220.en.md
+2003-4549	2004 TCC 567	Latulippe c. M.R.N.	2004-08-19	en	fr	fr	2003-4549(EI)	Alain Tardif	Canada Pension Plan	26130.en.md
+2003-4552	2007 TCC 667	Heppner v. The Queen	2007-09-24	en	fr		2003-4552(IT)G	Judith Woods	Income Tax Act	28086.en.md
+2003-4552	2010 TCC 97	Heppner v. The Queen	2010-02-17	en	fr		2003-4552(IT)G	Bruce Preston	Income Tax Act	29702.en.md
+2003-4555	2007 TCC 712	Mrkalj v. The Queen	2007-07-11	en	fr		2003-4555(IT)G	Cameron Hugh McArthur	Income Tax Act	28179.en.md
+2003-4555	2009 TCC 637	Mrkalj v. The Queen	2009-12-21	en	fr		2003-4555(IT)G; 2003-4557(IT)G	Cameron Hugh McArthur	Income Tax Act	29595.en.md
+2003-4557	2009 TCC 637	Mrkalj v. The Queen	2009-12-21	en	fr		2003-4555(IT)G; 2003-4557(IT)G	Cameron Hugh McArthur	Income Tax Act	29595.en.md
+2003-4561	2004 TCC 205	Marchand c. La Reine	2004-04-15	en	fr	fr	2003-4561(IT)I	Paul Bédard	Income Tax Act	26604.en.md
+2003-4582	2007 TCC 625	Estate of Rolland Bastien v. The Queen	2006-10-24	en	fr	fr	2003-4582(IT)G	François M. Angers	Income Tax Act	28547.en.md
+2003-4584	2004 TCC 740	Smith v. The Queen	2004-11-25	en	fr		2003-4584(IT)I	Terrence O'Connor	Income Tax Act	22527.en.md
+2003-4586	2004 TCC 319	Lutz v. M.N.R.	2004-04-29	en	fr		2003-4586(EI)	David W. Beaubier	Employment Insurance Act	26095.en.md
+2003-4599	2006 TCC 249	Béland v. M.N.R.	2006-06-01	en	fr	fr	2003-4599(EI)	François M. Angers	Employment Insurance Act	27096.en.md

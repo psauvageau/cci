@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-27 Cardigan Inc. v. The Queen	2004 TCC 448	27 Cardigan Inc. v. The Queen	2004-06-18	en	2000-3460(GST)G; 2000-3463(GST)G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26444.en.md
-2741-2568 Quebec Inc. v. The Queen	2016 CCI 207	2741-2568 Quebec Inc. v. The Queen	2016-09-22	en	2011-3640(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	180616.en.md
-2741-4150 Québec Inc. v. M.N.R.		2741-4150 Québec Inc. v. M.N.R.	1999-05-11	en	97-230-UI; 97-231-UI; 97-232-UI; 97-234-UI; 97-238-UI; 97-553-UI	Alban Garon	Employment Insurance Act	23049.en.md
-2747-7173 Quebec Inc. v. M.N.R.	2006 TCC 689	2747-7173 Quebec Inc. v. M.N.R.	2006-12-22	en	2005-4395(EI)	Louise Lamarre Proulx	Employment Insurance Act	27429.en.md
-2747-7173 Québec Inc. v. M.N.R.		2747-7173 Québec Inc. v. M.N.R.	2000-06-28	en	1999-3746-EI	Jerome F. Somers	Employment Insurance Act	23516.en.md
-2760-3125 Quebec Inc. v. The Queen	2004 TCC 183	2760-3125 Quebec Inc. v. The Queen	2004-04-29	en	2002-1227(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	25852.en.md
-2763478 Canada Inc. v. The Queen	2017 TCC 98	2763478 Canada Inc. v. The Queen	2017-06-01	en	2009-3842(IT)G	Brent Paris	Income Tax Act	231704.en.md
-279807 Canada Inc. v. The Queen	2004 TCC 457	279807 Canada Inc. v. The Queen	2004-06-29	en	2003-4335(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	28400.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+27 Cardigan Inc. v. The Queen	2004 TCC 448	27 Cardigan Inc. v. The Queen	2004-06-18	en	fr		2000-3460(GST)G; 2000-3463(GST)G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26444.en.md
+2741-2568 Quebec Inc. v. The Queen	2016 CCI 207	2741-2568 Quebec Inc. v. The Queen	2016-09-22	en	fr	fr	2011-3640(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	180616.en.md
+2741-4150 Québec Inc. v. M.N.R.		2741-4150 Québec Inc. v. M.N.R.	1999-05-11	en	fr		97-230-UI; 97-231-UI; 97-232-UI; 97-234-UI; 97-238-UI; 97-553-UI	Alban Garon	Employment Insurance Act	23049.en.md
+2747-7173 Quebec Inc. v. M.N.R.	2006 TCC 689	2747-7173 Quebec Inc. v. M.N.R.	2006-12-22	en	fr		2005-4395(EI)	Louise Lamarre Proulx	Employment Insurance Act	27429.en.md
+2747-7173 Québec Inc. v. M.N.R.		2747-7173 Québec Inc. v. M.N.R.	2000-06-28	en	fr		1999-3746-EI	Jerome F. Somers	Employment Insurance Act	23516.en.md
+2760-3125 Quebec Inc. v. The Queen	2004 TCC 183	2760-3125 Quebec Inc. v. The Queen	2004-04-29	en	fr	fr	2002-1227(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	25852.en.md
+2763478 Canada Inc. v. The Queen	2017 TCC 98	2763478 Canada Inc. v. The Queen	2017-06-01	en	fr	fr	2009-3842(IT)G	Brent Paris	Income Tax Act	231704.en.md
+279807 Canada Inc. v. The Queen	2004 TCC 457	279807 Canada Inc. v. The Queen	2004-06-29	en	fr	fr	2003-4335(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	28400.en.md

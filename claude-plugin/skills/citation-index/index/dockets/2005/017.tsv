@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-1710	2009 TCC 189	Kelly v. The Queen	2009-04-07	en	2005-1710(IT)G	Gerald J. Rip	Income Tax Act	29167.en.md
-2005-1727	2006 TCC 49	Gillich v. The Queen	2006-01-23	en	2005-1727(IT)I	Lucie Lamarre	Income Tax Act	26990.en.md
-2005-1732	2006 TCC 30	Kirman v. M.N.R.	2006-02-09	en	2005-1732(EI)	Sylvio J. Savoie	Employment Insurance Act	27146.en.md
-2005-1741	2006 TCC 350	Rousseau v. M.N.R.	2006-06-30	en	2005-1741(EI)	Sylvio J. Savoie	Employment Insurance Act	26488.en.md
-2005-1746	2006 TCC 42	Arseneault v. The Queen	2006-01-17	en	2005-1746(IT)I	Louise Lamarre Proulx	Income Tax Act	27393.en.md
-2005-1751	2006 TCC 171	Cheung v. The Queen	2006-03-17	en	2005-1751(IT)I	Terrence O'Connor	Income Tax Act	27266.en.md
-2005-1756	2007 TCC 404	Estate Edward Reilly v. The Queen	2006-11-20	en	2005-1756(IT)G	Murray A. Mogan	Income Tax Act	27790.en.md
-2005-1757	2009 TCC 67	Traitement de déchets JRG Inc. v. The Queen	2009-02-02	en	2005-1757(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	29061.en.md
-2005-1759	2009 TCC 389	Stankowski v. The Queen	2008-03-10	en	2005-1759(IT)G	Barbara Tanasychuk	Income Tax Act	29332.en.md
-2005-1760	2012 TCC 235	Potash Corporation of Saskatchewan Inc. v. The Queen	2012-06-29	en	2005-1631(IT)G; 2005-1760(IT)G	Joe E. Hershfield	Income Tax Act	30870.en.md
-2005-1773	2006 TCC 40	Boutique Militaire Quebec Inc. v. M.N.R.	2006-01-30	en	2005-1773(EI)	Sylvio J. Savoie	Employment Insurance Act	27117.en.md
-2005-1776	2006 TCC 310	Mercier v. The Queen	2006-06-08	en	2005-1776(IT)I	Pierre R. Dussault	Income Tax Act	25079.en.md
-2005-1777	2005 TCC 636	Lai Colbert v. The Queen	2005-09-28	en	2005-1777(IT)I	Michael J. Bonner	Income Tax Act	27583.en.md
-2005-1780	2008 TCC 13	Lamothe v. The Queen	2008-01-11	en	2005-1780(IT)G	Gerald J. Rip	Income Tax Act	28371.en.md
-2005-1783	2007 TCC 27	494743 BC Ltd v. The Queen	2007-01-19	en	2005-1783(GST)I	Michael J. Bonner	Part IX of the Excise Tax Act (GST)	26669.en.md
-2005-1788	2008 TCC 255	Laflamme v. The Queen	2008-04-30	en	2005-1788(IT)G	Lucie Lamarre	Income Tax Act	28632.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-1710	2009 TCC 189	Kelly v. The Queen	2009-04-07	en	fr		2005-1710(IT)G	Gerald J. Rip	Income Tax Act	29167.en.md
+2005-1727	2006 TCC 49	Gillich v. The Queen	2006-01-23	en	fr		2005-1727(IT)I	Lucie Lamarre	Income Tax Act	26990.en.md
+2005-1732	2006 TCC 30	Kirman v. M.N.R.	2006-02-09	en	fr		2005-1732(EI)	Sylvio J. Savoie	Employment Insurance Act	27146.en.md
+2005-1741	2006 TCC 350	Rousseau v. M.N.R.	2006-06-30	en	fr	fr	2005-1741(EI)	Sylvio J. Savoie	Employment Insurance Act	26488.en.md
+2005-1746	2006 TCC 42	Arseneault v. The Queen	2006-01-17	en	fr	fr	2005-1746(IT)I	Louise Lamarre Proulx	Income Tax Act	27393.en.md
+2005-1751	2006 TCC 171	Cheung v. The Queen	2006-03-17	en	fr		2005-1751(IT)I	Terrence O'Connor	Income Tax Act	27266.en.md
+2005-1756	2007 TCC 404	Estate Edward Reilly v. The Queen	2006-11-20	en	fr		2005-1756(IT)G	Murray A. Mogan	Income Tax Act	27790.en.md
+2005-1757	2009 TCC 67	Traitement de déchets JRG Inc. v. The Queen	2009-02-02	en	fr	fr	2005-1757(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	29061.en.md
+2005-1759	2009 TCC 389	Stankowski v. The Queen	2008-03-10	en	fr		2005-1759(IT)G	Barbara Tanasychuk	Income Tax Act	29332.en.md
+2005-1760	2012 TCC 235	Potash Corporation of Saskatchewan Inc. v. The Queen	2012-06-29	en			2005-1631(IT)G; 2005-1760(IT)G	Joe E. Hershfield	Income Tax Act	30870.en.md
+2005-1773	2006 TCC 40	Boutique Militaire Quebec Inc. v. M.N.R.	2006-01-30	en	fr	fr	2005-1773(EI)	Sylvio J. Savoie	Employment Insurance Act	27117.en.md
+2005-1776	2006 TCC 310	Mercier v. The Queen	2006-06-08	en	fr		2005-1776(IT)I	Pierre R. Dussault	Income Tax Act	25079.en.md
+2005-1777	2005 TCC 636	Lai Colbert v. The Queen	2005-09-28	en	fr		2005-1777(IT)I	Michael J. Bonner	Income Tax Act	27583.en.md
+2005-1780	2008 TCC 13	Lamothe v. The Queen	2008-01-11	en	fr	fr	2005-1780(IT)G	Gerald J. Rip	Income Tax Act	28371.en.md
+2005-1783	2007 TCC 27	494743 BC Ltd v. The Queen	2007-01-19	en	fr		2005-1783(GST)I	Michael J. Bonner	Part IX of the Excise Tax Act (GST)	26669.en.md
+2005-1788	2008 TCC 255	Laflamme v. The Queen	2008-04-30	en	fr	fr	2005-1788(IT)G	Lucie Lamarre	Income Tax Act	28632.en.md

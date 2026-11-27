@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2022-503	2024 TCC 55	Mitrou v. The King	2024-04-30	en	2022-503(IT)I	Bruce Russell	Income Tax Act	521255.en.md
-2022-512	2025 TCC 73	Baffinland Iron Mines Corporation v. The King	2025-05-13	en	2022-512(IT)G	Guy R. Smith	Income Tax Act	521444.en.md
-2022-551	2026 TCC 53	Kelly v. The King	2026-03-19	en	2021-2320(IT)G; 2021-3156(IT)G; 2022-1109(IT)G; 2022-1610(IT)G; 2022-1822(IT)G; 2022-3149(IT)G; 2022-551(IT)I; 2022-74(IT)G; 2022-759(IT)G; 2022-893(IT)I; 2025-894(IT)G	David E. Graham	Income Tax Act	521603.en.md
-2022-551	2026 TCC 94	Warren v. The King	2026-05-22	en	2022-551(IT)I	David E. Graham	Income Tax Act	521635.en.md
-2022-558	2023 TCC 5	Félix v. The King	2023-01-18	en	2022-558(IT)G	Dominique Lafleur	Income Tax Act	521039.en.md
-2022-590	2026 TCC 188	Jiang v. The King	2026-11-04	en	2022-590(GST)I	Sylvain Ouimet	Part IX of the Excise Tax Act (GST)	521729.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2022-503	2024 TCC 55	Mitrou v. The King	2024-04-30	en	fr		2022-503(IT)I	Bruce Russell	Income Tax Act	521255.en.md
+2022-512	2025 TCC 73	Baffinland Iron Mines Corporation v. The King	2025-05-13	en			2022-512(IT)G	Guy R. Smith	Income Tax Act	521444.en.md
+2022-551	2026 TCC 53	Kelly v. The King	2026-03-19	en			2021-2320(IT)G; 2021-3156(IT)G; 2022-1109(IT)G; 2022-1610(IT)G; 2022-1822(IT)G; 2022-3149(IT)G; 2022-551(IT)I; 2022-74(IT)G; 2022-759(IT)G; 2022-893(IT)I; 2025-894(IT)G	David E. Graham	Income Tax Act	521603.en.md
+2022-551	2026 TCC 94	Warren v. The King	2026-05-22	en			2022-551(IT)I	David E. Graham	Income Tax Act	521635.en.md
+2022-558	2023 TCC 5	Félix v. The King	2023-01-18	en	fr	fr	2022-558(IT)G	Dominique Lafleur	Income Tax Act	521039.en.md
+2022-590	2026 TCC 188	Jiang v. The King	2026-11-04	en			2022-590(GST)I	Sylvain Ouimet	Part IX of the Excise Tax Act (GST)	521729.en.md

@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3004	2006 TCC 144	Houle v. The Queen	2006-03-07	en	2001-3004(IT)G	Ronald D. Bell	Income Tax Act	25463.en.md
-2001-3018	2004 TCC 381	Snow v. The Queen	2004-05-19	en	2001-3018(IT)I	Gerald J. Rip	Income Tax Act	27079.en.md
-2001-3019		Lamothe v. The Queen	2002-02-19	en	2001-3019-IT-APP	Louise Lamarre Proulx	Income Tax Act	24867.en.md
-2001-3021	2003 TCC 851	LJP Sales Agency Inc. v. The Queen	2003-12-01	en	2001-3021(IT)G	Campbell J. Miller	Income Tax Act	26607.en.md
-2001-3025	2003 TCC 511	Cloutier c. La Reine	2003-07-23	en	2001-3025(IT)I	Pierre R. Dussault	Income Tax Act	25108.en.md
-2001-3029		Roby v. The Queen	2001-11-28	en	2001-3029-IT-I	Donald G.H. Bowman	Income Tax Act	24769.en.md
-2001-3034	2003 TCC 338	Kennedy v. The Queen	2003-05-15	en	2001-3034(IT)I	Murray A. Mogan	Income Tax Act	25061.en.md
-2001-3047	2003 TCC 510	Alan W. Cockeram and E. Anne Cockeram Trustees of the Cockeram Family Trust v. The Queen	2003-09-18	en	2001-3047(IT)G	Diane Campbell	Income Tax Act	25592.en.md
-2001-3047	2004 TCC 307	Alan W. Cockeram and E. Anne Cockeram Trustees of the Cockeram Family Trust v. The Queen	2004-05-06	en	2001-3047(IT)G	Diane Campbell	Income Tax Act	26333.en.md
-2001-3048		Raegele v. The Queen	2002-04-03	en	2001-3048(IT)I	Campbell J. Miller	Income Tax Act	22559.en.md
-2001-3051		Devries v. M.N.R.	2002-04-09	en	2001-3051-EI	Dwayne W. Rowe	Employment Insurance Act	24904.en.md
-2001-3056		Montminy v. The Queen	2002-09-13	en	2001-3056-IT-I	Alain Tardif	Income Tax Act	25709.en.md
-2001-3060		Fremlin v. The Queen	2002-05-24	en	2001-3060(GST)I; 2001-3062(IT)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22520.en.md
-2001-3062		Fremlin v. The Queen	2002-05-24	en	2001-3060(GST)I; 2001-3062(IT)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22520.en.md
-2001-3066		Bissonnette v. The Queen	2002-01-24	en	2001-3066-IT-I	Campbell J. Miller	Income Tax Act	25558.en.md
-2001-3075	2003 TCC 284	Agence de sécurité Mauricienne (1983) Inc. c. La Reine	2003-05-16	en	2001-3075(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	26127.en.md
-2001-3087		Farrow v. The Queen	2002-02-01	en	2001-3087-IT-I	Terrence O'Connor	Income Tax Act	25841.en.md
-2001-3094	2004 TCC 318	Leang c. La Reine	2004-04-30	en	2001-3094(IT)G	Alain Tardif	Income Tax Act	26491.en.md
-2001-3099		Anderson v. The Queen	2002-07-16	en	2001-3099(IT)I; 2001-3103(IT)I	David W. Beaubier	Income Tax Act	22658.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3004	2006 TCC 144	Houle v. The Queen	2006-03-07	en	fr		2001-3004(IT)G	Ronald D. Bell	Income Tax Act	25463.en.md
+2001-3018	2004 TCC 381	Snow v. The Queen	2004-05-19	en	fr		2001-3018(IT)I	Gerald J. Rip	Income Tax Act	27079.en.md
+2001-3019		Lamothe v. The Queen	2002-02-19	en	fr		2001-3019-IT-APP	Louise Lamarre Proulx	Income Tax Act	24867.en.md
+2001-3021	2003 TCC 851	LJP Sales Agency Inc. v. The Queen	2003-12-01	en	fr		2001-3021(IT)G	Campbell J. Miller	Income Tax Act	26607.en.md
+2001-3025	2003 TCC 511	Cloutier c. La Reine	2003-07-23	en	fr	fr	2001-3025(IT)I	Pierre R. Dussault	Income Tax Act	25108.en.md
+2001-3029		Roby v. The Queen	2001-11-28	en	fr		2001-3029-IT-I	Donald G.H. Bowman	Income Tax Act	24769.en.md
+2001-3034	2003 TCC 338	Kennedy v. The Queen	2003-05-15	en	fr		2001-3034(IT)I	Murray A. Mogan	Income Tax Act	25061.en.md
+2001-3047	2003 TCC 510	Alan W. Cockeram and E. Anne Cockeram Trustees of the Cockeram Family Trust v. The Queen	2003-09-18	en	fr		2001-3047(IT)G	Diane Campbell	Income Tax Act	25592.en.md
+2001-3047	2004 TCC 307	Alan W. Cockeram and E. Anne Cockeram Trustees of the Cockeram Family Trust v. The Queen	2004-05-06	en	fr		2001-3047(IT)G	Diane Campbell	Income Tax Act	26333.en.md
+2001-3048		Raegele v. The Queen	2002-04-03	en	fr		2001-3048(IT)I	Campbell J. Miller	Income Tax Act	22559.en.md
+2001-3051		Devries v. M.N.R.	2002-04-09	en	fr		2001-3051-EI	Dwayne W. Rowe	Employment Insurance Act	24904.en.md
+2001-3056		Montminy v. The Queen	2002-09-13	en	fr	fr	2001-3056-IT-I	Alain Tardif	Income Tax Act	25709.en.md
+2001-3060		Fremlin v. The Queen	2002-05-24	en	fr		2001-3060(GST)I; 2001-3062(IT)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22520.en.md
+2001-3062		Fremlin v. The Queen	2002-05-24	en	fr		2001-3060(GST)I; 2001-3062(IT)I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22520.en.md
+2001-3066		Bissonnette v. The Queen	2002-01-24	en	fr		2001-3066-IT-I	Campbell J. Miller	Income Tax Act	25558.en.md
+2001-3075	2003 TCC 284	Agence de sécurité Mauricienne (1983) Inc. c. La Reine	2003-05-16	en	fr	fr	2001-3075(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	26127.en.md
+2001-3087		Farrow v. The Queen	2002-02-01	en	fr		2001-3087-IT-I	Terrence O'Connor	Income Tax Act	25841.en.md
+2001-3094	2004 TCC 318	Leang c. La Reine	2004-04-30	en	fr	fr	2001-3094(IT)G	Alain Tardif	Income Tax Act	26491.en.md
+2001-3099		Anderson v. The Queen	2002-07-16	en	fr		2001-3099(IT)I; 2001-3103(IT)I	David W. Beaubier	Income Tax Act	22658.en.md

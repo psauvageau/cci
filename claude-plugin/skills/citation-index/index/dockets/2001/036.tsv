@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3601		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
-2001-3602		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
-2001-3616	2004 TCC 625	Lee v. The Queen	2004-11-02	en	2001-3616(IT)G	Murray A. Mogan	Income Tax Act	26527.en.md
-2001-3619		Crawford v. The Queen	2002-06-19	en	2001-3619(IT)I	Eric A. Bowie	Income Tax Act	22502.en.md
-2001-3624		Deminchuk v. The Queen	2002-09-17	en	2001-3624(IT)I	David W. Beaubier	Income Tax Act	22666.en.md
-2001-3626		Payette v. The Queen	2002-06-06	en	2001-3626-IT-I	Louise Lamarre Proulx	Income Tax Act	24220.en.md
-2001-3648	2003 TCC 340	Gagnon c. La Reine	2003-11-14	en	2001-3648(IT)I	Alain Tardif	Income Tax Act	26989.en.md
-2001-3666	2004 TCC 325	Martel c. M.R.N.	2004-05-10	en	2001-3666(EI)	François M. Angers	Employment Insurance Act	26572.en.md
-2001-3668	2003 TCC 281	Faucher c. La Reine	2003-05-05	en	2001-3668(IT)I	François M. Angers	Income Tax Act	25058.en.md
-2001-3671		Mcbride v. The Queen	2002-05-27	en	2001-3671-IT-I	David W. Beaubier	Income Tax Act	25559.en.md
-2001-3676		Barclay v. The Queen	2002-04-30	en	2001-3676(IT)I	David W. Beaubier	Income Tax Act	22546.en.md
-2001-3682		Cackirovski v. The Queen	2002-12-11	en	2001-3682(IT)I	David W. Beaubier	Income Tax Act	22757.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3601		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	fr		2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
+2001-3602		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	fr		2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
+2001-3616	2004 TCC 625	Lee v. The Queen	2004-11-02	en	fr		2001-3616(IT)G	Murray A. Mogan	Income Tax Act	26527.en.md
+2001-3619		Crawford v. The Queen	2002-06-19	en	fr		2001-3619(IT)I	Eric A. Bowie	Income Tax Act	22502.en.md
+2001-3624		Deminchuk v. The Queen	2002-09-17	en	fr		2001-3624(IT)I	David W. Beaubier	Income Tax Act	22666.en.md
+2001-3626		Payette v. The Queen	2002-06-06	en	fr		2001-3626-IT-I	Louise Lamarre Proulx	Income Tax Act	24220.en.md
+2001-3648	2003 TCC 340	Gagnon c. La Reine	2003-11-14	en	fr	fr	2001-3648(IT)I	Alain Tardif	Income Tax Act	26989.en.md
+2001-3666	2004 TCC 325	Martel c. M.R.N.	2004-05-10	en	fr	fr	2001-3666(EI)	François M. Angers	Employment Insurance Act	26572.en.md
+2001-3668	2003 TCC 281	Faucher c. La Reine	2003-05-05	en	fr	fr	2001-3668(IT)I	François M. Angers	Income Tax Act	25058.en.md
+2001-3671		Mcbride v. The Queen	2002-05-27	en	fr		2001-3671-IT-I	David W. Beaubier	Income Tax Act	25559.en.md
+2001-3676		Barclay v. The Queen	2002-04-30	en	fr		2001-3676(IT)I	David W. Beaubier	Income Tax Act	22546.en.md
+2001-3682		Cackirovski v. The Queen	2002-12-11	en	fr		2001-3682(IT)I	David W. Beaubier	Income Tax Act	22757.en.md

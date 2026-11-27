@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-3601	2004 TCC 811	Dawson v. The Queen	2005-01-12	en	2000-3255(IT)G; 2000-3601(IT)I	Diane Campbell	Income Tax Act	28466.en.md
-2000-3607		Absolute Bailiffs Inc. v. The Queen	2002-10-18	en	2000-3607(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	22705.en.md
-2000-3610		Four Corners Community Development Society v. M.N.R.	2001-01-24	en	2000-3610-EI; 2000-3611-CPP	Dwayne W. Rowe	Employment Insurance Act	24642.en.md
-2000-3611		Four Corners Community Development Society v. M.N.R.	2001-01-24	en	2000-3610-EI; 2000-3611-CPP	Dwayne W. Rowe	Employment Insurance Act	24642.en.md
-2000-3619		Steeves v. M.N.R.	2001-03-20	en	2000-3619-EI	Donald G.H. Bowman	Employment Insurance Act	24685.en.md
-2000-3620		Blanchard o/a Four Pillar Financial v. The Queen	2001-06-07	en	2000-3620-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	24291.en.md
-2000-3621		Nashen & Nashen Consultants Inc. v. The Queen	2001-06-15	en	2000-3621-IT-I	Cameron Hugh McArthur	Income Tax Act	24379.en.md
-2000-3636		Hill v. The Queen	2002-04-30	en	2000-3636(IT)G	Campbell J. Miller	Income Tax Act	22523.en.md
-2000-3636		Hill v. The Queen	2002-04-30	en	2000-3636-IT-G	Campbell J. Miller	Income Tax Act	24937.en.md
-2000-3643		Adamson v. The Queen	2002-03-15	en	2000-3643(IT)G	Murray A. Mogan	Income Tax Act	22570.en.md
-2000-3649		Enright v. The Queen	2002-07-25	en	2000-3649(IT)G	Lucie Lamarre	Income Tax Act; Part IX of the Excise Tax Act (GST)	22690.en.md
-2000-3657		Blair-Lawton v. The Queen	2001-05-23	en	2000-3657-IT-I	Alexander A. Sarchuk	Income Tax Act	24389.en.md
-2000-3660		Heap v. The Queen	2001-02-14	en	2000-3660-IT-APP	Louise Lamarre Proulx	Income Tax Act	24768.en.md
-2000-3667		Beth McMorran O/A McMorran & Associates	2002-10-21	en	2000-3667(EI); 2000-3668(CPP)	Michael H. Porter	Canada Pension Plan; Employment Insurance Act	28931.en.md
-2000-3668		Beth McMorran O/A McMorran & Associates	2002-10-21	en	2000-3667(EI); 2000-3668(CPP)	Michael H. Porter	Canada Pension Plan; Employment Insurance Act	28931.en.md
-2000-3675		Goodwin v. The Queen	2001-09-26	en	2000-3675-IT-I	Gordon Teskey	Income Tax Act	25750.en.md
-2000-3677		CKUA Radio Foundation v. M.N.R.	2001-04-28	en	2000-3677-EI; 2000-3678-CPP	Dwayne W. Rowe	Employment Insurance Act	24439.en.md
-2000-3678		CKUA Radio Foundation v. M.N.R.	2001-04-28	en	2000-3677-EI; 2000-3678-CPP	Dwayne W. Rowe	Employment Insurance Act	24439.en.md
-2000-3681		Boulanger v. The Queen	2002-07-04	en	1999-3011-IT-G; 2000-3681-IT-G	Lucie Lamarre	Income Tax Act	25234.en.md
-2000-3683		Productions Petit Bonhomme Inc. / Ce 2000-4198(ei) v. M.N.R.	2002-11-06	en	2000-3683-EI	François M. Angers	Employment Insurance Act	24875.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-3601	2004 TCC 811	Dawson v. The Queen	2005-01-12	en	fr		2000-3255(IT)G; 2000-3601(IT)I	Diane Campbell	Income Tax Act	28466.en.md
+2000-3607		Absolute Bailiffs Inc. v. The Queen	2002-10-18	en	fr		2000-3607(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	22705.en.md
+2000-3610		Four Corners Community Development Society v. M.N.R.	2001-01-24	en	fr		2000-3610-EI; 2000-3611-CPP	Dwayne W. Rowe	Employment Insurance Act	24642.en.md
+2000-3611		Four Corners Community Development Society v. M.N.R.	2001-01-24	en	fr		2000-3610-EI; 2000-3611-CPP	Dwayne W. Rowe	Employment Insurance Act	24642.en.md
+2000-3619		Steeves v. M.N.R.	2001-03-20	en	fr		2000-3619-EI	Donald G.H. Bowman	Employment Insurance Act	24685.en.md
+2000-3620		Blanchard o/a Four Pillar Financial v. The Queen	2001-06-07	en	fr		2000-3620-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	24291.en.md
+2000-3621		Nashen & Nashen Consultants Inc. v. The Queen	2001-06-15	en	fr		2000-3621-IT-I	Cameron Hugh McArthur	Income Tax Act	24379.en.md
+2000-3636		Hill v. The Queen	2002-04-30	en			2000-3636(IT)G	Campbell J. Miller	Income Tax Act	22523.en.md
+2000-3636		Hill v. The Queen	2002-04-30	en	fr		2000-3636-IT-G	Campbell J. Miller	Income Tax Act	24937.en.md
+2000-3643		Adamson v. The Queen	2002-03-15	en	fr		2000-3643(IT)G	Murray A. Mogan	Income Tax Act	22570.en.md
+2000-3649		Enright v. The Queen	2002-07-25	en	fr		2000-3649(IT)G	Lucie Lamarre	Income Tax Act; Part IX of the Excise Tax Act (GST)	22690.en.md
+2000-3657		Blair-Lawton v. The Queen	2001-05-23	en	fr		2000-3657-IT-I	Alexander A. Sarchuk	Income Tax Act	24389.en.md
+2000-3660		Heap v. The Queen	2001-02-14	en	fr		2000-3660-IT-APP	Louise Lamarre Proulx	Income Tax Act	24768.en.md
+2000-3667		Beth McMorran O/A McMorran & Associates	2002-10-21	en	fr		2000-3667(EI); 2000-3668(CPP)	Michael H. Porter	Canada Pension Plan; Employment Insurance Act	28931.en.md
+2000-3668		Beth McMorran O/A McMorran & Associates	2002-10-21	en	fr		2000-3667(EI); 2000-3668(CPP)	Michael H. Porter	Canada Pension Plan; Employment Insurance Act	28931.en.md
+2000-3675		Goodwin v. The Queen	2001-09-26	en	fr		2000-3675-IT-I	Gordon Teskey	Income Tax Act	25750.en.md
+2000-3677		CKUA Radio Foundation v. M.N.R.	2001-04-28	en	fr		2000-3677-EI; 2000-3678-CPP	Dwayne W. Rowe	Employment Insurance Act	24439.en.md
+2000-3678		CKUA Radio Foundation v. M.N.R.	2001-04-28	en	fr		2000-3677-EI; 2000-3678-CPP	Dwayne W. Rowe	Employment Insurance Act	24439.en.md
+2000-3681		Boulanger v. The Queen	2002-07-04	en	fr	fr	1999-3011-IT-G; 2000-3681-IT-G	Lucie Lamarre	Income Tax Act	25234.en.md
+2000-3683		Productions Petit Bonhomme Inc. / Ce 2000-4198(ei) v. M.N.R.	2002-11-06	en	fr		2000-3683-EI	François M. Angers	Employment Insurance Act	24875.en.md

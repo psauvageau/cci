@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2018-3112	2020 TCC 50	Marino v. The Queen	2020-07-10	en	2018-3112(IT)I	Siobhan Monaghan	Income Tax Act	482350.en.md
-2018-3114	2022 TCC 133	2227414 Ontario Inc. v. The King	2022-11-04	en	2018-3114(GST)I	David E. Spiro	Part IX of the Excise Tax Act (GST)	521018.en.md
-2018-3150	2025 TCC 120	Havilland Holdings Ltd. v. The King	2025-08-29	en	2018-3150(IT)G	David E. Spiro	Income Tax Act	521485.en.md
-2018-3167	2019 TCC 105	Royal City Taxi Ltd. v. M.N.R.	2019-05-06	en	2018-2349(EI); 2018-3167(EI); 2018-455(CPP)	Robert James Hogan	Employment Insurance Act	405688.en.md
-2018-3174	2019 TCC 151	M.R.E. Developments v. The Queen	2019-07-19	en	2018-3174(IT)APP	Randall S. Bocock	Income Tax Act	419062.en.md
-2018-3189	2019 TCC 200	Robitaille v. The Queen	2019-09-24	en	2018-3189(IT)I	David E. Spiro	Income Tax Act	422358.en.md
-2018-3195	2019 TCC 261	Sprong v. The Queen	2019-11-26	en	2018-3195(IT)I	Réal Favreau	Income Tax Act	453847.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2018-3112	2020 TCC 50	Marino v. The Queen	2020-07-10	en	fr		2018-3112(IT)I	Siobhan Monaghan	Income Tax Act	482350.en.md
+2018-3114	2022 TCC 133	2227414 Ontario Inc. v. The King	2022-11-04	en	fr		2018-3114(GST)I	David E. Spiro	Part IX of the Excise Tax Act (GST)	521018.en.md
+2018-3150	2025 TCC 120	Havilland Holdings Ltd. v. The King	2025-08-29	en			2018-3150(IT)G	David E. Spiro	Income Tax Act	521485.en.md
+2018-3167	2019 TCC 105	Royal City Taxi Ltd. v. M.N.R.	2019-05-06	en	fr		2018-2349(EI); 2018-3167(EI); 2018-455(CPP)	Robert James Hogan	Employment Insurance Act	405688.en.md
+2018-3174	2019 TCC 151	M.R.E. Developments v. The Queen	2019-07-19	en	fr		2018-3174(IT)APP	Randall S. Bocock	Income Tax Act	419062.en.md
+2018-3189	2019 TCC 200	Robitaille v. The Queen	2019-09-24	en			2018-3189(IT)I	David E. Spiro	Income Tax Act	422358.en.md
+2018-3195	2019 TCC 261	Sprong v. The Queen	2019-11-26	en	fr	fr	2018-3195(IT)I	Réal Favreau	Income Tax Act	453847.en.md

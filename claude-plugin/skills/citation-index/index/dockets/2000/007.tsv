@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-712		Witherell v. M.N.R.	2000-11-12	en	2000-712-EI	Murray F. Cain	Employment Insurance Act	24711.en.md
-2000-717		Gibralt Capital Corporation v. The Queen	2001-08-29	en	2000-717-IT-G	Murray A. Mogan	Income Tax Act	24865.en.md
-2000-717		Gibralt Capital Corporation v. The Queen	2002-04-17	en	2000-717(IT)G	Cameron Hugh McArthur	Income Tax Act	22555.en.md
-2000-719		Cliffe v. The Queen	2000-10-30	en	2000-719-IT-I	Ronald D. Bell	Income Tax Act	24190.en.md
-2000-729		While-Away Security Services Inc. v. M.N.R.	2001-04-19	en	2000-729-EI	Gerald J. Rip	Employment Insurance Act	25027.en.md
-2000-746	2003 TCC 190	Nigro v. The Queen	2003-04-25	en	2000-746(IT)G	Michael J. Bonner	Income Tax Act	26059.en.md
-2000-754		O'Donovan v. The Queen	2001-03-12	en	2000-754-IT-I	David W. Beaubier	Income Tax Act	24767.en.md
-2000-761		Grenier v. The Queen	2002-12-14	en	2000-761(IT)G	Pierre Archambault	Income Tax Act	24914.en.md
-2000-761	2007 TCC 93	Grenier c. La Reine	2006-12-11	en	2000-761(IT)G	Pierre Archambault	Income Tax Act	27744.en.md
-2000-772		Lagacé v. M.N.R.	2001-06-26	en	2000-772(EI)	Alexandre J. Lesage	Employment Insurance Act	25571.en.md
-2000-779		Boel v. Human Resources	2001-03-12	en	2000-779-OAS; 2000-780-OAS	David W. Beaubier	Old Age Security Act	25752.en.md
-2000-780		Boel v. Human Resources	2001-03-12	en	2000-779-OAS; 2000-780-OAS	David W. Beaubier	Old Age Security Act	25752.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-712		Witherell v. M.N.R.	2000-11-12	en	fr		2000-712-EI	Murray F. Cain	Employment Insurance Act	24711.en.md
+2000-717		Gibralt Capital Corporation v. The Queen	2001-08-29	en	fr		2000-717-IT-G	Murray A. Mogan	Income Tax Act	24865.en.md
+2000-717		Gibralt Capital Corporation v. The Queen	2002-04-17	en	fr		2000-717(IT)G	Cameron Hugh McArthur	Income Tax Act	22555.en.md
+2000-719		Cliffe v. The Queen	2000-10-30	en	fr		2000-719-IT-I	Ronald D. Bell	Income Tax Act	24190.en.md
+2000-729		While-Away Security Services Inc. v. M.N.R.	2001-04-19	en	fr		2000-729-EI	Gerald J. Rip	Employment Insurance Act	25027.en.md
+2000-746	2003 TCC 190	Nigro v. The Queen	2003-04-25	en	fr		2000-746(IT)G	Michael J. Bonner	Income Tax Act	26059.en.md
+2000-754		O'Donovan v. The Queen	2001-03-12	en	fr		2000-754-IT-I	David W. Beaubier	Income Tax Act	24767.en.md
+2000-761		Grenier v. The Queen	2002-12-14	en	fr	fr	2000-761(IT)G	Pierre Archambault	Income Tax Act	24914.en.md
+2000-761	2007 TCC 93	Grenier c. La Reine	2006-12-11	en	fr	fr	2000-761(IT)G	Pierre Archambault	Income Tax Act	27744.en.md
+2000-772		Lagacé v. M.N.R.	2001-06-26	en	fr	fr	2000-772(EI)	Alexandre J. Lesage	Employment Insurance Act	25571.en.md
+2000-779		Boel v. Human Resources	2001-03-12	en	fr		2000-779-OAS; 2000-780-OAS	David W. Beaubier	Old Age Security Act	25752.en.md
+2000-780		Boel v. Human Resources	2001-03-12	en	fr		2000-779-OAS; 2000-780-OAS	David W. Beaubier	Old Age Security Act	25752.en.md

@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-3612	2018 TCC 160	Positano v. The Queen	2018-07-31	en	2016-3612(IT)I	Bruce Russell	Income Tax Act	317257.en.md
-2016-3617	2022 TCC 159	Donaldson v. The King	2022-12-09	en	2016-1624(IT)G; 2016-3617(GST)G	David E. Spiro	Income Tax Act	521023.en.md
-2016-3653	2019 TCC 225	632738 Alberta Ltd. v. The Queen	2019-10-17	en	2016-3653(IT)G	Kathleen T. Lyons	Income Tax Act	423884.en.md
-2016-3653	2023 TCC 117	632738 Alberta Ltd. v. The King	2023-08-10	en	2016-3653(IT)G	Don R. Sommerfeldt	Income Tax Act	521134.en.md
-2016-3661	2017 TCC 140	Fullum v. the Queen	2017-07-20	en	2016-3661(IT)G	Gaston Jorré	Income Tax Act	233188.en.md
-2016-3676	2018 TCC 8	Mangal v. The Queen	2018-01-08	en	2016-3676(IT)I	Bruce Russell	Income Tax Act	304745.en.md
-2016-3680	2019 TCC 85	984274 Alberta Inc. v. The Queen	2019-05-14	en	2016-3680(IT)G	Guy R. Smith	Income Tax Act	400811.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-3612	2018 TCC 160	Positano v. The Queen	2018-07-31	en	fr		2016-3612(IT)I	Bruce Russell	Income Tax Act	317257.en.md
+2016-3617	2022 TCC 159	Donaldson v. The King	2022-12-09	en	fr		2016-1624(IT)G; 2016-3617(GST)G	David E. Spiro	Income Tax Act	521023.en.md
+2016-3653	2019 TCC 225	632738 Alberta Ltd. v. The Queen	2019-10-17	en	fr		2016-3653(IT)G	Kathleen T. Lyons	Income Tax Act	423884.en.md
+2016-3653	2023 TCC 117	632738 Alberta Ltd. v. The King	2023-08-10	en	fr		2016-3653(IT)G	Don R. Sommerfeldt	Income Tax Act	521134.en.md
+2016-3661	2017 TCC 140	Fullum v. the Queen	2017-07-20	en	fr	fr	2016-3661(IT)G	Gaston Jorré	Income Tax Act	233188.en.md
+2016-3676	2018 TCC 8	Mangal v. The Queen	2018-01-08	en	fr		2016-3676(IT)I	Bruce Russell	Income Tax Act	304745.en.md
+2016-3680	2019 TCC 85	984274 Alberta Inc. v. The Queen	2019-05-14	en	fr		2016-3680(IT)G	Guy R. Smith	Income Tax Act	400811.en.md

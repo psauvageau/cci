@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-3217	2016 TCC 95	Chiasson v. The Queen	2016-04-21	en	2014-3217(IT)I	Réal Favreau	Income Tax Act	143740.en.md
-2014-3231	2015 TCC 319	Morrison v. The Queen	2015-12-09	en	2008-2759(IT)G; 2008-2779(IT)G; 2014-3231(IT)G	Frank J. Pizzitelli	Income Tax Act	127116.en.md
-2014-3231	2018 TCC 220	Morrison v. The Queen	2018-11-23	en	2008-2759(IT)G; 2008-2779(IT)G; 2014-3231(IT)G; 2015-858(IT)G	John R. Owen	Income Tax Act	349744.en.md
-2014-3252	2016 TCC 239	Sapi v. The Queen	2016-10-24	en	2014-3005(IT)APP; 2014-3034(IT)APP; 2014-3252(IT)APP; 2014-3508(IT)APP	Henry A. Visser	Income Tax Act	181599.en.md
-2014-3260	2017 TCC 224	Scott v. The Queen	2017-11-09	en	2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
-2014-3263	2017 TCC 224	Scott v. The Queen	2017-11-09	en	2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
-2014-3265	2017 TCC 224	Scott v. The Queen	2017-11-09	en	2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
-2014-3266	2017 TCC 224	Scott v. The Queen	2017-11-09	en	2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
-2014-3278	2016 TCC 107	Cocos v. The Queen	2016-05-05	en	2014-3278(IT)I	Réal Favreau	Income Tax Act	144083.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-3217	2016 TCC 95	Chiasson v. The Queen	2016-04-21	en	fr		2014-3217(IT)I	Réal Favreau	Income Tax Act	143740.en.md
+2014-3231	2015 TCC 319	Morrison v. The Queen	2015-12-09	en	fr		2008-2759(IT)G; 2008-2779(IT)G; 2014-3231(IT)G	Frank J. Pizzitelli	Income Tax Act	127116.en.md
+2014-3231	2018 TCC 220	Morrison v. The Queen	2018-11-23	en	fr		2008-2759(IT)G; 2008-2779(IT)G; 2014-3231(IT)G; 2015-858(IT)G	John R. Owen	Income Tax Act	349744.en.md
+2014-3252	2016 TCC 239	Sapi v. The Queen	2016-10-24	en	fr		2014-3005(IT)APP; 2014-3034(IT)APP; 2014-3252(IT)APP; 2014-3508(IT)APP	Henry A. Visser	Income Tax Act	181599.en.md
+2014-3260	2017 TCC 224	Scott v. The Queen	2017-11-09	en	fr		2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
+2014-3263	2017 TCC 224	Scott v. The Queen	2017-11-09	en	fr		2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
+2014-3265	2017 TCC 224	Scott v. The Queen	2017-11-09	en	fr		2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
+2014-3266	2017 TCC 224	Scott v. The Queen	2017-11-09	en	fr		2014-3260(IT)G; 2014-3263(IT)G; 2014-3265(IT)G; 2014-3266(IT)G	Don R. Sommerfeldt	Income Tax Act	301160.en.md
+2014-3278	2016 TCC 107	Cocos v. The Queen	2016-05-05	en	fr		2014-3278(IT)I	Réal Favreau	Income Tax Act	144083.en.md

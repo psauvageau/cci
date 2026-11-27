@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-464	2010 TCC 548	Rogers v. The Queen	2010-10-28	en	2010-464(IT)I	Georgette Anne Sheridan	Income Tax Act	30050.en.md
-2010-467	2010 TCC 424	Bowden v. The Queen	2010-07-15	en	2010-467(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	29940.en.md
-2010-470	2011 TCC 208	Paquette v. The Queen	2011-04-18	en	2010-470(IT)I	Gerald J. Rip	Income Tax Act	30310.en.md
-2010-478	2013 TCC 303	Sackaney v. The Queen	2013-09-30	en	2010-478(IT)I	Brent Paris	Income Tax Act	63090.en.md
-2010-482	2011 TCC 323	Leclair v. The Queen	2011-09-30	en	2010-482(IT)G	François M. Angers	Income Tax Act	30525.en.md
-2010-497	2010 TCC 650	Glawdecki v. The Queen	2010-12-21	en	2010-497(IT)I	Lucie Lamarre	Income Tax Act	30132.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-464	2010 TCC 548	Rogers v. The Queen	2010-10-28	en	fr		2010-464(IT)I	Georgette Anne Sheridan	Income Tax Act	30050.en.md
+2010-467	2010 TCC 424	Bowden v. The Queen	2010-07-15	en	fr		2010-467(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	29940.en.md
+2010-470	2011 TCC 208	Paquette v. The Queen	2011-04-18	en	fr	fr	2010-470(IT)I	Gerald J. Rip	Income Tax Act	30310.en.md
+2010-478	2013 TCC 303	Sackaney v. The Queen	2013-09-30	en	fr		2010-478(IT)I	Brent Paris	Income Tax Act	63090.en.md
+2010-482	2011 TCC 323	Leclair v. The Queen	2011-09-30	en	fr		2010-482(IT)G	François M. Angers	Income Tax Act	30525.en.md
+2010-497	2010 TCC 650	Glawdecki v. The Queen	2010-12-21	en	fr		2010-497(IT)I	Lucie Lamarre	Income Tax Act	30132.en.md

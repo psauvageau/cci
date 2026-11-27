@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-4008	2006 TCC 550	Morel v. M.N.R.	2006-11-14	en	2005-4008(EI)	Paul Bédard	Employment Insurance Act	28200.en.md
-2005-4009	2006 TCC 239	Faulkner v. M.N.R.	2006-04-18	en	2005-4009(EI)	Donald G.H. Bowman	Employment Insurance Act	25130.en.md
-2005-4015	2010 TCC 53	The Ottawa Hospital Corporation v. The Queen	2010-01-29	en	2005-4015(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	29621.en.md
-2005-4024	2006 TCC 382	Cormier v. M.N.R.	2006-07-04	en	2005-4024(EI)APP	Alain Tardif	Employment Insurance Act	27202.en.md
-2005-4026	2007 TCC 372	3362981 Canada Inc. (Lotbest) v. The Queen	2007-08-09	en	2005-4026(GST)APP	Paul Bédard	Part IX of the Excise Tax Act (GST)	27830.en.md
-2005-4039	2007 TCC 260	Armada Equipment Corporation v. The Queen	2006-11-10	en	2005-4039(IT)I	Murray A. Mogan	Income Tax Act	27610.en.md
-2005-4063	2006 TCC 128	Johnston v. The Queen	2006-03-06	en	2005-4063(IT)APP	David W. Beaubier	Income Tax Act	25170.en.md
-2005-4088	2006 TCC 163	Gutscher v. The Queen	2006-03-15	en	2005-4088(IT)I	Donald G.H. Bowman	Income Tax Act	25961.en.md
-2005-4095	2007 TCC 12	Roper v. The Queen	2007-01-31	en	2005-4095(IT)I	Terrence O'Connor	Income Tax Act	27942.en.md
-2005-4096	2006 TCC 641	Collette v. The Queen	2006-11-22	en	2005-4096(IT)I	Terrence O'Connor	Income Tax Act	28026.en.md
-2005-4099	2006 TCC 196	M R Martin Construction Inc. v. M.N.R.	2006-03-27	en	2005-4099(EI)	Diane Campbell	Employment Insurance Act	26700.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-4008	2006 TCC 550	Morel v. M.N.R.	2006-11-14	en	fr	fr	2005-4008(EI)	Paul Bédard	Employment Insurance Act	28200.en.md
+2005-4009	2006 TCC 239	Faulkner v. M.N.R.	2006-04-18	en	fr		2005-4009(EI)	Donald G.H. Bowman	Employment Insurance Act	25130.en.md
+2005-4015	2010 TCC 53	The Ottawa Hospital Corporation v. The Queen	2010-01-29	en	fr		2005-4015(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	29621.en.md
+2005-4024	2006 TCC 382	Cormier v. M.N.R.	2006-07-04	en	fr	fr	2005-4024(EI)APP	Alain Tardif	Employment Insurance Act	27202.en.md
+2005-4026	2007 TCC 372	3362981 Canada Inc. (Lotbest) v. The Queen	2007-08-09	en	fr	fr	2005-4026(GST)APP	Paul Bédard	Part IX of the Excise Tax Act (GST)	27830.en.md
+2005-4039	2007 TCC 260	Armada Equipment Corporation v. The Queen	2006-11-10	en	fr		2005-4039(IT)I	Murray A. Mogan	Income Tax Act	27610.en.md
+2005-4063	2006 TCC 128	Johnston v. The Queen	2006-03-06	en	fr		2005-4063(IT)APP	David W. Beaubier	Income Tax Act	25170.en.md
+2005-4088	2006 TCC 163	Gutscher v. The Queen	2006-03-15	en	fr		2005-4088(IT)I	Donald G.H. Bowman	Income Tax Act	25961.en.md
+2005-4095	2007 TCC 12	Roper v. The Queen	2007-01-31	en	fr		2005-4095(IT)I	Terrence O'Connor	Income Tax Act	27942.en.md
+2005-4096	2006 TCC 641	Collette v. The Queen	2006-11-22	en	fr		2005-4096(IT)I	Terrence O'Connor	Income Tax Act	28026.en.md
+2005-4099	2006 TCC 196	M R Martin Construction Inc. v. M.N.R.	2006-03-27	en	fr		2005-4099(EI)	Diane Campbell	Employment Insurance Act	26700.en.md

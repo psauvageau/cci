@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-617	2012 TCC 208	Riley v. The Queen	2012-06-12	en	2012-617(IT)APP	Wyman W. Webb	Income Tax Act	30842.en.md
-2012-624	2012 TCC 228	Ameir v. The Queen	2012-06-07	en	2012-624(IT)I	Wyman W. Webb	Income Tax Act	30860.en.md
-2012-624	2013 TCC 167	Ameir v. The Queen	2013-04-26	en	2012-624(IT)I	Valerie A. Miller	Income Tax Act	31186.en.md
-2012-626	2013 TCC 39	Baby v. The Queen	2013-02-19	en	2012-626(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	31097.en.md
-2012-631	2012 TCC 331	Lawrence v. The Queen	2012-09-20	en	2012-631(IT)I	Valerie A. Miller	Income Tax Act	30954.en.md
-2012-639	2013 TCC 28	Keeler v. The Queen	2013-01-28	en	2012-639(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	31072.en.md
-2012-663	2012 TCC 423	Bentolila v. The Queen	2012-12-04	en	2012-663(IT)I; 2012-666(IT)I; 2012-672(GST)I	Robert James Hogan	Income Tax Act	31033.en.md
-2012-666	2012 TCC 423	Bentolila v. The Queen	2012-12-04	en	2012-663(IT)I; 2012-666(IT)I; 2012-672(GST)I	Robert James Hogan	Income Tax Act	31033.en.md
-2012-671	2015 TCC 41	HLP Solution Inc. v. The Queen	2015-06-04	en	2012-671(IT)G	Johanne D’Auray	Income Tax Act	108243.en.md
-2012-672	2012 TCC 423	Bentolila v. The Queen	2012-12-04	en	2012-663(IT)I; 2012-666(IT)I; 2012-672(GST)I	Robert James Hogan	Income Tax Act	31033.en.md
-2012-687	2013 TCC 33	Modes Crystal Inc. v. The Queen	2013-02-01	en	2012-687(GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	31079.en.md
-2012-689	2015 TCC 161	Langard v. The Queen	2015-06-25	en	2012-689(IT)G	Brent Paris	Income Tax Act	110365.en.md
-2012-691	2015 TCC 289	Kuchta v. The Queen	2015-11-19	en	2012-691(IT)G	Gaston Jorré	Income Tax Act	126737.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-617	2012 TCC 208	Riley v. The Queen	2012-06-12	en	fr		2012-617(IT)APP	Wyman W. Webb	Income Tax Act	30842.en.md
+2012-624	2012 TCC 228	Ameir v. The Queen	2012-06-07	en	fr		2012-624(IT)I	Wyman W. Webb	Income Tax Act	30860.en.md
+2012-624	2013 TCC 167	Ameir v. The Queen	2013-04-26	en	fr		2012-624(IT)I	Valerie A. Miller	Income Tax Act	31186.en.md
+2012-626	2013 TCC 39	Baby v. The Queen	2013-02-19	en	fr	fr	2012-626(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	31097.en.md
+2012-631	2012 TCC 331	Lawrence v. The Queen	2012-09-20	en	fr		2012-631(IT)I	Valerie A. Miller	Income Tax Act	30954.en.md
+2012-639	2013 TCC 28	Keeler v. The Queen	2013-01-28	en	fr		2012-639(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	31072.en.md
+2012-663	2012 TCC 423	Bentolila v. The Queen	2012-12-04	en	fr		2012-663(IT)I; 2012-666(IT)I; 2012-672(GST)I	Robert James Hogan	Income Tax Act	31033.en.md
+2012-666	2012 TCC 423	Bentolila v. The Queen	2012-12-04	en	fr		2012-663(IT)I; 2012-666(IT)I; 2012-672(GST)I	Robert James Hogan	Income Tax Act	31033.en.md
+2012-671	2015 TCC 41	HLP Solution Inc. v. The Queen	2015-06-04	en	fr	fr	2012-671(IT)G	Johanne D’Auray	Income Tax Act	108243.en.md
+2012-672	2012 TCC 423	Bentolila v. The Queen	2012-12-04	en	fr		2012-663(IT)I; 2012-666(IT)I; 2012-672(GST)I	Robert James Hogan	Income Tax Act	31033.en.md
+2012-687	2013 TCC 33	Modes Crystal Inc. v. The Queen	2013-02-01	en	fr	fr	2012-687(GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	31079.en.md
+2012-689	2015 TCC 161	Langard v. The Queen	2015-06-25	en	fr		2012-689(IT)G	Brent Paris	Income Tax Act	110365.en.md
+2012-691	2015 TCC 289	Kuchta v. The Queen	2015-11-19	en	fr		2012-691(IT)G	Gaston Jorré	Income Tax Act	126737.en.md

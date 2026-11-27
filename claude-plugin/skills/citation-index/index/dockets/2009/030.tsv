@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-3012	2015 TCC 172	Edmonton (Town) v. The Queen	2015-07-03	en	2009-3012(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	232811.en.md
-2009-3018	2010 TCC 604	Poehlke v. The Queen	2010-11-25	en	2009-3018(IT)I	Eric A. Bowie	Income Tax Act	30093.en.md
-2009-3024	2013 TCC 409	Roger Dubois Inc. v. The Queen	2013-12-20	en	2009-3024(IT)G	Gaston Jorré	Income Tax Act	65449.en.md
-2009-3035	2011 TCC 394	Guilbault v. The Queen	2011-08-25	en	2009-3035(IT)G	Georgette Anne Sheridan	Income Tax Act	30477.en.md
-2009-3049	2010 TCC 596	Oldham Robinson Inergrated Technologies Inc. v. M.N.R.	2010-11-22	en	2009-3049(EI); 2009-3050(CPP)	Paul Bédard	Employment Insurance Act	30087.en.md
-2009-3050	2010 TCC 596	Oldham Robinson Inergrated Technologies Inc. v. M.N.R.	2010-11-22	en	2009-3049(EI); 2009-3050(CPP)	Paul Bédard	Employment Insurance Act	30087.en.md
-2009-3055	2010 TCC 399	Labrash v. M.N.R.	2010-07-27	en	2009-3055(CPP)	Patrick J. Boyle	Canada Pension Plan	29919.en.md
-2009-3063	2012 TCC 404	Tran v. The Queen	2012-11-15	en	2009-3063(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	31021.en.md
-2009-3067	2010 TCC 592	Zhang v. The Queen	2010-11-18	en	2009-3067(IT)I	Réal Favreau	Income Tax Act	30082.en.md
-2009-3094	2010 TCC 332	Gaisford v. Human Resources	2010-06-17	en	2009-3094(OAS)	Wyman W. Webb	Old Age Security Act	29853.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-3012	2015 TCC 172	Edmonton (Town) v. The Queen	2015-07-03	en	fr		2009-3012(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	232811.en.md
+2009-3018	2010 TCC 604	Poehlke v. The Queen	2010-11-25	en	fr		2009-3018(IT)I	Eric A. Bowie	Income Tax Act	30093.en.md
+2009-3024	2013 TCC 409	Roger Dubois Inc. v. The Queen	2013-12-20	en	fr	fr	2009-3024(IT)G	Gaston Jorré	Income Tax Act	65449.en.md
+2009-3035	2011 TCC 394	Guilbault v. The Queen	2011-08-25	en	fr		2009-3035(IT)G	Georgette Anne Sheridan	Income Tax Act	30477.en.md
+2009-3049	2010 TCC 596	Oldham Robinson Inergrated Technologies Inc. v. M.N.R.	2010-11-22	en	fr		2009-3049(EI); 2009-3050(CPP)	Paul Bédard	Employment Insurance Act	30087.en.md
+2009-3050	2010 TCC 596	Oldham Robinson Inergrated Technologies Inc. v. M.N.R.	2010-11-22	en	fr		2009-3049(EI); 2009-3050(CPP)	Paul Bédard	Employment Insurance Act	30087.en.md
+2009-3055	2010 TCC 399	Labrash v. M.N.R.	2010-07-27	en	fr		2009-3055(CPP)	Patrick J. Boyle	Canada Pension Plan	29919.en.md
+2009-3063	2012 TCC 404	Tran v. The Queen	2012-11-15	en	fr		2009-3063(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	31021.en.md
+2009-3067	2010 TCC 592	Zhang v. The Queen	2010-11-18	en	fr		2009-3067(IT)I	Réal Favreau	Income Tax Act	30082.en.md
+2009-3094	2010 TCC 332	Gaisford v. Human Resources	2010-06-17	en	fr		2009-3094(OAS)	Wyman W. Webb	Old Age Security Act	29853.en.md

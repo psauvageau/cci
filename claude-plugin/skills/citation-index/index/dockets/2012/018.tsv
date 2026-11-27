@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-1805	2013 TCC 137	Lewis v. The Queen	2013-04-08	en	2012-1805(IT)I	Patrick J. Boyle	Income Tax Act	31158.en.md
-2012-1806	2019 TCC 199	Wardlaw v. The Queen	2019-09-26	en	2012-1806(IT)G	Gaston Jorré	Income Tax Act	422338.en.md
-2012-1811	2013 TCC 9	Smagh v. M.N.R.	2013-01-11	en	2012-1811(EI); 2012-1812(EI)	Dwayne W. Rowe	Employment Insurance Act	31056.en.md
-2012-1812	2013 TCC 9	Smagh v. M.N.R.	2013-01-11	en	2012-1811(EI); 2012-1812(EI)	Dwayne W. Rowe	Employment Insurance Act	31056.en.md
-2012-1829	2013 TCC 213	Longo v. The Queen	2013-07-09	en	2012-1829(IT)I	David E. Graham	Income Tax Act	31234.en.md
-2012-1830	2017 TCC 7	Kotilainen v. The Queen	2017-01-17	en	2012-1830(IT)G	Robert James Hogan	Income Tax Act	218057.en.md
-2012-1845	2014 TCC 347	Rogers Estate v. The Queen	2014-11-24	en	2012-1845(IT)G	Robert James Hogan	Income Tax Act	107972.en.md
-2012-1845	2014 TCC 348	Rogers Estate v. The Queen	2014-11-24	en	2012-1845(IT)G	Robert James Hogan	Income Tax Act	99650.en.md
-2012-1854	2014 TCC 88	Peixoto DaFonseca v. The Queen	2014-03-19	en	2012-1854(IT)I	Frank J. Pizzitelli	Income Tax Act	67359.en.md
-2012-1867	2013 TCC 261	Niagara Gorge Jet Boating Ltd. v. M.N.R.	2013-08-20	en	2012-1867(CPP)	Robert James Hogan	Canada Pension Plan	31273.en.md
-2012-1891	2014 TCC 155	Légaré v. The Queen	2014-05-15	en	2012-1891(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	71767.en.md
-2012-1897	2013 TCC 178	Montour v. The Queen	2013-06-05	en	2012-1897(IT)I	Randall S. Bocock	Income Tax Act	31196.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-1805	2013 TCC 137	Lewis v. The Queen	2013-04-08	en	fr		2012-1805(IT)I	Patrick J. Boyle	Income Tax Act	31158.en.md
+2012-1806	2019 TCC 199	Wardlaw v. The Queen	2019-09-26	en	fr		2012-1806(IT)G	Gaston Jorré	Income Tax Act	422338.en.md
+2012-1811	2013 TCC 9	Smagh v. M.N.R.	2013-01-11	en	fr		2012-1811(EI); 2012-1812(EI)	Dwayne W. Rowe	Employment Insurance Act	31056.en.md
+2012-1812	2013 TCC 9	Smagh v. M.N.R.	2013-01-11	en	fr		2012-1811(EI); 2012-1812(EI)	Dwayne W. Rowe	Employment Insurance Act	31056.en.md
+2012-1829	2013 TCC 213	Longo v. The Queen	2013-07-09	en	fr		2012-1829(IT)I	David E. Graham	Income Tax Act	31234.en.md
+2012-1830	2017 TCC 7	Kotilainen v. The Queen	2017-01-17	en	fr		2012-1830(IT)G	Robert James Hogan	Income Tax Act	218057.en.md
+2012-1845	2014 TCC 347	Rogers Estate v. The Queen	2014-11-24	en	fr		2012-1845(IT)G	Robert James Hogan	Income Tax Act	107972.en.md
+2012-1845	2014 TCC 348	Rogers Estate v. The Queen	2014-11-24	en	fr		2012-1845(IT)G	Robert James Hogan	Income Tax Act	99650.en.md
+2012-1854	2014 TCC 88	Peixoto DaFonseca v. The Queen	2014-03-19	en	fr		2012-1854(IT)I	Frank J. Pizzitelli	Income Tax Act	67359.en.md
+2012-1867	2013 TCC 261	Niagara Gorge Jet Boating Ltd. v. M.N.R.	2013-08-20	en	fr		2012-1867(CPP)	Robert James Hogan	Canada Pension Plan	31273.en.md
+2012-1891	2014 TCC 155	Légaré v. The Queen	2014-05-15	en	fr	fr	2012-1891(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	71767.en.md
+2012-1897	2013 TCC 178	Montour v. The Queen	2013-06-05	en	fr		2012-1897(IT)I	Randall S. Bocock	Income Tax Act	31196.en.md

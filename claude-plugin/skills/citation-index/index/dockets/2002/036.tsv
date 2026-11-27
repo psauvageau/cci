@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-3618	2005 TCC 708	Greco v. The Queen	2005-10-31	en	2002-3618(IT)I	Eric A. Bowie	Income Tax Act	26652.en.md
-2002-3628	2003 TCC 378	Klucznyk v. The Queen	2003-05-28	en	2002-3628(IT)I	David W. Beaubier	Income Tax Act	25606.en.md
-2002-3636	2003 TCC 701	Bouchard v. The Queen	2003-10-28	en	2002-3636(EI)	Michael H. Porter	Employment Insurance Act	28123.en.md
-2002-3645	2005 TCC 457	Spinazola v. M.N.R.	2005-11-10	en	2002-3645(EI)	Theodore E. Margeson	Employment Insurance Act	26961.en.md
-2002-3648	2003 TCC 860	Tremblay v. M.N.R.	2003-12-09	en	2002-3648(EI)	Sylvio J. Savoie	Employment Insurance Act	28173.en.md
-2002-3661	2003 TCC 453	Marusyk v. The Queen	2003-08-05	en	2002-3661(IT)I	Leslie M. Little	Income Tax Act	26638.en.md
-2002-3672	2003 TCC 152	Johnson v. The Queen	2003-03-21	en	2002-3672(IT)I	Leslie M. Little	Income Tax Act	26906.en.md
-2002-3677	2005 TCC 137	Abeling v. M.N.R.	2005-02-16	en	2002-3677(EI)	Georgette Anne Sheridan	Employment Insurance Act	26192.en.md
-2002-3680	2006 TCC 381	Brown v. The Queen	2006-07-04	en	2002-3680(IT)G	Murray A. Mogan	Income Tax Act	27805.en.md
-2002-3698	2004 TCC 141	Twin Islands Estates Ltd v. The Queen	2004-04-02	en	2002-3698(IT)G	Theodore E. Margeson	Income Tax Act	26919.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-3618	2005 TCC 708	Greco v. The Queen	2005-10-31	en	fr		2002-3618(IT)I	Eric A. Bowie	Income Tax Act	26652.en.md
+2002-3628	2003 TCC 378	Klucznyk v. The Queen	2003-05-28	en	fr		2002-3628(IT)I	David W. Beaubier	Income Tax Act	25606.en.md
+2002-3636	2003 TCC 701	Bouchard v. The Queen	2003-10-28	en	fr		2002-3636(EI)	Michael H. Porter	Employment Insurance Act	28123.en.md
+2002-3645	2005 TCC 457	Spinazola v. M.N.R.	2005-11-10	en	fr		2002-3645(EI)	Theodore E. Margeson	Employment Insurance Act	26961.en.md
+2002-3648	2003 TCC 860	Tremblay v. M.N.R.	2003-12-09	en	fr	fr	2002-3648(EI)	Sylvio J. Savoie	Employment Insurance Act	28173.en.md
+2002-3661	2003 TCC 453	Marusyk v. The Queen	2003-08-05	en	fr		2002-3661(IT)I	Leslie M. Little	Income Tax Act	26638.en.md
+2002-3672	2003 TCC 152	Johnson v. The Queen	2003-03-21	en	fr		2002-3672(IT)I	Leslie M. Little	Income Tax Act	26906.en.md
+2002-3677	2005 TCC 137	Abeling v. M.N.R.	2005-02-16	en	fr		2002-3677(EI)	Georgette Anne Sheridan	Employment Insurance Act	26192.en.md
+2002-3680	2006 TCC 381	Brown v. The Queen	2006-07-04	en	fr		2002-3680(IT)G	Murray A. Mogan	Income Tax Act	27805.en.md
+2002-3698	2004 TCC 141	Twin Islands Estates Ltd v. The Queen	2004-04-02	en	fr		2002-3698(IT)G	Theodore E. Margeson	Income Tax Act	26919.en.md

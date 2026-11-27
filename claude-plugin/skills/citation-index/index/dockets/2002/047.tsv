@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-4702	2006 TCC 652	Fanshawe College of Applied Arts v. The Queen	2006-11-23	en	2002-4702(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	26521.en.md
-2002-4707	2003 TCC 229	Kirkbride v. The Queen	2003-07-18	en	2002-4707(IT)I	Leslie M. Little	Income Tax Act	25113.en.md
-2002-4709	2003 TCC 431	Les Promotions G. Bibeau Inc. c. M.R.N.	2003-06-25	en	2002-4709(EI)	Jerome F. Somers	Canada Pension Plan	26534.en.md
-2002-4710	2003 TCC 641	Marche du Faubourg Ste-Julie Inc. v. M.N.R.	2003-09-16	en	2002-4710(EI)	Pierre R. Dussault	Employment Insurance Act	28113.en.md
-2002-4712	2003 TCC 427	McGoldrick v. The Queen	2003-09-05	en	2002-4712(IT)I	Judith Woods	Income Tax Act	25169.en.md
-2002-4714	2004 TCC 596	Bhullar v. M.N.R.	2004-09-02	en	2002-4714(EI); 2002-4715(CPP)	Murray A. Mogan	Employment Insurance Act	26165.en.md
-2002-4715	2004 TCC 596	Bhullar v. M.N.R.	2004-09-02	en	2002-4714(EI); 2002-4715(CPP)	Murray A. Mogan	Employment Insurance Act	26165.en.md
-2002-4718	2004 TCC 460	Campbell v. The Queen	2004-11-04	en	2002-4718(IT)I	Joe E. Hershfield	Income Tax Act	28401.en.md
-2002-4731	2003 TCC 409	Riley v. The Queen	2003-07-14	en	2002-4731(IT)I	Pierre Archambault	Income Tax Act	25612.en.md
-2002-4733	2004 TCC 66	Riley v. The Queen	2004-01-19	en	2002-4733(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	25645.en.md
-2002-4739	2003 TCC 257	Van Oene v. The Queen	2003-04-25	en	2002-4739(IT)I	Leslie M. Little	Income Tax Act	26061.en.md
-2002-4743	2003 TCC 676	Rivkin v. The Queen	2003-10-09	en	2002-4743(IT)I	Brent Paris	Income Tax Act	26819.en.md
-2002-4744	2005 TCC 557	Litowitz v. The Queen	2005-10-06	en	2002-4744(IT)G	Donald G.H. Bowman	Income Tax Act	27055.en.md
-2002-4757	2003 TCC 523	Da Ponte v. M.N.R.	2003-08-12	en	2002-4757(EI)	Jerome F. Somers	Employment Insurance Act	25829.en.md
-2002-4763	2003 TCC 646	Rivas c. La Reine	2003-09-16	en	2002-4763(IT)I	Pierre R. Dussault	Income Tax Act	26813.en.md
-2002-4777	2003 TCC 456	Marion v. M.N.R.	2003-07-08	en	2002-4777(EI)	Jerome F. Somers	Employment Insurance Act	28009.en.md
-2002-4779	2005 TCC 667	Donovan v. The Queen	2005-10-17	en	2002-4779(IT)G	Joe E. Hershfield	Income Tax Act	26671.en.md
-2002-4788	2004 TCC 162	Desbiens c. La Reine	2004-03-05	en	2002-4788(IT)I	Alain Tardif	Income Tax Act	26473.en.md
-2002-4789	2003 TCC 354	Howdle v. The Queen	2003-05-20	en	2002-4789(IT)I	David W. Beaubier	Income Tax Act	25999.en.md
-2002-4796	2006 TCC 47	Crown Forest Industries Ltd. v. The Queen	2006-02-08	en	2002-4796(IT)G	Joe E. Hershfield	Income Tax Act	27185.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-4702	2006 TCC 652	Fanshawe College of Applied Arts v. The Queen	2006-11-23	en	fr		2002-4702(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	26521.en.md
+2002-4707	2003 TCC 229	Kirkbride v. The Queen	2003-07-18	en	fr		2002-4707(IT)I	Leslie M. Little	Income Tax Act	25113.en.md
+2002-4709	2003 TCC 431	Les Promotions G. Bibeau Inc. c. M.R.N.	2003-06-25	en	fr	fr	2002-4709(EI)	Jerome F. Somers	Canada Pension Plan	26534.en.md
+2002-4710	2003 TCC 641	Marche du Faubourg Ste-Julie Inc. v. M.N.R.	2003-09-16	en	fr	fr	2002-4710(EI)	Pierre R. Dussault	Employment Insurance Act	28113.en.md
+2002-4712	2003 TCC 427	McGoldrick v. The Queen	2003-09-05	en	fr		2002-4712(IT)I	Judith Woods	Income Tax Act	25169.en.md
+2002-4714	2004 TCC 596	Bhullar v. M.N.R.	2004-09-02	en	fr		2002-4714(EI); 2002-4715(CPP)	Murray A. Mogan	Employment Insurance Act	26165.en.md
+2002-4715	2004 TCC 596	Bhullar v. M.N.R.	2004-09-02	en	fr		2002-4714(EI); 2002-4715(CPP)	Murray A. Mogan	Employment Insurance Act	26165.en.md
+2002-4718	2004 TCC 460	Campbell v. The Queen	2004-11-04	en	fr		2002-4718(IT)I	Joe E. Hershfield	Income Tax Act	28401.en.md
+2002-4731	2003 TCC 409	Riley v. The Queen	2003-07-14	en	fr		2002-4731(IT)I	Pierre Archambault	Income Tax Act	25612.en.md
+2002-4733	2004 TCC 66	Riley v. The Queen	2004-01-19	en	fr		2002-4733(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	25645.en.md
+2002-4739	2003 TCC 257	Van Oene v. The Queen	2003-04-25	en	fr		2002-4739(IT)I	Leslie M. Little	Income Tax Act	26061.en.md
+2002-4743	2003 TCC 676	Rivkin v. The Queen	2003-10-09	en	fr		2002-4743(IT)I	Brent Paris	Income Tax Act	26819.en.md
+2002-4744	2005 TCC 557	Litowitz v. The Queen	2005-10-06	en	fr		2002-4744(IT)G	Donald G.H. Bowman	Income Tax Act	27055.en.md
+2002-4757	2003 TCC 523	Da Ponte v. M.N.R.	2003-08-12	en	fr		2002-4757(EI)	Jerome F. Somers	Employment Insurance Act	25829.en.md
+2002-4763	2003 TCC 646	Rivas c. La Reine	2003-09-16	en	fr	fr	2002-4763(IT)I	Pierre R. Dussault	Income Tax Act	26813.en.md
+2002-4777	2003 TCC 456	Marion v. M.N.R.	2003-07-08	en	fr	fr	2002-4777(EI)	Jerome F. Somers	Employment Insurance Act	28009.en.md
+2002-4779	2005 TCC 667	Donovan v. The Queen	2005-10-17	en			2002-4779(IT)G	Joe E. Hershfield	Income Tax Act	26671.en.md
+2002-4788	2004 TCC 162	Desbiens c. La Reine	2004-03-05	en	fr	fr	2002-4788(IT)I	Alain Tardif	Income Tax Act	26473.en.md
+2002-4789	2003 TCC 354	Howdle v. The Queen	2003-05-20	en	fr		2002-4789(IT)I	David W. Beaubier	Income Tax Act	25999.en.md
+2002-4796	2006 TCC 47	Crown Forest Industries Ltd. v. The Queen	2006-02-08	en	fr		2002-4796(IT)G	Joe E. Hershfield	Income Tax Act	27185.en.md

@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3906	2004 TCC 764	Santoro v. The Queen	2004-11-19	en	2001-3906(IT)G	Gerald J. Rip	Income Tax Act	22786.en.md
-2001-3908	2003 TCC 302	Benoit-Otis c. La Reine	2003-04-30	en	2001-3908(IT)I	Louise Lamarre Proulx	Income Tax Act	27200.en.md
-2001-3929		Truman v. The Queen	2003-01-30	en	2001-3929(IT)I	Leslie M. Little	Income Tax Act	25279.en.md
-2001-3940	2004 TCC 702	Commission Scolaire du Fer v. The Queen	2004-10-19	en	2001-3940(GST)G	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	28451.en.md
-2001-3945		1084767 Ontario Inc. v. M.N.R.	2002-05-02	en	2001-3945-EI	Donald G.H. Bowman	Employment Insurance Act	24860.en.md
-2001-3947		Savard v. The Queen	2002-06-21	en	2001-3947-IT-APP	François M. Angers	Income Tax Act	25218.en.md
-2001-3953		Schiavone v. The Queen	2002-02-26	en	2001-3953(IT)APP	Cameron Hugh McArthur	Income Tax Act	22645.en.md
-2001-3957		Jaschinski v. The Queen	2002-06-17	en	2001-3957-IT-I	Cameron Hugh McArthur	Income Tax Act	25378.en.md
-2001-3959		Hare v. The Queen	2002-07-18	en	2001-3959(IT)I	Leslie M. Little	Income Tax Act	22655.en.md
-2001-3973		Murdoch v. The Queen	2002-06-06	en	2001-3973-IT-I	Cameron Hugh McArthur	Income Tax Act	24833.en.md
-2001-3993		Robichaud v. The Queen	2002-04-24	en	2001-3993(IT)I	François M. Angers	Income Tax Act	22548.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3906	2004 TCC 764	Santoro v. The Queen	2004-11-19	en	fr		2001-3906(IT)G	Gerald J. Rip	Income Tax Act	22786.en.md
+2001-3908	2003 TCC 302	Benoit-Otis c. La Reine	2003-04-30	en	fr	fr	2001-3908(IT)I	Louise Lamarre Proulx	Income Tax Act	27200.en.md
+2001-3929		Truman v. The Queen	2003-01-30	en	fr		2001-3929(IT)I	Leslie M. Little	Income Tax Act	25279.en.md
+2001-3940	2004 TCC 702	Commission Scolaire du Fer v. The Queen	2004-10-19	en	fr	fr	2001-3940(GST)G	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	28451.en.md
+2001-3945		1084767 Ontario Inc. v. M.N.R.	2002-05-02	en	fr		2001-3945-EI	Donald G.H. Bowman	Employment Insurance Act	24860.en.md
+2001-3947		Savard v. The Queen	2002-06-21	en	fr	fr	2001-3947-IT-APP	François M. Angers	Income Tax Act	25218.en.md
+2001-3953		Schiavone v. The Queen	2002-02-26	en			2001-3953(IT)APP	Cameron Hugh McArthur	Income Tax Act	22645.en.md
+2001-3957		Jaschinski v. The Queen	2002-06-17	en	fr		2001-3957-IT-I	Cameron Hugh McArthur	Income Tax Act	25378.en.md
+2001-3959		Hare v. The Queen	2002-07-18	en	fr		2001-3959(IT)I	Leslie M. Little	Income Tax Act	22655.en.md
+2001-3973		Murdoch v. The Queen	2002-06-06	en	fr		2001-3973-IT-I	Cameron Hugh McArthur	Income Tax Act	24833.en.md
+2001-3993		Robichaud v. The Queen	2002-04-24	en	fr		2001-3993(IT)I	François M. Angers	Income Tax Act	22548.en.md

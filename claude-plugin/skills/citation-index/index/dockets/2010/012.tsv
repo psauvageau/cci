@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-1210	2013 TCC 49	Marcotte v. The Queen	2013-02-07	en	2010-1210(GST)G	Gerald J. Rip	Part IX of the Excise Tax Act (GST)	31088.en.md
-2010-1216	2010 TCC 631	Waters v. The Queen	2010-12-06	en	2010-1216(IT)I	Georgette Anne Sheridan	Income Tax Act	30111.en.md
-2010-1220	2011 TCC 249	Sage v. The Queen	2011-05-06	en	2010-1220(IT)I	Leslie M. Little	Income Tax Act	30344.en.md
-2010-1252	2011 TCC 211	Richard A. Kanan Corporation v. The Queen	2011-04-15	en	2010-1252(IT)I	Diane Campbell	Income Tax Act	30308.en.md
-2010-1252	2014 TCC 124	Richard A. Kanan Corporation v. The Queen	2014-04-25	en	2010-1252(IT)I	Diane Campbell	Income Tax Act	71349.en.md
-2010-1263	2011 TCC 487	Lamy Gauthier v. M.N.R.	2011-10-18	en	2010-1263(EI)	Alain Tardif	Employment Insurance Act	30552.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-1210	2013 TCC 49	Marcotte v. The Queen	2013-02-07	en	fr	fr	2010-1210(GST)G	Gerald J. Rip	Part IX of the Excise Tax Act (GST)	31088.en.md
+2010-1216	2010 TCC 631	Waters v. The Queen	2010-12-06	en	fr		2010-1216(IT)I	Georgette Anne Sheridan	Income Tax Act	30111.en.md
+2010-1220	2011 TCC 249	Sage v. The Queen	2011-05-06	en	fr		2010-1220(IT)I	Leslie M. Little	Income Tax Act	30344.en.md
+2010-1252	2011 TCC 211	Richard A. Kanan Corporation v. The Queen	2011-04-15	en			2010-1252(IT)I	Diane Campbell	Income Tax Act	30308.en.md
+2010-1252	2014 TCC 124	Richard A. Kanan Corporation v. The Queen	2014-04-25	en	fr		2010-1252(IT)I	Diane Campbell	Income Tax Act	71349.en.md
+2010-1263	2011 TCC 487	Lamy Gauthier v. M.N.R.	2011-10-18	en	fr	fr	2010-1263(EI)	Alain Tardif	Employment Insurance Act	30552.en.md

@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2021-126	2023 TCC 94	AFB Janitorial Services Inc. v. M.N.R.	2023-07-17	en	2021-126(CPP); 2021-143(EI)	David E. Spiro	Canada Pension Plan	521119.en.md
-2021-143	2023 TCC 94	AFB Janitorial Services Inc. v. M.N.R.	2023-07-17	en	2021-126(CPP); 2021-143(EI)	David E. Spiro	Canada Pension Plan	521119.en.md
-2021-185	2026 CCI 184	Monsieur Untel c. M.R.N.	2026-10-26	fr	2021-185(EI)	Sophie Matte	Loi sur l'assurance-emploi	521724.fr.md
-2021-186	2023 TCC 97	Boisselle v. The King	2023-07-10	en	2021-186(IT)G; 2021-187(IT)G	Gabrielle St-Hilaire	Income Tax Act	521118.en.md
-2021-187	2023 TCC 97	Boisselle v. The King	2023-07-10	en	2021-186(IT)G; 2021-187(IT)G	Gabrielle St-Hilaire	Income Tax Act	521118.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2021-126	2023 TCC 94	AFB Janitorial Services Inc. v. M.N.R.	2023-07-17	en	fr		2021-126(CPP); 2021-143(EI)	David E. Spiro	Canada Pension Plan	521119.en.md
+2021-143	2023 TCC 94	AFB Janitorial Services Inc. v. M.N.R.	2023-07-17	en	fr		2021-126(CPP); 2021-143(EI)	David E. Spiro	Canada Pension Plan	521119.en.md
+2021-185	2026 CCI 184	Monsieur Untel c. M.R.N.	2026-10-26	fr			2021-185(EI)	Sophie Matte	Loi sur l'assurance-emploi	521724.fr.md
+2021-186	2023 TCC 97	Boisselle v. The King	2023-07-10	en	fr	fr	2021-186(IT)G; 2021-187(IT)G	Gabrielle St-Hilaire	Income Tax Act	521118.en.md
+2021-187	2023 TCC 97	Boisselle v. The King	2023-07-10	en	fr	fr	2021-186(IT)G; 2021-187(IT)G	Gabrielle St-Hilaire	Income Tax Act	521118.en.md

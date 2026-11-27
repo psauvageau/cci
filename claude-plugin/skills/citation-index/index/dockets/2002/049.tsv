@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-4908	2003 TCC 930	Aguilera c. M.R.N.	2003-12-16	en	2002-4908(EI)	Louise Lamarre Proulx	Employment Insurance Act	25859.en.md
-2002-4913	2006 TCC 449	Bourgault Industries Ltd. v. The Queen	2006-08-04	en	2002-4913(IT)G	Judith Woods	Income Tax Act	25802.en.md
-2002-4916	2003 TCC 517	AJE Productions Inc. v. The Queen	2003-09-04	en	2002-4916(IT)I	Judith Woods	Income Tax Act	24399.en.md
-2002-4932	2004 TCC 201	Anstead v. The Queen	2004-04-02	en	2002-4932(IT)I	Theodore E. Margeson	Income Tax Act	28324.en.md
-2002-4935	2004 TCC 46	Owraki v. The Queen	2004-01-13	en	2002-4935(GST)I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	26732.en.md
-2002-4945	2004 TCC 431	La succession de feu Claude Ménard c. La Reine	2004-06-22	en	2002-4945(IT)I	François M. Angers	Income Tax Act	26460.en.md
-2002-4946	2006 TCC 87	1524994 Ontario Ltd v. The Queen	2006-02-15	en	2002-4946(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	27198.en.md
-2002-4947	2003 TCC 780	Wiffen Financial Services Inc. v. M.N.R.	2003-11-16	en	2002-4947(EI)	Michael J. Bonner	Employment Insurance Act	25509.en.md
-2002-4956	2004 TCC 592	Service v. The Queen	2004-09-16	en	2002-4956(IT)G	Alexander A. Sarchuk	Income Tax Act	26113.en.md
-2002-4958	2003 TCC 658	Hoben v. The Queen	2003-10-24	en	2002-4958(IT)I	Theodore E. Margeson	Income Tax Act	25666.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-4908	2003 TCC 930	Aguilera c. M.R.N.	2003-12-16	en	fr	fr	2002-4908(EI)	Louise Lamarre Proulx	Employment Insurance Act	25859.en.md
+2002-4913	2006 TCC 449	Bourgault Industries Ltd. v. The Queen	2006-08-04	en	fr		2002-4913(IT)G	Judith Woods	Income Tax Act	25802.en.md
+2002-4916	2003 TCC 517	AJE Productions Inc. v. The Queen	2003-09-04	en	fr		2002-4916(IT)I	Judith Woods	Income Tax Act	24399.en.md
+2002-4932	2004 TCC 201	Anstead v. The Queen	2004-04-02	en	fr		2002-4932(IT)I	Theodore E. Margeson	Income Tax Act	28324.en.md
+2002-4935	2004 TCC 46	Owraki v. The Queen	2004-01-13	en	fr		2002-4935(GST)I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	26732.en.md
+2002-4945	2004 TCC 431	La succession de feu Claude Ménard c. La Reine	2004-06-22	en	fr	fr	2002-4945(IT)I	François M. Angers	Income Tax Act	26460.en.md
+2002-4946	2006 TCC 87	1524994 Ontario Ltd v. The Queen	2006-02-15	en	fr		2002-4946(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	27198.en.md
+2002-4947	2003 TCC 780	Wiffen Financial Services Inc. v. M.N.R.	2003-11-16	en	fr		2002-4947(EI)	Michael J. Bonner	Employment Insurance Act	25509.en.md
+2002-4956	2004 TCC 592	Service v. The Queen	2004-09-16	en	fr		2002-4956(IT)G	Alexander A. Sarchuk	Income Tax Act	26113.en.md
+2002-4958	2003 TCC 658	Hoben v. The Queen	2003-10-24	en	fr		2002-4958(IT)I	Theodore E. Margeson	Income Tax Act	25666.en.md

@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-2305	2016 TCC 201	Carpenter v. The Queen	2016-09-09	en	2016-2305(IT)APP	Guy R. Smith	Income Tax Act	180992.en.md
-2016-2313	2019 TCC 179	9194-2359 Québec Inc v. The Queen	2019-08-28	en	2015-3958(GST)G; 2016-2313(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	420943.en.md
-2016-2337	2017 TCC 221	Ciotola v. The Queen	2017-11-02	en	2016-2337(IT)I	Lucie Lamarre	Income Tax Act	300760.en.md
-2016-2339	2020 TCC 11	Tudora v. The Queen	2020-01-27	en	2016-2339(IT)I	Ronald MacPhee	Income Tax Act	460868.en.md
-2016-2360	2017 TCC 114	Danilov v. The Queen	2017-06-20	en	2016-2360(IT)I	Gaston Jorré	Income Tax Act	232216.en.md
-2016-2392	2017 TCC 245	Madamidola v. The Queen	2017-12-06	en	2016-2392(IT)I	Campbell J. Miller	Income Tax Act	302049.en.md
-2016-2394	2017 TCC 195	Ahmad v. The Queen	2017-09-29	en	2016-2394(GST)I	Bruce Russell	Part IX of the Excise Tax Act (GST)	235709.en.md
-2016-2396	2017 TCC 188	Cook v. The Queen	2017-09-26	en	2016-2396(IT)I	Bruce Russell	Income Tax Act	235341.en.md
-2016-2397	2019 TCC 2	King v. The Queen	2019-01-09	en	2016-2397(IT)G	Kathleen T. Lyons	Income Tax Act	360973.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-2305	2016 TCC 201	Carpenter v. The Queen	2016-09-09	en	fr		2016-2305(IT)APP	Guy R. Smith	Income Tax Act	180992.en.md
+2016-2313	2019 TCC 179	9194-2359 Québec Inc v. The Queen	2019-08-28	en	fr	fr	2015-3958(GST)G; 2016-2313(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	420943.en.md
+2016-2337	2017 TCC 221	Ciotola v. The Queen	2017-11-02	en	fr		2016-2337(IT)I	Lucie Lamarre	Income Tax Act	300760.en.md
+2016-2339	2020 TCC 11	Tudora v. The Queen	2020-01-27	en	fr		2016-2339(IT)I	Ronald MacPhee	Income Tax Act	460868.en.md
+2016-2360	2017 TCC 114	Danilov v. The Queen	2017-06-20	en	fr		2016-2360(IT)I	Gaston Jorré	Income Tax Act	232216.en.md
+2016-2392	2017 TCC 245	Madamidola v. The Queen	2017-12-06	en	fr		2016-2392(IT)I	Campbell J. Miller	Income Tax Act	302049.en.md
+2016-2394	2017 TCC 195	Ahmad v. The Queen	2017-09-29	en	fr		2016-2394(GST)I	Bruce Russell	Part IX of the Excise Tax Act (GST)	235709.en.md
+2016-2396	2017 TCC 188	Cook v. The Queen	2017-09-26	en	fr		2016-2396(IT)I	Bruce Russell	Income Tax Act	235341.en.md
+2016-2397	2019 TCC 2	King v. The Queen	2019-01-09	en	fr		2016-2397(IT)G	Kathleen T. Lyons	Income Tax Act	360973.en.md

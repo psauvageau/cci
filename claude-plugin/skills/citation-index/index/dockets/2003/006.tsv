@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-602	2003 TCC 649	S.R. v. The Queen	2003-09-02	en	2003-602(IT)I	Michael J. Bonner	Income Tax Act	22828.en.md
-2003-607	2005 TCC 234	Rouleau c. La Reine	2005-10-24	en	2003-607(IT)G	Paul Bédard	Income Tax Act	27074.en.md
-2003-608	2003 TCC 583	Brideau v. M.N.R.	2003-10-17	en	2003-608(EI)	Sylvio J. Savoie	Employment Insurance Act	26182.en.md
-2003-609	2006 TCC 289	Carrière v. The Queen	2006-06-05	en	2003-609(IT)I	Paul Bédard	Income Tax Act	26188.en.md
-2003-611	2004 TCC 31	PRW Graphic Group Inc. v. M.N.R.	2004-01-30	en	2003-611(EI)	William E. MacLatchy	Employment Insurance Act	26411.en.md
-2003-615		Beaudoin v. The Queen	2004-03-03	en	2003-615(IT)I	François M. Angers	Income Tax Act	27699.en.md
-2003-628	2003 TCC 611	Spuehler v. The Queen	2003-09-03	en	2003-628(IT)I	Alexander A. Sarchuk	Income Tax Act	25877.en.md
-2003-633	2003 TCC 883	Messagerie VDL Inc. v. M.N.R.	2003-12-08	en	2003-633(EI)	Pierre R. Dussault	Employment Insurance Act	26183.en.md
-2003-639	2004 TCC 89	Dufresne c. La Reine	2004-05-05	en	2003-639(IT)I	Paul Bédard	Income Tax Act	27056.en.md
-2003-640	2004 TCC 348	Armstrong v. The Queen	2004-05-26	en	2003-640(IT)I	David W. Beaubier	Income Tax Act	26475.en.md
-2003-645	2003 TCC 512	Von Teichman v. The Queen	2003-09-05	en	2003-645(IT)G	Judith Woods	Income Tax Act	25590.en.md
-2003-648	2005 TCC 329	Venneri v. The Queen	2005-05-20	en	2003-648(IT)G	Pierre R. Dussault	Income Tax Act	27903.en.md
-2003-654	2004 TCC 43	Bousfield v. The Queen	2004-01-26	en	2003-654(IT)I	Cameron Hugh McArthur	Income Tax Act	25659.en.md
-2003-663	2003 TCC 663	Lehoux v. M.N.R.	2003-10-07	en	2003-663(EI)	Jerome F. Somers	Employment Insurance Act	28117.en.md
-2003-688	2005 TCC 800	Peron v. M.N.R.	2005-12-21	en	2003-688(EI)	Lucie Lamarre	Employment Insurance Act	27882.en.md
-2003-697	2003 TCC 812	Extra-Kleen Inc. v. M.N.R.	2003-11-13	en	2003-697(EI)	Cameron Hugh McArthur	Employment Insurance Act	28156.en.md
-2003-698	2003 TCC 599	The Estate of the Late Aline Miner c/o Dale Miner v. The Queen	2003-10-03	en	2003-698(IT)I	Judith Woods	Income Tax Act	26661.en.md
-2003-699	2006 TCC 306	Petric v. The Queen	2006-05-31	en	2003-699(IT)G	Lucie Lamarre	Income Tax Act	27105.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-602	2003 TCC 649	S.R. v. The Queen	2003-09-02	en	fr		2003-602(IT)I	Michael J. Bonner	Income Tax Act	22828.en.md
+2003-607	2005 TCC 234	Rouleau c. La Reine	2005-10-24	en	fr	fr	2003-607(IT)G	Paul Bédard	Income Tax Act	27074.en.md
+2003-608	2003 TCC 583	Brideau v. M.N.R.	2003-10-17	en	fr		2003-608(EI)	Sylvio J. Savoie	Employment Insurance Act	26182.en.md
+2003-609	2006 TCC 289	Carrière v. The Queen	2006-06-05	en	fr	fr	2003-609(IT)I	Paul Bédard	Income Tax Act	26188.en.md
+2003-611	2004 TCC 31	PRW Graphic Group Inc. v. M.N.R.	2004-01-30	en	fr		2003-611(EI)	William E. MacLatchy	Employment Insurance Act	26411.en.md
+2003-615		Beaudoin v. The Queen	2004-03-03	en	fr	fr	2003-615(IT)I	François M. Angers	Income Tax Act	27699.en.md
+2003-628	2003 TCC 611	Spuehler v. The Queen	2003-09-03	en	fr		2003-628(IT)I	Alexander A. Sarchuk	Income Tax Act	25877.en.md
+2003-633	2003 TCC 883	Messagerie VDL Inc. v. M.N.R.	2003-12-08	en	fr	fr	2003-633(EI)	Pierre R. Dussault	Employment Insurance Act	26183.en.md
+2003-639	2004 TCC 89	Dufresne c. La Reine	2004-05-05	en	fr	fr	2003-639(IT)I	Paul Bédard	Income Tax Act	27056.en.md
+2003-640	2004 TCC 348	Armstrong v. The Queen	2004-05-26	en	fr		2003-640(IT)I	David W. Beaubier	Income Tax Act	26475.en.md
+2003-645	2003 TCC 512	Von Teichman v. The Queen	2003-09-05	en	fr		2003-645(IT)G	Judith Woods	Income Tax Act	25590.en.md
+2003-648	2005 TCC 329	Venneri v. The Queen	2005-05-20	en	fr	fr	2003-648(IT)G	Pierre R. Dussault	Income Tax Act	27903.en.md
+2003-654	2004 TCC 43	Bousfield v. The Queen	2004-01-26	en	fr		2003-654(IT)I	Cameron Hugh McArthur	Income Tax Act	25659.en.md
+2003-663	2003 TCC 663	Lehoux v. M.N.R.	2003-10-07	en	fr	fr	2003-663(EI)	Jerome F. Somers	Employment Insurance Act	28117.en.md
+2003-688	2005 TCC 800	Peron v. M.N.R.	2005-12-21	en	fr		2003-688(EI)	Lucie Lamarre	Employment Insurance Act	27882.en.md
+2003-697	2003 TCC 812	Extra-Kleen Inc. v. M.N.R.	2003-11-13	en	fr	fr	2003-697(EI)	Cameron Hugh McArthur	Employment Insurance Act	28156.en.md
+2003-698	2003 TCC 599	The Estate of the Late Aline Miner c/o Dale Miner v. The Queen	2003-10-03	en	fr		2003-698(IT)I	Judith Woods	Income Tax Act	26661.en.md
+2003-699	2006 TCC 306	Petric v. The Queen	2006-05-31	en	fr		2003-699(IT)G	Lucie Lamarre	Income Tax Act	27105.en.md

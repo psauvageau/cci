@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-2905	2012 TCC 13	Le Conseil Atlantique du Canada -The Atlantic Council of Canada v. M.N.R.	2011-12-22	en	2010-2905(EI); 2010-2933(CPP)	Johanne D’Auray	Employment Insurance Act	30655.en.md
-2010-2909	2011 TCC 511	Roy v. The Queen	2011-11-07	en	2010-2909(IT)I	Paul Bédard	Income Tax Act	30582.en.md
-2010-2919	2011 TCC 382	Hanna v. The Queen	2011-06-02	en	2010-2919(IT)I; 2010-3182(IT)I	Diane Campbell	Income Tax Act	30470.en.md
-2010-2933	2012 TCC 13	Le Conseil Atlantique du Canada -The Atlantic Council of Canada v. M.N.R.	2011-12-22	en	2010-2905(EI); 2010-2933(CPP)	Johanne D’Auray	Employment Insurance Act	30655.en.md
-2010-2938	2011 TCC 217	Norman v. M.N.R.	2011-04-19	en	2010-2938(CPP)	Judith Woods	Canada Pension Plan	30312.en.md
-2010-2986	2012 TCC 18	Bégin v. The Queen	2012-01-12	en	2010-2986(IT)I	Johanne D’Auray	Income Tax Act	30666.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-2905	2012 TCC 13	Le Conseil Atlantique du Canada -The Atlantic Council of Canada v. M.N.R.	2011-12-22	en	fr		2010-2905(EI); 2010-2933(CPP)	Johanne D’Auray	Employment Insurance Act	30655.en.md
+2010-2909	2011 TCC 511	Roy v. The Queen	2011-11-07	en	fr	fr	2010-2909(IT)I	Paul Bédard	Income Tax Act	30582.en.md
+2010-2919	2011 TCC 382	Hanna v. The Queen	2011-06-02	en	fr		2010-2919(IT)I; 2010-3182(IT)I	Diane Campbell	Income Tax Act	30470.en.md
+2010-2933	2012 TCC 13	Le Conseil Atlantique du Canada -The Atlantic Council of Canada v. M.N.R.	2011-12-22	en	fr		2010-2905(EI); 2010-2933(CPP)	Johanne D’Auray	Employment Insurance Act	30655.en.md
+2010-2938	2011 TCC 217	Norman v. M.N.R.	2011-04-19	en	fr		2010-2938(CPP)	Judith Woods	Canada Pension Plan	30312.en.md
+2010-2986	2012 TCC 18	Bégin v. The Queen	2012-01-12	en	fr	fr	2010-2986(IT)I	Johanne D’Auray	Income Tax Act	30666.en.md

@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-1608	2010 TCC 105	Harland v. The Queen	2010-02-22	en	2009-1608(IT)I	Valerie A. Miller	Income Tax Act	29657.en.md
-2009-1626	2011 TCC 128	Craigmyle v. M.N.R.	2011-05-04	en	2009-1626(EI)	Leslie M. Little	Employment Insurance Act	30237.en.md
-2009-1638	2010 TCC 346	Sunatori v. The Queen	2010-06-25	en	2009-1638(IT)I	Joe E. Hershfield	Income Tax Act	29877.en.md
-2009-1659	2010 TCC 318	Cudmore v. The Queen	2010-06-16	en	2009-1659(IT)G	Joe E. Hershfield	Income Tax Act	29850.en.md
-2009-1660	2011 TCC 327	Rémillard v. The Queen	2011-06-29	en	2009-1660(IT)G	Cameron Hugh McArthur	Income Tax Act	30421.en.md
-2009-1669	2010 TCC 57	Mastronardi v. The Queen	2010-02-01	en	2009-1669(IT)G; 2009-1670(IT)G	Diane Campbell	Income Tax Act	29624.en.md
-2009-1670	2010 TCC 57	Mastronardi v. The Queen	2010-02-01	en	2009-1669(IT)G; 2009-1670(IT)G	Diane Campbell	Income Tax Act	29624.en.md
-2009-1671	2010 TCC 511	Goyer v. The Queen	2010-11-02	en	2009-1671(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	30055.en.md
-2009-1675	2010 TCC 299	Hungerson v. The Queen	2010-06-02	en	2009-1675(IT)I	Leslie M. Little	Income Tax Act	29826.en.md
-2009-1680	2010 TCC 523	Jenner v. The Queen	2010-10-14	en	2009-1680(IT)I	Alain Tardif	Income Tax Act	30015.en.md
-2009-1687	2010 TCC 564	Murphy v. The Queen	2010-11-04	en	2009-1687(IT)I	Valerie A. Miller	Income Tax Act	30062.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-1608	2010 TCC 105	Harland v. The Queen	2010-02-22	en	fr		2009-1608(IT)I	Valerie A. Miller	Income Tax Act	29657.en.md
+2009-1626	2011 TCC 128	Craigmyle v. M.N.R.	2011-05-04	en	fr		2009-1626(EI)	Leslie M. Little	Employment Insurance Act	30237.en.md
+2009-1638	2010 TCC 346	Sunatori v. The Queen	2010-06-25	en	fr		2009-1638(IT)I	Joe E. Hershfield	Income Tax Act	29877.en.md
+2009-1659	2010 TCC 318	Cudmore v. The Queen	2010-06-16	en			2009-1659(IT)G	Joe E. Hershfield	Income Tax Act	29850.en.md
+2009-1660	2011 TCC 327	Rémillard v. The Queen	2011-06-29	en	fr	fr	2009-1660(IT)G	Cameron Hugh McArthur	Income Tax Act	30421.en.md
+2009-1669	2010 TCC 57	Mastronardi v. The Queen	2010-02-01	en			2009-1669(IT)G; 2009-1670(IT)G	Diane Campbell	Income Tax Act	29624.en.md
+2009-1670	2010 TCC 57	Mastronardi v. The Queen	2010-02-01	en			2009-1669(IT)G; 2009-1670(IT)G	Diane Campbell	Income Tax Act	29624.en.md
+2009-1671	2010 TCC 511	Goyer v. The Queen	2010-11-02	en	fr	fr	2009-1671(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	30055.en.md
+2009-1675	2010 TCC 299	Hungerson v. The Queen	2010-06-02	en	fr		2009-1675(IT)I	Leslie M. Little	Income Tax Act	29826.en.md
+2009-1680	2010 TCC 523	Jenner v. The Queen	2010-10-14	en	fr	fr	2009-1680(IT)I	Alain Tardif	Income Tax Act	30015.en.md
+2009-1687	2010 TCC 564	Murphy v. The Queen	2010-11-04	en	fr		2009-1687(IT)I	Valerie A. Miller	Income Tax Act	30062.en.md

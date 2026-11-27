@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-1	2013 TCC 216	Fisher v. The Queen	2013-07-11	en	2011-1(IT)G	Brent Paris	Income Tax Act	31240.en.md
-2011-16	2011 TCC 490	Cavalier Land Ltd. v. M.N.R.	2011-10-19	en	2011-16(EI); 2011-17(CPP)	Dwayne W. Rowe	Employment Insurance Act	30556.en.md
-2011-17	2011 TCC 490	Cavalier Land Ltd. v. M.N.R.	2011-10-19	en	2011-16(EI); 2011-17(CPP)	Dwayne W. Rowe	Employment Insurance Act	30556.en.md
-2011-5	2011 CCI 519	Drouin c. La Reine	2011-11-10	fr	2011-5(IT)G	Lucie Lamarre	Loi de l'impôt sur le revenu	30604.fr.md
-2011-5	2011 TCC 425	Drouin v. The Queen	2011-09-14	en	2011-5(IT)G	Lucie Lamarre	Income Tax Act	30607.en.md
-2011-5	2012 TCC 94	Drouin v. The Queen	2012-02-27	en	2011-5(IT)G	Paul Bédard		30751.en.md
-2011-5	2013 TCC 139	Drouin v. The Queen	2013-10-17	en	2011-5(IT)G	Paul Bédard	Income Tax Act	31181.en.md
-2011-66	2011 TCC 329	Lowry v. The Queen	2011-07-05	en	2011-66(IT)I	Wyman W. Webb	Income Tax Act	30430.en.md
-2011-67	2012 TCC 255	Blackburn Radio Inc. v. The Queen	2012-07-16	en	2011-67(IT)G	Judith Woods	Income Tax Act	30882.en.md
-2011-67	2013 TCC 98	Blackburn Radio Inc. v. The Queen	2013-02-05	en	2011-67(IT)G	Judith Woods	Income Tax Act	31133.en.md
-2011-79	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
-2011-80	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
-2011-86	2011 TCC 344	Chénard v. The Queen	2011-07-08	en	2011-86(IT)APP	Brent Paris	Income Tax Act	30445.en.md
-2011-86	2012 TCC 211	Chénard v. The Queen	2012-06-12	en	2011-86(IT)I	Paul Bédard	Income Tax Act	30844.en.md
-2011-94	2011 TCC 302	Boucher v. M.R.N.	2011-06-16	en	2011-94(EI)	Brent Paris	Employment Insurance Act	30389.en.md
-2011-96	2011 TCC 562	Eirikson v. The Queen	2011-12-09	en	2011-96(GST)I	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	30640.en.md
-2011-98	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
-2011-99	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-1	2013 TCC 216	Fisher v. The Queen	2013-07-11	en	fr		2011-1(IT)G	Brent Paris	Income Tax Act	31240.en.md
+2011-16	2011 TCC 490	Cavalier Land Ltd. v. M.N.R.	2011-10-19	en	fr		2011-16(EI); 2011-17(CPP)	Dwayne W. Rowe	Employment Insurance Act	30556.en.md
+2011-17	2011 TCC 490	Cavalier Land Ltd. v. M.N.R.	2011-10-19	en	fr		2011-16(EI); 2011-17(CPP)	Dwayne W. Rowe	Employment Insurance Act	30556.en.md
+2011-5	2011 CCI 519	Drouin c. La Reine	2011-11-10	fr			2011-5(IT)G	Lucie Lamarre	Loi de l'impôt sur le revenu	30604.fr.md
+2011-5	2011 TCC 425	Drouin v. The Queen	2011-09-14	en	fr	fr	2011-5(IT)G	Lucie Lamarre	Income Tax Act	30607.en.md
+2011-5	2012 TCC 94	Drouin v. The Queen	2012-02-27	en	fr	fr	2011-5(IT)G	Paul Bédard		30751.en.md
+2011-5	2013 TCC 139	Drouin v. The Queen	2013-10-17	en	fr	fr	2011-5(IT)G	Paul Bédard	Income Tax Act	31181.en.md
+2011-66	2011 TCC 329	Lowry v. The Queen	2011-07-05	en	fr		2011-66(IT)I	Wyman W. Webb	Income Tax Act	30430.en.md
+2011-67	2012 TCC 255	Blackburn Radio Inc. v. The Queen	2012-07-16	en	fr		2011-67(IT)G	Judith Woods	Income Tax Act	30882.en.md
+2011-67	2013 TCC 98	Blackburn Radio Inc. v. The Queen	2013-02-05	en	fr		2011-67(IT)G	Judith Woods	Income Tax Act	31133.en.md
+2011-79	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	fr		2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
+2011-80	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	fr		2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
+2011-86	2011 TCC 344	Chénard v. The Queen	2011-07-08	en	fr	fr	2011-86(IT)APP	Brent Paris	Income Tax Act	30445.en.md
+2011-86	2012 TCC 211	Chénard v. The Queen	2012-06-12	en	fr	fr	2011-86(IT)I	Paul Bédard	Income Tax Act	30844.en.md
+2011-94	2011 TCC 302	Boucher v. M.R.N.	2011-06-16	en	fr	fr	2011-94(EI)	Brent Paris	Employment Insurance Act	30389.en.md
+2011-96	2011 TCC 562	Eirikson v. The Queen	2011-12-09	en	fr		2011-96(GST)I	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	30640.en.md
+2011-98	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	fr		2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md
+2011-99	2012 TCC 150	A&T Tire & Wheel Limited v. M.N.R.	2012-05-08	en	fr		2011-105(CPP); 2011-106(EI); 2011-107(EI); 2011‑113(EI); 2011-124(EI); 2011-125(CPP); 2011-79(CPP); 2011-80(CPP); 2011-98(CPP); 2011-99(EI)	Robert James Hogan	Employment Insurance Act	30794.en.md

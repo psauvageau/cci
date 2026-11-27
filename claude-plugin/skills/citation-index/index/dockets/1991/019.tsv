@@ -1,3 +1,3 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1991-1946		Belchetz v. The Queen	1997-11-13	en	91-1946-IT-G	Peter Dean Hamlyn	Income Tax Act	23044.en.md
-1991-1946	2014 TCC 1	Garber v. The Queen	2014-01-07	en	2004-2787(IT)G; 91-1816(IT)G; 91-1946(IT)G; 91-509(IT)G	Eugene P. Rossiter	Income Tax Act	65881.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1991-1946		Belchetz v. The Queen	1997-11-13	en	fr		91-1946-IT-G	Peter Dean Hamlyn	Income Tax Act	23044.en.md
+1991-1946	2014 TCC 1	Garber v. The Queen	2014-01-07	en	fr		2004-2787(IT)G; 91-1816(IT)G; 91-1946(IT)G; 91-509(IT)G	Eugene P. Rossiter	Income Tax Act	65881.en.md

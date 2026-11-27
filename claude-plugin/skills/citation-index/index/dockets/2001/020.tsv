@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-2003		Starr v. The Queen	2001-12-27	en	2001-2003-IT-I	David W. Beaubier	Income Tax Act	25365.en.md
-2001-2004		Thibault v. The Queen	2002-06-21	en	2001-2004-IT-I	Pierre R. Dussault	Income Tax Act	25219.en.md
-2001-2006	2006 TCC 308	Boily v. The Queen	2006-05-31	en	2001-2006(IT)G	Louise Lamarre Proulx	Income Tax Act	26711.en.md
-2001-2007	2006 TCC 35	Mark v. The Queen	2006-01-19	en	2001-2007(IT)G	Cameron Hugh McArthur	Income Tax Act	26850.en.md
-2001-2008	2003 TCC 20	Freer v. The Queen	2003-02-05	en	2001-2008(GST)G	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	26304.en.md
-2001-2022	2003 TCC 726	Dallas v. The Queen	2003-12-12	en	2001-2022(IT)G	Gordon Teskey	Income Tax Act	25564.en.md
-2001-2037		Mikhail v. The Queen	2002-03-21	en	2001-2037-IT-I	Joe E. Hershfield	Income Tax Act	24832.en.md
-2001-2038		Edible What Candy Corporation v. The Queen	2002-03-25	en	2001-2038(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	22563.en.md
-2001-2039	2004 TCC 42	Walchuk v. The Queen	2004-01-16	en	2001-2039(IT)G	Campbell J. Miller	Income Tax Act	26920.en.md
-2001-2041	2004 TCC 100	Dipede v. The Queen	2004-02-05	en	2001-2041(GST)G	Theodore E. Margeson	Income Tax Act; Part IX of the Excise Tax Act (GST)	27705.en.md
-2001-2050	2004 TCC 733	Facchini v. The Queen	2004-11-10	en	2001-2050(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	25857.en.md
-2001-2051	2004 TCC 595	Hammill v. The Queen	2004-09-13	en	2001-2051(IT)G	Theodore E. Margeson	Income Tax Act	26069.en.md
-2001-2060		Webster v. The Queen	2002-12-27	en	2001-2060(IT)G	Michael J. Bonner	Income Tax Act	22774.en.md
-2001-2060	2005 TCC 804	Webster v. The Queen	2005-12-21	en	2001-2060(IT)G	David W. Beaubier	Income Tax Act	27032.en.md
-2001-2062		Ambury v. The Queen	2002-07-19	en	2001-2062-IT-I	Eric A. Bowie	Income Tax Act	25146.en.md
-2001-2079		Austin v. The Queen	2001-11-16	en	2001-2079-IT-I	Cameron Hugh McArthur	Income Tax Act	24792.en.md
-2001-2083	2005 TCC 776	Excell Duct Cleaning Inc. v. The Queen	2005-12-06	en	2001-2083(IT)G	Diane Campbell	Income Tax Act	26675.en.md
-2001-2091		Louie v. The Queen	2002-07-22	en	2001-2091(IT)I	Terrence O'Connor	Income Tax Act	22656.en.md
-2001-2098	2006 TCC 149	Gill v. M.N.R.	2006-06-16	en	2001-2098(EI)	Dwayne W. Rowe	Employment Insurance Act	27138.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-2003		Starr v. The Queen	2001-12-27	en	fr		2001-2003-IT-I	David W. Beaubier	Income Tax Act	25365.en.md
+2001-2004		Thibault v. The Queen	2002-06-21	en	fr	fr	2001-2004-IT-I	Pierre R. Dussault	Income Tax Act	25219.en.md
+2001-2006	2006 TCC 308	Boily v. The Queen	2006-05-31	en	fr	fr	2001-2006(IT)G	Louise Lamarre Proulx	Income Tax Act	26711.en.md
+2001-2007	2006 TCC 35	Mark v. The Queen	2006-01-19	en	fr		2001-2007(IT)G	Cameron Hugh McArthur	Income Tax Act	26850.en.md
+2001-2008	2003 TCC 20	Freer v. The Queen	2003-02-05	en	fr		2001-2008(GST)G	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	26304.en.md
+2001-2022	2003 TCC 726	Dallas v. The Queen	2003-12-12	en	fr		2001-2022(IT)G	Gordon Teskey	Income Tax Act	25564.en.md
+2001-2037		Mikhail v. The Queen	2002-03-21	en	fr		2001-2037-IT-I	Joe E. Hershfield	Income Tax Act	24832.en.md
+2001-2038		Edible What Candy Corporation v. The Queen	2002-03-25	en	fr		2001-2038(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	22563.en.md
+2001-2039	2004 TCC 42	Walchuk v. The Queen	2004-01-16	en	fr		2001-2039(IT)G	Campbell J. Miller	Income Tax Act	26920.en.md
+2001-2041	2004 TCC 100	Dipede v. The Queen	2004-02-05	en	fr		2001-2041(GST)G	Theodore E. Margeson	Income Tax Act; Part IX of the Excise Tax Act (GST)	27705.en.md
+2001-2050	2004 TCC 733	Facchini v. The Queen	2004-11-10	en	fr		2001-2050(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	25857.en.md
+2001-2051	2004 TCC 595	Hammill v. The Queen	2004-09-13	en	fr		2001-2051(IT)G	Theodore E. Margeson	Income Tax Act	26069.en.md
+2001-2060		Webster v. The Queen	2002-12-27	en	fr		2001-2060(IT)G	Michael J. Bonner	Income Tax Act	22774.en.md
+2001-2060	2005 TCC 804	Webster v. The Queen	2005-12-21	en	fr		2001-2060(IT)G	David W. Beaubier	Income Tax Act	27032.en.md
+2001-2062		Ambury v. The Queen	2002-07-19	en	fr		2001-2062-IT-I	Eric A. Bowie	Income Tax Act	25146.en.md
+2001-2079		Austin v. The Queen	2001-11-16	en	fr		2001-2079-IT-I	Cameron Hugh McArthur	Income Tax Act	24792.en.md
+2001-2083	2005 TCC 776	Excell Duct Cleaning Inc. v. The Queen	2005-12-06	en	fr		2001-2083(IT)G	Diane Campbell	Income Tax Act	26675.en.md
+2001-2091		Louie v. The Queen	2002-07-22	en	fr		2001-2091(IT)I	Terrence O'Connor	Income Tax Act	22656.en.md
+2001-2098	2006 TCC 149	Gill v. M.N.R.	2006-06-16	en	fr		2001-2098(EI)	Dwayne W. Rowe	Employment Insurance Act	27138.en.md

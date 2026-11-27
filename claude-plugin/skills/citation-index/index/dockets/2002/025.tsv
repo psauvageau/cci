@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-2504	2003 TCC 203	Poulin c. La Reine	2003-04-15	en	2002-2504(IT)I	Louise Lamarre Proulx	Income Tax Act	26754.en.md
-2002-2505		Singh v. The Queen	2003-01-28	en	2002-2505(IT)I	Donald G.H. Bowman	Income Tax Act	29004.en.md
-2002-2532	2003 TCC 345	Sukhdeo v. The Queen	2003-05-20	en	2002-2532(IT)I	David W. Beaubier	Income Tax Act	25983.en.md
-2002-2548	2003 TCC 536	Potvin v. M.N.R.	2003-08-12	en	2002-2548(EI)	Jerome F. Somers	Employment Insurance Act	28078.en.md
-2002-2555	2004 TCC 363	Gray v. The Queen	2004-05-12	en	2002-2555(IT)G	David W. Beaubier	Income Tax Act	28340.en.md
-2002-2561	2003 TCC 55	Lelievre and Falardeau v. M.N.R.	2003-03-04	en	2002-2561(EI)	Jerome F. Somers	Employment Insurance Act	27920.en.md
-2002-2581	2003 TCC 105	Laurie v. The Queen	2003-04-03	en	2002-2581(IT)I	Cameron Hugh McArthur	Income Tax Act	22824.en.md
-2002-2594	2004 TCC 287	Desjardins v. M.N.R.	2004-04-08	en	2002-2594(EI)	Georgette Anne Sheridan	Employment Insurance Act	28331.en.md
-2002-2597	2003 TCC 346	Fletcher v. The Queen	2003-05-20	en	2002-2597(IT)I	David W. Beaubier	Income Tax Act	26007.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-2504	2003 TCC 203	Poulin c. La Reine	2003-04-15	en	fr	fr	2002-2504(IT)I	Louise Lamarre Proulx	Income Tax Act	26754.en.md
+2002-2505		Singh v. The Queen	2003-01-28	en	fr		2002-2505(IT)I	Donald G.H. Bowman	Income Tax Act	29004.en.md
+2002-2532	2003 TCC 345	Sukhdeo v. The Queen	2003-05-20	en	fr		2002-2532(IT)I	David W. Beaubier	Income Tax Act	25983.en.md
+2002-2548	2003 TCC 536	Potvin v. M.N.R.	2003-08-12	en	fr	fr	2002-2548(EI)	Jerome F. Somers	Employment Insurance Act	28078.en.md
+2002-2555	2004 TCC 363	Gray v. The Queen	2004-05-12	en	fr		2002-2555(IT)G	David W. Beaubier	Income Tax Act	28340.en.md
+2002-2561	2003 TCC 55	Lelievre and Falardeau v. M.N.R.	2003-03-04	en	fr	fr	2002-2561(EI)	Jerome F. Somers	Employment Insurance Act	27920.en.md
+2002-2581	2003 TCC 105	Laurie v. The Queen	2003-04-03	en	fr		2002-2581(IT)I	Cameron Hugh McArthur	Income Tax Act	22824.en.md
+2002-2594	2004 TCC 287	Desjardins v. M.N.R.	2004-04-08	en	fr		2002-2594(EI)	Georgette Anne Sheridan	Employment Insurance Act	28331.en.md
+2002-2597	2003 TCC 346	Fletcher v. The Queen	2003-05-20	en	fr		2002-2597(IT)I	David W. Beaubier	Income Tax Act	26007.en.md

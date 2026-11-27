@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-3010	2015 TCC 162	Blain v. M.N.R.	2015-06-24	en	2013-3010(EI)	Dominique Lafleur	Employment Insurance Act	110354.en.md
-2013-3018	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
-2013-3019	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
-2013-3028	2016 TCC 172	Rio Tinto Alcan Inc. v. The Queen	2016-07-15	en	2012 4808(IT)G; 2013-3028(IT)G	Robert James Hogan	Income Tax Act	146037.en.md
-2013-3028	2016 TCC 258	Rio Tinto Alcan Inc. v. The Queen	2016-11-10	en	2012-4808(IT)G; 2013-3028(IT)G	Robert James Hogan	Income Tax Act	229931.en.md
-2013-3038	2014 TCC 97	Bush v. The Queen	2014-03-26	en	2013-3038(IT)APP	Judith Woods	Income Tax Act	68860.en.md
-2013-3045	2014 TCC 18	Affordable Sign Service Ltd v. The Queen	2014-01-15	en	2013-3045(IT)I	Judith Woods	Income Tax Act	66429.en.md
-2013-3068	2014 TCC 189	1165632 Ontario Limited v. The Queen	2014-06-05	en	2013-3068(IT)I; 2013-3069(IT)I	Judith Woods	Income Tax Act	72962.en.md
-2013-3069	2014 TCC 189	1165632 Ontario Limited v. The Queen	2014-06-05	en	2013-3068(IT)I; 2013-3069(IT)I	Judith Woods	Income Tax Act	72962.en.md
-2013-3075	2015 TCC 265	Bueti v. The Queen	2015-10-29	en	2013-3075(IT)G; et 2013-3076(IT)G	John R. Owen	Income Tax Act	126284.en.md
-2013-3076	2015 TCC 265	Bueti v. The Queen	2015-10-29	en	2013-3075(IT)G; et 2013-3076(IT)G	John R. Owen	Income Tax Act	126284.en.md
-2013-3079	2016 TCC 88	Godin v. M.N.R.	2016-04-15	en	2013-1220(EI); 2013-1271(EI); 2013-1994(EI); 2013-1996(CPP); 2013-1998(EI); 2013-2361(EI); 2013-3079(EI); 2013-3080(CPP)	Réal Favreau	Employment Insurance Act	143685.en.md
-2013-3080	2016 TCC 88	Godin v. M.N.R.	2016-04-15	en	2013-1220(EI); 2013-1271(EI); 2013-1994(EI); 2013-1996(CPP); 2013-1998(EI); 2013-2361(EI); 2013-3079(EI); 2013-3080(CPP)	Réal Favreau	Employment Insurance Act	143685.en.md
-2013-3099	2016 TCC 61	Tse-Lam v. The Queen	2016-03-10	en	2013-2522(IT)G; 2013­3099(IT)I	Randall S. Bocock	Income Tax Act	142988.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-3010	2015 TCC 162	Blain v. M.N.R.	2015-06-24	en	fr	fr	2013-3010(EI)	Dominique Lafleur	Employment Insurance Act	110354.en.md
+2013-3018	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	fr		2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
+2013-3019	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	fr		2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
+2013-3028	2016 TCC 172	Rio Tinto Alcan Inc. v. The Queen	2016-07-15	en	fr		2012 4808(IT)G; 2013-3028(IT)G	Robert James Hogan	Income Tax Act	146037.en.md
+2013-3028	2016 TCC 258	Rio Tinto Alcan Inc. v. The Queen	2016-11-10	en	fr		2012-4808(IT)G; 2013-3028(IT)G	Robert James Hogan	Income Tax Act	229931.en.md
+2013-3038	2014 TCC 97	Bush v. The Queen	2014-03-26	en	fr		2013-3038(IT)APP	Judith Woods	Income Tax Act	68860.en.md
+2013-3045	2014 TCC 18	Affordable Sign Service Ltd v. The Queen	2014-01-15	en	fr		2013-3045(IT)I	Judith Woods	Income Tax Act	66429.en.md
+2013-3068	2014 TCC 189	1165632 Ontario Limited v. The Queen	2014-06-05	en	fr		2013-3068(IT)I; 2013-3069(IT)I	Judith Woods	Income Tax Act	72962.en.md
+2013-3069	2014 TCC 189	1165632 Ontario Limited v. The Queen	2014-06-05	en	fr		2013-3068(IT)I; 2013-3069(IT)I	Judith Woods	Income Tax Act	72962.en.md
+2013-3075	2015 TCC 265	Bueti v. The Queen	2015-10-29	en	fr		2013-3075(IT)G; et 2013-3076(IT)G	John R. Owen	Income Tax Act	126284.en.md
+2013-3076	2015 TCC 265	Bueti v. The Queen	2015-10-29	en	fr		2013-3075(IT)G; et 2013-3076(IT)G	John R. Owen	Income Tax Act	126284.en.md
+2013-3079	2016 TCC 88	Godin v. M.N.R.	2016-04-15	en	fr		2013-1220(EI); 2013-1271(EI); 2013-1994(EI); 2013-1996(CPP); 2013-1998(EI); 2013-2361(EI); 2013-3079(EI); 2013-3080(CPP)	Réal Favreau	Employment Insurance Act	143685.en.md
+2013-3080	2016 TCC 88	Godin v. M.N.R.	2016-04-15	en	fr		2013-1220(EI); 2013-1271(EI); 2013-1994(EI); 2013-1996(CPP); 2013-1998(EI); 2013-2361(EI); 2013-3079(EI); 2013-3080(CPP)	Réal Favreau	Employment Insurance Act	143685.en.md
+2013-3099	2016 TCC 61	Tse-Lam v. The Queen	2016-03-10	en	fr		2013-2522(IT)G; 2013­3099(IT)I	Randall S. Bocock	Income Tax Act	142988.en.md

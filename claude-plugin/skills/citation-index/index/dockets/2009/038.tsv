@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-3833	2011 TCC 31	Judis Holdings Ltd. v. M.N.R.	2011-01-20	en	2009-3833(EI)	Judith Woods	Employment Insurance Act	30166.en.md
-2009-3842	2017 TCC 98	2763478 Canada Inc. v. The Queen	2017-06-01	en	2009-3842(IT)G	Brent Paris	Income Tax Act	231704.en.md
-2009-3853	2010 TCC 258	French v. The Queen	2010-05-11	en	2009-3853(IT)G	Georgette Anne Sheridan	Income Tax Act	29804.en.md
-2009-3864	2012 TCC 323	Swain v. The Queen	2012-10-09	en	2009-2694(IT)G; 2009-2695(IT)G; 2009-3864(IT)G	Patrick J. Boyle	Income Tax Act	30979.en.md
-2009-3864	2012 TCC 46	Swain v. The Queen	2012-02-10	en	2009-3864(IT)G	Patrick J. Boyle	Income Tax Act	30701.en.md
-2009-3877	2012 TCC 30	Ollenberger v. The Queen	2012-02-16	en	2009-3877(IT)G	Valerie A. Miller	Income Tax Act	30857.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-3833	2011 TCC 31	Judis Holdings Ltd. v. M.N.R.	2011-01-20	en	fr		2009-3833(EI)	Judith Woods	Employment Insurance Act	30166.en.md
+2009-3842	2017 TCC 98	2763478 Canada Inc. v. The Queen	2017-06-01	en	fr	fr	2009-3842(IT)G	Brent Paris	Income Tax Act	231704.en.md
+2009-3853	2010 TCC 258	French v. The Queen	2010-05-11	en			2009-3853(IT)G	Georgette Anne Sheridan	Income Tax Act	29804.en.md
+2009-3864	2012 TCC 323	Swain v. The Queen	2012-10-09	en	fr		2009-2694(IT)G; 2009-2695(IT)G; 2009-3864(IT)G	Patrick J. Boyle	Income Tax Act	30979.en.md
+2009-3864	2012 TCC 46	Swain v. The Queen	2012-02-10	en	fr		2009-3864(IT)G	Patrick J. Boyle	Income Tax Act	30701.en.md
+2009-3877	2012 TCC 30	Ollenberger v. The Queen	2012-02-16	en	fr		2009-3877(IT)G	Valerie A. Miller	Income Tax Act	30857.en.md

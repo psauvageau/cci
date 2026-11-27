@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-2603		McKenna v. M.N.R.	1999-11-25	en	1999-2603-EI	Norris Weisman	Employment Insurance Act	23227.en.md
-1999-2626		3562710 Manitoba Ltd. v. M.N.R.	2001-09-24	en	1999-2626-EI	Michael H. Porter	Employment Insurance Act	25002.en.md
-1999-2627		Cassels v. The Queen	2001-10-09	en	1999-2627-GST-G	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	24996.en.md
-1999-2640		Upshaw v. The Queen	2000-07-28	en	1999-2640-IT-I	Peter Dean Hamlyn	Income Tax Act	23427.en.md
-1999-2642		Amusements Jolin v. The Queen	2002-09-26	en	1999-2642-GST-G	François M. Angers	Part IX of the Excise Tax Act (GST)	24882.en.md
-1999-2643		Poirier v. The Queen	2000-09-28	en	1999-2643-IT-I	Donald G.H. Bowman	Income Tax Act	23428.en.md
-1999-2647		Kadrie v. The Queen	2001-09-07	en	1999-2647-IT-G	Donald G.H. Bowman	Income Tax Act	25348.en.md
-1999-2648	2006 TCC 290	Gauthier (Gisborn) v. The Queen	2006-05-24	en	1999-2648(IT)G	Campbell J. Miller	Income Tax Act	26768.en.md
-1999-2659	2003 TCC 159	Duchaine c. La Reine	2003-03-24	en	1999-2659(IT)G	François M. Angers	Income Tax Act	26977.en.md
-1999-2664		Riverside Country Club v. The Queen	2001-06-22	en	1999-2664-GST-I	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	24343.en.md
-1999-2684		Stevenson v. The Queen	2001-11-07	en	1999-2684-IT-G	Donald G.H. Bowman	Income Tax Act	25349.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-2603		McKenna v. M.N.R.	1999-11-25	en	fr		1999-2603-EI	Norris Weisman	Employment Insurance Act	23227.en.md
+1999-2626		3562710 Manitoba Ltd. v. M.N.R.	2001-09-24	en	fr		1999-2626-EI	Michael H. Porter	Employment Insurance Act	25002.en.md
+1999-2627		Cassels v. The Queen	2001-10-09	en	fr		1999-2627-GST-G	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	24996.en.md
+1999-2640		Upshaw v. The Queen	2000-07-28	en	fr		1999-2640-IT-I	Peter Dean Hamlyn	Income Tax Act	23427.en.md
+1999-2642		Amusements Jolin v. The Queen	2002-09-26	en	fr		1999-2642-GST-G	François M. Angers	Part IX of the Excise Tax Act (GST)	24882.en.md
+1999-2643		Poirier v. The Queen	2000-09-28	en	fr		1999-2643-IT-I	Donald G.H. Bowman	Income Tax Act	23428.en.md
+1999-2647		Kadrie v. The Queen	2001-09-07	en	fr		1999-2647-IT-G	Donald G.H. Bowman	Income Tax Act	25348.en.md
+1999-2648	2006 TCC 290	Gauthier (Gisborn) v. The Queen	2006-05-24	en	fr		1999-2648(IT)G	Campbell J. Miller	Income Tax Act	26768.en.md
+1999-2659	2003 TCC 159	Duchaine c. La Reine	2003-03-24	en	fr		1999-2659(IT)G	François M. Angers	Income Tax Act	26977.en.md
+1999-2664		Riverside Country Club v. The Queen	2001-06-22	en	fr		1999-2664-GST-I	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	24343.en.md
+1999-2684		Stevenson v. The Queen	2001-11-07	en	fr		1999-2684-IT-G	Donald G.H. Bowman	Income Tax Act	25349.en.md

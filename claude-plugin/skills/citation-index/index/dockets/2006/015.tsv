@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-1502	2007 TCC 143	Carlin v. The Queen	2007-04-16	en	2006-1502(IT)I	Leslie M. Little	Income Tax Act	27197.en.md
-2006-1516	2006 TCC 661	St-Hilaire v. The Queen	2006-12-01	en	2006-1516(IT)APP	Leslie M. Little	Income Tax Act	27335.en.md
-2006-1519	2008 TCC 46	Fruchter v. M.N.R.	2008-01-22	en	2006-1519(EI)	Gaston Jorré	Employment Insurance Act	28490.en.md
-2006-1524	2007 TCC 432	4528957 Manitoba Ltd. v. M.N.R.	2007-07-24	en	2006-1524(CPP)	Cameron Hugh McArthur	Canada Pension Plan	28246.en.md
-2006-1524	2009 TCC 298	4528957 Manitoba Ltd. c. M.R.N.	2009-06-02	en	2006-1524(CPP)	Cameron Hugh McArthur	Canada Pension Plan	29308.en.md
-2006-1529	2007 TCC 434	Carlos Guevara a/t ABC Services v. M.N.R.	2007-07-24	en	2006-1529(EI)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	28244.en.md
-2006-1532	2007 TCC 113	Marks v. The Queen	2007-02-21	en	2006-1532(IT)I	Campbell J. Miller	Income Tax Act	22430.en.md
-2006-1555	2011 TCC 320	Lessard v. The Queen	2011-06-25	en	2006-1555(IT)I	Gaston Jorré	Income Tax Act	30410.en.md
-2006-1557	2010 TCC 17	Dynamex Canada Corp. v. M.N.R.	2010-01-11	en	2006-1557(EI)	Pierre Archambault	Employment Insurance Act	29599.en.md
-2006-1560	2007 TCC 654	Solomon v. The Queen	2007-10-26	en	2006-1560(IT)I	Valerie A. Miller	Income Tax Act	28062.en.md
-2006-1569	2007 TCC 511	Guy Preston dba Gladiator Transport ss v. M.N.R.	2007-02-06	en	2006-1569(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	28263.en.md
-2006-1587	2007 TCC 453	Plant v. M.N.R.	2007-09-04	en	2006-1587(EI)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28247.en.md
-2006-1590	2008 TCC 153	Price v. The Queen	2008-04-11	en	2006-1590(IT)I	François M. Angers	Income Tax Act	28595.en.md
-2006-1594	2007 TCC 211	Labonté & Lebel v. M.N.R.	2007-05-04	en	2006-1594(EI)	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28236.en.md
-2006-1596	2008 TCC 106	CDSL Canada Limited v. The Queen	2008-02-25	en	2006-1596(IT)G	Gerald J. Rip	Income Tax Act	28509.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-1502	2007 TCC 143	Carlin v. The Queen	2007-04-16	en	fr		2006-1502(IT)I	Leslie M. Little	Income Tax Act	27197.en.md
+2006-1516	2006 TCC 661	St-Hilaire v. The Queen	2006-12-01	en	fr		2006-1516(IT)APP	Leslie M. Little	Income Tax Act	27335.en.md
+2006-1519	2008 TCC 46	Fruchter v. M.N.R.	2008-01-22	en	fr		2006-1519(EI)	Gaston Jorré	Employment Insurance Act	28490.en.md
+2006-1524	2007 TCC 432	4528957 Manitoba Ltd. v. M.N.R.	2007-07-24	en	fr	fr	2006-1524(CPP)	Cameron Hugh McArthur	Canada Pension Plan	28246.en.md
+2006-1524	2009 TCC 298	4528957 Manitoba Ltd. c. M.R.N.	2009-06-02	en	fr	fr	2006-1524(CPP)	Cameron Hugh McArthur	Canada Pension Plan	29308.en.md
+2006-1529	2007 TCC 434	Carlos Guevara a/t ABC Services v. M.N.R.	2007-07-24	en	fr	fr	2006-1529(EI)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	28244.en.md
+2006-1532	2007 TCC 113	Marks v. The Queen	2007-02-21	en	fr		2006-1532(IT)I	Campbell J. Miller	Income Tax Act	22430.en.md
+2006-1555	2011 TCC 320	Lessard v. The Queen	2011-06-25	en	fr	fr	2006-1555(IT)I	Gaston Jorré	Income Tax Act	30410.en.md
+2006-1557	2010 TCC 17	Dynamex Canada Corp. v. M.N.R.	2010-01-11	en	fr		2006-1557(EI)	Pierre Archambault	Employment Insurance Act	29599.en.md
+2006-1560	2007 TCC 654	Solomon v. The Queen	2007-10-26	en	fr		2006-1560(IT)I	Valerie A. Miller	Income Tax Act	28062.en.md
+2006-1569	2007 TCC 511	Guy Preston dba Gladiator Transport ss v. M.N.R.	2007-02-06	en	fr		2006-1569(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	28263.en.md
+2006-1587	2007 TCC 453	Plant v. M.N.R.	2007-09-04	en	fr		2006-1587(EI)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28247.en.md
+2006-1590	2008 TCC 153	Price v. The Queen	2008-04-11	en	fr		2006-1590(IT)I	François M. Angers	Income Tax Act	28595.en.md
+2006-1594	2007 TCC 211	Labonté & Lebel v. M.N.R.	2007-05-04	en	fr	fr	2006-1594(EI)	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28236.en.md
+2006-1596	2008 TCC 106	CDSL Canada Limited v. The Queen	2008-02-25	en	fr	fr	2006-1596(IT)G	Gerald J. Rip	Income Tax Act	28509.en.md

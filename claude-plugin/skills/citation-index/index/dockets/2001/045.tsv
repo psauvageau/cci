@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-4502		Bodanis v. The Queen	2002-05-14	en	2001-4502(IT)I	Donald G.H. Bowman	Income Tax Act	22539.en.md
-2001-4511	2005 TCC 558	Williams v. The Queen	2005-08-19	en	2001-4511(IT)G	Judith Woods	Income Tax Act	26380.en.md
-2001-4516	2004 TCC 355	Weyand v. The Queen	2004-05-10	en	2001-4516(GST)G	Murray A. Mogan	Part IX of the Excise Tax Act (GST)	25965.en.md
-2001-4518		Raif Holdings Ltd. v. The Queen	2002-09-04	en	2001-4518(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	22661.en.md
-2001-4527		Cappelletto v. The Queen	2002-07-30	en	2001-4527(IT)I	Cameron Hugh McArthur	Income Tax Act	22649.en.md
-2001-4528	2003 TCC 559	Glacier Raft Co. Ltd v. M.N.R.	2003-08-13	en	2001-4528(EI)	Eric A. Bowie	Employment Insurance Act	26946.en.md
-2001-4532		Wong v. The Queen	2002-09-16	en	2001-4532(IT)I	Terrence O'Connor	Income Tax Act	22695.en.md
-2001-4533	2004 TCC 806	Scavuzzo v. The Queen	2004-12-17	en	2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	26841.en.md
-2001-4533	2005 TCC 772	Scavuzzo v. The Queen	2005-12-21	en	2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	22412.en.md
-2001-4533	2006 TCC 181	Scavuzzo v. The Queen	2006-03-17	en	2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	27488.en.md
-2001-4533	2006 TCC 90	Scavuzzo v. The Queen	2006-02-14	en	2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	22410.en.md
-2001-4537	2003 TCC 314	Beauchamp c. La Reine	2003-05-07	en	2001-4537(IT)I	François M. Angers	Income Tax Act	27464.en.md
-2001-4542	2005 TCC 292	Vankerk v. The Queen	2005-05-03	en	2001-4542(IT)G	Leslie M. Little	Income Tax Act	27103.en.md
-2001-4556	2004 TCC 518	Mule v. M.N.R.	2004-07-23	en	2001-4556(EI)	Murray A. Mogan	Canada Pension Plan	26028.en.md
-2001-4568		Bruner v. The Queen	2002-07-18	en	2001-4568(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	22653.en.md
-2001-4579		Kovacevic v. The Queen	2002-07-25	en	2001-4579(GST)G	Michael J. Bonner	Part IX of the Excise Tax Act (GST)	22692.en.md
-2001-4595		Kramer v. The Queen	2003-01-07	en	2001-4595(IT)I	Donald G.H. Bowman	Income Tax Act	25607.en.md
-2001-4597	2003 TCC 300	Roberge c. La Reine	2003-05-08	en	2001-4597(IT)I	François M. Angers	Income Tax Act	26814.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-4502		Bodanis v. The Queen	2002-05-14	en	fr		2001-4502(IT)I	Donald G.H. Bowman	Income Tax Act	22539.en.md
+2001-4511	2005 TCC 558	Williams v. The Queen	2005-08-19	en	fr		2001-4511(IT)G	Judith Woods	Income Tax Act	26380.en.md
+2001-4516	2004 TCC 355	Weyand v. The Queen	2004-05-10	en	fr		2001-4516(GST)G	Murray A. Mogan	Part IX of the Excise Tax Act (GST)	25965.en.md
+2001-4518		Raif Holdings Ltd. v. The Queen	2002-09-04	en	fr		2001-4518(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	22661.en.md
+2001-4527		Cappelletto v. The Queen	2002-07-30	en	fr		2001-4527(IT)I	Cameron Hugh McArthur	Income Tax Act	22649.en.md
+2001-4528	2003 TCC 559	Glacier Raft Co. Ltd v. M.N.R.	2003-08-13	en	fr		2001-4528(EI)	Eric A. Bowie	Employment Insurance Act	26946.en.md
+2001-4532		Wong v. The Queen	2002-09-16	en	fr		2001-4532(IT)I	Terrence O'Connor	Income Tax Act	22695.en.md
+2001-4533	2004 TCC 806	Scavuzzo v. The Queen	2004-12-17	en	fr		2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	26841.en.md
+2001-4533	2005 TCC 772	Scavuzzo v. The Queen	2005-12-21	en	fr		2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	22412.en.md
+2001-4533	2006 TCC 181	Scavuzzo v. The Queen	2006-03-17	en	fr		2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	27488.en.md
+2001-4533	2006 TCC 90	Scavuzzo v. The Queen	2006-02-14	en	fr		2001-4533(IT)G	Donald G.H. Bowman	Income Tax Act	22410.en.md
+2001-4537	2003 TCC 314	Beauchamp c. La Reine	2003-05-07	en	fr	fr	2001-4537(IT)I	François M. Angers	Income Tax Act	27464.en.md
+2001-4542	2005 TCC 292	Vankerk v. The Queen	2005-05-03	en	fr		2001-4542(IT)G	Leslie M. Little	Income Tax Act	27103.en.md
+2001-4556	2004 TCC 518	Mule v. M.N.R.	2004-07-23	en	fr		2001-4556(EI)	Murray A. Mogan	Canada Pension Plan	26028.en.md
+2001-4568		Bruner v. The Queen	2002-07-18	en	fr		2001-4568(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	22653.en.md
+2001-4579		Kovacevic v. The Queen	2002-07-25	en	fr		2001-4579(GST)G	Michael J. Bonner	Part IX of the Excise Tax Act (GST)	22692.en.md
+2001-4595		Kramer v. The Queen	2003-01-07	en	fr		2001-4595(IT)I	Donald G.H. Bowman	Income Tax Act	25607.en.md
+2001-4597	2003 TCC 300	Roberge c. La Reine	2003-05-08	en	fr	fr	2001-4597(IT)I	François M. Angers	Income Tax Act	26814.en.md

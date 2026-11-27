@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2008-913		Hagos v. The Queen	2008-09-30	en	2008-913(IT)I	Eugene P. Rossiter	Income Tax Act	29433.en.md
-2008-920	2009 TCC 161	1418499 Ontario Ltd v. The Queen	2009-03-20	en	2008-920(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	29251.en.md
-2008-922	2010 TCC 493	Global Cash Access (Canada) Inc. v. The Queen	2010-10-06	en	2008-922(GST)G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	30011.en.md
-2008-922	2012 TCC 173	Global Cash Access (Canada) Inc. v. The Queen	2012-05-18	en	2008-922(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	30808.en.md
-2008-924	2009 TCC 132	Parisée v. The Queen	2009-03-23	en	2008-924(IT)I	Paul Bédard	Income Tax Act	29154.en.md
-2008-934	2010 TCC 312	Wasserman v. The Queen	2010-06-14	en	2008-934(IT)G	Cameron Hugh McArthur	Income Tax Act	29878.en.md
-2008-938	2009 TCC 187	Moïse v. The Queen	2009-03-30	en	2008-938(IT)I	Georgette Anne Sheridan	Income Tax Act	29175.en.md
-2008-939	2008 TCC 654	KMW Services Inc. o/a KMW Health and Critical Care v. M.N.R.	2008-11-28	en	2008-939(EI)	Patrick J. Boyle	Employment Insurance Act	28989.en.md
-2008-941	2010 TCC 203	Létourneau v. The Queen	2010-04-15	en	2008-941(IT)G	Réal Favreau	Income Tax Act	29748.en.md
-2008-945	2012 TCC 380	Lequier v. The Queen	2012-10-30	en	2008-945(IT)G	R. P. Guenette	Income Tax Act	31007.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2008-913		Hagos v. The Queen	2008-09-30	en	fr		2008-913(IT)I	Eugene P. Rossiter	Income Tax Act	29433.en.md
+2008-920	2009 TCC 161	1418499 Ontario Ltd v. The Queen	2009-03-20	en	fr		2008-920(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	29251.en.md
+2008-922	2010 TCC 493	Global Cash Access (Canada) Inc. v. The Queen	2010-10-06	en			2008-922(GST)G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	30011.en.md
+2008-922	2012 TCC 173	Global Cash Access (Canada) Inc. v. The Queen	2012-05-18	en	fr		2008-922(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	30808.en.md
+2008-924	2009 TCC 132	Parisée v. The Queen	2009-03-23	en	fr	fr	2008-924(IT)I	Paul Bédard	Income Tax Act	29154.en.md
+2008-934	2010 TCC 312	Wasserman v. The Queen	2010-06-14	en	fr		2008-934(IT)G	Cameron Hugh McArthur	Income Tax Act	29878.en.md
+2008-938	2009 TCC 187	Moïse v. The Queen	2009-03-30	en	fr		2008-938(IT)I	Georgette Anne Sheridan	Income Tax Act	29175.en.md
+2008-939	2008 TCC 654	KMW Services Inc. o/a KMW Health and Critical Care v. M.N.R.	2008-11-28	en	fr		2008-939(EI)	Patrick J. Boyle	Employment Insurance Act	28989.en.md
+2008-941	2010 TCC 203	Létourneau v. The Queen	2010-04-15	en	fr	fr	2008-941(IT)G	Réal Favreau	Income Tax Act	29748.en.md
+2008-945	2012 TCC 380	Lequier v. The Queen	2012-10-30	en	fr		2008-945(IT)G	R. P. Guenette	Income Tax Act	31007.en.md

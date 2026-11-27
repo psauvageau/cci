@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-1623	2011 TCC 565	Graham v. M.N.R.	2011-12-14	en	2011-1623(EI)	Dwayne W. Rowe	Employment Insurance Act	30642.en.md
-2011-1635	2013 TCC 38	Martin v. The Queen	2013-02-04	en	2011-1635(IT)G	Patrick J. Boyle	Income Tax Act	31083.en.md
-2011-1635	2014 TCC 50	Martin v. The Queen	2014-02-14	en	2011-1635(IT)G	Patrick J. Boyle	Income Tax Act	66840.en.md
-2011-1645	2011 TCC 502	Hunter v. The Queen	2011-11-03	en	2011-1645(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	30584.en.md
-2011-1650	2012 TCC 342	Boudreau v. The Queen	2012-09-28	en	2011-1650(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	30969.en.md
-2011-1673	2012 TCC 162	Audet v. The Queen	2012-05-10	en	2011-1673(IT)I	Lucie Lamarre	Income Tax Act	30799.en.md
-2011-1674	2012 TCC 391	Afovia v. The Queen	2012-11-08	en	2011-1674(IT)I	Brent Paris	Income Tax Act	31013.en.md
-2011-1699	2014 TCC 287	Enseignants de Langue Anglaise de Montréal. v. M.N.R.	2014-09-26	en	2011-1699(EI)	Gaston Jorré	Employment Insurance Act	97815.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-1623	2011 TCC 565	Graham v. M.N.R.	2011-12-14	en	fr		2011-1623(EI)	Dwayne W. Rowe	Employment Insurance Act	30642.en.md
+2011-1635	2013 TCC 38	Martin v. The Queen	2013-02-04	en	fr		2011-1635(IT)G	Patrick J. Boyle	Income Tax Act	31083.en.md
+2011-1635	2014 TCC 50	Martin v. The Queen	2014-02-14	en	fr		2011-1635(IT)G	Patrick J. Boyle	Income Tax Act	66840.en.md
+2011-1645	2011 TCC 502	Hunter v. The Queen	2011-11-03	en	fr		2011-1645(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	30584.en.md
+2011-1650	2012 TCC 342	Boudreau v. The Queen	2012-09-28	en	fr	fr	2011-1650(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	30969.en.md
+2011-1673	2012 TCC 162	Audet v. The Queen	2012-05-10	en	fr	fr	2011-1673(IT)I	Lucie Lamarre	Income Tax Act	30799.en.md
+2011-1674	2012 TCC 391	Afovia v. The Queen	2012-11-08	en	fr	fr	2011-1674(IT)I	Brent Paris	Income Tax Act	31013.en.md
+2011-1699	2014 TCC 287	Enseignants de Langue Anglaise de Montréal. v. M.N.R.	2014-09-26	en	fr		2011-1699(EI)	Gaston Jorré	Employment Insurance Act	97815.en.md

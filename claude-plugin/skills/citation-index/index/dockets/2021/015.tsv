@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2021-1503	2023 TCC 111	Zupet v. The King	2023-08-01	en	2021-1503(IT)I	Susan Wong	Income Tax Act	521138.en.md
-2021-1537	2025 TCC 139	Rafique v. The King	2025-10-06	en	2021-1537(IT)G	David E. Spiro	Income Tax Act	521508.en.md
-2021-1544	2023 TCC 164	Walby v. The King	2023-12-13	en	2021-1544(IT)G; 2021-1574(IT)G	Ronald MacPhee	Income Tax Act	521180.en.md
-2021-1574	2023 TCC 164	Walby v. The King	2023-12-13	en	2021-1544(IT)G; 2021-1574(IT)G	Ronald MacPhee	Income Tax Act	521180.en.md
-2021-1592	2025 TCC 118	Saha v. The King	2025-08-26	en	2021-1592(GST)I	Lara Friedlander	Part IX of the Excise Tax Act (GST)	521483.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2021-1503	2023 TCC 111	Zupet v. The King	2023-08-01	en	fr		2021-1503(IT)I	Susan Wong	Income Tax Act	521138.en.md
+2021-1537	2025 TCC 139	Rafique v. The King	2025-10-06	en			2021-1537(IT)G	David E. Spiro	Income Tax Act	521508.en.md
+2021-1544	2023 TCC 164	Walby v. The King	2023-12-13	en	fr		2021-1544(IT)G; 2021-1574(IT)G	Ronald MacPhee	Income Tax Act	521180.en.md
+2021-1574	2023 TCC 164	Walby v. The King	2023-12-13	en	fr		2021-1544(IT)G; 2021-1574(IT)G	Ronald MacPhee	Income Tax Act	521180.en.md
+2021-1592	2025 TCC 118	Saha v. The King	2025-08-26	en			2021-1592(GST)I	Lara Friedlander	Part IX of the Excise Tax Act (GST)	521483.en.md

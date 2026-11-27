@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2019-108	2025 CCI 195	Touchette c. Le Roi	2025-12-22	fr	2019-108(IT)G; 2019-115(IT)G	Jean Marc Gagnon	Loi de l'impôt sur le revenu	521557.fr.md
-2019-115	2025 CCI 195	Touchette c. Le Roi	2025-12-22	fr	2019-108(IT)G; 2019-115(IT)G	Jean Marc Gagnon	Loi de l'impôt sur le revenu	521557.fr.md
-2019-117	2022 TCC 48	Universal Contracting Inc. v. The Queen	2022-05-11	en	2019-117(GST)G	Bruce Russell	Part IX of the Excise Tax Act (GST)	520926.en.md
-2019-160	2024 TCC 105	Kumar v. The King	2024-07-31	en	2019-160(IT)I	Bruce Russell	Income Tax Act	521306.en.md
-2019-192	2022 TCC 123	9291-8002 Québec Inc. v. The King	2022-10-27	en	2019-192(GST)G; 2019-3236(IT)G	Dominique Lafleur	Part IX of the Excise Tax Act (GST)	520995.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2019-108	2025 CCI 195	Touchette c. Le Roi	2025-12-22	fr			2019-108(IT)G; 2019-115(IT)G	Jean Marc Gagnon	Loi de l'impôt sur le revenu	521557.fr.md
+2019-115	2025 CCI 195	Touchette c. Le Roi	2025-12-22	fr			2019-108(IT)G; 2019-115(IT)G	Jean Marc Gagnon	Loi de l'impôt sur le revenu	521557.fr.md
+2019-117	2022 TCC 48	Universal Contracting Inc. v. The Queen	2022-05-11	en	fr		2019-117(GST)G	Bruce Russell	Part IX of the Excise Tax Act (GST)	520926.en.md
+2019-160	2024 TCC 105	Kumar v. The King	2024-07-31	en	fr		2019-160(IT)I	Bruce Russell	Income Tax Act	521306.en.md
+2019-192	2022 TCC 123	9291-8002 Québec Inc. v. The King	2022-10-27	en	fr	fr	2019-192(GST)G; 2019-3236(IT)G	Dominique Lafleur	Part IX of the Excise Tax Act (GST)	520995.en.md

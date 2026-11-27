@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-1006	2018 TCC 65	Le v. The Queen	2018-04-09	en	2016-1006(GST)I; 2016-207(IT)I	Bruce Russell	Income Tax Act	308661.en.md
-2016-1015	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
-2016-1016	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
-2016-1017	2018 TCC 110	Davis v. The Queen	2018-06-14	en	2016-1017(IT)G	Randall S. Bocock	Income Tax Act	311656.en.md
-2016-1022	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
-2016-1023	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
-2016-1032	2016 TCC 256	Boroumend v. The Queen	2016-11-08	en	2016-1032(IT)G	David E. Graham	Income Tax Act	182119.en.md
-2016-1057	2020 TCC 70	Tong v. The Queen	2020-07-24	en	2016-1057(IT)G	Siobhan Monaghan	Income Tax Act	482927.en.md
-2016-1065	2021 TCC 19	Jovic Developments Limited v. The Queen	2021-03-16	en	2016-1065(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	494136.en.md
-2016-1084	2026 TCC 57	McCutcheon v. The King	2026-03-25	en	2016-1084(IT)I	Perry Derksen	Income Tax Act	521605.en.md
-2016-1087	2026 TCC 95	Burzuk v. The King	2026-05-22	en	2016-1087(IT)G	Lara Friedlander	Income Tax Act	521632.en.md
-2016-1091	2019 TCC 67	Burton v. The Queen	2019-03-29	en	2016-1091(IT)I	Randall S. Bocock	Income Tax Act	367194.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-1006	2018 TCC 65	Le v. The Queen	2018-04-09	en	fr		2016-1006(GST)I; 2016-207(IT)I	Bruce Russell	Income Tax Act	308661.en.md
+2016-1015	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	fr		2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
+2016-1016	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	fr		2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
+2016-1017	2018 TCC 110	Davis v. The Queen	2018-06-14	en	fr		2016-1017(IT)G	Randall S. Bocock	Income Tax Act	311656.en.md
+2016-1022	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	fr		2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
+2016-1023	2020 TCC 62	Ambs v. The Queen	2020-07-20	en	fr		2016-1015(GST)I; 2016-1016(GST)I; 2016-1022(IT)G; 2016-1023(IT)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	482832.en.md
+2016-1032	2016 TCC 256	Boroumend v. The Queen	2016-11-08	en	fr		2016-1032(IT)G	David E. Graham	Income Tax Act	182119.en.md
+2016-1057	2020 TCC 70	Tong v. The Queen	2020-07-24	en	fr		2016-1057(IT)G	Siobhan Monaghan	Income Tax Act	482927.en.md
+2016-1065	2021 TCC 19	Jovic Developments Limited v. The Queen	2021-03-16	en	fr		2016-1065(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	494136.en.md
+2016-1084	2026 TCC 57	McCutcheon v. The King	2026-03-25	en			2016-1084(IT)I	Perry Derksen	Income Tax Act	521605.en.md
+2016-1087	2026 TCC 95	Burzuk v. The King	2026-05-22	en			2016-1087(IT)G	Lara Friedlander	Income Tax Act	521632.en.md
+2016-1091	2019 TCC 67	Burton v. The Queen	2019-03-29	en	fr		2016-1091(IT)I	Randall S. Bocock	Income Tax Act	367194.en.md

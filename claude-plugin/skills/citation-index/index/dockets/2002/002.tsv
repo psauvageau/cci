@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-201		Nelson Consulting Services v. The Queen	2002-11-12	en	2002-201-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	25241.en.md
-2002-211		Stauffer v. The Queen	2002-09-17	en	2002-211-IT-I	David W. Beaubier	Income Tax Act	25242.en.md
-2002-222	2005 TCC 92	Richter & Associates Inc v. The Queen	2005-02-13	en	2002-222(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	65413.en.md
-2002-223	2005 TCC 769	Dunbar v. The Queen	2005-11-29	en	2002-223(IT)G	Campbell J. Miller	Income Tax Act	27028.en.md
-2002-232	2004 TCC 360	Larochelle c. La Reine	2004-05-14	en	2002-232(IT)G	Alain Tardif	Income Tax Act	26577.en.md
-2002-236	2003 TCC 482	Weber v. The Queen	2003-07-11	en	2002-236(IT)I	Alexander A. Sarchuk	Income Tax Act	25949.en.md
-2002-238		Beaver Home Improvements Ltd c. M.R.N	2003-01-30	fr	2002-238(EI)	Dwayne W. Rowe	Loi sur l'assurance-emploi	30686.fr.md
-2002-240		Hunt v. The Queen	2002-08-20	en	2002-240(IT)I	David W. Beaubier	Income Tax Act	22638.en.md
-2002-246	2003 TCC 815	General Motors of Canada Limited v. The Queen	2003-11-14	en	2002-246(IT)G	Murray A. Mogan	Income Tax Act	25480.en.md
-2002-248	2003 TCC 347	Kelowna Flightcraft Air Charter Ltd. v. The Queen	2003-05-20	en	2002-248(IT)G	David W. Beaubier	Income Tax Act	25887.en.md
-2002-250	2003 TCC 414	Martin v. The Queen	2003-06-23	en	2002-250(GST)I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27991.en.md
-2002-276		Lorrain v. The Queen	2002-10-24	en	2002-276(IT)I	Lucie Lamarre	Income Tax Act	24858.en.md
-2002-281	2006 TCC 480	Hartrell v. The Queen	2006-09-11	en	2002-281(IT)G	Brent Paris	Income Tax Act	27408.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-201		Nelson Consulting Services v. The Queen	2002-11-12	en	fr		2002-201-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	25241.en.md
+2002-211		Stauffer v. The Queen	2002-09-17	en	fr		2002-211-IT-I	David W. Beaubier	Income Tax Act	25242.en.md
+2002-222	2005 TCC 92	Richter & Associates Inc v. The Queen	2005-02-13	en	fr		2002-222(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	65413.en.md
+2002-223	2005 TCC 769	Dunbar v. The Queen	2005-11-29	en	fr		2002-223(IT)G	Campbell J. Miller	Income Tax Act	27028.en.md
+2002-232	2004 TCC 360	Larochelle c. La Reine	2004-05-14	en	fr	fr	2002-232(IT)G	Alain Tardif	Income Tax Act	26577.en.md
+2002-236	2003 TCC 482	Weber v. The Queen	2003-07-11	en	fr		2002-236(IT)I	Alexander A. Sarchuk	Income Tax Act	25949.en.md
+2002-238		Beaver Home Improvements Ltd c. M.R.N	2003-01-30	fr		en	2002-238(EI)	Dwayne W. Rowe	Loi sur l'assurance-emploi	30686.fr.md
+2002-240		Hunt v. The Queen	2002-08-20	en			2002-240(IT)I	David W. Beaubier	Income Tax Act	22638.en.md
+2002-246	2003 TCC 815	General Motors of Canada Limited v. The Queen	2003-11-14	en	fr		2002-246(IT)G	Murray A. Mogan	Income Tax Act	25480.en.md
+2002-248	2003 TCC 347	Kelowna Flightcraft Air Charter Ltd. v. The Queen	2003-05-20	en	fr		2002-248(IT)G	David W. Beaubier	Income Tax Act	25887.en.md
+2002-250	2003 TCC 414	Martin v. The Queen	2003-06-23	en	fr	fr	2002-250(GST)I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27991.en.md
+2002-276		Lorrain v. The Queen	2002-10-24	en	fr	fr	2002-276(IT)I	Lucie Lamarre	Income Tax Act	24858.en.md
+2002-281	2006 TCC 480	Hartrell v. The Queen	2006-09-11	en	fr		2002-281(IT)G	Brent Paris	Income Tax Act	27408.en.md

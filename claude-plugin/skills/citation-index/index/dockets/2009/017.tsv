@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-1713	2009 TCC 613	Adler v. The Queen	2009-12-07	en	2009-1713(IT)I	Wyman W. Webb	Income Tax Act	29563.en.md
-2009-1717	2013 TCC 411	Kelly v. The Queen	2013-12-18	en	2009-1717(IT)G	David E. Graham	Income Tax Act	65419.en.md
-2009-1737	2010 TCC 646	Paradigm Ventures Inc v. The Queen	2010-12-20	en	2009-1737(GST)I	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	30134.en.md
-2009-1756	2011 TCC 393	McMillan v. The Queen	2011-08-24	en	2009-1756(IT)G	Wyman W. Webb	Income Tax Act	30475.en.md
-2009-1759	2011 TCC 119	Borno v. The Queen	2011-02-23	en	2009-1759(IT)I	Réal Favreau	Income Tax Act	30226.en.md
-2009-1761	2010 TCC 54	Sabharwal v. The Queen	2010-01-28	en	2009-1761(IT)I	Judith Woods	Income Tax Act	29616.en.md
-2009-1785	2011 TCC 92	RNC Média Inc. v. The Queen	2011-02-16	en	2009-1785(IT)G	Paul Bédard	Income Tax Act	30211.en.md
-2009-1798	2011 TCC 483	Ouellet v. M.N.R.	2011-10-25	en	2009-1798(EI)	Paul Bédard	Employment Insurance Act	30571.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-1713	2009 TCC 613	Adler v. The Queen	2009-12-07	en	fr		2009-1713(IT)I	Wyman W. Webb	Income Tax Act	29563.en.md
+2009-1717	2013 TCC 411	Kelly v. The Queen	2013-12-18	en	fr		2009-1717(IT)G	David E. Graham	Income Tax Act	65419.en.md
+2009-1737	2010 TCC 646	Paradigm Ventures Inc v. The Queen	2010-12-20	en	fr		2009-1737(GST)I	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	30134.en.md
+2009-1756	2011 TCC 393	McMillan v. The Queen	2011-08-24	en	fr		2009-1756(IT)G	Wyman W. Webb	Income Tax Act	30475.en.md
+2009-1759	2011 TCC 119	Borno v. The Queen	2011-02-23	en	fr	fr	2009-1759(IT)I	Réal Favreau	Income Tax Act	30226.en.md
+2009-1761	2010 TCC 54	Sabharwal v. The Queen	2010-01-28	en	fr		2009-1761(IT)I	Judith Woods	Income Tax Act	29616.en.md
+2009-1785	2011 TCC 92	RNC Média Inc. v. The Queen	2011-02-16	en	fr	fr	2009-1785(IT)G	Paul Bédard	Income Tax Act	30211.en.md
+2009-1798	2011 TCC 483	Ouellet v. M.N.R.	2011-10-25	en	fr	fr	2009-1798(EI)	Paul Bédard	Employment Insurance Act	30571.en.md

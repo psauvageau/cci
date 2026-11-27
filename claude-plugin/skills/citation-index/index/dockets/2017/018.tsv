@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-1804	2019 TCC 69	McCarthy v. The Queen	2019-01-18	en	2017-1804(IT)I	Bruce Russell	Income Tax Act	367166.en.md
-2017-1818	2018 TCC 1	Blott v. The Queen	2018-01-02	en	2017-1818(IT)I	Campbell J. Miller	Income Tax Act	304336.en.md
-2017-1842	2020 TCC 4	Scott v. The Queen	2020-01-10	en	2017-1842(IT)G	Robert James Hogan	Income Tax Act	459337.en.md
-2017-1860	2024 TCC 130	MELP Enterprises Ltd. v. The King	2024-10-08	en	2017-1860(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521337.en.md
-2017-1876	2020 TCC 113	Biya v. The Queen	2020-10-13	en	2017-1876(IT)G	Ronald MacPhee	Income Tax Act	486916.en.md
-2017-1882	2020 TCC 102	Hansen v. The Queen	2020-09-14	en	2017-1882(IT)G	Johanne D’Auray	Income Tax Act	485198.en.md
-2017-1882	2021 TCC 39	Hansen v. The Queen	2021-05-21	en	2017-1882(IT)G	Johanne D’Auray	Income Tax Act	499241.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-1804	2019 TCC 69	McCarthy v. The Queen	2019-01-18	en	fr		2017-1804(IT)I	Bruce Russell	Income Tax Act	367166.en.md
+2017-1818	2018 TCC 1	Blott v. The Queen	2018-01-02	en	fr		2017-1818(IT)I	Campbell J. Miller	Income Tax Act	304336.en.md
+2017-1842	2020 TCC 4	Scott v. The Queen	2020-01-10	en	fr		2017-1842(IT)G	Robert James Hogan	Income Tax Act	459337.en.md
+2017-1860	2024 TCC 130	MELP Enterprises Ltd. v. The King	2024-10-08	en			2017-1860(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521337.en.md
+2017-1876	2020 TCC 113	Biya v. The Queen	2020-10-13	en	fr		2017-1876(IT)G	Ronald MacPhee	Income Tax Act	486916.en.md
+2017-1882	2020 TCC 102	Hansen v. The Queen	2020-09-14	en	fr		2017-1882(IT)G	Johanne D’Auray	Income Tax Act	485198.en.md
+2017-1882	2021 TCC 39	Hansen v. The Queen	2021-05-21	en	fr		2017-1882(IT)G	Johanne D’Auray	Income Tax Act	499241.en.md

@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2008-1207	2009 TCC 62	Webster v. The Queen	2009-01-29	en	2008-1207(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	29041.en.md
-2008-1212	2010 TCC 482	Gagnon v. The Queen	2010-09-24	en	2008-1212(IT)G	Pierre Archambault	Income Tax Act	30001.en.md
-2008-1242	2009 TCC 442	6149812 Canada Inc. v. The Queen	2009-09-03	en	2008-1242(IT)G	Brent Paris	Income Tax Act	29379.en.md
-2008-1249	2008 TCC 540	Nikel v. The Queen	2008-11-04	en	2008-1249(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	29859.en.md
-2008-1251	2010 TCC 406	Stow v. The Queen	2010-10-06	en	2008-1251(IT)G	Georgette Anne Sheridan	Income Tax Act	29930.en.md
-2008-1253	2010 TCC 358	9056-2059 Québec Inc. v. The Queen	2010-07-02	en	2008-1253(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	29884.en.md
-2008-1255	2009 TCC 266	Borgia v. M.N.R.	2009-06-16	en	2008-1255(EI)	François M. Angers	Employment Insurance Act	29274.en.md
-2008-1259	2010 TCC 535	Pickard v. The Queen	2010-10-19	en	2008-1259(IT)G	Georgette Anne Sheridan	Income Tax Act	30024.en.md
-2008-1263	2009 TCC 136	Gélinas v. The Queen	2009-03-23	en	2008-1263(IT)I	Paul Bédard	Income Tax Act	29155.en.md
-2008-1269	2009 TCC 151	Warner v. The Queen	2009-02-25	en	2008-1269(IT)I	Diane Campbell	Income Tax Act	29309.en.md
-2008-1271	2009 TCC 69	Gordon Moffat Welding Ltd. v. The Queen	2009-01-30	en	2008-1271(IT)APP	Judith Woods	Income Tax Act	29050.en.md
-2008-1272	2008 TCC 641	Coutu v. The Queen	2008-11-25	en	2008-1272(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	28981.en.md
-2008-1278	2009 TCC 435	Lingle v. The Queen	2009-09-09	en	2008-1278(IT)G	Diane Campbell	Income Tax Act	29396.en.md
-2008-1289	2009 TCC 285	Portes et fenêtres Abritek Inc. v. M.N.R.	2009-05-27	en	2008-1289(EI)	Alain Tardif	Employment Insurance Act	29243.en.md
-2008-1290	2008 TCC 548	O'Neill v. The Queen	2008-09-29	en	2008-1290(IT)I	Wyman W. Webb	Income Tax Act	28896.en.md
-2008-1292	2010 TCC 249	Samboun v. The Queen	2010-05-06	en	2008-1292(IT)I	Réal Favreau	Income Tax Act	29792.en.md
-2008-1293	2009 TCC 436	Lutz v. The Queen	2009-07-21	en	2008-1293(IT)I	Patrick J. Boyle	Income Tax Act	29376.en.md
-2008-1294	2008 TCC 660	Dominique Savoie et Linda Létourneau v. M.N.R.	2008-12-03	en	2008-1294(EI)	Lucie Lamarre	Employment Insurance Act	28997.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2008-1207	2009 TCC 62	Webster v. The Queen	2009-01-29	en	fr		2008-1207(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	29041.en.md
+2008-1212	2010 TCC 482	Gagnon v. The Queen	2010-09-24	en	fr	fr	2008-1212(IT)G	Pierre Archambault	Income Tax Act	30001.en.md
+2008-1242	2009 TCC 442	6149812 Canada Inc. v. The Queen	2009-09-03	en	fr	fr	2008-1242(IT)G	Brent Paris	Income Tax Act	29379.en.md
+2008-1249	2008 TCC 540	Nikel v. The Queen	2008-11-04	en	fr		2008-1249(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	29859.en.md
+2008-1251	2010 TCC 406	Stow v. The Queen	2010-10-06	en	fr		2008-1251(IT)G	Georgette Anne Sheridan	Income Tax Act	29930.en.md
+2008-1253	2010 TCC 358	9056-2059 Québec Inc. v. The Queen	2010-07-02	en	fr	fr	2008-1253(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	29884.en.md
+2008-1255	2009 TCC 266	Borgia v. M.N.R.	2009-06-16	en	fr	fr	2008-1255(EI)	François M. Angers	Employment Insurance Act	29274.en.md
+2008-1259	2010 TCC 535	Pickard v. The Queen	2010-10-19	en	fr		2008-1259(IT)G	Georgette Anne Sheridan	Income Tax Act	30024.en.md
+2008-1263	2009 TCC 136	Gélinas v. The Queen	2009-03-23	en	fr	fr	2008-1263(IT)I	Paul Bédard	Income Tax Act	29155.en.md
+2008-1269	2009 TCC 151	Warner v. The Queen	2009-02-25	en	fr		2008-1269(IT)I	Diane Campbell	Income Tax Act	29309.en.md
+2008-1271	2009 TCC 69	Gordon Moffat Welding Ltd. v. The Queen	2009-01-30	en	fr		2008-1271(IT)APP	Judith Woods	Income Tax Act	29050.en.md
+2008-1272	2008 TCC 641	Coutu v. The Queen	2008-11-25	en	fr	fr	2008-1272(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	28981.en.md
+2008-1278	2009 TCC 435	Lingle v. The Queen	2009-09-09	en	fr		2008-1278(IT)G	Diane Campbell	Income Tax Act	29396.en.md
+2008-1289	2009 TCC 285	Portes et fenêtres Abritek Inc. v. M.N.R.	2009-05-27	en	fr	fr	2008-1289(EI)	Alain Tardif	Employment Insurance Act	29243.en.md
+2008-1290	2008 TCC 548	O'Neill v. The Queen	2008-09-29	en	fr		2008-1290(IT)I	Wyman W. Webb	Income Tax Act	28896.en.md
+2008-1292	2010 TCC 249	Samboun v. The Queen	2010-05-06	en	fr	fr	2008-1292(IT)I	Réal Favreau	Income Tax Act	29792.en.md
+2008-1293	2009 TCC 436	Lutz v. The Queen	2009-07-21	en	fr		2008-1293(IT)I	Patrick J. Boyle	Income Tax Act	29376.en.md
+2008-1294	2008 TCC 660	Dominique Savoie et Linda Létourneau v. M.N.R.	2008-12-03	en	fr	fr	2008-1294(EI)	Lucie Lamarre	Employment Insurance Act	28997.en.md

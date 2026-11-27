@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-4307	2003 TCC 839	Grewal v. M.N.R.	2003-11-12	en	2002-4307(EI)	David W. Beaubier	Employment Insurance Act	28165.en.md
-2002-4314	2003 TCC 217	9848-3173 Québec Inc. v. The Queen	2003-04-07	en	2002-4314(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	25830.en.md
-2002-4316	2003 TCC 496	Boparai v. M.N.R.	2003-07-22	en	2002-4316(EI)	William E. MacLatchy	Employment Insurance Act	28057.en.md
-2002-4332	2003 TCC 234	Buhler v. The Queen	2003-04-10	en	2002-4332(IT)I	Gerald J. Rip	Income Tax Act	25912.en.md
-2002-4333	2004 TCC 332	Tétrault v. The Queen	2004-05-11	en	2002-4333(IT)I	Pierre Archambault	Income Tax Act	26892.en.md
-2002-4365	2004 TCC 4	Michel Trottier Entrepreneur Électricien Inc. c. M.R.N.	2004-01-05	en	2002-4365(EI)	François M. Angers	Employment Insurance Act	26369.en.md
-2002-4366	2003 TCC 537	Dick Irwin Group Ltd v. The Queen	2003-08-05	en	2002-4366(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26595.en.md
-2002-4368	2003 TCC 438	Brisson c. La Reine	2003-07-15	en	2002-4368(IT)I	Alain Tardif	Income Tax Act	27016.en.md
-2002-4383	2003 TCC 719	Tomaszewski v. The Queen	2003-12-05	en	2002-4383(IT)G	Judith Woods	Income Tax Act	26353.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-4307	2003 TCC 839	Grewal v. M.N.R.	2003-11-12	en	fr		2002-4307(EI)	David W. Beaubier	Employment Insurance Act	28165.en.md
+2002-4314	2003 TCC 217	9848-3173 Québec Inc. v. The Queen	2003-04-07	en	fr		2002-4314(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	25830.en.md
+2002-4316	2003 TCC 496	Boparai v. M.N.R.	2003-07-22	en	fr		2002-4316(EI)	William E. MacLatchy	Employment Insurance Act	28057.en.md
+2002-4332	2003 TCC 234	Buhler v. The Queen	2003-04-10	en	fr		2002-4332(IT)I	Gerald J. Rip	Income Tax Act	25912.en.md
+2002-4333	2004 TCC 332	Tétrault v. The Queen	2004-05-11	en	fr		2002-4333(IT)I	Pierre Archambault	Income Tax Act	26892.en.md
+2002-4365	2004 TCC 4	Michel Trottier Entrepreneur Électricien Inc. c. M.R.N.	2004-01-05	en	fr	fr	2002-4365(EI)	François M. Angers	Employment Insurance Act	26369.en.md
+2002-4366	2003 TCC 537	Dick Irwin Group Ltd v. The Queen	2003-08-05	en	fr		2002-4366(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26595.en.md
+2002-4368	2003 TCC 438	Brisson c. La Reine	2003-07-15	en	fr	fr	2002-4368(IT)I	Alain Tardif	Income Tax Act	27016.en.md
+2002-4383	2003 TCC 719	Tomaszewski v. The Queen	2003-12-05	en	fr		2002-4383(IT)G	Judith Woods	Income Tax Act	26353.en.md

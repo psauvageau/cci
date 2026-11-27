@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-1917	2019 TCC 174	SPE Valeur Assurable Inc. v. The Queen	2019-06-01	en	2015-1917(IT)G; 2015-1921(IT)G	Johanne D’Auray	Income Tax Act	420934.en.md
-2015-1917	2023 TCC 79	SPE Valeur Assurable Inc. v. The King	2024-06-01	en	2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Income Tax Act	521103.en.md
-2015-1917	2024 CCI 79	SPE Valeur Assurable Inc. c. Le Roi	2024-05-27	fr	2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Loi de l'impôt sur le revenu	521280.fr.md
-2015-1919	2019 TCC 116	AE Hospitality Ltd. v. M.N.R.	2019-05-17	en	2015-1919(EI); 2015-1920(CPP); 2016-3767(CPP); 2016-3768(EI); 2016-3781(CPP); 2016-3782(EI)	Johanne D’Auray	Employment Insurance Act	406682.en.md
-2015-1920	2019 TCC 116	AE Hospitality Ltd. v. M.N.R.	2019-05-17	en	2015-1919(EI); 2015-1920(CPP); 2016-3767(CPP); 2016-3768(EI); 2016-3781(CPP); 2016-3782(EI)	Johanne D’Auray	Employment Insurance Act	406682.en.md
-2015-1921	2019 TCC 174	SPE Valeur Assurable Inc. v. The Queen	2019-06-01	en	2015-1917(IT)G; 2015-1921(IT)G	Johanne D’Auray	Income Tax Act	420934.en.md
-2015-1921	2023 TCC 79	SPE Valeur Assurable Inc. v. The King	2024-06-01	en	2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Income Tax Act	521103.en.md
-2015-1921	2024 CCI 79	SPE Valeur Assurable Inc. c. Le Roi	2024-05-27	fr	2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Loi de l'impôt sur le revenu	521280.fr.md
-2015-1924	2016 TCC 121	Yu v. The Queen	2016-05-18	en	2015-1924(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	144396.en.md
-2015-1968	2017 TCC 187	Tjelta v. The Queen	2017-09-25	en	2015-1968(GST)I; 2015-2017(IT)G	David E. Graham	Part IX of the Excise Tax Act (GST)	235318.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-1917	2019 TCC 174	SPE Valeur Assurable Inc. v. The Queen	2019-06-01	en	fr	fr	2015-1917(IT)G; 2015-1921(IT)G	Johanne D’Auray	Income Tax Act	420934.en.md
+2015-1917	2023 TCC 79	SPE Valeur Assurable Inc. v. The King	2024-06-01	en	fr		2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Income Tax Act	521103.en.md
+2015-1917	2024 CCI 79	SPE Valeur Assurable Inc. c. Le Roi	2024-05-27	fr			2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Loi de l'impôt sur le revenu	521280.fr.md
+2015-1919	2019 TCC 116	AE Hospitality Ltd. v. M.N.R.	2019-05-17	en	fr		2015-1919(EI); 2015-1920(CPP); 2016-3767(CPP); 2016-3768(EI); 2016-3781(CPP); 2016-3782(EI)	Johanne D’Auray	Employment Insurance Act	406682.en.md
+2015-1920	2019 TCC 116	AE Hospitality Ltd. v. M.N.R.	2019-05-17	en	fr		2015-1919(EI); 2015-1920(CPP); 2016-3767(CPP); 2016-3768(EI); 2016-3781(CPP); 2016-3782(EI)	Johanne D’Auray	Employment Insurance Act	406682.en.md
+2015-1921	2019 TCC 174	SPE Valeur Assurable Inc. v. The Queen	2019-06-01	en	fr	fr	2015-1917(IT)G; 2015-1921(IT)G	Johanne D’Auray	Income Tax Act	420934.en.md
+2015-1921	2023 TCC 79	SPE Valeur Assurable Inc. v. The King	2024-06-01	en	fr		2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Income Tax Act	521103.en.md
+2015-1921	2024 CCI 79	SPE Valeur Assurable Inc. c. Le Roi	2024-05-27	fr			2015-1917(IT)G; 2015-1921(IT)G	Dominique Lafleur	Loi de l'impôt sur le revenu	521280.fr.md
+2015-1924	2016 TCC 121	Yu v. The Queen	2016-05-18	en	fr		2015-1924(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	144396.en.md
+2015-1968	2017 TCC 187	Tjelta v. The Queen	2017-09-25	en	fr		2015-1968(GST)I; 2015-2017(IT)G	David E. Graham	Part IX of the Excise Tax Act (GST)	235318.en.md

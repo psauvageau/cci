@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-2715		Gauthier v. M.N.R.	2000-09-08	en	1999-2715(EI)	Jerome F. Somers	Employment Insurance Act	28741.en.md
-1999-2735		McKinnon v. The Queen	2000-07-25	en	1999-2735-IT-I; 1999-2736-IT-I	Terrence O'Connor	Income Tax Act	28643.en.md
-1999-2736		McKinnon v. The Queen	2000-07-25	en	1999-2735-IT-I; 1999-2736-IT-I	Terrence O'Connor	Income Tax Act	28643.en.md
-1999-2737		Dobbin v. The Queen	2003-01-06	en	1999-2737(IT)G	Cameron Hugh McArthur	Income Tax Act	22769.en.md
-1999-2756		Babonau v. The Queen	2000-06-21	en	1999-2756-IT-I	Gerald J. Rip	Income Tax Act	24050.en.md
-1999-2759		Hooda v. The Queen	2000-06-08	en	1999-2759(IT)I	Alexander A. Sarchuk	Income Tax Act	25489.en.md
-1999-2761		Forgues v. M.N.R.	2001-12-19	en	1999-2761-EI	Alain Tardif	Employment Insurance Act	25318.en.md
-1999-2778		Taylor v. The Queen	1999-10-12	en	1999-2778-IT-I	Lucie Lamarre	Income Tax Act	23943.en.md
-1999-2782		Kempe v. The Queen	2000-10-24	en	1999-2782-IT-I; 98-3864-IT-I	Peter Dean Hamlyn	Income Tax Act	22884.en.md
-1999-2787		B. Boop Productions Inc. v. The Queen	2000-10-24	en	1999-2787-IT-I	Peter Dean Hamlyn	Income Tax Act	24121.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-2715		Gauthier v. M.N.R.	2000-09-08	en	fr		1999-2715(EI)	Jerome F. Somers	Employment Insurance Act	28741.en.md
+1999-2735		McKinnon v. The Queen	2000-07-25	en	fr		1999-2735-IT-I; 1999-2736-IT-I	Terrence O'Connor	Income Tax Act	28643.en.md
+1999-2736		McKinnon v. The Queen	2000-07-25	en	fr		1999-2735-IT-I; 1999-2736-IT-I	Terrence O'Connor	Income Tax Act	28643.en.md
+1999-2737		Dobbin v. The Queen	2003-01-06	en	fr		1999-2737(IT)G	Cameron Hugh McArthur	Income Tax Act	22769.en.md
+1999-2756		Babonau v. The Queen	2000-06-21	en	fr		1999-2756-IT-I	Gerald J. Rip	Income Tax Act	24050.en.md
+1999-2759		Hooda v. The Queen	2000-06-08	en	fr		1999-2759(IT)I	Alexander A. Sarchuk	Income Tax Act	25489.en.md
+1999-2761		Forgues v. M.N.R.	2001-12-19	en	fr	fr	1999-2761-EI	Alain Tardif	Employment Insurance Act	25318.en.md
+1999-2778		Taylor v. The Queen	1999-10-12	en	fr		1999-2778-IT-I	Lucie Lamarre	Income Tax Act	23943.en.md
+1999-2782		Kempe v. The Queen	2000-10-24	en	fr		1999-2782-IT-I; 98-3864-IT-I	Peter Dean Hamlyn	Income Tax Act	22884.en.md
+1999-2787		B. Boop Productions Inc. v. The Queen	2000-10-24	en	fr		1999-2787-IT-I	Peter Dean Hamlyn	Income Tax Act	24121.en.md

@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-1509	2005 TCC 633	Peyramaure v. The Queen	2005-09-29	en	2005-1509(IT)I	Alain Tardif	Income Tax Act	27520.en.md
-2005-1516	2005 TCC 596	Vignola v. The Queen	2005-10-05	en	2005-1516(IT)I	Alain Tardif	Income Tax Act	27542.en.md
-2005-1521	2006 TCC 157	Gal v. The Queen	2006-03-10	en	2005-1521(IT)I	Leslie M. Little	Income Tax Act	26891.en.md
-2005-1548	2006 TCC 146	Oryschak v. The Queen	2006-03-10	en	2005-1548(IT)I	Leslie M. Little	Income Tax Act	27462.en.md
-2005-1556	2006 TCC 223	Stenstrom v. The Queen	2006-04-10	en	2005-1556(IT)I	David W. Beaubier	Income Tax Act	26154.en.md
-2005-1558	2006 TCC 279	Terra Remote Sensing Inc v. M.N.R.	2006-05-12	en	2005-1558(EI); 2005-1560(EI)	Campbell J. Miller	Employment Insurance Act	25911.en.md
-2005-1560	2006 TCC 279	Terra Remote Sensing Inc v. M.N.R.	2006-05-12	en	2005-1558(EI); 2005-1560(EI)	Campbell J. Miller	Employment Insurance Act	25911.en.md
-2005-1566	2009 TCC 588	Bibby v. The Queen	2009-11-13	en	2005-1566(IT)G	Eric A. Bowie	Income Tax Act	29526.en.md
-2005-1566	2010 TCC 111	Bibby v. The Queen	2010-03-03	en	2005-1566(IT)G	Eric A. Bowie	Income Tax Act	29665.en.md
-2005-1573	2006 TCC 339	Corporation des loisirs de Neufchâtel v. The Queen	2006-06-14	en	2005-1573(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	28771.en.md
-2005-1579	2005 TCC 741	1196289 Ontario Limited v. The Queen	2005-11-15	en	2005-1579(IT)APP	Eric A. Bowie	Income Tax Act	26634.en.md
-2005-1583	2007 TCC 275	Nowoczin v. The Queen	2007-05-21	en	2005-1583(IT)G	Dwayne W. Rowe	Income Tax Act	27660.en.md
-2005-1588	2007 TCC 482	Hickerty v. The Queen	2007-09-05	en	2005-1588(IT)APP	Patrick J. Boyle	Income Tax Act	28604.en.md
-2005-1590	2008 TCC 578	Hickerty v. The Queen	2008-10-22	en	2005-1590(IT)I	Valerie A. Miller	Income Tax Act	28927.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-1509	2005 TCC 633	Peyramaure v. The Queen	2005-09-29	en	fr	fr	2005-1509(IT)I	Alain Tardif	Income Tax Act	27520.en.md
+2005-1516	2005 TCC 596	Vignola v. The Queen	2005-10-05	en	fr	fr	2005-1516(IT)I	Alain Tardif	Income Tax Act	27542.en.md
+2005-1521	2006 TCC 157	Gal v. The Queen	2006-03-10	en	fr		2005-1521(IT)I	Leslie M. Little	Income Tax Act	26891.en.md
+2005-1548	2006 TCC 146	Oryschak v. The Queen	2006-03-10	en	fr		2005-1548(IT)I	Leslie M. Little	Income Tax Act	27462.en.md
+2005-1556	2006 TCC 223	Stenstrom v. The Queen	2006-04-10	en	fr		2005-1556(IT)I	David W. Beaubier	Income Tax Act	26154.en.md
+2005-1558	2006 TCC 279	Terra Remote Sensing Inc v. M.N.R.	2006-05-12	en	fr		2005-1558(EI); 2005-1560(EI)	Campbell J. Miller	Employment Insurance Act	25911.en.md
+2005-1560	2006 TCC 279	Terra Remote Sensing Inc v. M.N.R.	2006-05-12	en	fr		2005-1558(EI); 2005-1560(EI)	Campbell J. Miller	Employment Insurance Act	25911.en.md
+2005-1566	2009 TCC 588	Bibby v. The Queen	2009-11-13	en	fr		2005-1566(IT)G	Eric A. Bowie	Income Tax Act	29526.en.md
+2005-1566	2010 TCC 111	Bibby v. The Queen	2010-03-03	en			2005-1566(IT)G	Eric A. Bowie	Income Tax Act	29665.en.md
+2005-1573	2006 TCC 339	Corporation des loisirs de Neufchâtel v. The Queen	2006-06-14	en	fr	fr	2005-1573(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	28771.en.md
+2005-1579	2005 TCC 741	1196289 Ontario Limited v. The Queen	2005-11-15	en	fr		2005-1579(IT)APP	Eric A. Bowie	Income Tax Act	26634.en.md
+2005-1583	2007 TCC 275	Nowoczin v. The Queen	2007-05-21	en	fr		2005-1583(IT)G	Dwayne W. Rowe	Income Tax Act	27660.en.md
+2005-1588	2007 TCC 482	Hickerty v. The Queen	2007-09-05	en	fr		2005-1588(IT)APP	Patrick J. Boyle	Income Tax Act	28604.en.md
+2005-1590	2008 TCC 578	Hickerty v. The Queen	2008-10-22	en	fr		2005-1590(IT)I	Valerie A. Miller	Income Tax Act	28927.en.md

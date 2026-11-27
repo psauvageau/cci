@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-2715	2005 TCC 40	TDS Group Limited v. The Queen	2005-05-11	en	2003-2715(IT)G	Terrence O'Connor	Income Tax Act	27213.en.md
-2003-2718	2004 TCC 398	Rottluff v. The Queen	2004-06-08	en	2003-2718(IT)I	Leslie M. Little	Income Tax Act	26820.en.md
-2003-2723	2004 TCC 382	Nerbas v. The Queen	2004-05-19	en	2003-2723(IT)I	Gerald J. Rip	Income Tax Act	25971.en.md
-2003-2736	2004 TCC 751	Sears v. The Queen	2004-11-10	en	2003-2736(IT)I	Judith Woods	Income Tax Act	24243.en.md
-2003-2737	2004 TCC 358	Kirstein v. M.N.R.	2004-05-20	en	2003-2737(EI)	Sylvio J. Savoie	Employment Insurance Act	26050.en.md
-2003-2739	2004 TCC 30	Todman v. M.N.R.	2004-01-13	en	2003-2739(EI)	Leslie M. Little	Employment Insurance Act	28307.en.md
-2003-2742	2004 TCC 339	Choquette v. The Queen	2004-05-17	en	2003-2742(IT)I	David W. Beaubier	Income Tax Act	26375.en.md
-2003-2745	2007 TCC 289	Ellis v. The Queen	2007-05-14	en	2003-2745(IT)G	Eric A. Bowie	Income Tax Act	27598.en.md
-2003-2776	2003 TCC 869	Paré c. La Reine	2004-01-12	en	2003-2776(IT)I	Paul Bédard	Income Tax Act	26728.en.md
-2003-2779	2003 TCC 825	94226 Canada Ltd v. The Queen	2003-11-14	en	2003-2779(GST)APP	Brent Paris	Part IX of the Excise Tax Act (GST)	28161.en.md
-2003-2796	2004 TCC 467	Barrie Machine Tool Manufacturing Inc. v. M.N.R.	2004-06-29	en	2003-2796(EI)	Terrence O'Connor	Employment Insurance Act	26255.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-2715	2005 TCC 40	TDS Group Limited v. The Queen	2005-05-11	en	fr		2003-2715(IT)G	Terrence O'Connor	Income Tax Act	27213.en.md
+2003-2718	2004 TCC 398	Rottluff v. The Queen	2004-06-08	en	fr		2003-2718(IT)I	Leslie M. Little	Income Tax Act	26820.en.md
+2003-2723	2004 TCC 382	Nerbas v. The Queen	2004-05-19	en	fr		2003-2723(IT)I	Gerald J. Rip	Income Tax Act	25971.en.md
+2003-2736	2004 TCC 751	Sears v. The Queen	2004-11-10	en	fr		2003-2736(IT)I	Judith Woods	Income Tax Act	24243.en.md
+2003-2737	2004 TCC 358	Kirstein v. M.N.R.	2004-05-20	en	fr		2003-2737(EI)	Sylvio J. Savoie	Employment Insurance Act	26050.en.md
+2003-2739	2004 TCC 30	Todman v. M.N.R.	2004-01-13	en	fr		2003-2739(EI)	Leslie M. Little	Employment Insurance Act	28307.en.md
+2003-2742	2004 TCC 339	Choquette v. The Queen	2004-05-17	en	fr		2003-2742(IT)I	David W. Beaubier	Income Tax Act	26375.en.md
+2003-2745	2007 TCC 289	Ellis v. The Queen	2007-05-14	en	fr		2003-2745(IT)G	Eric A. Bowie	Income Tax Act	27598.en.md
+2003-2776	2003 TCC 869	Paré c. La Reine	2004-01-12	en	fr	fr	2003-2776(IT)I	Paul Bédard	Income Tax Act	26728.en.md
+2003-2779	2003 TCC 825	94226 Canada Ltd v. The Queen	2003-11-14	en	fr		2003-2779(GST)APP	Brent Paris	Part IX of the Excise Tax Act (GST)	28161.en.md
+2003-2796	2004 TCC 467	Barrie Machine Tool Manufacturing Inc. v. M.N.R.	2004-06-29	en	fr		2003-2796(EI)	Terrence O'Connor	Employment Insurance Act	26255.en.md

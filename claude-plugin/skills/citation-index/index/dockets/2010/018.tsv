@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-1802	2011 TCC 413	Legge v. The Queen	2011-09-06	en	2010-1802(IT)G	Diane Campbell	Income Tax Act	30494.en.md
-2010-1808	2010 TCC 545	Tozzi v. The Queen	2010-10-26	en	2010-1808(IT)I	Gerald J. Rip	Income Tax Act	30052.en.md
-2010-1824	2011 TCC 157	Drader v. M.N.R.	2011-03-11	en	2010-1824(EI)	Leslie M. Little	Employment Insurance Act	30263.en.md
-2010-1826	2011 TCC 187	Yang v. The Queen	2011-04-06	en	2010-1826(IT)I	Georgette Anne Sheridan	Income Tax Act	30297.en.md
-2010-1843	2010 TCC 589	Haringa v. The Queen	2010-11-12	en	2010-1843(IT)I	Judith Woods	Income Tax Act	30071.en.md
-2010-1844	2011 TCC 485	Dupuis v. Human Resources	2011-10-18	en	2010-1844(OAS)	Alain Tardif	Old Age Security Act	30554.en.md
-2010-1850	2010 TCC 588	Pham v. The Queen	2010-11-12	en	2010-1850(IT)I	Judith Woods	Income Tax Act	30074.en.md
-2010-1858	2011 TCC 486	Ladora v. Human Ressources	2011-10-18	en	2010-1858(OAS)	Alain Tardif	Old Age Security Act	30561.en.md
-2010-1860	2012 TCC 358	Brent Kern Family Trust v. The Queen	2012-10-19	en	2010-1860(IT)G	Randall S. Bocock	Income Tax Act	30993.en.md
-2010-1860	2013 TCC 327	Brent Kern Family Trust v. The Queen	2013-10-17	en	2010-1860(IT)G	Randall S. Bocock	Income Tax Act	63603.en.md
-2010-1861	2010 TCC 587	Liao v. The Queen	2010-11-12	en	2010-1861(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	30072.en.md
-2010-1886	2011 TCC 256	Goldman Holdings Ltd. v. The Queen	2011-05-18	en	2010-1886(IT)G	Georgette Anne Sheridan	Income Tax Act	30360.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-1802	2011 TCC 413	Legge v. The Queen	2011-09-06	en	fr		2010-1802(IT)G	Diane Campbell	Income Tax Act	30494.en.md
+2010-1808	2010 TCC 545	Tozzi v. The Queen	2010-10-26	en	fr		2010-1808(IT)I	Gerald J. Rip	Income Tax Act	30052.en.md
+2010-1824	2011 TCC 157	Drader v. M.N.R.	2011-03-11	en	fr		2010-1824(EI)	Leslie M. Little	Employment Insurance Act	30263.en.md
+2010-1826	2011 TCC 187	Yang v. The Queen	2011-04-06	en	fr		2010-1826(IT)I	Georgette Anne Sheridan	Income Tax Act	30297.en.md
+2010-1843	2010 TCC 589	Haringa v. The Queen	2010-11-12	en	fr		2010-1843(IT)I	Judith Woods	Income Tax Act	30071.en.md
+2010-1844	2011 TCC 485	Dupuis v. Human Resources	2011-10-18	en	fr	fr	2010-1844(OAS)	Alain Tardif	Old Age Security Act	30554.en.md
+2010-1850	2010 TCC 588	Pham v. The Queen	2010-11-12	en	fr		2010-1850(IT)I	Judith Woods	Income Tax Act	30074.en.md
+2010-1858	2011 TCC 486	Ladora v. Human Ressources	2011-10-18	en	fr	fr	2010-1858(OAS)	Alain Tardif	Old Age Security Act	30561.en.md
+2010-1860	2012 TCC 358	Brent Kern Family Trust v. The Queen	2012-10-19	en	fr		2010-1860(IT)G	Randall S. Bocock	Income Tax Act	30993.en.md
+2010-1860	2013 TCC 327	Brent Kern Family Trust v. The Queen	2013-10-17	en	fr		2010-1860(IT)G	Randall S. Bocock	Income Tax Act	63603.en.md
+2010-1861	2010 TCC 587	Liao v. The Queen	2010-11-12	en	fr		2010-1861(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	30072.en.md
+2010-1886	2011 TCC 256	Goldman Holdings Ltd. v. The Queen	2011-05-18	en			2010-1886(IT)G	Georgette Anne Sheridan	Income Tax Act	30360.en.md

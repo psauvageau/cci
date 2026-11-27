@@ -1,23 +1,23 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-3100	2008 TCC 165	Bergeron v. The Queen	2008-04-14	en	2007-3100(IT)I	Paul Bédard	Income Tax Act	28598.en.md
-2007-3101	2008 TCC 273	Levy v. The Queen	2008-04-30	en	2007-3101(IT)I	Lucie Lamarre	Income Tax Act	28630.en.md
-2007-3116	2008 TCC 217	Azrak v. The Queen	2008-04-28	en	2007-3116(IT)I	Paul Bédard	Income Tax Act	28622.en.md
-2007-3118	2007 TCC 690	Vescio v. The Queen	2007-11-13	en	2007-3118(IT)APP	Leslie M. Little	Income Tax Act	29730.en.md
-2007-3123	2008 TCC 320	Dancause v. M.N.R.	2008-06-25	en	2007-3123(EI)	Alain Tardif	Employment Insurance Act	28740.en.md
-2007-3126	2009 TCC 575	Butterfield v. The Queen	2009-06-26	en	2007-3126(IT)G	Campbell J. Miller	Income Tax Act	29521.en.md
-2007-3132	2009 TCC 359	Tremblay v. The Queen	2009-07-23	en	2007-3132(IT)I	François M. Angers	Income Tax Act	30615.en.md
-2007-3133	2009 TCC 185	Rose v. M.N.R.	2008-11-25	en	2007-3133(EI)	Georgette Anne Sheridan	Employment Insurance Act	29173.en.md
-2007-3141	2011 TCC 385	Dumont v. M.N.R.	2011-08-26	en	2007-3141(EI)	Réal Favreau	Employment Insurance Act	30483.en.md
-2007-3142	2008 TCC 125	Bituala-Mayala v. The Queen	2008-02-28	en	2007-3142(IT)I	Lucie Lamarre	Income Tax Act	28516.en.md
-2007-3147	2008 TCC 196	853998 Ontario Inc. op B & B Express v. M.N.R	2008-04-09	en	2007-3147(EI); 2007-3148(CPP)	Joe E. Hershfield	Employment Insurance Act	29798.en.md
-2007-3148	2008 TCC 196	853998 Ontario Inc. op B & B Express v. M.N.R	2008-04-09	en	2007-3147(EI); 2007-3148(CPP)	Joe E. Hershfield	Employment Insurance Act	29798.en.md
-2007-3154	2007 TCC 743	Larouche v. Human Resources	2007-12-11	en	2007-3154(OAS)	Louise Lamarre Proulx	Canada Pension Plan; Old Age Security Act	28322.en.md
-2007-3157	2008 TCC 657	Yankulov v. The Queen	2008-12-01	en	2007-3157(IT)I	Murray A. Mogan	Income Tax Act	28991.en.md
-2007-3161	2010 TCC 310	JDI 2000 Transport Ltd. v. The Queen	2010-06-04	en	2007-3161(IT)G	Judith Woods	Income Tax Act	29961.en.md
-2007-3168	2009 TCC 30	Tremblay v. M.N.R.	2009-01-21	en	2007-3168(EI)	Réal Favreau	Employment Insurance Act	29025.en.md
-2007-3170	2010 TCC 416	Leriche v. The Queen	2010-08-23	en	2007-3170(IT)G	Steven K. D'Arcy	Income Tax Act	30611.en.md
-2007-3173	2009 TCC 174	Goar, Allison & Associates Inc. v. The Queen	2009-04-03	en	2007-3173(IT)I	Campbell J. Miller	Income Tax Act	29303.en.md
-2007-3176	2008 TCC 164	Bonin v. The Queen	2008-04-14	en	2007-3176(IT)I	Paul Bédard	Income Tax Act	28601.en.md
-2007-3184	2008 TCC 168	Misir v. The Queen	2008-03-25	en	2007-3184(IT)I	Wyman W. Webb	Income Tax Act	28561.en.md
-2007-3191	2008 TCC 391	St-André v. The Queen	2008-07-14	en	2007-3191(IT)I	François M. Angers	Income Tax Act	28769.en.md
-2007-3194	2009 TCC 533	Bourget v. The Queen	2008-11-16	en	2007-3194(IT)I	Gaston Jorré	Income Tax Act	29530.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-3100	2008 TCC 165	Bergeron v. The Queen	2008-04-14	en	fr	fr	2007-3100(IT)I	Paul Bédard	Income Tax Act	28598.en.md
+2007-3101	2008 TCC 273	Levy v. The Queen	2008-04-30	en	fr		2007-3101(IT)I	Lucie Lamarre	Income Tax Act	28630.en.md
+2007-3116	2008 TCC 217	Azrak v. The Queen	2008-04-28	en	fr	fr	2007-3116(IT)I	Paul Bédard	Income Tax Act	28622.en.md
+2007-3118	2007 TCC 690	Vescio v. The Queen	2007-11-13	en	fr		2007-3118(IT)APP	Leslie M. Little	Income Tax Act	29730.en.md
+2007-3123	2008 TCC 320	Dancause v. M.N.R.	2008-06-25	en	fr	fr	2007-3123(EI)	Alain Tardif	Employment Insurance Act	28740.en.md
+2007-3126	2009 TCC 575	Butterfield v. The Queen	2009-06-26	en	fr		2007-3126(IT)G	Campbell J. Miller	Income Tax Act	29521.en.md
+2007-3132	2009 TCC 359	Tremblay v. The Queen	2009-07-23	en	fr	fr	2007-3132(IT)I	François M. Angers	Income Tax Act	30615.en.md
+2007-3133	2009 TCC 185	Rose v. M.N.R.	2008-11-25	en	fr		2007-3133(EI)	Georgette Anne Sheridan	Employment Insurance Act	29173.en.md
+2007-3141	2011 TCC 385	Dumont v. M.N.R.	2011-08-26	en	fr	fr	2007-3141(EI)	Réal Favreau	Employment Insurance Act	30483.en.md
+2007-3142	2008 TCC 125	Bituala-Mayala v. The Queen	2008-02-28	en	fr	fr	2007-3142(IT)I	Lucie Lamarre	Income Tax Act	28516.en.md
+2007-3147	2008 TCC 196	853998 Ontario Inc. op B & B Express v. M.N.R	2008-04-09	en	fr		2007-3147(EI); 2007-3148(CPP)	Joe E. Hershfield	Employment Insurance Act	29798.en.md
+2007-3148	2008 TCC 196	853998 Ontario Inc. op B & B Express v. M.N.R	2008-04-09	en	fr		2007-3147(EI); 2007-3148(CPP)	Joe E. Hershfield	Employment Insurance Act	29798.en.md
+2007-3154	2007 TCC 743	Larouche v. Human Resources	2007-12-11	en	fr	fr	2007-3154(OAS)	Louise Lamarre Proulx	Canada Pension Plan; Old Age Security Act	28322.en.md
+2007-3157	2008 TCC 657	Yankulov v. The Queen	2008-12-01	en	fr		2007-3157(IT)I	Murray A. Mogan	Income Tax Act	28991.en.md
+2007-3161	2010 TCC 310	JDI 2000 Transport Ltd. v. The Queen	2010-06-04	en	fr		2007-3161(IT)G	Judith Woods	Income Tax Act	29961.en.md
+2007-3168	2009 TCC 30	Tremblay v. M.N.R.	2009-01-21	en	fr	fr	2007-3168(EI)	Réal Favreau	Employment Insurance Act	29025.en.md
+2007-3170	2010 TCC 416	Leriche v. The Queen	2010-08-23	en	fr		2007-3170(IT)G	Steven K. D'Arcy	Income Tax Act	30611.en.md
+2007-3173	2009 TCC 174	Goar, Allison & Associates Inc. v. The Queen	2009-04-03	en	fr		2007-3173(IT)I	Campbell J. Miller	Income Tax Act	29303.en.md
+2007-3176	2008 TCC 164	Bonin v. The Queen	2008-04-14	en	fr	fr	2007-3176(IT)I	Paul Bédard	Income Tax Act	28601.en.md
+2007-3184	2008 TCC 168	Misir v. The Queen	2008-03-25	en	fr		2007-3184(IT)I	Wyman W. Webb	Income Tax Act	28561.en.md
+2007-3191	2008 TCC 391	St-André v. The Queen	2008-07-14	en	fr	fr	2007-3191(IT)I	François M. Angers	Income Tax Act	28769.en.md
+2007-3194	2009 TCC 533	Bourget v. The Queen	2008-11-16	en	fr	fr	2007-3194(IT)I	Gaston Jorré	Income Tax Act	29530.en.md

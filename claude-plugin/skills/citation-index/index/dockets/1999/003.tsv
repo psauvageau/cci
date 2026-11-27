@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-300		Lalande v. The Queen	2000-04-07	en	1999-300-IT-I	Louise Lamarre Proulx	Income Tax Act	23537.en.md
-1999-334		Crate v. The Queen	2000-06-19	en	1999-334-IT-I	Alexander A. Sarchuk	Income Tax Act	23604.en.md
-1999-364		Gonni Holdings Ltd. v. M.N.R.	1999-12-08	en	1999-364-EI; 1999-366-EI	Michael H. Porter	Employment Insurance Act	23006.en.md
-1999-366		Gonni Holdings Ltd. v. M.N.R.	1999-12-08	en	1999-364-EI; 1999-366-EI	Michael H. Porter	Employment Insurance Act	23006.en.md
-1999-374		Lemay v. M.N.R.	1999-12-20	en	1999-374-EI	Alexandre J. Lesage	Employment Insurance Act	23023.en.md
-1999-378		Dionne v. M.N.R.	1999-11-03	en	1999-378-EI	Alain Tardif	Employment Insurance Act	23027.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-300		Lalande v. The Queen	2000-04-07	en	fr		1999-300-IT-I	Louise Lamarre Proulx	Income Tax Act	23537.en.md
+1999-334		Crate v. The Queen	2000-06-19	en	fr		1999-334-IT-I	Alexander A. Sarchuk	Income Tax Act	23604.en.md
+1999-364		Gonni Holdings Ltd. v. M.N.R.	1999-12-08	en	fr		1999-364-EI; 1999-366-EI	Michael H. Porter	Employment Insurance Act	23006.en.md
+1999-366		Gonni Holdings Ltd. v. M.N.R.	1999-12-08	en	fr		1999-364-EI; 1999-366-EI	Michael H. Porter	Employment Insurance Act	23006.en.md
+1999-374		Lemay v. M.N.R.	1999-12-20	en	fr	fr	1999-374-EI	Alexandre J. Lesage	Employment Insurance Act	23023.en.md
+1999-378		Dionne v. M.N.R.	1999-11-03	en	fr		1999-378-EI	Alain Tardif	Employment Insurance Act	23027.en.md

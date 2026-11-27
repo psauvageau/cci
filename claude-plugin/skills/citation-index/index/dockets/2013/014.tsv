@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-1412	2015 TCC 6	Guillemette v. M.N.R.	2015-01-12	en	2013-1396(EI); 2013-1412(EI); 2013-1413(EI); 2013-1414(EI)	Lucie Lamarre	Employment Insurance Act	100414.en.md
-2013-1413	2015 TCC 6	Guillemette v. M.N.R.	2015-01-12	en	2013-1396(EI); 2013-1412(EI); 2013-1413(EI); 2013-1414(EI)	Lucie Lamarre	Employment Insurance Act	100414.en.md
-2013-1414	2015 TCC 6	Guillemette v. M.N.R.	2015-01-12	en	2013-1396(EI); 2013-1412(EI); 2013-1413(EI); 2013-1414(EI)	Lucie Lamarre	Employment Insurance Act	100414.en.md
-2013-1430	2014 TCC 48	Yourkin v. The Queen	2014-02-13	en	2013-1430(IT)I	Rommel G. Masse	Income Tax Act	66838.en.md
-2013-1440	2015 TCC 102	Body Boomers Inc. v. M.N.R.	2015-04-27	en	2013-1440(EI); 2013-1441(CPP)	Gaston Jorré	Employment Insurance Act	109329.en.md
-2013-1441	2015 TCC 102	Body Boomers Inc. v. M.N.R.	2015-04-27	en	2013-1440(EI); 2013-1441(CPP)	Gaston Jorré	Employment Insurance Act	109329.en.md
-2013-1442	2013 TCC 323	Brighton v. Canada (Human Resources ans Skills Developement)	2013-10-15	en	2013-1442(OAS)	Brent Paris	Old Age Security Act	63499.en.md
-2013-1444	2013 TCC 251	9218-4167 Québec Inc. v. The Queen	2013-08-08	en	2013-1444(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	31267.en.md
-2013-1447	2013 TCC 375	Cousineau v. The Queen	2013-11-27	en	2013-1447(IT)I	Paul Bédard	Income Tax Act	64964.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-1412	2015 TCC 6	Guillemette v. M.N.R.	2015-01-12	en	fr	fr	2013-1396(EI); 2013-1412(EI); 2013-1413(EI); 2013-1414(EI)	Lucie Lamarre	Employment Insurance Act	100414.en.md
+2013-1413	2015 TCC 6	Guillemette v. M.N.R.	2015-01-12	en	fr	fr	2013-1396(EI); 2013-1412(EI); 2013-1413(EI); 2013-1414(EI)	Lucie Lamarre	Employment Insurance Act	100414.en.md
+2013-1414	2015 TCC 6	Guillemette v. M.N.R.	2015-01-12	en	fr	fr	2013-1396(EI); 2013-1412(EI); 2013-1413(EI); 2013-1414(EI)	Lucie Lamarre	Employment Insurance Act	100414.en.md
+2013-1430	2014 TCC 48	Yourkin v. The Queen	2014-02-13	en	fr		2013-1430(IT)I	Rommel G. Masse	Income Tax Act	66838.en.md
+2013-1440	2015 TCC 102	Body Boomers Inc. v. M.N.R.	2015-04-27	en	fr		2013-1440(EI); 2013-1441(CPP)	Gaston Jorré	Employment Insurance Act	109329.en.md
+2013-1441	2015 TCC 102	Body Boomers Inc. v. M.N.R.	2015-04-27	en	fr		2013-1440(EI); 2013-1441(CPP)	Gaston Jorré	Employment Insurance Act	109329.en.md
+2013-1442	2013 TCC 323	Brighton v. Canada (Human Resources ans Skills Developement)	2013-10-15	en	fr		2013-1442(OAS)	Brent Paris	Old Age Security Act	63499.en.md
+2013-1444	2013 TCC 251	9218-4167 Québec Inc. v. The Queen	2013-08-08	en	fr	fr	2013-1444(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	31267.en.md
+2013-1447	2013 TCC 375	Cousineau v. The Queen	2013-11-27	en	fr	fr	2013-1447(IT)I	Paul Bédard	Income Tax Act	64964.en.md

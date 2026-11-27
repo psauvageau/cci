@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-3366	2016 TCC 135	Atlantic Thermal Star Limited v. The Queen	2016-05-31	en	2015-3366(IT)I	Dominique Lafleur	Income Tax Act	144655.en.md
-2015-3374	2017 TCC 57	WJZ Enterprises v. The Queen	2017-04-13	en	2015-3374(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	229909.en.md
-2015-3387	2019 TCC 71	Savics v. The Queen	2019-04-02	en	2015-3387(IT)G; 2015-5474(IT)G	Don R. Sommerfeldt	Income Tax Act	367191.en.md
-2015-3395	2018 TCC 87	Béliveau v. The Queen	2018-05-29	en	2015-3395(IT)G	Réal Favreau	Income Tax Act	311773.en.md
-2015-3399	2019 TCC 256	MacDonald v. The Queen	2019-11-14	en	2015-3399(IT)G; 2015-3400(IT)G; 2015-3403(IT)G; 2015-3405(IT)G	Guy R. Smith	Income Tax Act	424592.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-3366	2016 TCC 135	Atlantic Thermal Star Limited v. The Queen	2016-05-31	en	fr		2015-3366(IT)I	Dominique Lafleur	Income Tax Act	144655.en.md
+2015-3374	2017 TCC 57	WJZ Enterprises v. The Queen	2017-04-13	en	fr		2015-3374(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	229909.en.md
+2015-3387	2019 TCC 71	Savics v. The Queen	2019-04-02	en	fr		2015-3387(IT)G; 2015-5474(IT)G	Don R. Sommerfeldt	Income Tax Act	367191.en.md
+2015-3395	2018 TCC 87	Béliveau v. The Queen	2018-05-29	en	fr	fr	2015-3395(IT)G	Réal Favreau	Income Tax Act	311773.en.md
+2015-3399	2019 TCC 256	MacDonald v. The Queen	2019-11-14	en	fr		2015-3399(IT)G; 2015-3400(IT)G; 2015-3403(IT)G; 2015-3405(IT)G	Guy R. Smith	Income Tax Act	424592.en.md

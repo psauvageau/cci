@@ -1,22 +1,22 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-1800	2006 TCC 664	Robinson v. The Queen	2006-12-05	en	2006-1800(IT)I	David W. Beaubier	Income Tax Act	26498.en.md
-2006-1802	2007 TCC 192	Skipsey v. M.N.R.	2006-11-28	en	2006-1802(EI)	Terrence O'Connor	Canada Pension Plan; Employment Insurance Act	28216.en.md
-2006-1806	2008 TCC 509	Groupe TVA Inc. v. The Queen	2008-10-24	en	2006-1806(IT)G	Paul Bédard	Income Tax Act	28933.en.md
-2006-1808	2007 TCC 204	Létourneau v. M.N.R.	2007-05-03	en	2005-4322(EI); 2006-1808(EI)	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28781.en.md
-2006-1814	2007 TCC 332	Lowe v. The Queen	2007-06-18	en	2006-1814(IT)I	Wyman W. Webb	Income Tax Act	27736.en.md
-2006-1815	2010 TCC 361	Patricia & Daniel Blais O/A Satronics Satellites v The Queen	2010-07-08	en	2006-1815(IT)I	Valerie A. Miller	Income Tax Act	29942.en.md
-2006-1817	2008 TCC 236	ADP Canada Co. (Successor to Canadian Automatic Data Processing Services Ltd.) v. The Queen	2008-05-15	en	2006-1817(IT)G	Pierre Archambault	Income Tax Act	28681.en.md
-2006-1820	2007 TCC 575	Idris v. The Queen	2007-09-27	en	2006-1820(IT)I	Terrence O'Connor	Income Tax Act	28008.en.md
-2006-1823	2008 TCC 127	Despot v. La Reine	2008-02-29	en	2006-1823(IT)G	Gaston Jorré	Income Tax Act	28857.en.md
-2006-1823	2008 TCC 281	Despot v. The Queen	2008-05-08	en	2006-1823(IT)G	Gaston Jorré	Income Tax Act	28700.en.md
-2006-1831	2007 TCC 270	Boudali v. The Queen	2007-04-19	en	2006-1831(IT)I	Cameron Hugh McArthur	Income Tax Act	27612.en.md
-2006-1838	2009 TCC 197	Veitch Holdings Ltd. v. The Queen	2009-04-17	en	2006-1838(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	29185.en.md
-2006-1838	2010 TCC 98	Veitch Holdings Ltd. v. The Queen	2010-03-15	en	2006-1838(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	29680.en.md
-2006-1847	2007 TCC 251	Parsons v. M.N.R.	2007-05-18	en	2006-1847(EI)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28232.en.md
-2006-1861	2008 TCC 240	Verret v. The Queen	2008-05-26	en	2006-1861(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28663.en.md
-2006-1867	2008 TCC 96	Sand, Surf & Sea Ltd v. The Queen	2008-03-11	en	2006-1867(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	28878.en.md
-2006-1880	2010 TCC 467	Merchant v. The Queen	2010-09-10	en	2006-1880(IT)G	Brent Paris	Income Tax Act	29974.en.md
-2006-1882	2009 TCC 292	1096288 Ontario Ltd. v. The Queen	2009-05-29	en	2006-1882(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29311.en.md
-2006-1892	2007 TCC 108	Gaudry c. La Reine	2007-02-23	en	2006-1892(IT)I	Réal Favreau	Income Tax Act	27180.en.md
-2006-1894	2007 TCC 258	1483740 Ontario Ltd. v. M.N.R.	2007-07-17	en	2006-1894(CPP)	Norris Weisman	Canada Pension Plan; Employment Insurance Act	28238.en.md
-2006-1897	2007 TCC 210	Larivière v. Human Resources	2007-03-14	en	2006-1897(OAS)	Brent Paris	Old Age Security Act	28214.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-1800	2006 TCC 664	Robinson v. The Queen	2006-12-05	en	fr		2006-1800(IT)I	David W. Beaubier	Income Tax Act	26498.en.md
+2006-1802	2007 TCC 192	Skipsey v. M.N.R.	2006-11-28	en	fr		2006-1802(EI)	Terrence O'Connor	Canada Pension Plan; Employment Insurance Act	28216.en.md
+2006-1806	2008 TCC 509	Groupe TVA Inc. v. The Queen	2008-10-24	en	fr	fr	2006-1806(IT)G	Paul Bédard	Income Tax Act	28933.en.md
+2006-1808	2007 TCC 204	Létourneau v. M.N.R.	2007-05-03	en	fr	fr	2005-4322(EI); 2006-1808(EI)	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28781.en.md
+2006-1814	2007 TCC 332	Lowe v. The Queen	2007-06-18	en	fr		2006-1814(IT)I	Wyman W. Webb	Income Tax Act	27736.en.md
+2006-1815	2010 TCC 361	Patricia & Daniel Blais O/A Satronics Satellites v The Queen	2010-07-08	en	fr		2006-1815(IT)I	Valerie A. Miller	Income Tax Act	29942.en.md
+2006-1817	2008 TCC 236	ADP Canada Co. (Successor to Canadian Automatic Data Processing Services Ltd.) v. The Queen	2008-05-15	en	fr		2006-1817(IT)G	Pierre Archambault	Income Tax Act	28681.en.md
+2006-1820	2007 TCC 575	Idris v. The Queen	2007-09-27	en	fr		2006-1820(IT)I	Terrence O'Connor	Income Tax Act	28008.en.md
+2006-1823	2008 TCC 127	Despot v. La Reine	2008-02-29	en	fr		2006-1823(IT)G	Gaston Jorré	Income Tax Act	28857.en.md
+2006-1823	2008 TCC 281	Despot v. The Queen	2008-05-08	en	fr	fr	2006-1823(IT)G	Gaston Jorré	Income Tax Act	28700.en.md
+2006-1831	2007 TCC 270	Boudali v. The Queen	2007-04-19	en	fr		2006-1831(IT)I	Cameron Hugh McArthur	Income Tax Act	27612.en.md
+2006-1838	2009 TCC 197	Veitch Holdings Ltd. v. The Queen	2009-04-17	en	fr		2006-1838(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	29185.en.md
+2006-1838	2010 TCC 98	Veitch Holdings Ltd. v. The Queen	2010-03-15	en	fr		2006-1838(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	29680.en.md
+2006-1847	2007 TCC 251	Parsons v. M.N.R.	2007-05-18	en	fr		2006-1847(EI)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28232.en.md
+2006-1861	2008 TCC 240	Verret v. The Queen	2008-05-26	en	fr		2006-1861(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28663.en.md
+2006-1867	2008 TCC 96	Sand, Surf & Sea Ltd v. The Queen	2008-03-11	en	fr		2006-1867(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	28878.en.md
+2006-1880	2010 TCC 467	Merchant v. The Queen	2010-09-10	en	fr		2006-1880(IT)G	Brent Paris	Income Tax Act	29974.en.md
+2006-1882	2009 TCC 292	1096288 Ontario Ltd. v. The Queen	2009-05-29	en	fr		2006-1882(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29311.en.md
+2006-1892	2007 TCC 108	Gaudry c. La Reine	2007-02-23	en	fr	fr	2006-1892(IT)I	Réal Favreau	Income Tax Act	27180.en.md
+2006-1894	2007 TCC 258	1483740 Ontario Ltd. v. M.N.R.	2007-07-17	en	fr		2006-1894(CPP)	Norris Weisman	Canada Pension Plan; Employment Insurance Act	28238.en.md
+2006-1897	2007 TCC 210	Larivière v. Human Resources	2007-03-14	en	fr	fr	2006-1897(OAS)	Brent Paris	Old Age Security Act	28214.en.md

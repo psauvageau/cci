@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-3401	2010 TCC 309	Gilbert v. The Queen	2010-06-04	en	2002-3401(IT)G; 2002-3402(IT)G	Johanne Parent	Income Tax Act	29890.en.md
-2002-3402	2005 TCC 672	Gilbert v. The Queen	2004-10-17	en	2002-3402(IT)G	Louise Lamarre Proulx	Income Tax Act	26740.en.md
-2002-3402	2010 TCC 309	Gilbert v. The Queen	2010-06-04	en	2002-3401(IT)G; 2002-3402(IT)G	Johanne Parent	Income Tax Act	29890.en.md
-2002-3405	2003 TCC 864	Girard v. M.N.R.	2003-12-09	en	2002-3405(EI)	Sylvio J. Savoie	Employment Insurance Act	28181.en.md
-2002-3406	2006 TCC 314	Tardif v. The Queen	2006-06-15	en	2002-3406(IT)G	François M. Angers	Income Tax Act	27136.en.md
-2002-3407	2003 TCC 530	Terraquest Ltd. v. M.N.R.	2003-08-19	en	2002-3407(EI); 2002-4132(EI)	William E. MacLatchy	Employment Insurance Act	28076.en.md
-2002-3412	2003 TCC 162	Kelian v. The Queen	2003-04-24	en	2002-3412(IT)I	David W. Beaubier	Income Tax Act	25984.en.md
-2002-3421	2003 TCC 411	Dworzak v. The Queen	2003-08-06	en	2002-3421(IT)I	Cameron Hugh McArthur	Income Tax Act	25600.en.md
-2002-3423	2003 TCC 209	Bordeleau c. La Reine	2003-04-04	en	2002-3423(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	27011.en.md
-2002-3442	2003 TCC 811	Kinch v. The Queen	2003-11-12	en	2002-3442(IT)I	David W. Beaubier	Income Tax Act	25168.en.md
-2002-3444	2003 TCC 429	Maloka v. M.N.R.	2003-06-19	en	2002-3444(EI)	Lucie Lamarre	Employment Insurance Act	27994.en.md
-2002-3445	2003 TCC 136	Bhopa v. The Queen	2003-03-18	en	2002-3445(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25860.en.md
-2002-3447	2004 TCC 550	Corriveau c. La Reine	2004-08-16	en	2002-3447(IT)G	Cameron Hugh McArthur	Income Tax Act	26403.en.md
-2002-3451	2003 TCC 151	Young v. The Queen	2003-03-21	en	2002-3451(IT)I	Leslie M. Little	Income Tax Act	22822.en.md
-2002-3454	2003 TCC 1	Rodier c. La Reine	2003-01-30	en	2002-3454(IT)I	Lucie Lamarre	Income Tax Act	26815.en.md
-2002-3460	2003 TCC 632	Walker v. The Queen	2003-10-27	en	2002-3460(IT)I	Cameron Hugh McArthur	Income Tax Act	25692.en.md
-2002-3461	2003 TCC 64	Deveau v. The Queen	2003-02-25	en	2002-3461(IT)I	François M. Angers	Income Tax Act	26229.en.md
-2002-3474	2003 TCC 57	Vienneau v. M.N.R.	2003-02-24	en	2002-3474(EI)	François M. Angers	Employment Insurance Act	27921.en.md
-2002-3478	2003 TCC 773	Comprehensive Health Clinic Inc. v. The Queen	2003-10-29	en	2002-3478(IT)I	Campbell J. Miller	Income Tax Act	25685.en.md
-2002-3491	2006 TCC 133	Hazelden v. The Queen	2006-07-14	en	2002-3491(IT)I	Cameron Hugh McArthur	Income Tax Act	27215.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-3401	2010 TCC 309	Gilbert v. The Queen	2010-06-04	en	fr	fr	2002-3401(IT)G; 2002-3402(IT)G	Johanne Parent	Income Tax Act	29890.en.md
+2002-3402	2005 TCC 672	Gilbert v. The Queen	2004-10-17	en	fr	fr	2002-3402(IT)G	Louise Lamarre Proulx	Income Tax Act	26740.en.md
+2002-3402	2010 TCC 309	Gilbert v. The Queen	2010-06-04	en	fr	fr	2002-3401(IT)G; 2002-3402(IT)G	Johanne Parent	Income Tax Act	29890.en.md
+2002-3405	2003 TCC 864	Girard v. M.N.R.	2003-12-09	en	fr	fr	2002-3405(EI)	Sylvio J. Savoie	Employment Insurance Act	28181.en.md
+2002-3406	2006 TCC 314	Tardif v. The Queen	2006-06-15	en	fr	fr	2002-3406(IT)G	François M. Angers	Income Tax Act	27136.en.md
+2002-3407	2003 TCC 530	Terraquest Ltd. v. M.N.R.	2003-08-19	en	fr		2002-3407(EI); 2002-4132(EI)	William E. MacLatchy	Employment Insurance Act	28076.en.md
+2002-3412	2003 TCC 162	Kelian v. The Queen	2003-04-24	en	fr		2002-3412(IT)I	David W. Beaubier	Income Tax Act	25984.en.md
+2002-3421	2003 TCC 411	Dworzak v. The Queen	2003-08-06	en	fr		2002-3421(IT)I	Cameron Hugh McArthur	Income Tax Act	25600.en.md
+2002-3423	2003 TCC 209	Bordeleau c. La Reine	2003-04-04	en	fr	fr	2002-3423(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	27011.en.md
+2002-3442	2003 TCC 811	Kinch v. The Queen	2003-11-12	en	fr		2002-3442(IT)I	David W. Beaubier	Income Tax Act	25168.en.md
+2002-3444	2003 TCC 429	Maloka v. M.N.R.	2003-06-19	en	fr		2002-3444(EI)	Lucie Lamarre	Employment Insurance Act	27994.en.md
+2002-3445	2003 TCC 136	Bhopa v. The Queen	2003-03-18	en	fr		2002-3445(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25860.en.md
+2002-3447	2004 TCC 550	Corriveau c. La Reine	2004-08-16	en	fr	fr	2002-3447(IT)G	Cameron Hugh McArthur	Income Tax Act	26403.en.md
+2002-3451	2003 TCC 151	Young v. The Queen	2003-03-21	en	fr		2002-3451(IT)I	Leslie M. Little	Income Tax Act	22822.en.md
+2002-3454	2003 TCC 1	Rodier c. La Reine	2003-01-30	en	fr	fr	2002-3454(IT)I	Lucie Lamarre	Income Tax Act	26815.en.md
+2002-3460	2003 TCC 632	Walker v. The Queen	2003-10-27	en	fr		2002-3460(IT)I	Cameron Hugh McArthur	Income Tax Act	25692.en.md
+2002-3461	2003 TCC 64	Deveau v. The Queen	2003-02-25	en	fr		2002-3461(IT)I	François M. Angers	Income Tax Act	26229.en.md
+2002-3474	2003 TCC 57	Vienneau v. M.N.R.	2003-02-24	en	fr		2002-3474(EI)	François M. Angers	Employment Insurance Act	27921.en.md
+2002-3478	2003 TCC 773	Comprehensive Health Clinic Inc. v. The Queen	2003-10-29	en	fr		2002-3478(IT)I	Campbell J. Miller	Income Tax Act	25685.en.md
+2002-3491	2006 TCC 133	Hazelden v. The Queen	2006-07-14	en	fr		2002-3491(IT)I	Cameron Hugh McArthur	Income Tax Act	27215.en.md

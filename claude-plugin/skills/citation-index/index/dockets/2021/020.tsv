@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2021-2000	2024 TCC 64	Cole v. The King	2024-05-10	en	2021-2000(IT)G	Joanna Hill	Income Tax Act	521269.en.md
-2021-2010	2023 TCC 102	Sindhi v. The King	2023-07-17	en	2021-2010(GST)I	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	521126.en.md
-2021-2014	2025 TCC 3	Nickerson v. The King	2025-01-29	en	2021-2014(IT)I	Joanna Hill	Income Tax Act	521386.en.md
-2021-2024	2025 CCI 174	9231-3303 Québec Inc. c. Le Roi	2025-11-26	fr	2021-2024(GST)G	Dominique Lafleur	Partie IX de la Loi sur la taxe d'accise (TPS)	521541.fr.md
-2021-2037	2024 TCC 30	Lark Investments Inc. v. The King	2024-03-28	en	2021-2037(IT)G	Gabrielle St-Hilaire	Income Tax Act	521245.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2021-2000	2024 TCC 64	Cole v. The King	2024-05-10	en	fr		2021-2000(IT)G	Joanna Hill	Income Tax Act	521269.en.md
+2021-2010	2023 TCC 102	Sindhi v. The King	2023-07-17	en	fr		2021-2010(GST)I	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	521126.en.md
+2021-2014	2025 TCC 3	Nickerson v. The King	2025-01-29	en			2021-2014(IT)I	Joanna Hill	Income Tax Act	521386.en.md
+2021-2024	2025 CCI 174	9231-3303 Québec Inc. c. Le Roi	2025-11-26	fr			2021-2024(GST)G	Dominique Lafleur	Partie IX de la Loi sur la taxe d'accise (TPS)	521541.fr.md
+2021-2037	2024 TCC 30	Lark Investments Inc. v. The King	2024-03-28	en			2021-2037(IT)G	Gabrielle St-Hilaire	Income Tax Act	521245.en.md

@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-1008	2011 TCC 494	5119235 Manitoba Inc. v. M.N.R.	2011-10-20	en	2011-1008(EI)	Wyman W. Webb	Employment Insurance Act	30557.en.md
-2011-1019	2012 TCC 415	Poulin v. M.R.N.	2012-12-03	en	2011-1019(EI)	Lucie Lamarre	Employment Insurance Act	31032.en.md
-2011-1030	2011 TCC 401	Johnson v. The Queen	2011-08-25	en	2011-1030(IT)APP	Wyman W. Webb	Income Tax Act	30575.en.md
-2011-1031	2012 TCC 168	Chan v. The Queen	2012-05-18	en	2011-1031(IT)I	Wyman W. Webb	Income Tax Act	30807.en.md
-2011-1040	2015 TCC 47	Pareto Corporation v. M.N.R.	2015-02-20	en	2010-3302(EI); 2010-3304(CPP); 2011-1040(CPP); 2011-1041(EI); 2011-1366(EI); 2011-1367(CPP); 2011-3246(CPP); 2011-3249(EI); 2011-3734(CPP); 2011-3736(EI)	Robert James Hogan	Employment Insurance Act	108242.en.md
-2011-1041	2015 TCC 47	Pareto Corporation v. M.N.R.	2015-02-20	en	2010-3302(EI); 2010-3304(CPP); 2011-1040(CPP); 2011-1041(EI); 2011-1366(EI); 2011-1367(CPP); 2011-3246(CPP); 2011-3249(EI); 2011-3734(CPP); 2011-3736(EI)	Robert James Hogan	Employment Insurance Act	108242.en.md
-2011-1047	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
-2011-1048	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
-2011-1049	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
-2011-1050	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
-2011-1064	2013 TCC 163	Acanac Inc. v. M.N.R.	2013-05-16	en	2011-1064(EI); 2011-1066(CPP); 2011-1210(EI)	Campbell J. Miller	Employment Insurance Act	31178.en.md
-2011-1066	2013 TCC 163	Acanac Inc. v. M.N.R.	2013-05-16	en	2011-1064(EI); 2011-1066(CPP); 2011-1210(EI)	Campbell J. Miller	Employment Insurance Act	31178.en.md
-2011-1067	2011 TCC 397	Gu v. The Queen	2011-08-25	en	2011-1067(IT)APP	Wyman W. Webb	Income Tax Act	30489.en.md
-2011-1069	2012 TCC 215	Chen v. The Queen	2012-06-14	en	2011-1069(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	30840.en.md
-2011-1073	2011 TCC 544	Baribeau v. The Queen	2011-12-05	en	2011-1073(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30628.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-1008	2011 TCC 494	5119235 Manitoba Inc. v. M.N.R.	2011-10-20	en	fr		2011-1008(EI)	Wyman W. Webb	Employment Insurance Act	30557.en.md
+2011-1019	2012 TCC 415	Poulin v. M.R.N.	2012-12-03	en	fr	fr	2011-1019(EI)	Lucie Lamarre	Employment Insurance Act	31032.en.md
+2011-1030	2011 TCC 401	Johnson v. The Queen	2011-08-25	en	fr		2011-1030(IT)APP	Wyman W. Webb	Income Tax Act	30575.en.md
+2011-1031	2012 TCC 168	Chan v. The Queen	2012-05-18	en	fr		2011-1031(IT)I	Wyman W. Webb	Income Tax Act	30807.en.md
+2011-1040	2015 TCC 47	Pareto Corporation v. M.N.R.	2015-02-20	en	fr		2010-3302(EI); 2010-3304(CPP); 2011-1040(CPP); 2011-1041(EI); 2011-1366(EI); 2011-1367(CPP); 2011-3246(CPP); 2011-3249(EI); 2011-3734(CPP); 2011-3736(EI)	Robert James Hogan	Employment Insurance Act	108242.en.md
+2011-1041	2015 TCC 47	Pareto Corporation v. M.N.R.	2015-02-20	en	fr		2010-3302(EI); 2010-3304(CPP); 2011-1040(CPP); 2011-1041(EI); 2011-1366(EI); 2011-1367(CPP); 2011-3246(CPP); 2011-3249(EI); 2011-3734(CPP); 2011-3736(EI)	Robert James Hogan	Employment Insurance Act	108242.en.md
+2011-1047	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	fr		2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
+2011-1048	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	fr		2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
+2011-1049	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	fr		2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
+2011-1050	2011 TCC 475	Heineke (Creative Staging Saskatchewan) v. M.N.R.	2011-10-11	en	fr		2011-1047(EI); 2011-1048(CPP); 2011-1049(CPP); 2011-1050(EI)	Paul Bédard	Employment Insurance Act	30543.en.md
+2011-1064	2013 TCC 163	Acanac Inc. v. M.N.R.	2013-05-16	en	fr		2011-1064(EI); 2011-1066(CPP); 2011-1210(EI)	Campbell J. Miller	Employment Insurance Act	31178.en.md
+2011-1066	2013 TCC 163	Acanac Inc. v. M.N.R.	2013-05-16	en	fr		2011-1064(EI); 2011-1066(CPP); 2011-1210(EI)	Campbell J. Miller	Employment Insurance Act	31178.en.md
+2011-1067	2011 TCC 397	Gu v. The Queen	2011-08-25	en	fr		2011-1067(IT)APP	Wyman W. Webb	Income Tax Act	30489.en.md
+2011-1069	2012 TCC 215	Chen v. The Queen	2012-06-14	en	fr		2011-1069(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	30840.en.md
+2011-1073	2011 TCC 544	Baribeau v. The Queen	2011-12-05	en	fr	fr	2011-1073(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30628.en.md

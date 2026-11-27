@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-719	2004 TCC 523	Klywak v. The Queen	2004-08-13	en	2004-719(IT)I	Ronald D. Bell	Income Tax Act	28416.en.md
-2004-720	2004 TCC 808	Buma v. The Queen	2004-12-09	en	2004-720(IT)I	Georgette Anne Sheridan	Income Tax Act	27435.en.md
-2004-728	2006 TCC 420	Amar v. The Queen	2006-07-21	en	1999-505(IT)I; 2004-728(IT)I	Alain Tardif	Income Tax Act	27248.en.md
-2004-730	2004 TCC 768	Papineau v. M.N.R.	2004-12-21	en	2004-730(EI)	Sylvio J. Savoie	Employment Insurance Act	26387.en.md
-2004-743	2005 TCC 289	1277401 Ontario Limited v. M.N.R.	2005-04-22	en	2004-743(EI); 2004-744(CPP)	Judith Woods	Canada Pension Plan; Employment Insurance Act	27851.en.md
-2004-744	2005 TCC 289	1277401 Ontario Limited v. M.N.R.	2005-04-22	en	2004-743(EI); 2004-744(CPP)	Judith Woods	Canada Pension Plan; Employment Insurance Act	27851.en.md
-2004-750	2007 TCC 641	Vachon v. The Queen	2006-10-24	en	2004-750(IT)I	François M. Angers	Income Tax Act	28304.en.md
-2004-757	2006 TCC 558	Lacroix v. The Queen	2007-06-14	en	2004-757(IT)G	Paul Bédard	Income Tax Act	27324.en.md
-2004-757	2007 TCC 376	Lacroix c. La Reine	2007-06-14	en	2004-757(IT)G	Paul Bédard	Income Tax Act	28483.en.md
-2004-759	2008 TCC 583	Gallery v. The Queen	2008-12-22	en	2004-759(IT)G	Gaston Jorré	Income Tax Act	29413.en.md
-2004-763	2004 TCC 420	Sullivan v. The Queen	2004-06-14	en	2004-763(IT)I	David W. Beaubier	Income Tax Act	26885.en.md
-2004-782	2004 TCC 601	Dube v. M.N.R.	2004-09-13	en	2004-782(EI)	Alain Tardif	Employment Insurance Act	28433.en.md
-2004-785	2005 TCC 600	1486781 Ontario Limited v. M.N.R.	2005-09-08	en	2004-785(EI); 2004-786(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27766.en.md
-2004-786	2005 TCC 600	1486781 Ontario Limited v. M.N.R.	2005-09-08	en	2004-785(EI); 2004-786(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27766.en.md
-2004-792	2005 TCC 157	9096-4529 Quebec Inc. v. M.N.R.	2005-02-08	en	2004-792(EI)	Alain Tardif	Employment Insurance Act	26088.en.md
-2004-794	2007 TCC 268	Doucet c. La Reine	2007-05-22	en	2004-794(IT)G	Alain Tardif	Income Tax Act	27653.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-719	2004 TCC 523	Klywak v. The Queen	2004-08-13	en	fr		2004-719(IT)I	Ronald D. Bell	Income Tax Act	28416.en.md
+2004-720	2004 TCC 808	Buma v. The Queen	2004-12-09	en	fr		2004-720(IT)I	Georgette Anne Sheridan	Income Tax Act	27435.en.md
+2004-728	2006 TCC 420	Amar v. The Queen	2006-07-21	en	fr		1999-505(IT)I; 2004-728(IT)I	Alain Tardif	Income Tax Act	27248.en.md
+2004-730	2004 TCC 768	Papineau v. M.N.R.	2004-12-21	en	fr	fr	2004-730(EI)	Sylvio J. Savoie	Employment Insurance Act	26387.en.md
+2004-743	2005 TCC 289	1277401 Ontario Limited v. M.N.R.	2005-04-22	en	fr		2004-743(EI); 2004-744(CPP)	Judith Woods	Canada Pension Plan; Employment Insurance Act	27851.en.md
+2004-744	2005 TCC 289	1277401 Ontario Limited v. M.N.R.	2005-04-22	en	fr		2004-743(EI); 2004-744(CPP)	Judith Woods	Canada Pension Plan; Employment Insurance Act	27851.en.md
+2004-750	2007 TCC 641	Vachon v. The Queen	2006-10-24	en	fr	fr	2004-750(IT)I	François M. Angers	Income Tax Act	28304.en.md
+2004-757	2006 TCC 558	Lacroix v. The Queen	2007-06-14	en	fr	fr	2004-757(IT)G	Paul Bédard	Income Tax Act	27324.en.md
+2004-757	2007 TCC 376	Lacroix c. La Reine	2007-06-14	en	fr	fr	2004-757(IT)G	Paul Bédard	Income Tax Act	28483.en.md
+2004-759	2008 TCC 583	Gallery v. The Queen	2008-12-22	en	fr		2004-759(IT)G	Gaston Jorré	Income Tax Act	29413.en.md
+2004-763	2004 TCC 420	Sullivan v. The Queen	2004-06-14	en	fr		2004-763(IT)I	David W. Beaubier	Income Tax Act	26885.en.md
+2004-782	2004 TCC 601	Dube v. M.N.R.	2004-09-13	en	fr	fr	2004-782(EI)	Alain Tardif	Employment Insurance Act	28433.en.md
+2004-785	2005 TCC 600	1486781 Ontario Limited v. M.N.R.	2005-09-08	en	fr		2004-785(EI); 2004-786(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27766.en.md
+2004-786	2005 TCC 600	1486781 Ontario Limited v. M.N.R.	2005-09-08	en	fr		2004-785(EI); 2004-786(CPP)	Campbell J. Miller	Canada Pension Plan; Employment Insurance Act	27766.en.md
+2004-792	2005 TCC 157	9096-4529 Quebec Inc. v. M.N.R.	2005-02-08	en	fr		2004-792(EI)	Alain Tardif	Employment Insurance Act	26088.en.md
+2004-794	2007 TCC 268	Doucet c. La Reine	2007-05-22	en	fr	fr	2004-794(IT)G	Alain Tardif	Income Tax Act	27653.en.md

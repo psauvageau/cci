@@ -1,4 +1,4 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-983	2015 TCC 293	Felix v. M.N.R.	2015-12-02	en	2015-983(EI)	Lucie Lamarre	Employment Insurance Act	126921.en.md
-2015-987	2015 TCC 287	Larivière v. The Queen	2015-11-19	en	2015-987(IT)I	Réal Favreau	Income Tax Act	126662.en.md
-2015-995	2016 TCC 13	Gill v. The Queen	2016-01-15	en	2015-995(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	127710.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-983	2015 TCC 293	Felix v. M.N.R.	2015-12-02	en	fr	fr	2015-983(EI)	Lucie Lamarre	Employment Insurance Act	126921.en.md
+2015-987	2015 TCC 287	Larivière v. The Queen	2015-11-19	en	fr	fr	2015-987(IT)I	Réal Favreau	Income Tax Act	126662.en.md
+2015-995	2016 TCC 13	Gill v. The Queen	2016-01-15	en	fr	fr	2015-995(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	127710.en.md

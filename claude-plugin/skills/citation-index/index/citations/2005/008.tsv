@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005 TCC 800	2005 TCC 800	Peron v. M.N.R.	2005-12-21	en	2003-688(EI)	Lucie Lamarre	Employment Insurance Act	27882.en.md
-2005 TCC 802	2005 TCC 802	Royal Bank of Canada v. The Queen	2005-12-20	en	2002-2478(GST)G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26695.en.md
-2005 TCC 803	2005 TCC 803	Chafetz v. The Queen	2005-12-20	en	2003-797(IT)G	Campbell J. Miller	Income Tax Act	27320.en.md
-2005 TCC 804	2005 TCC 804	Webster v. The Queen	2005-12-21	en	2001-2060(IT)G	David W. Beaubier	Income Tax Act	27032.en.md
-2005 TCC 806	2005 TCC 806	Nunn v. The Queen	2005-12-21	en	2004-4403(IT)I	Diane Campbell	Income Tax Act	25545.en.md
-2005 TCC 807	2005 TCC 807	Tikhomirova v. The Queen	2005-12-20	en	2004-3122(IT)I	Eric A. Bowie	Income Tax Act	25789.en.md
-2005 TCC 809	2005 TCC 809	County of Lethbridge v. The Queen	2006-02-14	en	2004-1974(GST)G	Ronald D. Bell	Part IX of the Excise Tax Act (GST)	25088.en.md
-2005 TCC 810	2005 TCC 810	Downey v. The Queen	2006-01-03	en	2004-537(IT)G	Leslie M. Little	Income Tax Act	26687.en.md
-2005 TCC 811	2005 TCC 811	Rozumiak v. The Queen	2005-12-28	en	2005-13(IT)I	David W. Beaubier	Income Tax Act	26102.en.md
-2005 TCC 812	2005 TCC 812	Sutcliffe v. The Queen	2005-12-22	en	2001-2556(IT)G	Judith Woods	Income Tax Act	25815.en.md
-2005 TCC 815	2005 TCC 815	Zachariya v. The Queen	2005-12-28	en	2005-1048(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27084.en.md
-2005 TCC 816	2005 TCC 816	Wilson v. The Queen	2005-12-23	en	2005-563(IT)I	Terrence O'Connor	Income Tax Act	27755.en.md
-2005 TCC 817	2005 TCC 817	Nelles v. The Queen	2005-12-29	en	2004-3617(IT)I	Terrence O'Connor	Income Tax Act	26665.en.md
-2005 TCC 818	2005 TCC 818	Blais v. The Queen	2005-12-01	en	2004-206(IT)I	Paul Bédard	Income Tax Act	30951.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005 TCC 800	2005 TCC 800	Peron v. M.N.R.	2005-12-21	en	fr		2003-688(EI)	Lucie Lamarre	Employment Insurance Act	27882.en.md
+2005 TCC 802	2005 TCC 802	Royal Bank of Canada v. The Queen	2005-12-20	en	fr		2002-2478(GST)G	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26695.en.md
+2005 TCC 803	2005 TCC 803	Chafetz v. The Queen	2005-12-20	en	fr		2003-797(IT)G	Campbell J. Miller	Income Tax Act	27320.en.md
+2005 TCC 804	2005 TCC 804	Webster v. The Queen	2005-12-21	en	fr		2001-2060(IT)G	David W. Beaubier	Income Tax Act	27032.en.md
+2005 TCC 806	2005 TCC 806	Nunn v. The Queen	2005-12-21	en	fr		2004-4403(IT)I	Diane Campbell	Income Tax Act	25545.en.md
+2005 TCC 807	2005 TCC 807	Tikhomirova v. The Queen	2005-12-20	en	fr		2004-3122(IT)I	Eric A. Bowie	Income Tax Act	25789.en.md
+2005 TCC 809	2005 TCC 809	County of Lethbridge v. The Queen	2006-02-14	en	fr		2004-1974(GST)G	Ronald D. Bell	Part IX of the Excise Tax Act (GST)	25088.en.md
+2005 TCC 810	2005 TCC 810	Downey v. The Queen	2006-01-03	en	fr		2004-537(IT)G	Leslie M. Little	Income Tax Act	26687.en.md
+2005 TCC 811	2005 TCC 811	Rozumiak v. The Queen	2005-12-28	en	fr		2005-13(IT)I	David W. Beaubier	Income Tax Act	26102.en.md
+2005 TCC 812	2005 TCC 812	Sutcliffe v. The Queen	2005-12-22	en	fr		2001-2556(IT)G	Judith Woods	Income Tax Act	25815.en.md
+2005 TCC 815	2005 TCC 815	Zachariya v. The Queen	2005-12-28	en	fr		2005-1048(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27084.en.md
+2005 TCC 816	2005 TCC 816	Wilson v. The Queen	2005-12-23	en	fr		2005-563(IT)I	Terrence O'Connor	Income Tax Act	27755.en.md
+2005 TCC 817	2005 TCC 817	Nelles v. The Queen	2005-12-29	en	fr		2004-3617(IT)I	Terrence O'Connor	Income Tax Act	26665.en.md
+2005 TCC 818	2005 TCC 818	Blais v. The Queen	2005-12-01	en	fr	fr	2004-206(IT)I	Paul Bédard	Income Tax Act	30951.en.md

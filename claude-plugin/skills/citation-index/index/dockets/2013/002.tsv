@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-203	2015 TCC 138	Standard Life Assurance Company of Canada v. The Queen	2015-06-05	en	2012-1431(IT)G; 2013-203(IT)G	Frank J. Pizzitelli	Income Tax Act	110218.en.md
-2013-203	2015 TCC 97	Standard Life Assurance Company of Canada v. The Queen	2015-04-20	en	2012-1431(IT)G; 2013-203(IT)	Frank J. Pizzitelli	Income Tax Act	109168.en.md
-2013-211	2015 TCC 179	Arsenault v. The Queen	2015-07-13	en	2013-211(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	110757.en.md
-2013-220	2014 TCC 344	Izkendar v. The Queen	2014-11-18	en	2013-220(IT)I	Robert James Hogan	Income Tax Act	99523.en.md
-2013-225	2019 TCC 205	Paletta v. The Queen	2022-04-05	en	2013-225(IT)G; 2013-2420(IT)G; 2013-4837(IT)G	Robert James Hogan	Income Tax Act	422693.en.md
-2013-227	2013 TCC 295	Three-W Canada International Corporation v. The Queen	2013-09-16	en	2013-227(GST)I	Patrick J. Boyle	Part IX of the Excise Tax Act (GST)	62998.en.md
-2013-232	2015 TCC 176	Stein v. The Queen	2015-07-09	en	2013-232(IT)I	Réal Favreau	Income Tax Act	110702.en.md
-2013-284	2013 TCC 224	Pont Rouge Systems Inc v. The Queen	2013-07-09	en	2013-284(IT)I	Valerie A. Miller	Income Tax Act	31232.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-203	2015 TCC 138	Standard Life Assurance Company of Canada v. The Queen	2015-06-05	en	fr		2012-1431(IT)G; 2013-203(IT)G	Frank J. Pizzitelli	Income Tax Act	110218.en.md
+2013-203	2015 TCC 97	Standard Life Assurance Company of Canada v. The Queen	2015-04-20	en	fr		2012-1431(IT)G; 2013-203(IT)	Frank J. Pizzitelli	Income Tax Act	109168.en.md
+2013-211	2015 TCC 179	Arsenault v. The Queen	2015-07-13	en	fr	fr	2013-211(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	110757.en.md
+2013-220	2014 TCC 344	Izkendar v. The Queen	2014-11-18	en	fr		2013-220(IT)I	Robert James Hogan	Income Tax Act	99523.en.md
+2013-225	2019 TCC 205	Paletta v. The Queen	2022-04-05	en	fr		2013-225(IT)G; 2013-2420(IT)G; 2013-4837(IT)G	Robert James Hogan	Income Tax Act	422693.en.md
+2013-227	2013 TCC 295	Three-W Canada International Corporation v. The Queen	2013-09-16	en	fr		2013-227(GST)I	Patrick J. Boyle	Part IX of the Excise Tax Act (GST)	62998.en.md
+2013-232	2015 TCC 176	Stein v. The Queen	2015-07-09	en	fr	fr	2013-232(IT)I	Réal Favreau	Income Tax Act	110702.en.md
+2013-284	2013 TCC 224	Pont Rouge Systems Inc v. The Queen	2013-07-09	en	fr		2013-284(IT)I	Valerie A. Miller	Income Tax Act	31232.en.md

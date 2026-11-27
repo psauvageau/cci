@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-Rheaume V. M.N.R.	2007 TCC 591	Rheaume V. M.N.R.	2007-11-01	en	2007-1255(EI)	Pierre Archambault	Employment Insurance Act	28293.en.md
-Rheaume v. The Queen	2012 TCC 67	Rheaume v. The Queen	2012-02-16	en	2010-3257(IT)I	Johanne D’Auray	Income Tax Act	30733.en.md
-Rhodenizer v. The Queen	2010 TCC 128	Rhodenizer v. The Queen	2010-03-05	en	2009-2424(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	29674.en.md
-Rhéaume v. The Queen		Rhéaume v. The Queen	2002-01-10	en	2000-1846-IT-G	Louise Lamarre Proulx	Income Tax Act	25728.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+Rheaume V. M.N.R.	2007 TCC 591	Rheaume V. M.N.R.	2007-11-01	en	fr	fr	2007-1255(EI)	Pierre Archambault	Employment Insurance Act	28293.en.md
+Rheaume v. The Queen	2012 TCC 67	Rheaume v. The Queen	2012-02-16	en			2010-3257(IT)I	Johanne D’Auray	Income Tax Act	30733.en.md
+Rhodenizer v. The Queen	2010 TCC 128	Rhodenizer v. The Queen	2010-03-05	en	fr	fr	2009-2424(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	29674.en.md
+Rhéaume v. The Queen		Rhéaume v. The Queen	2002-01-10	en	fr	fr	2000-1846-IT-G	Louise Lamarre Proulx	Income Tax Act	25728.en.md

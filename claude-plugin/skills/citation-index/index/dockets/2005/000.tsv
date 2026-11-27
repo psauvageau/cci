@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-13	2005 TCC 811	Rozumiak v. The Queen	2005-12-28	en	2005-13(IT)I	David W. Beaubier	Income Tax Act	26102.en.md
-2005-3	2005 TCC 617	Ayotte c. M.R.N.	2005-10-04	en	2005-3(EI)	Sylvio J. Savoie	Employment Insurance Act	27027.en.md
-2005-36	2010 TCC 298	Barrett v. The Queen	2010-06-04	en	2005-36(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	29834.en.md
-2005-49	2005 TCC 514	Murray v. The Queen	2005-08-18	en	2005-49(IT)I	Lucie Lamarre	Income Tax Act	27579.en.md
-2005-55	2006 TCC 231	Schreiner v. The Queen	2006-04-13	en	2005-55(IT)I	Leslie M. Little	Income Tax Act	26275.en.md
-2005-68	2007 TCC 96	Boutilier v. The Queen	2007-02-20	en	2005-68(IT)G	Diane Campbell	Income Tax Act	22429.en.md
-2005-85	2005 TCC 790	Dumont v. The Queen	2005-12-21	en	2005-85(IT)I	Georgette Anne Sheridan	Income Tax Act	28819.en.md
-2005-86	2007 TCC 601	Sabbah v. The Queen	2007-05-16	en	2005-86(IT)G	Georgette Anne Sheridan	Income Tax Act	28033.en.md
-2005-9	2005 TCC 339	Germain Automobiles Inc. v. M.N.R.	2005-06-28	en	2005-9(EI)	Alain Tardif	Employment Insurance Act	27532.en.md
-2005-96	2007 TCC 603	Boily v. The Queen	2007-11-13	en	2005-96(IT)I	Paul Bédard	Income Tax Act	30620.en.md
-2005-98	2008 TCC 33	The Canadian Medical Protective Association v. The Queen	2008-04-10	en	2005-98(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	29031.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-13	2005 TCC 811	Rozumiak v. The Queen	2005-12-28	en	fr		2005-13(IT)I	David W. Beaubier	Income Tax Act	26102.en.md
+2005-3	2005 TCC 617	Ayotte c. M.R.N.	2005-10-04	en	fr	fr	2005-3(EI)	Sylvio J. Savoie	Employment Insurance Act	27027.en.md
+2005-36	2010 TCC 298	Barrett v. The Queen	2010-06-04	en	fr		2005-36(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	29834.en.md
+2005-49	2005 TCC 514	Murray v. The Queen	2005-08-18	en	fr	fr	2005-49(IT)I	Lucie Lamarre	Income Tax Act	27579.en.md
+2005-55	2006 TCC 231	Schreiner v. The Queen	2006-04-13	en	fr		2005-55(IT)I	Leslie M. Little	Income Tax Act	26275.en.md
+2005-68	2007 TCC 96	Boutilier v. The Queen	2007-02-20	en	fr		2005-68(IT)G	Diane Campbell	Income Tax Act	22429.en.md
+2005-85	2005 TCC 790	Dumont v. The Queen	2005-12-21	en	fr		2005-85(IT)I	Georgette Anne Sheridan	Income Tax Act	28819.en.md
+2005-86	2007 TCC 601	Sabbah v. The Queen	2007-05-16	en	fr		2005-86(IT)G	Georgette Anne Sheridan	Income Tax Act	28033.en.md
+2005-9	2005 TCC 339	Germain Automobiles Inc. v. M.N.R.	2005-06-28	en	fr	fr	2005-9(EI)	Alain Tardif	Employment Insurance Act	27532.en.md
+2005-96	2007 TCC 603	Boily v. The Queen	2007-11-13	en	fr	fr	2005-96(IT)I	Paul Bédard	Income Tax Act	30620.en.md
+2005-98	2008 TCC 33	The Canadian Medical Protective Association v. The Queen	2008-04-10	en	fr		2005-98(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	29031.en.md

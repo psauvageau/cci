@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2020-2107	2023 TCC 26	Doussot v. The King	2023-05-25	en	2020-2107(IT)I	Patrick J. Boyle	Income Tax Act	521064.en.md
-2020-2107	2025 TCC 1	Doussot v. The King	2025-01-09	en	2020-2107(IT)I; 2022-2890(IT)I; 2023-1512(IT)I	Sophie Matte	Income Tax Act	521381.en.md
-2020-2135	2023 TCC 87	Gessner v. The King	2023-06-13	en	2020-2135(IT)I	Bruce Russell	Income Tax Act	521112.en.md
-2020-2148	2022 TCC 166	Al-Bondokji v. The King	2022-12-19	en	2020-2148(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	521032.en.md
-2020-2155	2023 TCC 49	Ebert v. The King	2023-04-18	en	2020-1559(IT)G; 2020‑2155(IT)G; 2020-843(IT)G	Don R. Sommerfeldt	Income Tax Act	521082.en.md
-2020-2170	2024 TCC 37	1351231 Ontario Inc. v. The King	2024-03-15	en	2020-2170(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	521236.en.md
-2020-2176	2022 TCC 139	Gagnon v. The King	2022-09-27	en	2020-2176(IT)I	Randall S. Bocock	Income Tax Act	520997.en.md
-2020-2178	2026 TCC 40	C & W Offshore Ltd. v. The King	2026-03-04	en	2020-2178(IT)G	Sylvain Ouimet	Income Tax Act	521592.en.md
-2020-2180	2022 TCC 86	Stroud v. The Queen	2022-07-28	en	2020-2180(GST)I	David E. Spiro	Part IX of the Excise Tax Act (GST)	520954.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2020-2107	2023 TCC 26	Doussot v. The King	2023-05-25	en	fr		2020-2107(IT)I	Patrick J. Boyle	Income Tax Act	521064.en.md
+2020-2107	2025 TCC 1	Doussot v. The King	2025-01-09	en	fr	fr	2020-2107(IT)I; 2022-2890(IT)I; 2023-1512(IT)I	Sophie Matte	Income Tax Act	521381.en.md
+2020-2135	2023 TCC 87	Gessner v. The King	2023-06-13	en	fr		2020-2135(IT)I	Bruce Russell	Income Tax Act	521112.en.md
+2020-2148	2022 TCC 166	Al-Bondokji v. The King	2022-12-19	en	fr		2020-2148(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	521032.en.md
+2020-2155	2023 TCC 49	Ebert v. The King	2023-04-18	en	fr		2020-1559(IT)G; 2020‑2155(IT)G; 2020-843(IT)G	Don R. Sommerfeldt	Income Tax Act	521082.en.md
+2020-2170	2024 TCC 37	1351231 Ontario Inc. v. The King	2024-03-15	en	fr		2020-2170(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	521236.en.md
+2020-2176	2022 TCC 139	Gagnon v. The King	2022-09-27	en	fr		2020-2176(IT)I	Randall S. Bocock	Income Tax Act	520997.en.md
+2020-2178	2026 TCC 40	C & W Offshore Ltd. v. The King	2026-03-04	en			2020-2178(IT)G	Sylvain Ouimet	Income Tax Act	521592.en.md
+2020-2180	2022 TCC 86	Stroud v. The Queen	2022-07-28	en	fr		2020-2180(GST)I	David E. Spiro	Part IX of the Excise Tax Act (GST)	520954.en.md

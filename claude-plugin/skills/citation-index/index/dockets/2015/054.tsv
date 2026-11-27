@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-5407	2016 TCC 251	Cheema v. The Queen	2016-11-04	en	2015-5407(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	182031.en.md
-2015-5442	2026 TCC 18	Gill v. The King	2026-01-30	en	2015-5442(IT)G; 2015-5444(IT)G	Ted Cook	Income Tax Act	521583.en.md
-2015-5443	2020 TCC 72	Xue v. The Queen	2020-07-27	en	2015-5443(GST)G; 2016-4824(IT)G; 2016-4826(IT)G	Ronald MacPhee	Income Tax Act	483046.en.md
-2015-5444	2026 TCC 18	Gill v. The King	2026-01-30	en	2015-5442(IT)G; 2015-5444(IT)G	Ted Cook	Income Tax Act	521583.en.md
-2015-5465	2017 TCC 161	Les Productions du Grand Bambou Inc. v. M.N.R.	2017-08-29	en	2015-5465(EI); 2015-5466(EI)	Réal Favreau	Employment Insurance Act	235166.en.md
-2015-5466	2017 TCC 161	Les Productions du Grand Bambou Inc. v. M.N.R.	2017-08-29	en	2015-5465(EI); 2015-5466(EI)	Réal Favreau	Employment Insurance Act	235166.en.md
-2015-5474	2019 TCC 71	Savics v. The Queen	2019-04-02	en	2015-3387(IT)G; 2015-5474(IT)G	Don R. Sommerfeldt	Income Tax Act	367191.en.md
-2015-5475	2024 TCC 149	Laprairie v. The King	2024-11-26	en	2015-2842(IT)I; 2015-5475(IT)I	Susan Wong	Income Tax Act	521358.en.md
-2015-5482	2022 TCC 136	Boros v. The King	2022-11-04	en	2015-5482(IT)I; 2016-2259(IT)I	Gaston Jorré	Income Tax Act	520989.en.md
-2015-5483	2018 CCI 57	Ruremesha v. The Queen	2018-03-20	en	2015-5483(IT)I	Réal Favreau	Income Tax Act	307674.en.md
-2015-5487	2020 TCC 7	Krumm v. The Queen	2020-01-17	en	2015-5487(IT)G	Henry A. Visser	Income Tax Act	459888.en.md
-2015-5491	2017 TCC 100	Quesnel v. Canada (Employment and Social Development)	2017-06-01	en	2015-5491(OAS)	Robert James Hogan	Old Age Security Act	231811.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-5407	2016 TCC 251	Cheema v. The Queen	2016-11-04	en	fr		2015-5407(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	182031.en.md
+2015-5442	2026 TCC 18	Gill v. The King	2026-01-30	en			2015-5442(IT)G; 2015-5444(IT)G	Ted Cook	Income Tax Act	521583.en.md
+2015-5443	2020 TCC 72	Xue v. The Queen	2020-07-27	en	fr		2015-5443(GST)G; 2016-4824(IT)G; 2016-4826(IT)G	Ronald MacPhee	Income Tax Act	483046.en.md
+2015-5444	2026 TCC 18	Gill v. The King	2026-01-30	en			2015-5442(IT)G; 2015-5444(IT)G	Ted Cook	Income Tax Act	521583.en.md
+2015-5465	2017 TCC 161	Les Productions du Grand Bambou Inc. v. M.N.R.	2017-08-29	en	fr	fr	2015-5465(EI); 2015-5466(EI)	Réal Favreau	Employment Insurance Act	235166.en.md
+2015-5466	2017 TCC 161	Les Productions du Grand Bambou Inc. v. M.N.R.	2017-08-29	en	fr	fr	2015-5465(EI); 2015-5466(EI)	Réal Favreau	Employment Insurance Act	235166.en.md
+2015-5474	2019 TCC 71	Savics v. The Queen	2019-04-02	en	fr		2015-3387(IT)G; 2015-5474(IT)G	Don R. Sommerfeldt	Income Tax Act	367191.en.md
+2015-5475	2024 TCC 149	Laprairie v. The King	2024-11-26	en	fr		2015-2842(IT)I; 2015-5475(IT)I	Susan Wong	Income Tax Act	521358.en.md
+2015-5482	2022 TCC 136	Boros v. The King	2022-11-04	en	fr	fr	2015-5482(IT)I; 2016-2259(IT)I	Gaston Jorré	Income Tax Act	520989.en.md
+2015-5483	2018 CCI 57	Ruremesha v. The Queen	2018-03-20	en	fr	fr	2015-5483(IT)I	Réal Favreau	Income Tax Act	307674.en.md
+2015-5487	2020 TCC 7	Krumm v. The Queen	2020-01-17	en	fr		2015-5487(IT)G	Henry A. Visser	Income Tax Act	459888.en.md
+2015-5491	2017 TCC 100	Quesnel v. Canada (Employment and Social Development)	2017-06-01	en	fr		2015-5491(OAS)	Robert James Hogan	Old Age Security Act	231811.en.md

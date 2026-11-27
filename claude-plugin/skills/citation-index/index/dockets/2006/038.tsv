@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-3801	2011 TCC 435	Delso Restoration Ltd. v. The Queen	2009-09-20	en	2006-3599(IT)I; 2006-3600(IT)G; 2006-3801(GST)I; 2006-3802(IT)G	Gaston Jorré	Income Tax Act	30516.en.md
-2006-3802	2011 TCC 435	Delso Restoration Ltd. v. The Queen	2009-09-20	en	2006-3599(IT)I; 2006-3600(IT)G; 2006-3801(GST)I; 2006-3802(IT)G	Gaston Jorré	Income Tax Act	30516.en.md
-2006-3803	2010 TCC 144	Astorino v. The Queen	2010-03-10	en	2006-3803(IT)I	Campbell J. Miller	Income Tax Act	29677.en.md
-2006-3809	2007 TCC 341	Verna v. The Queen	2007-06-15	en	2006-3809(IT)I	David W. Beaubier	Income Tax Act	27721.en.md
-2006-3844	2007 TCC 265	Williams v. M.N.R.	2007-05-18	en	2006-3844(EI)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28235.en.md
-2006-3850	2009 TCC 382	LeCaine v. The Queen	2009-08-04	en	2006-3850(IT)G	Wyman W. Webb	Income Tax Act	29330.en.md
-2006-3858	2009 TCC 597	Krauss v. The Queen	2009-11-19	en	2006-3858(IT)G	Cameron Hugh McArthur	Income Tax Act	29536.en.md
-2006-3866	2008 TCC 655	Deschênes v. The Queen	2008-11-28	en	2006-3866(IT)G	Robert James Hogan	Income Tax Act	28987.en.md
-2006-3870	2008 TCC 205	Butters v. The Queen	2008-04-09	en	2006-3870(IT)I	Murray A. Mogan	Income Tax Act	28576.en.md
-2006-3872	2007 TCC 605	Chin v. The Queen	2007-08-31	en	2006-3872(IT)I	Leslie M. Little	Income Tax Act	28042.en.md
-2006-3873	2007 TCC 624	Nine Ten St. Clair Ave. W. Limited v. The Queen	2007-08-29	en	2006-3873(IT)I	Leslie M. Little	Income Tax Act	28046.en.md
-2006-3889	2008 TCC 9	9006-3611 Québec Inc v. M.N.R.	2008-01-07	en	2006-3889(EI)	Paul Bédard	Employment Insurance Act	28368.en.md
-2006-3892	2008 TCC 72	Mintzer v. The Queen	2008-02-05	en	2006-3892(IT)G	Donald G.H. Bowman	Income Tax Act	28450.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-3801	2011 TCC 435	Delso Restoration Ltd. v. The Queen	2009-09-20	en	fr		2006-3599(IT)I; 2006-3600(IT)G; 2006-3801(GST)I; 2006-3802(IT)G	Gaston Jorré	Income Tax Act	30516.en.md
+2006-3802	2011 TCC 435	Delso Restoration Ltd. v. The Queen	2009-09-20	en	fr		2006-3599(IT)I; 2006-3600(IT)G; 2006-3801(GST)I; 2006-3802(IT)G	Gaston Jorré	Income Tax Act	30516.en.md
+2006-3803	2010 TCC 144	Astorino v. The Queen	2010-03-10	en	fr		2006-3803(IT)I	Campbell J. Miller	Income Tax Act	29677.en.md
+2006-3809	2007 TCC 341	Verna v. The Queen	2007-06-15	en	fr		2006-3809(IT)I	David W. Beaubier	Income Tax Act	27721.en.md
+2006-3844	2007 TCC 265	Williams v. M.N.R.	2007-05-18	en	fr		2006-3844(EI)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28235.en.md
+2006-3850	2009 TCC 382	LeCaine v. The Queen	2009-08-04	en	fr		2006-3850(IT)G	Wyman W. Webb	Income Tax Act	29330.en.md
+2006-3858	2009 TCC 597	Krauss v. The Queen	2009-11-19	en	fr		2006-3858(IT)G	Cameron Hugh McArthur	Income Tax Act	29536.en.md
+2006-3866	2008 TCC 655	Deschênes v. The Queen	2008-11-28	en	fr	fr	2006-3866(IT)G	Robert James Hogan	Income Tax Act	28987.en.md
+2006-3870	2008 TCC 205	Butters v. The Queen	2008-04-09	en	fr		2006-3870(IT)I	Murray A. Mogan	Income Tax Act	28576.en.md
+2006-3872	2007 TCC 605	Chin v. The Queen	2007-08-31	en	fr		2006-3872(IT)I	Leslie M. Little	Income Tax Act	28042.en.md
+2006-3873	2007 TCC 624	Nine Ten St. Clair Ave. W. Limited v. The Queen	2007-08-29	en	fr		2006-3873(IT)I	Leslie M. Little	Income Tax Act	28046.en.md
+2006-3889	2008 TCC 9	9006-3611 Québec Inc v. M.N.R.	2008-01-07	en	fr	fr	2006-3889(EI)	Paul Bédard	Employment Insurance Act	28368.en.md
+2006-3892	2008 TCC 72	Mintzer v. The Queen	2008-02-05	en	fr		2006-3892(IT)G	Donald G.H. Bowman	Income Tax Act	28450.en.md

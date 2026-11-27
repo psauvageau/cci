@@ -1,6 +1,6 @@
 ---
 name: citation-index
-description: Look up a Tax Court of Canada decision by neutral citation (2020 TCC 69), docket number, case name, or CCI file name (483037.en.md). Use whenever an exact decision must be identified or a citation confirmed, because the CCI connector's semantic search is unreliable for exact identifiers.
+description: Look up a Tax Court of Canada decision by neutral citation (2020 TCC 69 or 2020 CCI 69), docket number, case name, or CCI file name (483037.en.md). Use whenever an exact decision must be identified or a citation confirmed, because the CCI connector's semantic search is unreliable for exact identifiers. Trouver une décision de la Cour canadienne de l'impôt par sa référence, son numéro de dossier ou son intitulé.
 ---
 
 # Citation index
@@ -9,8 +9,10 @@ The `index/` directory next to this file lists every decision in the CCI collect
 split into small tab-separated files. Read only the file you need, or search it if you have
 a search tool.
 
-Columns: `key`, `citation`, `case_name`, `decision_date`, `language`, `dockets`, `judges`,
-`subjects`, `file_name`.
+Columns: `key`, `citation`, `case_name`, `decision_date`, `language`, `other_versions`,
+`translated_from`, `dockets`, `judges`, `subjects`, `file_name`.
+
+If the user writes in French, also read `french.md` next to this file.
 
 ## Find the right file
 
@@ -35,6 +37,10 @@ and `v. M.N.R.` or `v. The Queen`.
   `https://decision.tcc-cci.ca/tcc-cci/decisions/<language>/item/<item>/index.do`
 - **Full text:** if you can fetch web pages, add `?iframe=true` to that link. The page has no
   decision content without it.
+- **Other language:** `other_versions` lists another published version. Build its link by
+  replacing the language in the source link.
+- **Translation:** `translated_from` shows the language of the original reasons when the
+  decision is labelled as a translation. If it is empty, the original language is unknown.
 - **Informal procedure:** a docket ending in `I` (`2019-1007(IT)I`, `98-707-IT-I`) is an
   informal procedure appeal. Flag it. For income tax, s. 18.28 of the *Tax Court of Canada Act*
   provides that such a judgment is not to be treated as a precedent.

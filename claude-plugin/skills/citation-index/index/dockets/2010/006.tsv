@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-611	2011 TCC 403	Sydney Mines Firemen's Club v. The Queen	2011-08-26	en	2010-611(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	30488.en.md
-2010-619	2014 TCC 130	Ontario College of Teachers v. The Queen	2014-04-29	en	2010-619(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	71928.en.md
-2010-626	2011 TCC 304	Grist v. The Queen	2011-06-16	en	2010-626(IT)I	Brent Paris	Income Tax Act	30398.en.md
-2010-628	2010 TCC 630	Kostiuk v. The Queen	2010-11-29	en	2010-628(IT)I	Georgette Anne Sheridan	Income Tax Act	30108.en.md
-2010-637	2014 TCC 204	Baker v. The Queen	2014-06-24	en	2010-637(IT)G	Robert James Hogan	Income Tax Act	72238.en.md
-2010-656	2010 TCC 398	Burke v. The Queen	2010-07-22	en	2009-1374(IT); 2010-656(IT)I	Gaston Jorré	Income Tax Act	29910.en.md
-2010-659	2011 TCC 19	1663255 Ontario Inc. v. M.N.R.	2011-01-24	en	2010-659(CPP)	Diane Campbell	Canada Pension Plan	30179.en.md
-2010-661	2011 TCC 388	Latulippe v. The Queen	2011-10-11	en	2010-661(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	30540.en.md
-2010-678	2010 TCC 454	Pelletier v. The Queen	2010-09-21	en	2010-678(IT)I	François M. Angers	Income Tax Act	29988.en.md
-2010-679	2010 TCC 554	Negash v. The Queen	2010-10-29	en	2010-679(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	30049.en.md
-2010-682	2013 TCC 265	Raposo v. The Queen	2013-08-26	en	2010-682(IT)G	Brent Paris	Income Tax Act	31281.en.md
-2010-686	2010 TCC 561	Dale v. The Queen	2010-11-03	en	2010-686(IT)I	Lucie Lamarre	Income Tax Act	30060.en.md
-2010-696	2011 TCC 345	Von Realty Limited v. The Queen	2011-07-08	en	2010-696(IT)G	Frank J. Pizzitelli	Income Tax Act	30439.en.md
-2010-698	2014 TCC 254	Gariepy v. The Queen	2014-08-19	en	2010-698(IT)G; 2010-863(IT)G	Patrick J. Boyle	Income Tax Act	73118.en.md
-2010-699	2015 TCC 220	9103-4348 Québec inc. v. The Queen	2015-09-10	en	2010-699(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	119833.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-611	2011 TCC 403	Sydney Mines Firemen's Club v. The Queen	2011-08-26	en	fr		2010-611(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	30488.en.md
+2010-619	2014 TCC 130	Ontario College of Teachers v. The Queen	2014-04-29	en	fr		2010-619(GST)G	Gaston Jorré	Part IX of the Excise Tax Act (GST)	71928.en.md
+2010-626	2011 TCC 304	Grist v. The Queen	2011-06-16	en	fr		2010-626(IT)I	Brent Paris	Income Tax Act	30398.en.md
+2010-628	2010 TCC 630	Kostiuk v. The Queen	2010-11-29	en	fr		2010-628(IT)I	Georgette Anne Sheridan	Income Tax Act	30108.en.md
+2010-637	2014 TCC 204	Baker v. The Queen	2014-06-24	en	fr		2010-637(IT)G	Robert James Hogan	Income Tax Act	72238.en.md
+2010-656	2010 TCC 398	Burke v. The Queen	2010-07-22	en			2009-1374(IT); 2010-656(IT)I	Gaston Jorré	Income Tax Act	29910.en.md
+2010-659	2011 TCC 19	1663255 Ontario Inc. v. M.N.R.	2011-01-24	en	fr		2010-659(CPP)	Diane Campbell	Canada Pension Plan	30179.en.md
+2010-661	2011 TCC 388	Latulippe v. The Queen	2011-10-11	en	fr	fr	2010-661(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	30540.en.md
+2010-678	2010 TCC 454	Pelletier v. The Queen	2010-09-21	en	fr	fr	2010-678(IT)I	François M. Angers	Income Tax Act	29988.en.md
+2010-679	2010 TCC 554	Negash v. The Queen	2010-10-29	en	fr		2010-679(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	30049.en.md
+2010-682	2013 TCC 265	Raposo v. The Queen	2013-08-26	en	fr		2010-682(IT)G	Brent Paris	Income Tax Act	31281.en.md
+2010-686	2010 TCC 561	Dale v. The Queen	2010-11-03	en	fr		2010-686(IT)I	Lucie Lamarre	Income Tax Act	30060.en.md
+2010-696	2011 TCC 345	Von Realty Limited v. The Queen	2011-07-08	en	fr		2010-696(IT)G	Frank J. Pizzitelli	Income Tax Act	30439.en.md
+2010-698	2014 TCC 254	Gariepy v. The Queen	2014-08-19	en	fr		2010-698(IT)G; 2010-863(IT)G	Patrick J. Boyle	Income Tax Act	73118.en.md
+2010-699	2015 TCC 220	9103-4348 Québec inc. v. The Queen	2015-09-10	en	fr	fr	2010-699(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	119833.en.md

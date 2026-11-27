@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-814		Chartrand v. The Queen	2000-02-15	en	1999-814-IT-I; 1999-816-IT-I	Pierre Archambault	Income Tax Act	23198.en.md
-1999-816		Chartrand v. The Queen	2000-02-15	en	1999-814-IT-I; 1999-816-IT-I	Pierre Archambault	Income Tax Act	23198.en.md
-1999-832		Dieni v. The Queen	2001-02-16	en	1999-832-IT-G	Cameron Hugh McArthur	Income Tax Act	24643.en.md
-1999-857		Université Laval v. M.N.R.	2000-02-21	en	1999-857-EI	Alexandre J. Lesage	Employment Insurance Act	24634.en.md
-1999-875		Wronski v. M.N.R.	1999-10-06	en	1999-875-EI	Michael J. Bonner	Employment Insurance Act	23802.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-814		Chartrand v. The Queen	2000-02-15	en	fr		1999-814-IT-I; 1999-816-IT-I	Pierre Archambault	Income Tax Act	23198.en.md
+1999-816		Chartrand v. The Queen	2000-02-15	en	fr		1999-814-IT-I; 1999-816-IT-I	Pierre Archambault	Income Tax Act	23198.en.md
+1999-832		Dieni v. The Queen	2001-02-16	en	fr		1999-832-IT-G	Cameron Hugh McArthur	Income Tax Act	24643.en.md
+1999-857		Université Laval v. M.N.R.	2000-02-21	en	fr		1999-857-EI	Alexandre J. Lesage	Employment Insurance Act	24634.en.md
+1999-875		Wronski v. M.N.R.	1999-10-06	en	fr		1999-875-EI	Michael J. Bonner	Employment Insurance Act	23802.en.md

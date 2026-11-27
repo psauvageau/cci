@@ -1,24 +1,24 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-1400	2004 TCC 117	Brown v. The Queen	2004-02-04	en	2003-1400(IT)I	Brent Paris	Income Tax Act	25663.en.md
-2003-1401	2006 TCC 31	Welford v. The Queen	2006-02-08	en	2003-1401(IT)G	François M. Angers	Income Tax Act	27144.en.md
-2003-1401	2007 TCC 385	Welford v. The Queen	2007-04-18	en	2003-1401(IT)G	Alan Ritchie	Income Tax Act	27738.en.md
-2003-1401	2009 TCC 464	Welford v. The Queen	2009-09-15	en	2003-1401(IT)G	Judith Woods	Income Tax Act	29407.en.md
-2003-1404	2005 TCC 437	Gunn v. The Queen	2005-07-12	en	2003-1404(IT)G	Eric A. Bowie	Income Tax Act	25893.en.md
-2003-1405	2003 TCC 689	Falardeau c. La Reine	2003-12-02	en	2003-1405(IT)I	Paul Bédard	Income Tax Act	25540.en.md
-2003-1407	2005 TCC 501	Harris v. The Queen	2005-08-10	en	2003-1407(IT)G	Georgette Anne Sheridan	Income Tax Act	26531.en.md
-2003-1412	2005 TCC 623	Frontier Building Consultants Ltd. v. The Queen	2005-09-22	en	2003-1412(IT)G	Leslie M. Little	Income Tax Act	26960.en.md
-2003-1430	2003 TCC 898	Murphy v. The Queen	2003-12-22	en	2003-1430(IT)I	Cameron Hugh McArthur	Income Tax Act	25566.en.md
-2003-1431	2003 TCC 873	Access Communications Co-Operative Limited v. The Queen	2003-12-19	en	2003-1431(CPP); 2003-1432(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	26404.en.md
-2003-1432	2003 TCC 873	Access Communications Co-Operative Limited v. The Queen	2003-12-19	en	2003-1431(CPP); 2003-1432(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	26404.en.md
-2003-1450	2005 TCC 578	Healy v. The Queen	2005-09-09	en	2003-1450(IT)G	Brent Paris	Income Tax Act	26832.en.md
-2003-1460	2004 TCC 39	Chappell v. The Queen	2004-01-12	en	2003-1460(IT)I	Campbell J. Miller	Income Tax Act	27044.en.md
-2003-1471	2004 TCC 220	Shoeman v. The Queen	2004-03-26	en	2003-1471(IT)G	David W. Beaubier	Income Tax Act	25808.en.md
-2003-1473	2005 TCC 393	Thibeault v. The Queen	2005-06-30	en	2003-1473(GST)I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27551.en.md
-2003-1476	2004 TCC 228	9098-5326 Quebec Inc. v. M.N.R.	2004-06-01	en	2003-1476(EI)	Paul Bédard	Employment Insurance Act	26023.en.md
-2003-1477	2004 TCC 23	Capri Interiors Ltd. v. M.N.R.	2004-02-03	en	2003-1477(EI)	Michael H. Porter	Employment Insurance Act	28306.en.md
-2003-1488	2004 TCC 268	Yang v. The Queen	2004-04-15	en	2003-1488(IT)I	François M. Angers	Income Tax Act	26477.en.md
-2003-1490	2004 TCC 103	Leger v. The Queen	2004-02-12	en	2003-1490(IT)I	Judith Woods	Income Tax Act	27692.en.md
-2003-1494	2004 TCC 251	Jones v. The Queen	2004-04-16	en	2003-1494(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26346.en.md
-2003-1495	2003 TCC 755	Amerey v. The Queen	2003-11-25	en	2003-1495(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	25547.en.md
-2003-1495	2005 TCC 20	Amerey v. The Queen	2005-01-05	en	2003-1495(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	27000.en.md
-2003-1498	2006 TCC 5	O'Rourke Marketing Corporation Ltd. v. The Queen	2006-03-23	en	2003-1498(IT)G	Michael J. Bonner	Income Tax Act	27271.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-1400	2004 TCC 117	Brown v. The Queen	2004-02-04	en	fr		2003-1400(IT)I	Brent Paris	Income Tax Act	25663.en.md
+2003-1401	2006 TCC 31	Welford v. The Queen	2006-02-08	en	fr		2003-1401(IT)G	François M. Angers	Income Tax Act	27144.en.md
+2003-1401	2007 TCC 385	Welford v. The Queen	2007-04-18	en	fr		2003-1401(IT)G	Alan Ritchie	Income Tax Act	27738.en.md
+2003-1401	2009 TCC 464	Welford v. The Queen	2009-09-15	en	fr		2003-1401(IT)G	Judith Woods	Income Tax Act	29407.en.md
+2003-1404	2005 TCC 437	Gunn v. The Queen	2005-07-12	en	fr		2003-1404(IT)G	Eric A. Bowie	Income Tax Act	25893.en.md
+2003-1405	2003 TCC 689	Falardeau c. La Reine	2003-12-02	en	fr	fr	2003-1405(IT)I	Paul Bédard	Income Tax Act	25540.en.md
+2003-1407	2005 TCC 501	Harris v. The Queen	2005-08-10	en	fr		2003-1407(IT)G	Georgette Anne Sheridan	Income Tax Act	26531.en.md
+2003-1412	2005 TCC 623	Frontier Building Consultants Ltd. v. The Queen	2005-09-22	en	fr		2003-1412(IT)G	Leslie M. Little	Income Tax Act	26960.en.md
+2003-1430	2003 TCC 898	Murphy v. The Queen	2003-12-22	en	fr		2003-1430(IT)I	Cameron Hugh McArthur	Income Tax Act	25566.en.md
+2003-1431	2003 TCC 873	Access Communications Co-Operative Limited v. The Queen	2003-12-19	en	fr		2003-1431(CPP); 2003-1432(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	26404.en.md
+2003-1432	2003 TCC 873	Access Communications Co-Operative Limited v. The Queen	2003-12-19	en	fr		2003-1431(CPP); 2003-1432(EI)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	26404.en.md
+2003-1450	2005 TCC 578	Healy v. The Queen	2005-09-09	en	fr		2003-1450(IT)G	Brent Paris	Income Tax Act	26832.en.md
+2003-1460	2004 TCC 39	Chappell v. The Queen	2004-01-12	en	fr		2003-1460(IT)I	Campbell J. Miller	Income Tax Act	27044.en.md
+2003-1471	2004 TCC 220	Shoeman v. The Queen	2004-03-26	en	fr		2003-1471(IT)G	David W. Beaubier	Income Tax Act	25808.en.md
+2003-1473	2005 TCC 393	Thibeault v. The Queen	2005-06-30	en	fr	fr	2003-1473(GST)I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	27551.en.md
+2003-1476	2004 TCC 228	9098-5326 Quebec Inc. v. M.N.R.	2004-06-01	en	fr	fr	2003-1476(EI)	Paul Bédard	Employment Insurance Act	26023.en.md
+2003-1477	2004 TCC 23	Capri Interiors Ltd. v. M.N.R.	2004-02-03	en	fr		2003-1477(EI)	Michael H. Porter	Employment Insurance Act	28306.en.md
+2003-1488	2004 TCC 268	Yang v. The Queen	2004-04-15	en	fr		2003-1488(IT)I	François M. Angers	Income Tax Act	26477.en.md
+2003-1490	2004 TCC 103	Leger v. The Queen	2004-02-12	en	fr		2003-1490(IT)I	Judith Woods	Income Tax Act	27692.en.md
+2003-1494	2004 TCC 251	Jones v. The Queen	2004-04-16	en	fr		2003-1494(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26346.en.md
+2003-1495	2003 TCC 755	Amerey v. The Queen	2003-11-25	en	fr		2003-1495(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	25547.en.md
+2003-1495	2005 TCC 20	Amerey v. The Queen	2005-01-05	en	fr		2003-1495(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	27000.en.md
+2003-1498	2006 TCC 5	O'Rourke Marketing Corporation Ltd. v. The Queen	2006-03-23	en	fr		2003-1498(IT)G	Michael J. Bonner	Income Tax Act	27271.en.md

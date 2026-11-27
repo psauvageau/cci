@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-2510	2007 TCC 646	Gravel c. La Reine	2007-10-03	en	2007-2510(IT)I	Alain Tardif	Income Tax Act	28098.en.md
-2007-2523	2010 TCC 1	Nightingale v. The Queen	2010-01-11	en	2007-2523(IT)I; 2007-4728(IT)I	Campbell J. Miller	Income Tax Act	29598.en.md
-2007-2533	2011 TCC 162	Davad v. The Queen	2011-03-24	en	2007-2533(IT)I	Robert James Hogan	Income Tax Act	30281.en.md
-2007-2539	2008 TCC 234	Moll v. The Queen	2008-04-24	en	2007-2539(IT)I	Valerie A. Miller	Income Tax Act	28619.en.md
-2007-2549	2010 TCC 185	Osei-Tutu v. The Queen	2010-04-12	en	2007-2549(IT)I	Patrick J. Boyle	Income Tax Act	30054.en.md
-2007-2555	2008 TCC 400	Stantec Inc. v. The Queen	2008-06-30	en	2007-2555(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	28744.en.md
-2007-2570	2008 TCC 192	Polley v. The Queen	2008-04-24	en	2007-2570(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	28618.en.md
-2007-2582	2008 TCC 591	Podlesny v. The Queen	2008-10-27	en	2007-2582(IT)I	Judith Woods	Income Tax Act	28935.en.md
-2007-2583	2011 TCC 212	Sommerer v. The Queen	2011-04-14	en	2007-2583(IT)G	Campbell J. Miller	Income Tax Act	30307.en.md
-2007-2584	2008 TCC 121	Landmark Auto Sales Ltd. v. The Queen	2008-02-28	en	2007-2584(IT)I	Georgette Anne Sheridan	Income Tax Act	28518.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-2510	2007 TCC 646	Gravel c. La Reine	2007-10-03	en	fr	fr	2007-2510(IT)I	Alain Tardif	Income Tax Act	28098.en.md
+2007-2523	2010 TCC 1	Nightingale v. The Queen	2010-01-11	en	fr		2007-2523(IT)I; 2007-4728(IT)I	Campbell J. Miller	Income Tax Act	29598.en.md
+2007-2533	2011 TCC 162	Davad v. The Queen	2011-03-24	en	fr		2007-2533(IT)I	Robert James Hogan	Income Tax Act	30281.en.md
+2007-2539	2008 TCC 234	Moll v. The Queen	2008-04-24	en	fr		2007-2539(IT)I	Valerie A. Miller	Income Tax Act	28619.en.md
+2007-2549	2010 TCC 185	Osei-Tutu v. The Queen	2010-04-12	en	fr		2007-2549(IT)I	Patrick J. Boyle	Income Tax Act	30054.en.md
+2007-2555	2008 TCC 400	Stantec Inc. v. The Queen	2008-06-30	en	fr		2007-2555(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	28744.en.md
+2007-2570	2008 TCC 192	Polley v. The Queen	2008-04-24	en	fr		2007-2570(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	28618.en.md
+2007-2582	2008 TCC 591	Podlesny v. The Queen	2008-10-27	en	fr		2007-2582(IT)I	Judith Woods	Income Tax Act	28935.en.md
+2007-2583	2011 TCC 212	Sommerer v. The Queen	2011-04-14	en	fr		2007-2583(IT)G	Campbell J. Miller	Income Tax Act	30307.en.md
+2007-2584	2008 TCC 121	Landmark Auto Sales Ltd. v. The Queen	2008-02-28	en	fr		2007-2584(IT)I	Georgette Anne Sheridan	Income Tax Act	28518.en.md

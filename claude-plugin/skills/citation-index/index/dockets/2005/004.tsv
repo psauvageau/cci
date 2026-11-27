@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-400	2005 TCC 649	SAS Restaurants Limited v. The Queen	2005-10-13	en	2005-400(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	26556.en.md
-2005-401	2008 TCC 28	Good Equipment Limited v. The Queen	2008-01-14	en	2005-401(IT)G	Eric A. Bowie	Income Tax Act	28373.en.md
-2005-404	2007 TCC 590	Thandi v. The Queen	2007-10-12	en	2005-404(IT)G	Leslie M. Little	Income Tax Act	28853.en.md
-2005-416	2006 TCC 346	Ritonja v. The Queen	2006-06-16	en	2005-416(IT)I	Donald G.H. Bowman	Income Tax Act	27148.en.md
-2005-423	2005 TCC 773	Nguyen v. M.N.R.	2005-12-06	en	2005-423(EI)	Pierre R. Dussault	Employment Insurance Act	26821.en.md
-2005-437	2005 TCC 704	Patton v. The Queen	2005-11-25	en	2005-437(IT)I	Brent Paris	Income Tax Act	26573.en.md
-2005-438	2007 TCC 494	Waugh v. The Queen	2007-08-24	en	2005-438(IT)G	Leslie M. Little	Income Tax Act	27910.en.md
-2005-444	2005 TCC 692	Pavlin v. M.N.R.	2005-10-27	en	2005-444(EI)	William E. MacLatchy	Canada Pension Plan	27072.en.md
-2005-446	2006 TCC 186	Flood v. The Queen	2006-03-29	en	2005-446(IT)I	Donald G.H. Bowman	Income Tax Act	24959.en.md
-2005-467	2005 TCC 421	Tompkins v. The Queen	2005-07-14	en	2005-467(IT)I	Leslie M. Little	Income Tax Act	27403.en.md
-2005-469	2006 TCC 579	Canwest Mediaworks Inc v. The Queen	2006-10-24	en	2005-469(IT)G	Campbell J. Miller	Income Tax Act	30654.en.md
-2005-472	2008 TCC 341	BBM Canada (formerly BBM Bureau of Measurement) v. The Queen	2008-06-13	en	2005-472(IT)G	Patrick J. Boyle	Income Tax Act	28718.en.md
-2005-481	2005 TCC 686	Malenfant v. M.N.R.	2005-10-25	en	2005-481(EI); 2005-482(EI)	Pierre R. Dussault	Employment Insurance Act	27070.en.md
-2005-482	2005 TCC 686	Malenfant v. M.N.R.	2005-10-25	en	2005-481(EI); 2005-482(EI)	Pierre R. Dussault	Employment Insurance Act	27070.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-400	2005 TCC 649	SAS Restaurants Limited v. The Queen	2005-10-13	en	fr		2005-400(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	26556.en.md
+2005-401	2008 TCC 28	Good Equipment Limited v. The Queen	2008-01-14	en	fr		2005-401(IT)G	Eric A. Bowie	Income Tax Act	28373.en.md
+2005-404	2007 TCC 590	Thandi v. The Queen	2007-10-12	en	fr		2005-404(IT)G	Leslie M. Little	Income Tax Act	28853.en.md
+2005-416	2006 TCC 346	Ritonja v. The Queen	2006-06-16	en	fr		2005-416(IT)I	Donald G.H. Bowman	Income Tax Act	27148.en.md
+2005-423	2005 TCC 773	Nguyen v. M.N.R.	2005-12-06	en	fr	fr	2005-423(EI)	Pierre R. Dussault	Employment Insurance Act	26821.en.md
+2005-437	2005 TCC 704	Patton v. The Queen	2005-11-25	en	fr		2005-437(IT)I	Brent Paris	Income Tax Act	26573.en.md
+2005-438	2007 TCC 494	Waugh v. The Queen	2007-08-24	en	fr		2005-438(IT)G	Leslie M. Little	Income Tax Act	27910.en.md
+2005-444	2005 TCC 692	Pavlin v. M.N.R.	2005-10-27	en	fr		2005-444(EI)	William E. MacLatchy	Canada Pension Plan	27072.en.md
+2005-446	2006 TCC 186	Flood v. The Queen	2006-03-29	en	fr		2005-446(IT)I	Donald G.H. Bowman	Income Tax Act	24959.en.md
+2005-467	2005 TCC 421	Tompkins v. The Queen	2005-07-14	en	fr		2005-467(IT)I	Leslie M. Little	Income Tax Act	27403.en.md
+2005-469	2006 TCC 579	Canwest Mediaworks Inc v. The Queen	2006-10-24	en	fr		2005-469(IT)G	Campbell J. Miller	Income Tax Act	30654.en.md
+2005-472	2008 TCC 341	BBM Canada (formerly BBM Bureau of Measurement) v. The Queen	2008-06-13	en	fr		2005-472(IT)G	Patrick J. Boyle	Income Tax Act	28718.en.md
+2005-481	2005 TCC 686	Malenfant v. M.N.R.	2005-10-25	en	fr	fr	2005-481(EI); 2005-482(EI)	Pierre R. Dussault	Employment Insurance Act	27070.en.md
+2005-482	2005 TCC 686	Malenfant v. M.N.R.	2005-10-25	en	fr	fr	2005-481(EI); 2005-482(EI)	Pierre R. Dussault	Employment Insurance Act	27070.en.md

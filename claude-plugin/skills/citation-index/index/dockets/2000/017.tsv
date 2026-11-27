@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-1725		Wammes v. The Queen	2002-01-25	en	2000-1725(IT)G	Lucie Lamarre	Income Tax Act	22589.en.md
-2000-1731	2003 TCC 176	Les Installations GMR Inc. c. La Reine	2003-03-27	en	2000-1731(IT)G	Pierre Archambault	Income Tax Act	25909.en.md
-2000-1732		Lessard v. The Queen	2000-11-10	en	2000-1732-GST-I	Alain Tardif	Part IX of the Excise Tax Act (GST)	24572.en.md
-2000-1748		Gagné v. The Queen	2001-08-10	en	2000-1748-IT-I; 2000-2109-IT-I	Pierre R. Dussault	Income Tax Act	24507.en.md
-2000-1755	2004 TCC 701	Villa Beliveau Inc. v. The Queen	2004-11-01	en	2000-1755(GST)G	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	26568.en.md
-2000-1755	2009 TCC 620	Villa Beliveau Inc v. The Queen	2009-12-10	en	2000-1755(GST)G; 2001-2725(GST)G; 2001-2726(GST)G; 2001-2856(GST)G	Barbara Tanasychuk	Part IX of the Excise Tax Act (GST)	29593.en.md
-2000-1763		Goerk v. The Queen	2001-05-08	en	2000-1763-IT-I	David W. Beaubier	Income Tax Act	24969.en.md
-2000-1764	2004 TCC 492	McCallum v. The Queen	2004-07-29	en	2000-1764(IT)G	Lucie Lamarre	Income Tax Act	26221.en.md
-2000-1782		Wing Construction Ltd. v. The Queen	2000-11-15	en	2000-1782-GST-I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	24563.en.md
-2000-1784		Dufour v. The Queen	2001-05-16	en	2000-1784-IT-I	Reilley Watson	Income Tax Act	24908.en.md
-2000-1788		Breuvages Kiri Ltée. v. M.N.R.	2001-06-19	en	2000-1788(EI)	Gerald Charron	Employment Insurance Act	25570.en.md
-2000-1795		Leblanc v. M.N.R.	2002-05-22	en	2000-1795-EI	Sylvio J. Savoie	Employment Insurance Act	24804.en.md
-2000-1798		Sokolowska v. The Queen	2001-02-28	en	2000-1798-IT-I	Joe E. Hershfield	Income Tax Act	24710.en.md
-2000-1798		Sokolowska v. The Queen	2002-01-22	en	2000-1798(IT)I	Lucie Lamarre	Income Tax Act	22609.en.md
-2000-1798	2003 TCC 730	Sokolowski v. The Queen	2003-10-09	en	2000-1798(IT)I	Lucie Lamarre	Income Tax Act	28139.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-1725		Wammes v. The Queen	2002-01-25	en			2000-1725(IT)G	Lucie Lamarre	Income Tax Act	22589.en.md
+2000-1731	2003 TCC 176	Les Installations GMR Inc. c. La Reine	2003-03-27	en	fr	fr	2000-1731(IT)G	Pierre Archambault	Income Tax Act	25909.en.md
+2000-1732		Lessard v. The Queen	2000-11-10	en	fr		2000-1732-GST-I	Alain Tardif	Part IX of the Excise Tax Act (GST)	24572.en.md
+2000-1748		Gagné v. The Queen	2001-08-10	en	fr		2000-1748-IT-I; 2000-2109-IT-I	Pierre R. Dussault	Income Tax Act	24507.en.md
+2000-1755	2004 TCC 701	Villa Beliveau Inc. v. The Queen	2004-11-01	en	fr		2000-1755(GST)G	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	26568.en.md
+2000-1755	2009 TCC 620	Villa Beliveau Inc v. The Queen	2009-12-10	en	fr		2000-1755(GST)G; 2001-2725(GST)G; 2001-2726(GST)G; 2001-2856(GST)G	Barbara Tanasychuk	Part IX of the Excise Tax Act (GST)	29593.en.md
+2000-1763		Goerk v. The Queen	2001-05-08	en	fr		2000-1763-IT-I	David W. Beaubier	Income Tax Act	24969.en.md
+2000-1764	2004 TCC 492	McCallum v. The Queen	2004-07-29	en	fr		2000-1764(IT)G	Lucie Lamarre	Income Tax Act	26221.en.md
+2000-1782		Wing Construction Ltd. v. The Queen	2000-11-15	en	fr		2000-1782-GST-I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	24563.en.md
+2000-1784		Dufour v. The Queen	2001-05-16	en	fr		2000-1784-IT-I	Reilley Watson	Income Tax Act	24908.en.md
+2000-1788		Breuvages Kiri Ltée. v. M.N.R.	2001-06-19	en	fr	fr	2000-1788(EI)	Gerald Charron	Employment Insurance Act	25570.en.md
+2000-1795		Leblanc v. M.N.R.	2002-05-22	en	fr		2000-1795-EI	Sylvio J. Savoie	Employment Insurance Act	24804.en.md
+2000-1798		Sokolowska v. The Queen	2001-02-28	en	fr		2000-1798-IT-I	Joe E. Hershfield	Income Tax Act	24710.en.md
+2000-1798		Sokolowska v. The Queen	2002-01-22	en	fr		2000-1798(IT)I	Lucie Lamarre	Income Tax Act	22609.en.md
+2000-1798	2003 TCC 730	Sokolowski v. The Queen	2003-10-09	en	fr		2000-1798(IT)I	Lucie Lamarre	Income Tax Act	28139.en.md

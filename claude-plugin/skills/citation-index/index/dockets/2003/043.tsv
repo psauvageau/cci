@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-4335	2004 TCC 457	279807 Canada Inc. v. The Queen	2004-06-29	en	2003-4335(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	28400.en.md
-2003-4349	2005 TCC 145	McGeachy v. The Queen	2005-02-21	en	2003-4349(IT)I	Alexander A. Sarchuk	Income Tax Act	27439.en.md
-2003-4352	2004 TCC 494	Garland v. The Queen	2004-07-09	en	2003-4352(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26318.en.md
-2003-4367	2007 TCC 379	Vert-Dure Plus 1991 Inc. v. The Queen	2007-09-14	en	2003-4367(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	27987.en.md
-2003-4370	2005 TCC 734	Patrick v. The Queen	2005-11-10	en	2003-4370(IT)I	Gerald J. Rip	Income Tax Act	27004.en.md
-2003-4371	2004 TCC 576	Smith v. M.N.R.	2004-09-01	en	2003-4371(EI); 2003-4372(CPP)	Brent Paris	Employment Insurance Act	24605.en.md
-2003-4372	2004 TCC 576	Smith v. M.N.R.	2004-09-01	en	2003-4371(EI); 2003-4372(CPP)	Brent Paris	Employment Insurance Act	24605.en.md
-2003-4376	2004 TCC 539	Kasindi c. La Reine	2004-08-19	en	2003-4376(IT)I	Paul Bédard	Income Tax Act	26481.en.md
-2003-4377	2004 TCC 455	Gillis v. The Queen	2004-06-28	en	2003-4377(IT)I	David W. Beaubier	Income Tax Act	26254.en.md
-2003-4392	2004 TCC 326	Cattan v. The Queen	2004-05-03	en	2003-4392(IT)I	Donald G.H. Bowman	Income Tax Act	26447.en.md
-2003-4393	2004 TCC 581	Edmond v. The Queen	2004-08-27	en	2003-4393(IT)I	Donald G.H. Bowman	Income Tax Act	23289.en.md
-2003-4396	2010 TCC 139	Rexe v. The Queen	2010-03-05	en	2003-4396(GST)G; 2004-2187(GST)G	Bruce Preston	Part IX of the Excise Tax Act (GST)	29705.en.md
-2003-4399	2004 TCC 844	9117-4623 Quebec Inc. v. M.N.R.	2004-12-21	en	2003-4399(EI)	Sylvio J. Savoie	Employment Insurance Act	26355.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-4335	2004 TCC 457	279807 Canada Inc. v. The Queen	2004-06-29	en	fr	fr	2003-4335(GST)APP	Alain Tardif	Part IX of the Excise Tax Act (GST)	28400.en.md
+2003-4349	2005 TCC 145	McGeachy v. The Queen	2005-02-21	en	fr		2003-4349(IT)I	Alexander A. Sarchuk	Income Tax Act	27439.en.md
+2003-4352	2004 TCC 494	Garland v. The Queen	2004-07-09	en	fr		2003-4352(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	26318.en.md
+2003-4367	2007 TCC 379	Vert-Dure Plus 1991 Inc. v. The Queen	2007-09-14	en	fr	fr	2003-4367(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	27987.en.md
+2003-4370	2005 TCC 734	Patrick v. The Queen	2005-11-10	en	fr		2003-4370(IT)I	Gerald J. Rip	Income Tax Act	27004.en.md
+2003-4371	2004 TCC 576	Smith v. M.N.R.	2004-09-01	en	fr		2003-4371(EI); 2003-4372(CPP)	Brent Paris	Employment Insurance Act	24605.en.md
+2003-4372	2004 TCC 576	Smith v. M.N.R.	2004-09-01	en	fr		2003-4371(EI); 2003-4372(CPP)	Brent Paris	Employment Insurance Act	24605.en.md
+2003-4376	2004 TCC 539	Kasindi c. La Reine	2004-08-19	en	fr	fr	2003-4376(IT)I	Paul Bédard	Income Tax Act	26481.en.md
+2003-4377	2004 TCC 455	Gillis v. The Queen	2004-06-28	en	fr		2003-4377(IT)I	David W. Beaubier	Income Tax Act	26254.en.md
+2003-4392	2004 TCC 326	Cattan v. The Queen	2004-05-03	en	fr		2003-4392(IT)I	Donald G.H. Bowman	Income Tax Act	26447.en.md
+2003-4393	2004 TCC 581	Edmond v. The Queen	2004-08-27	en	fr		2003-4393(IT)I	Donald G.H. Bowman	Income Tax Act	23289.en.md
+2003-4396	2010 TCC 139	Rexe v. The Queen	2010-03-05	en	fr		2003-4396(GST)G; 2004-2187(GST)G	Bruce Preston	Part IX of the Excise Tax Act (GST)	29705.en.md
+2003-4399	2004 TCC 844	9117-4623 Quebec Inc. v. M.N.R.	2004-12-21	en	fr	fr	2003-4399(EI)	Sylvio J. Savoie	Employment Insurance Act	26355.en.md

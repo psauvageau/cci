@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-1001	2006 TCC 687	Slovack v. The Queen	2006-12-18	en	2006-1001(GST)I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	28501.en.md
-2006-1006	2006 TCC 573	Arain v. The Queen	2006-10-26	en	2006-1006(IT)I	Leslie M. Little	Income Tax Act	26699.en.md
-2006-1021	2008 TCC 446	Rayner's Auto Sales v. The Queen	2008-07-30	en	2006-1021(GST)I	Diane Campbell	Part IX of the Excise Tax Act (GST)	28796.en.md
-2006-1031	2008 TCC 512	Mancini v. M.N.R.	2008-09-11	en	2006-1031(EI)	Wyman W. Webb	Employment Insurance Act	28872.en.md
-2006-1034	2007 TCC 670	Bajor v. M.N.R.	2007-11-09	en	2006-1034(EI)	Norris Weisman	Employment Insurance Act	28219.en.md
-2006-1045	2008 TCC 398	BLAJ Hospitality Inc. v. M.N.R.	2008-08-20	en	2006-1045(EI)	François M. Angers	Employment Insurance Act	28840.en.md
-2006-1055	2007 TCC 356	Dean v. The Queen	2007-06-15	en	2006-1055(IT)I	Leslie M. Little	Income Tax Act	27725.en.md
-2006-1065		Homa v. The Queen	2009-01-16	en	2006-1065(IT)G	Cameron Hugh McArthur	Income Tax Act	30630.en.md
-2006-1065	2008 TCC 113	Homa v. The Queen	2008-02-27	en	2006-1065(IT)G	Lucie Lamarre	Income Tax Act	28519.en.md
-2006-1070	2008 TCC 506	Picard v. The Queen	2008-10-07	en	2006-1070(IT)G	Paul Bédard	Income Tax Act	28917.en.md
-2006-1071	2007 TCC 473	Lavoie v. M.N.R.	2007-09-04	en	2006-1071(EI)	Alain Tardif	Canada Pension Plan; Employment Insurance Act	28255.en.md
-2006-1072	2007 TCC 271	Malecek v. The Queen	2007-05-16	en	2006-1072(IT)I	Cameron Hugh McArthur	Income Tax Act	27600.en.md
-2006-1074	2007 TCC 255	Palin v. The Queen	2007-03-15	en	2006-1074(IT)I	Eugene P. Rossiter	Income Tax Act	28067.en.md
-2006-1078	2006 TCC 647	Chalmers v. M.N.R.	2006-12-22	en	2006-1078(EI)	Norris Weisman	Canada Pension Plan; Employment Insurance Act	28202.en.md
-2006-1098	2008 TCC 480	Denise Vachon	2008-08-29	en	2006-1098(IT)G	Pierre Archambault	Income Tax Act	28852.en.md
-2006-1099	2009 TCC 272	City of Calgary v. The Queen	2009-05-21	en	2006-1099(GST)G	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	29232.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-1001	2006 TCC 687	Slovack v. The Queen	2006-12-18	en	fr		2006-1001(GST)I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	28501.en.md
+2006-1006	2006 TCC 573	Arain v. The Queen	2006-10-26	en	fr		2006-1006(IT)I	Leslie M. Little	Income Tax Act	26699.en.md
+2006-1021	2008 TCC 446	Rayner's Auto Sales v. The Queen	2008-07-30	en	fr		2006-1021(GST)I	Diane Campbell	Part IX of the Excise Tax Act (GST)	28796.en.md
+2006-1031	2008 TCC 512	Mancini v. M.N.R.	2008-09-11	en	fr		2006-1031(EI)	Wyman W. Webb	Employment Insurance Act	28872.en.md
+2006-1034	2007 TCC 670	Bajor v. M.N.R.	2007-11-09	en	fr		2006-1034(EI)	Norris Weisman	Employment Insurance Act	28219.en.md
+2006-1045	2008 TCC 398	BLAJ Hospitality Inc. v. M.N.R.	2008-08-20	en	fr		2006-1045(EI)	François M. Angers	Employment Insurance Act	28840.en.md
+2006-1055	2007 TCC 356	Dean v. The Queen	2007-06-15	en	fr		2006-1055(IT)I	Leslie M. Little	Income Tax Act	27725.en.md
+2006-1065		Homa v. The Queen	2009-01-16	en			2006-1065(IT)G	Cameron Hugh McArthur	Income Tax Act	30630.en.md
+2006-1065	2008 TCC 113	Homa v. The Queen	2008-02-27	en	fr		2006-1065(IT)G	Lucie Lamarre	Income Tax Act	28519.en.md
+2006-1070	2008 TCC 506	Picard v. The Queen	2008-10-07	en	fr	fr	2006-1070(IT)G	Paul Bédard	Income Tax Act	28917.en.md
+2006-1071	2007 TCC 473	Lavoie v. M.N.R.	2007-09-04	en	fr	fr	2006-1071(EI)	Alain Tardif	Canada Pension Plan; Employment Insurance Act	28255.en.md
+2006-1072	2007 TCC 271	Malecek v. The Queen	2007-05-16	en	fr		2006-1072(IT)I	Cameron Hugh McArthur	Income Tax Act	27600.en.md
+2006-1074	2007 TCC 255	Palin v. The Queen	2007-03-15	en	fr		2006-1074(IT)I	Eugene P. Rossiter	Income Tax Act	28067.en.md
+2006-1078	2006 TCC 647	Chalmers v. M.N.R.	2006-12-22	en	fr		2006-1078(EI)	Norris Weisman	Canada Pension Plan; Employment Insurance Act	28202.en.md
+2006-1098	2008 TCC 480	Denise Vachon	2008-08-29	en	fr	fr	2006-1098(IT)G	Pierre Archambault	Income Tax Act	28852.en.md
+2006-1099	2009 TCC 272	City of Calgary v. The Queen	2009-05-21	en	fr		2006-1099(GST)G	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	29232.en.md

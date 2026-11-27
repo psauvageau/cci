@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2018-4301	2019 TCC 113	Herta v. M.N.R.	2019-05-09	en	2018-4301(EI)	Guy R. Smith	Employment Insurance Act	405854.en.md
-2018-4318	2019 TCC 173	Pour Afkari v. The Queen	2019-08-21	en	2018-4318(GST)APP	Susan Wong	Part IX of the Excise Tax Act (GST)	420543.en.md
-2018-4329	2020 TCC 54	Pierre Juneau Rénovations Inc. v. The Queen	2020-07-23	en	2018-4329(IT)I	Rommel G. Masse	Income Tax Act	482875.en.md
-2018-4345	2023 TCC 58	Windsor Elms Village for Continuing Care Society v. The King	2023-05-05	en	2018-4345(GST)G	David E. Graham	Part IX of the Excise Tax Act (GST)	521084.en.md
-2018-4365	2023 TCC 113	Bouchard v. The King	2023-08-04	en	2018-4365(IT)G	Jean Marc Gagnon	Income Tax Act	521135.en.md
-2018-4367	2019 TCC 167	Strum v. The Queen	2019-08-14	en	2018-4367(IT)I		Income Tax Act	420115.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2018-4301	2019 TCC 113	Herta v. M.N.R.	2019-05-09	en	fr		2018-4301(EI)	Guy R. Smith	Employment Insurance Act	405854.en.md
+2018-4318	2019 TCC 173	Pour Afkari v. The Queen	2019-08-21	en	fr		2018-4318(GST)APP	Susan Wong	Part IX of the Excise Tax Act (GST)	420543.en.md
+2018-4329	2020 TCC 54	Pierre Juneau Rénovations Inc. v. The Queen	2020-07-23	en	fr	fr	2018-4329(IT)I	Rommel G. Masse	Income Tax Act	482875.en.md
+2018-4345	2023 TCC 58	Windsor Elms Village for Continuing Care Society v. The King	2023-05-05	en	fr		2018-4345(GST)G	David E. Graham	Part IX of the Excise Tax Act (GST)	521084.en.md
+2018-4365	2023 TCC 113	Bouchard v. The King	2023-08-04	en	fr	fr	2018-4365(IT)G	Jean Marc Gagnon	Income Tax Act	521135.en.md
+2018-4367	2019 TCC 167	Strum v. The Queen	2019-08-14	en	fr		2018-4367(IT)I		Income Tax Act	420115.en.md

@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-318	2014 TCC 212	Schaub v. The Queen	2014-07-04	en	2014-318(IT)I	Valerie A. Miller	Income Tax Act	72949.en.md
-2014-323	2014 TCC 197	Murray v. The Queen	2014-06-16	en	2014-323(IT)I	Valerie A. Miller	Income Tax Act	71985.en.md
-2014-326	2014 TCC 336	St-Hilaire v. The Queen	2014-11-14	en	2014-326(IT)I	Réal Favreau	Income Tax Act	99430.en.md
-2014-332	2015 TCC 129	Inflection Analytics Ltd. v. The Queen	2015-04-01	en	2014-332(IT)I	Patrick J. Boyle	Income Tax Act	109839.en.md
-2014-353	2015 TCC 274	Barejo Holdings ULC v. The Queen	2015-11-04	en	2014-353(IT)G; 2014-4290(IT)G	Patrick J. Boyle	Income Tax Act	126394.en.md
-2014-361	2022 TCC 41	Herring v. The Queen	2022-03-31	en	2012-112(IT)G; 2013-3357(IT)G; 2013-3466(IT)G; 2013-4197(IT)G; 2013-4320(IT)G; 2014-361(IT)G; 2014-574(IT)G	Guy R. Smith	Income Tax Act	520915.en.md
-2014-379	2019 TCC 122	Abreo v. The Queen	2019-05-24	en	2013-3739(IT)I; 2013-4195(IT)I; 2014-2804(IT)I; 2014-379(IT)I; 2014-893(IT)I; 2015-1364(IT)I; 2015-1365(IT)I; 2015-1367(IT)I; 2015-1829(IT)I; 2015-3275(IT)I; 2015-3277(IT)I	Brent Paris	Income Tax Act	407146.en.md
-2014-384	2017 TCC 174	Cassan v. The Queen	2017-09-08	en	2013-3488(IT)G; 2013-355(IT)G; 2014-384(IT)G; 2014-802(IT)G; 2014-803(IT)G; 2014-804(IT)G; 2014-806(IT)G	John R. Owen		234811.en.md
-2014-385	2016 TCC 42	Teranet Inc. v. The Queen	2016-02-12	en	2014-385(IT)G	Valerie A. Miller	Income Tax Act	142522.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-318	2014 TCC 212	Schaub v. The Queen	2014-07-04	en	fr		2014-318(IT)I	Valerie A. Miller	Income Tax Act	72949.en.md
+2014-323	2014 TCC 197	Murray v. The Queen	2014-06-16	en	fr		2014-323(IT)I	Valerie A. Miller	Income Tax Act	71985.en.md
+2014-326	2014 TCC 336	St-Hilaire v. The Queen	2014-11-14	en	fr	fr	2014-326(IT)I	Réal Favreau	Income Tax Act	99430.en.md
+2014-332	2015 TCC 129	Inflection Analytics Ltd. v. The Queen	2015-04-01	en	fr		2014-332(IT)I	Patrick J. Boyle	Income Tax Act	109839.en.md
+2014-353	2015 TCC 274	Barejo Holdings ULC v. The Queen	2015-11-04	en	fr		2014-353(IT)G; 2014-4290(IT)G	Patrick J. Boyle	Income Tax Act	126394.en.md
+2014-361	2022 TCC 41	Herring v. The Queen	2022-03-31	en	fr		2012-112(IT)G; 2013-3357(IT)G; 2013-3466(IT)G; 2013-4197(IT)G; 2013-4320(IT)G; 2014-361(IT)G; 2014-574(IT)G	Guy R. Smith	Income Tax Act	520915.en.md
+2014-379	2019 TCC 122	Abreo v. The Queen	2019-05-24	en	fr		2013-3739(IT)I; 2013-4195(IT)I; 2014-2804(IT)I; 2014-379(IT)I; 2014-893(IT)I; 2015-1364(IT)I; 2015-1365(IT)I; 2015-1367(IT)I; 2015-1829(IT)I; 2015-3275(IT)I; 2015-3277(IT)I	Brent Paris	Income Tax Act	407146.en.md
+2014-384	2017 TCC 174	Cassan v. The Queen	2017-09-08	en	fr		2013-3488(IT)G; 2013-355(IT)G; 2014-384(IT)G; 2014-802(IT)G; 2014-803(IT)G; 2014-804(IT)G; 2014-806(IT)G	John R. Owen		234811.en.md
+2014-385	2016 TCC 42	Teranet Inc. v. The Queen	2016-02-12	en	fr		2014-385(IT)G	Valerie A. Miller	Income Tax Act	142522.en.md

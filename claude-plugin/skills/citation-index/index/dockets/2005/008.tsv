@@ -1,24 +1,24 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-816	2005 TCC 703	Doyon v. M.N.R.	2005-11-04	en	2005-816(EI)	Pierre R. Dussault	Canada Pension Plan; Employment Insurance Act	26958.en.md
-2005-820	2006 TCC 677	WPH Mechanical Services Ltd. v. The Queen	2006-12-22	en	2005-820(IT)G	Leslie M. Little	Income Tax Act	27379.en.md
-2005-822	2005 TCC 567	Preugschas v. The Queen	2005-10-11	en	2005-822(IT)I	Leslie M. Little	Income Tax Act	22799.en.md
-2005-826	2005 TCC 657	Preugschas v. The Queen	2005-10-11	en	2005-826(IT)I	Leslie M. Little	Income Tax Act	27501.en.md
-2005-830	2009 TCC 325	Ballantyne v. The Queen	2009-06-16	en	2005-830(IT)G	Wyman W. Webb	Income Tax Act	29276.en.md
-2005-835	2005 TCC 571	St-Gelais v. The Queen	2005-11-08	en	2005-835(IT)I	Alain Tardif	Income Tax Act	27516.en.md
-2005-840	2005 TCC 779	Dubé v. The Queen	2005-12-19	en	2005-840(IT)I	François M. Angers	Income Tax Act	27508.en.md
-2005-848	2006 TCC 548	Maan v. The Queen	2006-10-06	en	2005-848(IT)G	Campbell J. Miller	Income Tax Act	27316.en.md
-2005-849	2007 TCC 261	Dumais Et al v. M.N.R.	2007-06-20	en	2005-849(EI); 2005-850(EI)	Paul Bédard	Employment Insurance Act	27737.en.md
-2005-850	2007 TCC 261	Dumais Et al v. M.N.R.	2007-06-20	en	2005-849(EI); 2005-850(EI)	Paul Bédard	Employment Insurance Act	27737.en.md
-2005-859	2006 TCC 329	Desmarais v. M.N.R.	2006-06-30	en	2005-859(EI)	Sylvio J. Savoie	Employment Insurance Act	26434.en.md
-2005-864	2007 TCC 597	Style Auto G.J. c. La Reine	2007-09-27	en	2005-864(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28130.en.md
-2005-864	2009 TCC 392	Style Auto G.J. v. The Queen	2007-09-27	en	2005-864(GST)G	Alan Ritchie	Part IX of the Excise Tax Act (GST)	29351.en.md
-2005-867	2005 TCC 758	Farahvash v. The Queen	2005-11-23	en	2005-867(IT)I	Cameron Hugh McArthur	Income Tax Act	26878.en.md
-2005-868	2005 TCC 722	Headworth v. M.N.R.	2005-11-04	en	2005-868(EI)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	26938.en.md
-2005-869	2006 TCC 685	Park Haven Designs Inc. v. The Quenn	2006-12-14	en	2005-869(IT)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27421.en.md
-2005-869	2007 TCC 41	Jaques v. The Queen	2007-01-19	en	2005-869(IT)G; 2005-870(IT)G	Campbell J. Miller	Income Tax Act	27453.en.md
-2005-870	2007 TCC 41	Jaques v. The Queen	2007-01-19	en	2005-869(IT)G; 2005-870(IT)G	Campbell J. Miller	Income Tax Act	27453.en.md
-2005-874	2006 TCC 69	Benjamin v. The Queen	2006-02-02	en	2005-874(IT)I	Donald G.H. Bowman	Income Tax Act	27378.en.md
-2005-875	2006 TCC 657	McCarty v. M.N.R.	2006-12-18	en	2005-875(CPP)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	27385.en.md
-2005-889	2006 TCC 259	Lessard v. The Queen	2006-05-04	en	2005-889(IT)I	Alain Tardif	Income Tax Act	25589.en.md
-2005-890	2005 TCC 576	Duchesne c. M.R.N.	2005-09-06	en	2005-890(EI)	Alain Tardif	Employment Insurance Act	27054.en.md
-2005-895	2006 TCC 29	Lisi v. M.N.R.	2006-02-28	en	2005-895(EI)	Sylvio J. Savoie	Employment Insurance Act	26598.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-816	2005 TCC 703	Doyon v. M.N.R.	2005-11-04	en	fr	fr	2005-816(EI)	Pierre R. Dussault	Canada Pension Plan; Employment Insurance Act	26958.en.md
+2005-820	2006 TCC 677	WPH Mechanical Services Ltd. v. The Queen	2006-12-22	en	fr		2005-820(IT)G	Leslie M. Little	Income Tax Act	27379.en.md
+2005-822	2005 TCC 567	Preugschas v. The Queen	2005-10-11	en	fr		2005-822(IT)I	Leslie M. Little	Income Tax Act	22799.en.md
+2005-826	2005 TCC 657	Preugschas v. The Queen	2005-10-11	en	fr		2005-826(IT)I	Leslie M. Little	Income Tax Act	27501.en.md
+2005-830	2009 TCC 325	Ballantyne v. The Queen	2009-06-16	en	fr		2005-830(IT)G	Wyman W. Webb	Income Tax Act	29276.en.md
+2005-835	2005 TCC 571	St-Gelais v. The Queen	2005-11-08	en	fr	fr	2005-835(IT)I	Alain Tardif	Income Tax Act	27516.en.md
+2005-840	2005 TCC 779	Dubé v. The Queen	2005-12-19	en	fr	fr	2005-840(IT)I	François M. Angers	Income Tax Act	27508.en.md
+2005-848	2006 TCC 548	Maan v. The Queen	2006-10-06	en	fr		2005-848(IT)G	Campbell J. Miller	Income Tax Act	27316.en.md
+2005-849	2007 TCC 261	Dumais Et al v. M.N.R.	2007-06-20	en	fr	fr	2005-849(EI); 2005-850(EI)	Paul Bédard	Employment Insurance Act	27737.en.md
+2005-850	2007 TCC 261	Dumais Et al v. M.N.R.	2007-06-20	en	fr	fr	2005-849(EI); 2005-850(EI)	Paul Bédard	Employment Insurance Act	27737.en.md
+2005-859	2006 TCC 329	Desmarais v. M.N.R.	2006-06-30	en	fr	fr	2005-859(EI)	Sylvio J. Savoie	Employment Insurance Act	26434.en.md
+2005-864	2007 TCC 597	Style Auto G.J. c. La Reine	2007-09-27	en	fr	fr	2005-864(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28130.en.md
+2005-864	2009 TCC 392	Style Auto G.J. v. The Queen	2007-09-27	en	fr		2005-864(GST)G	Alan Ritchie	Part IX of the Excise Tax Act (GST)	29351.en.md
+2005-867	2005 TCC 758	Farahvash v. The Queen	2005-11-23	en	fr		2005-867(IT)I	Cameron Hugh McArthur	Income Tax Act	26878.en.md
+2005-868	2005 TCC 722	Headworth v. M.N.R.	2005-11-04	en	fr		2005-868(EI)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	26938.en.md
+2005-869	2006 TCC 685	Park Haven Designs Inc. v. The Quenn	2006-12-14	en	fr		2005-869(IT)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	27421.en.md
+2005-869	2007 TCC 41	Jaques v. The Queen	2007-01-19	en	fr		2005-869(IT)G; 2005-870(IT)G	Campbell J. Miller	Income Tax Act	27453.en.md
+2005-870	2007 TCC 41	Jaques v. The Queen	2007-01-19	en	fr		2005-869(IT)G; 2005-870(IT)G	Campbell J. Miller	Income Tax Act	27453.en.md
+2005-874	2006 TCC 69	Benjamin v. The Queen	2006-02-02	en	fr		2005-874(IT)I	Donald G.H. Bowman	Income Tax Act	27378.en.md
+2005-875	2006 TCC 657	McCarty v. M.N.R.	2006-12-18	en	fr		2005-875(CPP)	David W. Beaubier	Canada Pension Plan; Employment Insurance Act	27385.en.md
+2005-889	2006 TCC 259	Lessard v. The Queen	2006-05-04	en	fr	fr	2005-889(IT)I	Alain Tardif	Income Tax Act	25589.en.md
+2005-890	2005 TCC 576	Duchesne c. M.R.N.	2005-09-06	en	fr		2005-890(EI)	Alain Tardif	Employment Insurance Act	27054.en.md
+2005-895	2006 TCC 29	Lisi v. M.N.R.	2006-02-28	en	fr		2005-895(EI)	Sylvio J. Savoie	Employment Insurance Act	26598.en.md

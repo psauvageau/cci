@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-700	2016 TCC 99	Morrison v. The Queen	2016-04-15	en	2013-700(IT)G	Dwayne W. Rowe	Income Tax Act	143689.en.md
-2013-705	2013 TCC 293	Golini v. The Queen	2013-09-19	en	2013-705(IT)G	Campbell J. Miller	Income Tax Act	62908.en.md
-2013-705	2016 TCC 174	Golini v. The Queen	2016-07-19	en	2013-705(IT)G	Campbell J. Miller	Income Tax Act	168728.en.md
-2013-705	2016 TCC 247	Golini v. The Queen	2016-11-16	en	2013-705(IT)G	Campbell J. Miller	Income Tax Act	181784.en.md
-2013-760	2013 TCC 325	Sivakumar v. The Queen	2013-09-09	en	2013-760(GST)I	Diane Campbell	Part IX of the Excise Tax Act (GST)	63498.en.md
-2013-770	2014 TCC 131	Kinglon Investments Inc. v. The Queen	2014-05-05	en	2013-770(IT)G	David E. Graham	Income Tax Act	71935.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-700	2016 TCC 99	Morrison v. The Queen	2016-04-15	en	fr		2013-700(IT)G	Dwayne W. Rowe	Income Tax Act	143689.en.md
+2013-705	2013 TCC 293	Golini v. The Queen	2013-09-19	en	fr		2013-705(IT)G	Campbell J. Miller	Income Tax Act	62908.en.md
+2013-705	2016 TCC 174	Golini v. The Queen	2016-07-19	en	fr		2013-705(IT)G	Campbell J. Miller	Income Tax Act	168728.en.md
+2013-705	2016 TCC 247	Golini v. The Queen	2016-11-16	en	fr		2013-705(IT)G	Campbell J. Miller	Income Tax Act	181784.en.md
+2013-760	2013 TCC 325	Sivakumar v. The Queen	2013-09-09	en	fr		2013-760(GST)I	Diane Campbell	Part IX of the Excise Tax Act (GST)	63498.en.md
+2013-770	2014 TCC 131	Kinglon Investments Inc. v. The Queen	2014-05-05	en	fr		2013-770(IT)G	David E. Graham	Income Tax Act	71935.en.md

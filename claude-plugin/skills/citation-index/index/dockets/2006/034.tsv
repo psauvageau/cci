@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-3455	2007 TCC 742	Sentinel Hill Productions (1999) Corporation v. The Queen	2007-12-19	en	2006-3455(IT)G	Donald G.H. Bowman	Income Tax Act	29732.en.md
-2006-3458	2007 TCC 304	Pinfold v. M.N.R.	2007-07-17	en	2006-3458(EI)	David W. Beaubier	Employment Insurance Act	28239.en.md
-2006-3464	2010 TCC 373	Sloman v. The Queen	2010-07-26	en	2006-3464(IT)I	Georgette Anne Sheridan	Income Tax Act	29917.en.md
-2006-3465	2007 TCC 367	Leduc v. The Queen	2007-06-06	en	2006-3465(IT)I	Eugene P. Rossiter	Income Tax Act	29060.en.md
-2006-3468	2008 TCC 100	Salvino v. The Queen	2008-02-11	en	2006-3468(IT)I	Eric A. Bowie	Income Tax Act	28476.en.md
-2006-3484	2007 TCC 514	Falkener v. The Queen	2007-09-25	en	2006-3484(IT)I	Eric A. Bowie	Income Tax Act	28002.en.md
-2006-3485	2010 TCC 218	Chronis v. The Queen	2010-05-04	en	2006-3485(IT)G	Robert James Hogan	Income Tax Act	29784.en.md
-2006-3493	2008 TCC 286	Penta v. The Queen	2008-05-15	en	2006-3493(IT)G	Louise Lamarre Proulx	Income Tax Act	28668.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-3455	2007 TCC 742	Sentinel Hill Productions (1999) Corporation v. The Queen	2007-12-19	en	fr		2006-3455(IT)G	Donald G.H. Bowman	Income Tax Act	29732.en.md
+2006-3458	2007 TCC 304	Pinfold v. M.N.R.	2007-07-17	en	fr		2006-3458(EI)	David W. Beaubier	Employment Insurance Act	28239.en.md
+2006-3464	2010 TCC 373	Sloman v. The Queen	2010-07-26	en	fr		2006-3464(IT)I	Georgette Anne Sheridan	Income Tax Act	29917.en.md
+2006-3465	2007 TCC 367	Leduc v. The Queen	2007-06-06	en	fr		2006-3465(IT)I	Eugene P. Rossiter	Income Tax Act	29060.en.md
+2006-3468	2008 TCC 100	Salvino v. The Queen	2008-02-11	en	fr		2006-3468(IT)I	Eric A. Bowie	Income Tax Act	28476.en.md
+2006-3484	2007 TCC 514	Falkener v. The Queen	2007-09-25	en	fr		2006-3484(IT)I	Eric A. Bowie	Income Tax Act	28002.en.md
+2006-3485	2010 TCC 218	Chronis v. The Queen	2010-05-04	en	fr		2006-3485(IT)G	Robert James Hogan	Income Tax Act	29784.en.md
+2006-3493	2008 TCC 286	Penta v. The Queen	2008-05-15	en	fr	fr	2006-3493(IT)G	Louise Lamarre Proulx	Income Tax Act	28668.en.md

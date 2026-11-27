@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-1200	2005 TCC 74	Ham v. The Queen	2005-02-11	en	2004-1200(IT)I	Terrence O'Connor	Income Tax Act	27467.en.md
-2004-1201	2005 TCC 9	Dufour c. La Reine	2005-01-11	en	2004-1201(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	25918.en.md
-2004-1205	2005 TCC 350	Ventilex Inc. v. M.N.R.	2005-05-31	en	2004-1205(EI)	François M. Angers	Employment Insurance Act	27571.en.md
-2004-1206	2004 TCC 644	Chrabalowski v. The Queen	2004-09-23	en	2004-1206(IT)I	Donald G.H. Bowman	Income Tax Act	26042.en.md
-2004-1214	2004 TCC 628	Bolduc c. Ressources Humaines	2004-09-22	en	2004-1214(OAS)	Alain Tardif	Employment Insurance Act	26393.en.md
-2004-1221	2004 TCC 743	Lacroix v. M.N.R.	2004-11-26	en	2004-1221(EI)	Georgette Anne Sheridan	Employment Insurance Act	26446.en.md
-2004-1225	2009 TCC 295	O'Dea v. The Queen	2008-06-17	en	2004-1225(IT)G	Diane Campbell	Income Tax Act	29254.en.md
-2004-1235	2004 TCC 569	Lebel c. M.R.N.	2004-08-19	en	2004-1235(EI)	Paul Bédard	Canada Pension Plan	26383.en.md
-2004-1236	2008 TCC 89	Amiante Spec Inc. v. The Queen	2008-04-29	en	2004-1236(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	28567.en.md
-2004-1240	2005 TCC 404	Defina v. The Queen	2005-06-22	en	2004-1240(IT)I	Alexander A. Sarchuk	Income Tax Act	27777.en.md
-2004-1243	2005 TCC 390	Abbasi v. The Queen	2005-06-17	en	2004-1243(IT)I	Georgette Anne Sheridan	Income Tax Act	25107.en.md
-2004-1244	2005 TCC 310	Gagné v. M.N.R.	2005-06-24	en	2004-1244(EI)	Alain Tardif	Employment Insurance Act	27555.en.md
-2004-1245	2004 TCC 690	Arseneau c. M.R.N.	2004-11-12	en	2004-1245(EI)	Paul Bédard	Employment Insurance Act	25970.en.md
-2004-1247	2004 TCC 602	Beaulieu v. The Queen	2004-08-31	en	2004-1247(IT)I	Alain Tardif	Income Tax Act	28434.en.md
-2004-1265	2005 TCC 375	Waverley Athletic v. M.N.R.	2005-06-13	en	2004-1265(EI)	Leslie M. Little	Employment Insurance Act	27908.en.md
-2004-1284	2007 TCC 685	Basell Canada Inc. v. The Queen	2007-11-16	en	2004-1284(IT)G	Lucie Lamarre	Income Tax Act	28127.en.md
-2004-1288	2004 TCC 678	Vickers v. The Queen	2004-10-21	en	2004-1288(IT)I	David W. Beaubier	Income Tax Act	26274.en.md
-2004-1293	2004 TCC 801	Joseph v. The Queen	2004-12-21	en	2004-1293(IT)I	Theodore E. Margeson	Income Tax Act	26395.en.md
-2004-1295	2008 TCC 270	Betcher v. The Queen	2008-04-30	en	2004-1295(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	28631.en.md
-2004-1296	2005 TCC 196	Pars Empire North American Inc. v. M.N.R.	2005-03-22	en	2004-1296(EI)	Lucie Lamarre	Employment Insurance Act	26931.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-1200	2005 TCC 74	Ham v. The Queen	2005-02-11	en	fr		2004-1200(IT)I	Terrence O'Connor	Income Tax Act	27467.en.md
+2004-1201	2005 TCC 9	Dufour c. La Reine	2005-01-11	en	fr	fr	2004-1201(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	25918.en.md
+2004-1205	2005 TCC 350	Ventilex Inc. v. M.N.R.	2005-05-31	en	fr	fr	2004-1205(EI)	François M. Angers	Employment Insurance Act	27571.en.md
+2004-1206	2004 TCC 644	Chrabalowski v. The Queen	2004-09-23	en	fr		2004-1206(IT)I	Donald G.H. Bowman	Income Tax Act	26042.en.md
+2004-1214	2004 TCC 628	Bolduc c. Ressources Humaines	2004-09-22	en	fr	fr	2004-1214(OAS)	Alain Tardif	Employment Insurance Act	26393.en.md
+2004-1221	2004 TCC 743	Lacroix v. M.N.R.	2004-11-26	en	fr		2004-1221(EI)	Georgette Anne Sheridan	Employment Insurance Act	26446.en.md
+2004-1225	2009 TCC 295	O'Dea v. The Queen	2008-06-17	en	fr		2004-1225(IT)G	Diane Campbell	Income Tax Act	29254.en.md
+2004-1235	2004 TCC 569	Lebel c. M.R.N.	2004-08-19	en	fr	fr	2004-1235(EI)	Paul Bédard	Canada Pension Plan	26383.en.md
+2004-1236	2008 TCC 89	Amiante Spec Inc. v. The Queen	2008-04-29	en	fr	fr	2004-1236(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	28567.en.md
+2004-1240	2005 TCC 404	Defina v. The Queen	2005-06-22	en	fr		2004-1240(IT)I	Alexander A. Sarchuk	Income Tax Act	27777.en.md
+2004-1243	2005 TCC 390	Abbasi v. The Queen	2005-06-17	en	fr		2004-1243(IT)I	Georgette Anne Sheridan	Income Tax Act	25107.en.md
+2004-1244	2005 TCC 310	Gagné v. M.N.R.	2005-06-24	en	fr	fr	2004-1244(EI)	Alain Tardif	Employment Insurance Act	27555.en.md
+2004-1245	2004 TCC 690	Arseneau c. M.R.N.	2004-11-12	en	fr	fr	2004-1245(EI)	Paul Bédard	Employment Insurance Act	25970.en.md
+2004-1247	2004 TCC 602	Beaulieu v. The Queen	2004-08-31	en	fr	fr	2004-1247(IT)I	Alain Tardif	Income Tax Act	28434.en.md
+2004-1265	2005 TCC 375	Waverley Athletic v. M.N.R.	2005-06-13	en	fr		2004-1265(EI)	Leslie M. Little	Employment Insurance Act	27908.en.md
+2004-1284	2007 TCC 685	Basell Canada Inc. v. The Queen	2007-11-16	en	fr		2004-1284(IT)G	Lucie Lamarre	Income Tax Act	28127.en.md
+2004-1288	2004 TCC 678	Vickers v. The Queen	2004-10-21	en	fr		2004-1288(IT)I	David W. Beaubier	Income Tax Act	26274.en.md
+2004-1293	2004 TCC 801	Joseph v. The Queen	2004-12-21	en	fr		2004-1293(IT)I	Theodore E. Margeson	Income Tax Act	26395.en.md
+2004-1295	2008 TCC 270	Betcher v. The Queen	2008-04-30	en	fr		2004-1295(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	28631.en.md
+2004-1296	2005 TCC 196	Pars Empire North American Inc. v. M.N.R.	2005-03-22	en	fr		2004-1296(EI)	Lucie Lamarre	Employment Insurance Act	26931.en.md

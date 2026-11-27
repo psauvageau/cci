@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-1	2011 TCC 512	DeHart v. The Queen	2011-11-02	en	2010-1(IT)I	Joe E. Hershfield	Income Tax Act	30577.en.md
-2010-14	2011 TCC 520	Fourney v. The Queen	2011-11-14	en	2010-14(IT)G	Robert James Hogan	Income Tax Act	30609.en.md
-2010-29	2011 TCC 84	Tiede v. The Queen	2011-02-10	en	2010-29(IT)I	Judith Woods	Income Tax Act	30206.en.md
-2010-34	2010 TCC 418	Sinclair v. The Queen	2010-08-13	en	2010-34(IT)I	Valerie A. Miller	Income Tax Act	29939.en.md
-2010-4	2010 TCC 221	Solanki v. The Queen	2010-04-23	en	2010-4(IT)I	Judith Woods	Income Tax Act	29770.en.md
-2010-41	2010 TCC 270	Toole v. The Queen	2010-05-31	en	2010-41(IT)I	Wyman W. Webb	Income Tax Act	29827.en.md
-2010-41	2012 TCC 50	Toole v. M.N.R.	2012-02-13	en	2010-41(CPP)	Judith Woods	Canada Pension Plan	30702.en.md
-2010-52	2011 TCC 195	Ochnik v. The Queen	2011-03-31	en	2010-52(IT)I	Judith Woods	Income Tax Act	30293.en.md
-2010-70	2014 TCC 119	Gervais v. The Queen	2014-04-23	en	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	71346.en.md
-2010-70	2016 TCC 180	Gervais v. The Queen	2016-09-12	en	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	180239.en.md
-2010-71	2014 TCC 119	Gervais v. The Queen	2014-04-23	en	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	71346.en.md
-2010-71	2016 TCC 180	Gervais v. The Queen	2016-09-12	en	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	180239.en.md
-2010-73	2010 TCC 529	Lachabi v. The Queen	2010-10-27	en	2010-73(IT)I	Valerie A. Miller	Income Tax Act	30041.en.md
-2010-77	2010 TCC 621	Gyimah v. The Queen	2010-12-03	en	2010-77(IT)APP	Joe E. Hershfield	Income Tax Act	30104.en.md
-2010-86	2010 TCC 581	Capancini v. The Queen	2010-11-10	en	2010-86(IT)I	Eric A. Bowie	Income Tax Act	30073.en.md
-2010-88	2010 TCC 217	Leeman v. The Queen	2010-04-22	en	2010-88(IT)I	Judith Woods	Income Tax Act	29762.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-1	2011 TCC 512	DeHart v. The Queen	2011-11-02	en	fr		2010-1(IT)I	Joe E. Hershfield	Income Tax Act	30577.en.md
+2010-14	2011 TCC 520	Fourney v. The Queen	2011-11-14	en	fr		2010-14(IT)G	Robert James Hogan	Income Tax Act	30609.en.md
+2010-29	2011 TCC 84	Tiede v. The Queen	2011-02-10	en	fr		2010-29(IT)I	Judith Woods	Income Tax Act	30206.en.md
+2010-34	2010 TCC 418	Sinclair v. The Queen	2010-08-13	en	fr		2010-34(IT)I	Valerie A. Miller	Income Tax Act	29939.en.md
+2010-4	2010 TCC 221	Solanki v. The Queen	2010-04-23	en	fr		2010-4(IT)I	Judith Woods	Income Tax Act	29770.en.md
+2010-41	2010 TCC 270	Toole v. The Queen	2010-05-31	en	fr		2010-41(IT)I	Wyman W. Webb	Income Tax Act	29827.en.md
+2010-41	2012 TCC 50	Toole v. M.N.R.	2012-02-13	en	fr		2010-41(CPP)	Judith Woods	Canada Pension Plan	30702.en.md
+2010-52	2011 TCC 195	Ochnik v. The Queen	2011-03-31	en	fr		2010-52(IT)I	Judith Woods	Income Tax Act	30293.en.md
+2010-70	2014 TCC 119	Gervais v. The Queen	2014-04-23	en	fr	fr	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	71346.en.md
+2010-70	2016 TCC 180	Gervais v. The Queen	2016-09-12	en	fr	fr	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	180239.en.md
+2010-71	2014 TCC 119	Gervais v. The Queen	2014-04-23	en	fr	fr	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	71346.en.md
+2010-71	2016 TCC 180	Gervais v. The Queen	2016-09-12	en	fr	fr	2010-70(IT)G; 2010-71(IT)G	Gaston Jorré	Income Tax Act	180239.en.md
+2010-73	2010 TCC 529	Lachabi v. The Queen	2010-10-27	en	fr		2010-73(IT)I	Valerie A. Miller	Income Tax Act	30041.en.md
+2010-77	2010 TCC 621	Gyimah v. The Queen	2010-12-03	en	fr		2010-77(IT)APP	Joe E. Hershfield	Income Tax Act	30104.en.md
+2010-86	2010 TCC 581	Capancini v. The Queen	2010-11-10	en	fr		2010-86(IT)I	Eric A. Bowie	Income Tax Act	30073.en.md
+2010-88	2010 TCC 217	Leeman v. The Queen	2010-04-22	en	fr		2010-88(IT)I	Judith Woods	Income Tax Act	29762.en.md

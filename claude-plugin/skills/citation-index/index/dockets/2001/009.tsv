@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-909		Ferguson v. The Queen	2002-01-30	en	2001-909-IT-I	Pierre R. Dussault	Income Tax Act	24844.en.md
-2001-910		Saint-Raymond Plymouth Chrysler Inc. v. The Queen	2002-07-30	en	2001-910(IT)I	Alban Garon	Income Tax Act	24775.en.md
-2001-916		McCuaig v. The Queen	2001-11-16	en	2001-916(IT)APP	David W. Beaubier	Income Tax Act	27792.en.md
-2001-927		Reid v. The Queen	2001-12-27	en	2001-927-GST-I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	24856.en.md
-2001-934		Donyina v. The Queen	2001-07-09	en	2001-934-IT-I	Donald G.H. Bowman	Income Tax Act	24684.en.md
-2001-935		Poirier v. M.N.R	2001-10-26	en	2001-935-EI	Alain Tardif	Employment Insurance Act	25049.en.md
-2001-937		Shoker v. The Queen	2001-10-30	en	2001-937-IT-I	Cameron Hugh McArthur	Income Tax Act	25344.en.md
-2001-967	2004 TCC 161	Bondfield Construction Company (1983) Limited v. The Queen	2004-02-18	en	2001-967(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	25947.en.md
-2001-967	2005 TCC 78	Bondfield Construction Company (1983) Limited v. The Queen	2005-05-18	en	2001-967(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	27195.en.md
-2001-967	2009 TCC 466	Bondfield Construction Company (1983) Limited v. The Queen	2009-09-17	en	2001-967(GST)G	Barbara Tanasychuk	Part IX of the Excise Tax Act (GST)	29406.en.md
-2001-970	2006 TCC 183	Crystal Beach Park Limited v. The Queen	2006-05-02	en	2001-970(IT)G	Georgette Anne Sheridan	Income Tax Act	27093.en.md
-2001-970	2006 TCC 615	Crystal Beach Park Limited v. The Queen	2006-11-10	en	2001-970(IT)G	Georgette Anne Sheridan	Income Tax Act	27349.en.md
-2001-971		Nelson v. The Queen	2002-06-04	en	2001-971-IT-I	François M. Angers	Income Tax Act	24940.en.md
-2001-972		Harris-Eze v. The Queen	2002-01-22	en	2001-972-IT-I	Theodore E. Margeson	Income Tax Act	25118.en.md
-2001-973		Holte v. The Queen	2002-12-12	en	2001-973(IT)I	Leslie M. Little	Income Tax Act	22755.en.md
-2001-985		Davidson v. The Queen	2002-02-28	en	2001-985(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	22579.en.md
-2001-989		Rosenberg v. The Queen	2002-05-24	en	2001-989(IT)I	Alexander A. Sarchuk	Income Tax Act	22515.en.md
-2001-991		Rose v. The Queen	2002-01-24	en	2001-991(IT)I	Theodore E. Margeson	Income Tax Act	22544.en.md
-2001-996	2003 TCC 16	Dubois v. The Queen	2003-02-11	en	2001-996(IT)G	Lucie Lamarre	Income Tax Act	24956.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-909		Ferguson v. The Queen	2002-01-30	en	fr		2001-909-IT-I	Pierre R. Dussault	Income Tax Act	24844.en.md
+2001-910		Saint-Raymond Plymouth Chrysler Inc. v. The Queen	2002-07-30	en	fr	fr	2001-910(IT)I	Alban Garon	Income Tax Act	24775.en.md
+2001-916		McCuaig v. The Queen	2001-11-16	en	fr		2001-916(IT)APP	David W. Beaubier	Income Tax Act	27792.en.md
+2001-927		Reid v. The Queen	2001-12-27	en	fr		2001-927-GST-I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	24856.en.md
+2001-934		Donyina v. The Queen	2001-07-09	en	fr		2001-934-IT-I	Donald G.H. Bowman	Income Tax Act	24684.en.md
+2001-935		Poirier v. M.N.R	2001-10-26	en	fr	fr	2001-935-EI	Alain Tardif	Employment Insurance Act	25049.en.md
+2001-937		Shoker v. The Queen	2001-10-30	en	fr		2001-937-IT-I	Cameron Hugh McArthur	Income Tax Act	25344.en.md
+2001-967	2004 TCC 161	Bondfield Construction Company (1983) Limited v. The Queen	2004-02-18	en	fr		2001-967(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	25947.en.md
+2001-967	2005 TCC 78	Bondfield Construction Company (1983) Limited v. The Queen	2005-05-18	en	fr		2001-967(GST)G	Diane Campbell	Part IX of the Excise Tax Act (GST)	27195.en.md
+2001-967	2009 TCC 466	Bondfield Construction Company (1983) Limited v. The Queen	2009-09-17	en	fr		2001-967(GST)G	Barbara Tanasychuk	Part IX of the Excise Tax Act (GST)	29406.en.md
+2001-970	2006 TCC 183	Crystal Beach Park Limited v. The Queen	2006-05-02	en	fr		2001-970(IT)G	Georgette Anne Sheridan	Income Tax Act	27093.en.md
+2001-970	2006 TCC 615	Crystal Beach Park Limited v. The Queen	2006-11-10	en	fr		2001-970(IT)G	Georgette Anne Sheridan	Income Tax Act	27349.en.md
+2001-971		Nelson v. The Queen	2002-06-04	en	fr		2001-971-IT-I	François M. Angers	Income Tax Act	24940.en.md
+2001-972		Harris-Eze v. The Queen	2002-01-22	en	fr		2001-972-IT-I	Theodore E. Margeson	Income Tax Act	25118.en.md
+2001-973		Holte v. The Queen	2002-12-12	en	fr		2001-973(IT)I	Leslie M. Little	Income Tax Act	22755.en.md
+2001-985		Davidson v. The Queen	2002-02-28	en	fr		2001-985(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	22579.en.md
+2001-989		Rosenberg v. The Queen	2002-05-24	en	fr		2001-989(IT)I	Alexander A. Sarchuk	Income Tax Act	22515.en.md
+2001-991		Rose v. The Queen	2002-01-24	en	fr		2001-991(IT)I	Theodore E. Margeson	Income Tax Act	22544.en.md
+2001-996	2003 TCC 16	Dubois v. The Queen	2003-02-11	en	fr	fr	2001-996(IT)G	Lucie Lamarre	Income Tax Act	24956.en.md

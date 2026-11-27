@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-3617	2020 TCC 92	Rogers Enterprises (2015) Inc. v. The Queen	2020-08-27	en	2017-1140(IT)G; 2017-3617(IT)G	Don R. Sommerfeldt	Income Tax Act	484573.en.md
-2017-3628	2018 TCC 198	Way v. The Queen	2018-09-28	en	2017-3628(IT)I; 2017-3629(IT)I	Bruce Russell	Income Tax Act	345417.en.md
-2017-3629	2018 TCC 198	Way v. The Queen	2018-09-28	en	2017-3628(IT)I; 2017-3629(IT)I	Bruce Russell	Income Tax Act	345417.en.md
-2017-3692	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
-2017-3693	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
-2017-3695	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
-2017-3697	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-3617	2020 TCC 92	Rogers Enterprises (2015) Inc. v. The Queen	2020-08-27	en	fr		2017-1140(IT)G; 2017-3617(IT)G	Don R. Sommerfeldt	Income Tax Act	484573.en.md
+2017-3628	2018 TCC 198	Way v. The Queen	2018-09-28	en	fr		2017-3628(IT)I; 2017-3629(IT)I	Bruce Russell	Income Tax Act	345417.en.md
+2017-3629	2018 TCC 198	Way v. The Queen	2018-09-28	en	fr		2017-3628(IT)I; 2017-3629(IT)I	Bruce Russell	Income Tax Act	345417.en.md
+2017-3692	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	fr	fr	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
+2017-3693	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	fr	fr	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
+2017-3695	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	fr	fr	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md
+2017-3697	2020 TCC 80	Groupe Nepveu Inc. v. The Queen	2020-07-30	en	fr	fr	2017-3692(IT)I; 2017-3693(IT)G; 2017-3695(IT)G; 2017-3697(IT)G	Patrick J. Boyle	Income Tax Act	483298.en.md

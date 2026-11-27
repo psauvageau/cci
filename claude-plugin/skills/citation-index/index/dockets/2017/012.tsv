@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-1252	2023 TCC 167	Husky Energy Inc. v. The King	2023-12-13	en	2017-1252(IT)G; 2017-3776(IT)G; 2018-388(IT)G	John R. Owen	Income Tax Act	521190.en.md
-2017-1252	2024 TCC 73	Husky Energy Inc. v. The King	2024-05-23	en	2017-1252(IT)G	John R. Owen	Income Tax Act	521277.en.md
-2017-1261	2019 TCC 15	9178-3472 Québec inc. v. M.N.R.	2019-01-17	en	2016-915(EI); 2017-1261(EI); 2017-1263(EI); 2017-2212(EI)	Lucie Lamarre	Employment Insurance Act	361427.en.md
-2017-1263	2019 TCC 15	9178-3472 Québec inc. v. M.N.R.	2019-01-17	en	2016-915(EI); 2017-1261(EI); 2017-1263(EI); 2017-2212(EI)	Lucie Lamarre	Employment Insurance Act	361427.en.md
-2017-1289	2020 TCC 132	Northbridge Commercial Insurance Corporation v. The Queen	2020-12-04	en	2017-1289(GST)G	David E. Graham	Part IX of the Excise Tax Act (GST)	489648.en.md
-2017-1289	2024 TCC 10	Northbridge Commercial Insurance Corporation v. The King	2024-01-18	en	2017-1289(GST)G	David E. Graham	Part IX of the Excise Tax Act (GST)	521220.en.md
-2017-1293	2026 TCC 182	Sharma v. The King	2026-10-22	en	2017-1293(IT)G; 2018-3668(IT)G	John Yuan	Income Tax Act	521722.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-1252	2023 TCC 167	Husky Energy Inc. v. The King	2023-12-13	en	fr		2017-1252(IT)G; 2017-3776(IT)G; 2018-388(IT)G	John R. Owen	Income Tax Act	521190.en.md
+2017-1252	2024 TCC 73	Husky Energy Inc. v. The King	2024-05-23	en	fr		2017-1252(IT)G	John R. Owen	Income Tax Act	521277.en.md
+2017-1261	2019 TCC 15	9178-3472 Québec inc. v. M.N.R.	2019-01-17	en	fr	fr	2016-915(EI); 2017-1261(EI); 2017-1263(EI); 2017-2212(EI)	Lucie Lamarre	Employment Insurance Act	361427.en.md
+2017-1263	2019 TCC 15	9178-3472 Québec inc. v. M.N.R.	2019-01-17	en	fr	fr	2016-915(EI); 2017-1261(EI); 2017-1263(EI); 2017-2212(EI)	Lucie Lamarre	Employment Insurance Act	361427.en.md
+2017-1289	2020 TCC 132	Northbridge Commercial Insurance Corporation v. The Queen	2020-12-04	en	fr		2017-1289(GST)G	David E. Graham	Part IX of the Excise Tax Act (GST)	489648.en.md
+2017-1289	2024 TCC 10	Northbridge Commercial Insurance Corporation v. The King	2024-01-18	en	fr		2017-1289(GST)G	David E. Graham	Part IX of the Excise Tax Act (GST)	521220.en.md
+2017-1293	2026 TCC 182	Sharma v. The King	2026-10-22	en			2017-1293(IT)G; 2018-3668(IT)G	John Yuan	Income Tax Act	521722.en.md

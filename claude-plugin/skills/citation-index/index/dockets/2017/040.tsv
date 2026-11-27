@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-4032	2021 TCC 58	Kallis v. The Queen	2021-09-01	en	2017-4032(IT)G	Susan Wong	Income Tax Act	512390.en.md
-2017-4032	2022 TCC 47	Kallis v. The Queen	2022-04-25	en	2017-4032(IT)G	Susan Wong	Income Tax Act	520924.en.md
-2017-4072	2020 TCC 53	9267-9075 Québec Inc. v. The Queen	2020-07-16	en	2017-4072(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	496447.en.md
-2017-4088	2018 TCC 211	Giguère v. The Queen	2018-10-30	en	2017-4088(IT)I	Alain Tardif	Income Tax Act	349043.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-4032	2021 TCC 58	Kallis v. The Queen	2021-09-01	en	fr		2017-4032(IT)G	Susan Wong	Income Tax Act	512390.en.md
+2017-4032	2022 TCC 47	Kallis v. The Queen	2022-04-25	en	fr		2017-4032(IT)G	Susan Wong	Income Tax Act	520924.en.md
+2017-4072	2020 TCC 53	9267-9075 Québec Inc. v. The Queen	2020-07-16	en	fr	fr	2017-4072(GST)G	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	496447.en.md
+2017-4088	2018 TCC 211	Giguère v. The Queen	2018-10-30	en	fr	fr	2017-4088(IT)I	Alain Tardif	Income Tax Act	349043.en.md

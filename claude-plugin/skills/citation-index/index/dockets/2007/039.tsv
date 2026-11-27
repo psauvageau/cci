@@ -1,22 +1,22 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-3913	2008 TCC 227	Fraser v. The Queen	2008-04-18	en	2007-3913(IT)I	Valerie A. Miller	Income Tax Act	28609.en.md
-2007-3914	2009 TCC 598	Couture v. The Queen	2009-11-21	en	2007-3914(IT)I	Gaston Jorré	Income Tax Act	29544.en.md
-2007-3915	2009 TCC 426	Allen v. The Queen	2009-09-09	en	2007-3915(IT)G	Diane Campbell	Income Tax Act	29383.en.md
-2007-3918	2010 TCC 26	1546617 Ontario Ltd. (Toperms) v. The Queen	2010-01-28	en	2007-3918(EI)	Norris Weisman	Employment Insurance Act	29626.en.md
-2007-3920	2008 TCC 262	Laroche v. M.N.R.	2008-05-20	en	2007-3920(EI)	Paul Bédard	Canada Pension Plan; Employment Insurance Act	28648.en.md
-2007-3925	2008 TCC 137	Landrek Inc. v. M.N.R.	2008-04-03	en	2007-3925(EI)	Alain Tardif	Employment Insurance Act	28593.en.md
-2007-3926	2010 TCC 460	CIBC World Markets Inc. v. The Queen	2010-09-08	en	2007-3926(GST)G	Gerald J. Rip	Part IX of the Excise Tax Act (GST)	29972.en.md
-2007-3931	2008 TCC 216	Promotions C.D. Inc. v. M.N.R.	2008-05-20	en	2007-3931(EI)	Paul Bédard	Canada Pension Plan; Employment Insurance Act	28649.en.md
-2007-3936	2009 TCC 168	McGonagle v. The Queen	2009-02-25	en	2007-3936(IT)G	Campbell J. Miller	Income Tax Act	29158.en.md
-2007-3940	2013 TCC 73	Swirsky v. The Queen	2013-02-28	en	2007-3940(IT)G	Brent Paris	Income Tax Act	31114.en.md
-2007-3942	2009 TCC 156	Barel v. The Queen	2009-03-19	en	2007-3942(IT)G	Valerie A. Miller	Income Tax Act	29152.en.md
-2007-3956	2008 TCC 568	Wegwitz v. The Queen	2008-10-15	en	2007-3956(IT)I	Wyman W. Webb	Income Tax Act	28920.en.md
-2007-3958	2008 TCC 188	Jackson v. The Queen	2008-04-14	en	2007-3958(IT)I	Paul Bédard	Income Tax Act	28600.en.md
-2007-3959	2008 TCC 138	Les Portes Arco Inc. v. M.N.R.	2008-04-03	en	2007-3959(EI)	Alain Tardif	Employment Insurance Act	28586.en.md
-2007-3963	2008 TCC 484	Peintures Cyclone Inc. v. M.N.R.	2008-09-25	en	2007-3963(EI)	Alain Tardif	Employment Insurance Act	28893.en.md
-2007-3967	2008 TCC 239	Somers v. The Queen	2008-05-16	en	2007-3967(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	28673.en.md
-2007-3974	2008 TCC 272	Barry v. The Queen	2008-04-30	en	2007-3974(IT)G	Wyman W. Webb	Income Tax Act	28799.en.md
-2007-3977	2008 TCC 237	Sideris v. The Queen	2008-04-23	en	2007-3977(IT)I	Wyman W. Webb	Income Tax Act	28615.en.md
-2007-3982	2008 TCC 451	Price Chopper Canada Inc. v. The Queen	2008-08-14	en	2007-3982(GST)I	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	28829.en.md
-2007-3992	2010 TCC 39	Scharfe v. The Queen	2010-02-02	en	2007-3992(IT)I; 2008-2611(GST)I	Steven K. D'Arcy	Income Tax Act	29630.en.md
-2007-3993	2008 TCC 247	Wilson v. The Queen	2008-04-25	en	2007-3993(IT)I	Wyman W. Webb	Income Tax Act	28739.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-3913	2008 TCC 227	Fraser v. The Queen	2008-04-18	en	fr		2007-3913(IT)I	Valerie A. Miller	Income Tax Act	28609.en.md
+2007-3914	2009 TCC 598	Couture v. The Queen	2009-11-21	en	fr	fr	2007-3914(IT)I	Gaston Jorré	Income Tax Act	29544.en.md
+2007-3915	2009 TCC 426	Allen v. The Queen	2009-09-09	en	fr		2007-3915(IT)G	Diane Campbell	Income Tax Act	29383.en.md
+2007-3918	2010 TCC 26	1546617 Ontario Ltd. (Toperms) v. The Queen	2010-01-28	en	fr		2007-3918(EI)	Norris Weisman	Employment Insurance Act	29626.en.md
+2007-3920	2008 TCC 262	Laroche v. M.N.R.	2008-05-20	en	fr	fr	2007-3920(EI)	Paul Bédard	Canada Pension Plan; Employment Insurance Act	28648.en.md
+2007-3925	2008 TCC 137	Landrek Inc. v. M.N.R.	2008-04-03	en	fr	fr	2007-3925(EI)	Alain Tardif	Employment Insurance Act	28593.en.md
+2007-3926	2010 TCC 460	CIBC World Markets Inc. v. The Queen	2010-09-08	en	fr		2007-3926(GST)G	Gerald J. Rip	Part IX of the Excise Tax Act (GST)	29972.en.md
+2007-3931	2008 TCC 216	Promotions C.D. Inc. v. M.N.R.	2008-05-20	en	fr	fr	2007-3931(EI)	Paul Bédard	Canada Pension Plan; Employment Insurance Act	28649.en.md
+2007-3936	2009 TCC 168	McGonagle v. The Queen	2009-02-25	en	fr		2007-3936(IT)G	Campbell J. Miller	Income Tax Act	29158.en.md
+2007-3940	2013 TCC 73	Swirsky v. The Queen	2013-02-28	en	fr		2007-3940(IT)G	Brent Paris	Income Tax Act	31114.en.md
+2007-3942	2009 TCC 156	Barel v. The Queen	2009-03-19	en	fr		2007-3942(IT)G	Valerie A. Miller	Income Tax Act	29152.en.md
+2007-3956	2008 TCC 568	Wegwitz v. The Queen	2008-10-15	en	fr		2007-3956(IT)I	Wyman W. Webb	Income Tax Act	28920.en.md
+2007-3958	2008 TCC 188	Jackson v. The Queen	2008-04-14	en	fr		2007-3958(IT)I	Paul Bédard	Income Tax Act	28600.en.md
+2007-3959	2008 TCC 138	Les Portes Arco Inc. v. M.N.R.	2008-04-03	en	fr	fr	2007-3959(EI)	Alain Tardif	Employment Insurance Act	28586.en.md
+2007-3963	2008 TCC 484	Peintures Cyclone Inc. v. M.N.R.	2008-09-25	en	fr	fr	2007-3963(EI)	Alain Tardif	Employment Insurance Act	28893.en.md
+2007-3967	2008 TCC 239	Somers v. The Queen	2008-05-16	en	fr		2007-3967(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	28673.en.md
+2007-3974	2008 TCC 272	Barry v. The Queen	2008-04-30	en	fr		2007-3974(IT)G	Wyman W. Webb	Income Tax Act	28799.en.md
+2007-3977	2008 TCC 237	Sideris v. The Queen	2008-04-23	en	fr		2007-3977(IT)I	Wyman W. Webb	Income Tax Act	28615.en.md
+2007-3982	2008 TCC 451	Price Chopper Canada Inc. v. The Queen	2008-08-14	en	fr		2007-3982(GST)I	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	28829.en.md
+2007-3992	2010 TCC 39	Scharfe v. The Queen	2010-02-02	en	fr		2007-3992(IT)I; 2008-2611(GST)I	Steven K. D'Arcy	Income Tax Act	29630.en.md
+2007-3993	2008 TCC 247	Wilson v. The Queen	2008-04-25	en	fr		2007-3993(IT)I	Wyman W. Webb	Income Tax Act	28739.en.md

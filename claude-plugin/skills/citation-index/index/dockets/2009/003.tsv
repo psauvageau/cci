@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-301	2011 TCC 277	Keshinro v. The Queen	2010-10-06	en	2009-301(IT)I	Eugene P. Rossiter	Income Tax Act	30449.en.md
-2009-315	2011 TCC 331	Metza v. The Queen	2011-06-28	en	2009-315(IT)I	Georgette Anne Sheridan	Income Tax Act	30425.en.md
-2009-320	2011 TCC 226	Big Bad Voodoo Daddy v. The Queen	2011-04-28	en	2009-320(IT)I; 2009-321(IT)I	Réal Favreau	Income Tax Act	29632.en.md
-2009-321	2011 TCC 226	Big Bad Voodoo Daddy v. The Queen	2011-04-28	en	2009-320(IT)I; 2009-321(IT)I	Réal Favreau	Income Tax Act	29632.en.md
-2009-335	2011 TCC 204	1772887 Ontario Limited v. M.N.R.	2011-04-07	en	2009-335(EI)	Joe E. Hershfield	Employment Insurance Act	30299.en.md
-2009-342	2009 TCC 510	G.E. Healthcare Bio-Sciences Inc. v. The Queen	2009-10-20	en	2009-342(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	29483.en.md
-2009-345	2010 TCC 90	Tyrell v. The Queen	2010-02-15	en	2009-345(IT)I	Patrick J. Boyle	Income Tax Act	29998.en.md
-2009-358	2010 TCC 444	Ustel v. The Queen	2010-08-26	en	2009-358(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	29958.en.md
-2009-371	2009 TCC 489	Rawlinson v. The Queen	2009-09-30	en	2009-371(IT)I	Wyman W. Webb	Income Tax Act	29436.en.md
-2009-397	2009 TCC 507	Lipczak v. The Queen	2009-10-09	en	2009-397(IT)I	Lucie Lamarre	Income Tax Act	29464.en.md
-2009-398	2010 TCC 644	Huppe v. The Queen	2010-12-20	en	2009-398(IT)G	Wyman W. Webb	Income Tax Act	30129.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-301	2011 TCC 277	Keshinro v. The Queen	2010-10-06	en	fr		2009-301(IT)I	Eugene P. Rossiter	Income Tax Act	30449.en.md
+2009-315	2011 TCC 331	Metza v. The Queen	2011-06-28	en	fr		2009-315(IT)I	Georgette Anne Sheridan	Income Tax Act	30425.en.md
+2009-320	2011 TCC 226	Big Bad Voodoo Daddy v. The Queen	2011-04-28	en	fr		2009-320(IT)I; 2009-321(IT)I	Réal Favreau	Income Tax Act	29632.en.md
+2009-321	2011 TCC 226	Big Bad Voodoo Daddy v. The Queen	2011-04-28	en	fr		2009-320(IT)I; 2009-321(IT)I	Réal Favreau	Income Tax Act	29632.en.md
+2009-335	2011 TCC 204	1772887 Ontario Limited v. M.N.R.	2011-04-07	en	fr		2009-335(EI)	Joe E. Hershfield	Employment Insurance Act	30299.en.md
+2009-342	2009 TCC 510	G.E. Healthcare Bio-Sciences Inc. v. The Queen	2009-10-20	en	fr		2009-342(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	29483.en.md
+2009-345	2010 TCC 90	Tyrell v. The Queen	2010-02-15	en	fr		2009-345(IT)I	Patrick J. Boyle	Income Tax Act	29998.en.md
+2009-358	2010 TCC 444	Ustel v. The Queen	2010-08-26	en	fr		2009-358(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	29958.en.md
+2009-371	2009 TCC 489	Rawlinson v. The Queen	2009-09-30	en	fr		2009-371(IT)I	Wyman W. Webb	Income Tax Act	29436.en.md
+2009-397	2009 TCC 507	Lipczak v. The Queen	2009-10-09	en	fr		2009-397(IT)I	Lucie Lamarre	Income Tax Act	29464.en.md
+2009-398	2010 TCC 644	Huppe v. The Queen	2010-12-20	en	fr		2009-398(IT)G	Wyman W. Webb	Income Tax Act	30129.en.md

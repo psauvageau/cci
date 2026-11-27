@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-2904		Rio v. The Queen	2003-01-14	en	2001-2904(IT)I	Pierre Archambault	Income Tax Act	24939.en.md
-2001-2909	2004 TCC 670	Conrad v. The Queen	2004-10-08	en	2001-2909(IT)I; 2001-2911(IT)I	Eric A. Bowie	Income Tax Act	25941.en.md
-2001-2911	2004 TCC 670	Conrad v. The Queen	2004-10-08	en	2001-2909(IT)I; 2001-2911(IT)I	Eric A. Bowie	Income Tax Act	25941.en.md
-2001-2915	2003 TCC 41	The Department of Family and Community Services v. M.N.R.	2003-02-13	en	2001-2915(EI)	Alban Garon	Employment Insurance Act	27917.en.md
-2001-2919		Girard v. The Queen	2002-07-29	en	2001-2919-IT-I	Alain Tardif	Income Tax Act	25579.en.md
-2001-2929		Pitzel v. The Queen	2002-03-06	en	2001-2929(IT)I	François M. Angers	Income Tax Act	22569.en.md
-2001-2931		Bekker v. The Queen	2002-07-22	en	2001-2931(IT)I	Theodore E. Margeson	Income Tax Act	22768.en.md
-2001-2959	2003 TCC 732	VIH Logging Ltd v. The Queen	2003-12-19	en	2001-2959(IT)G	Judith Woods	Income Tax Act	26352.en.md
-2001-2961	2007 TCC 327	André Chartrand	2006-05-18	en	2001-2961(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27718.en.md
-2001-2986		Blagdon v. The Queen	2002-02-08	en	2001-2986-IT-I	Donald G.H. Bowman	Income Tax Act	25426.en.md
-2001-2989		Homersham v. The Queen	2002-07-03	en	2001-2989-IT-I	David W. Beaubier	Income Tax Act	25343.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-2904		Rio v. The Queen	2003-01-14	en	fr	fr	2001-2904(IT)I	Pierre Archambault	Income Tax Act	24939.en.md
+2001-2909	2004 TCC 670	Conrad v. The Queen	2004-10-08	en	fr		2001-2909(IT)I; 2001-2911(IT)I	Eric A. Bowie	Income Tax Act	25941.en.md
+2001-2911	2004 TCC 670	Conrad v. The Queen	2004-10-08	en	fr		2001-2909(IT)I; 2001-2911(IT)I	Eric A. Bowie	Income Tax Act	25941.en.md
+2001-2915	2003 TCC 41	The Department of Family and Community Services v. M.N.R.	2003-02-13	en	fr		2001-2915(EI)	Alban Garon	Employment Insurance Act	27917.en.md
+2001-2919		Girard v. The Queen	2002-07-29	en	fr	fr	2001-2919-IT-I	Alain Tardif	Income Tax Act	25579.en.md
+2001-2929		Pitzel v. The Queen	2002-03-06	en	fr		2001-2929(IT)I	François M. Angers	Income Tax Act	22569.en.md
+2001-2931		Bekker v. The Queen	2002-07-22	en	fr		2001-2931(IT)I	Theodore E. Margeson	Income Tax Act	22768.en.md
+2001-2959	2003 TCC 732	VIH Logging Ltd v. The Queen	2003-12-19	en	fr		2001-2959(IT)G	Judith Woods	Income Tax Act	26352.en.md
+2001-2961	2007 TCC 327	André Chartrand	2006-05-18	en	fr	fr	2001-2961(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	27718.en.md
+2001-2986		Blagdon v. The Queen	2002-02-08	en	fr		2001-2986-IT-I	Donald G.H. Bowman	Income Tax Act	25426.en.md
+2001-2989		Homersham v. The Queen	2002-07-03	en	fr		2001-2989-IT-I	David W. Beaubier	Income Tax Act	25343.en.md

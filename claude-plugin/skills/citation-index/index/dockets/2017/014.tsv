@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-1458	2021 TCC 45	Chad v. The Queen	2021-07-29	en	2017-1458(IT)G	Don R. Sommerfeldt	Income Tax Act	500982.en.md
-2017-1458	2022 TCC 18	Chad v. The Queen	2022-01-21	en	2017-1458(IT)G; 2019-526(IT)G	Don R. Sommerfeldt	Income Tax Act	519984.en.md
-2017-1458	2023 TCC 76	Chad v. The King	2023-05-29	en	2017-1458(IT)G	Don R. Sommerfeldt	Income Tax Act	521102.en.md
-2017-1458	2024 TCC 142	Chad v. The King	2024-10-31	en	2017-1458(IT)G	Don R. Sommerfeldt	Income Tax Act	521348.en.md
-2017-1476	2019 TCC 144	Ray-Mont Logistiques Montréal Inc. v. M.N.R.	2019-06-28	en	2017-1476(EI)	Guy R. Smith	Employment Insurance Act	417902.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-1458	2021 TCC 45	Chad v. The Queen	2021-07-29	en	fr		2017-1458(IT)G	Don R. Sommerfeldt	Income Tax Act	500982.en.md
+2017-1458	2022 TCC 18	Chad v. The Queen	2022-01-21	en	fr		2017-1458(IT)G; 2019-526(IT)G	Don R. Sommerfeldt	Income Tax Act	519984.en.md
+2017-1458	2023 TCC 76	Chad v. The King	2023-05-29	en	fr		2017-1458(IT)G	Don R. Sommerfeldt	Income Tax Act	521102.en.md
+2017-1458	2024 TCC 142	Chad v. The King	2024-10-31	en			2017-1458(IT)G	Don R. Sommerfeldt	Income Tax Act	521348.en.md
+2017-1476	2019 TCC 144	Ray-Mont Logistiques Montréal Inc. v. M.N.R.	2019-06-28	en	fr	fr	2017-1476(EI)	Guy R. Smith	Employment Insurance Act	417902.en.md

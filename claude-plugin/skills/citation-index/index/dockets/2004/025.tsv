@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-2501	2005 TCC 616	Prefontaine v. The Queen	2005-09-22	en	2004-2501(IT)I	Leslie M. Little	Income Tax Act	26937.en.md
-2004-2504	2005 TCC 106	Landry c. M.R.N.	2005-02-16	en	2004-2504(EI)	Sylvio J. Savoie	Employment Insurance Act	26710.en.md
-2004-2522	2005 TCC 376	Hawkins Taxidermists of Canada Ltd. v. The Queen	2005-07-08	en	2004-2522(GST)I	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	25125.en.md
-2004-2530	2005 TCC 31	Antaya v. The Queen	2005-01-10	en	2004-2530(IT)I	Georgette Anne Sheridan	Income Tax Act	26326.en.md
-2004-2536	2005 TCC 89	Zupet v. M.N.R.	2005-02-03	en	2004-2536(CPP)	Donald G.H. Bowman	Employment Insurance Act	25015.en.md
-2004-2554	2004 TCC 680	Whelan v. The Queen	2004-10-08	en	2004-2554(IT)I	David W. Beaubier	Income Tax Act	25094.en.md
-2004-2555	2005 TCC 278	Michel v. M.N.R.	2005-05-05	en	2004-2555(EI)	Sylvio J. Savoie	Employment Insurance Act	27558.en.md
-2004-2557	2005 TCC 589	Supercom Canada Limited v. The Queen	2005-09-16	en	2004-2557(IT)G	Joe E. Hershfield	Income Tax Act	26890.en.md
-2004-2569	2005 TCC 217	Rioux v. The Queen	2005-04-21	en	2004-2569(IT)I	Gerald J. Rip	Income Tax Act	27891.en.md
-2004-2571	2005 TCC 161	Merchant v. The Queen	2005-02-25	en	2004-2571(IT)I; 2004-2572(IT)I	Campbell J. Miller	Income Tax Act	27469.en.md
-2004-2572	2005 TCC 161	Merchant v. The Queen	2005-02-25	en	2004-2571(IT)I; 2004-2572(IT)I	Campbell J. Miller	Income Tax Act	27469.en.md
-2004-2583	2005 TCC 362	Director'sChoice v. M.N.R.	2005-05-25	en	2004-2583(EI)	Judith Woods	Employment Insurance Act	27865.en.md
-2004-2589	2007 TCC 558	McIntyre v. M.N.R.	2007-04-02	en	2004-2589(EI)	Sylvio J. Savoie	Employment Insurance Act	28272.en.md
-2004-2593	2007 TCC 530	Blades v. The Queen	2007-09-06	en	2004-2593(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	27973.en.md
-2004-2594	2005 TCC 244	Gill v. The Queen	2005-04-07	en	2004-2594(IT)I	Cameron Hugh McArthur	Income Tax Act	25988.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-2501	2005 TCC 616	Prefontaine v. The Queen	2005-09-22	en	fr		2004-2501(IT)I	Leslie M. Little	Income Tax Act	26937.en.md
+2004-2504	2005 TCC 106	Landry c. M.R.N.	2005-02-16	en	fr	fr	2004-2504(EI)	Sylvio J. Savoie	Employment Insurance Act	26710.en.md
+2004-2522	2005 TCC 376	Hawkins Taxidermists of Canada Ltd. v. The Queen	2005-07-08	en	fr		2004-2522(GST)I	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	25125.en.md
+2004-2530	2005 TCC 31	Antaya v. The Queen	2005-01-10	en	fr		2004-2530(IT)I	Georgette Anne Sheridan	Income Tax Act	26326.en.md
+2004-2536	2005 TCC 89	Zupet v. M.N.R.	2005-02-03	en	fr		2004-2536(CPP)	Donald G.H. Bowman	Employment Insurance Act	25015.en.md
+2004-2554	2004 TCC 680	Whelan v. The Queen	2004-10-08	en	fr		2004-2554(IT)I	David W. Beaubier	Income Tax Act	25094.en.md
+2004-2555	2005 TCC 278	Michel v. M.N.R.	2005-05-05	en	fr	fr	2004-2555(EI)	Sylvio J. Savoie	Employment Insurance Act	27558.en.md
+2004-2557	2005 TCC 589	Supercom Canada Limited v. The Queen	2005-09-16	en	fr		2004-2557(IT)G	Joe E. Hershfield	Income Tax Act	26890.en.md
+2004-2569	2005 TCC 217	Rioux v. The Queen	2005-04-21	en	fr	fr	2004-2569(IT)I	Gerald J. Rip	Income Tax Act	27891.en.md
+2004-2571	2005 TCC 161	Merchant v. The Queen	2005-02-25	en	fr		2004-2571(IT)I; 2004-2572(IT)I	Campbell J. Miller	Income Tax Act	27469.en.md
+2004-2572	2005 TCC 161	Merchant v. The Queen	2005-02-25	en	fr		2004-2571(IT)I; 2004-2572(IT)I	Campbell J. Miller	Income Tax Act	27469.en.md
+2004-2583	2005 TCC 362	Director'sChoice v. M.N.R.	2005-05-25	en	fr		2004-2583(EI)	Judith Woods	Employment Insurance Act	27865.en.md
+2004-2589	2007 TCC 558	McIntyre v. M.N.R.	2007-04-02	en	fr		2004-2589(EI)	Sylvio J. Savoie	Employment Insurance Act	28272.en.md
+2004-2593	2007 TCC 530	Blades v. The Queen	2007-09-06	en	fr		2004-2593(GST)I	Wyman W. Webb	Part IX of the Excise Tax Act (GST)	27973.en.md
+2004-2594	2005 TCC 244	Gill v. The Queen	2005-04-07	en	fr		2004-2594(IT)I	Cameron Hugh McArthur	Income Tax Act	25988.en.md

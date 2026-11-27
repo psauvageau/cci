@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-2503		GKO Engineering (A Partnership) v. The Queen	2000-05-03	en	1999-2503-GST-I	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	28807.en.md
-1999-2511		Graphic Edge Inc. v. The Queen	2000-01-10	en	1999-2511-IT-I; 1999-2512-EI; 1999-2513-CPP	Norris Weisman	Income Tax Act	23916.en.md
-1999-2512		Graphic Edge Inc. v. The Queen	2000-01-10	en	1999-2511-IT-I; 1999-2512-EI; 1999-2513-CPP	Norris Weisman	Income Tax Act	23916.en.md
-1999-2513		Graphic Edge Inc. v. The Queen	2000-01-10	en	1999-2511-IT-I; 1999-2512-EI; 1999-2513-CPP	Norris Weisman	Income Tax Act	23916.en.md
-1999-2516		Taylor v. The Queen	2000-05-26	en	1999-2516-IT-I	Alexander A. Sarchuk	Income Tax Act	24195.en.md
-1999-2518		Ahmed v. The Queen	2000-06-16	en	1999-2518-IT-I	Murray A. Mogan	Income Tax Act	23921.en.md
-1999-2532		1036705 Ontario Ltd. v. The Queen	2000-08-15	en	1999-2532-GST-I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	23954.en.md
-1999-2569		Lamarre v. The Queen	2000-08-24	en	1999-2569(IT)I	Alain Tardif	Income Tax Act	25227.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-2503		GKO Engineering (A Partnership) v. The Queen	2000-05-03	en	fr		1999-2503-GST-I	Dwayne W. Rowe	Part IX of the Excise Tax Act (GST)	28807.en.md
+1999-2511		Graphic Edge Inc. v. The Queen	2000-01-10	en	fr		1999-2511-IT-I; 1999-2512-EI; 1999-2513-CPP	Norris Weisman	Income Tax Act	23916.en.md
+1999-2512		Graphic Edge Inc. v. The Queen	2000-01-10	en	fr		1999-2511-IT-I; 1999-2512-EI; 1999-2513-CPP	Norris Weisman	Income Tax Act	23916.en.md
+1999-2513		Graphic Edge Inc. v. The Queen	2000-01-10	en	fr		1999-2511-IT-I; 1999-2512-EI; 1999-2513-CPP	Norris Weisman	Income Tax Act	23916.en.md
+1999-2516		Taylor v. The Queen	2000-05-26	en	fr		1999-2516-IT-I	Alexander A. Sarchuk	Income Tax Act	24195.en.md
+1999-2518		Ahmed v. The Queen	2000-06-16	en	fr		1999-2518-IT-I	Murray A. Mogan	Income Tax Act	23921.en.md
+1999-2532		1036705 Ontario Ltd. v. The Queen	2000-08-15	en	fr		1999-2532-GST-I	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	23954.en.md
+1999-2569		Lamarre v. The Queen	2000-08-24	en	fr	fr	1999-2569(IT)I	Alain Tardif	Income Tax Act	25227.en.md

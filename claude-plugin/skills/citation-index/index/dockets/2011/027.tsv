@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-2703	2014 TCC 270	Hedges v. The Queen	2014-09-09	en	2011-2703(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	73295.en.md
-2011-2705	2014 TCC 55	Connolly v. The Queen	2014-02-20	en	2011-2705(IT)G	Valerie A. Miller	Income Tax Act	67014.en.md
-2011-2705	2016 TCC 139	Connolly v. The Queen	2016-06-02	en	2011-2705(IT)G	Réal Favreau	Income Tax Act	144658.en.md
-2011-2718	2012 TCC 145	Bouchard v. M.N.R.	2012-06-05	en	2011-2718(EI); 2011-2719(EI)	François M. Angers	Employment Insurance Act	30823.en.md
-2011-2719	2012 TCC 145	Bouchard v. M.N.R.	2012-06-05	en	2011-2718(EI); 2011-2719(EI)	François M. Angers	Employment Insurance Act	30823.en.md
-2011-2739	2013 TCC 134	Kalib v. The Queen	2013-04-30	en	2011-2739(IT)I; 2011-2740(IT)I	Theodore E. Margeson	Income Tax Act	31160.en.md
-2011-2740	2013 TCC 134	Kalib v. The Queen	2013-04-30	en	2011-2739(IT)I; 2011-2740(IT)I	Theodore E. Margeson	Income Tax Act	31160.en.md
-2011-2745	2012 TCC 288	Tacilauskas v. The Queen	2012-07-31	en	2011-2745(IT)I	Judith Woods	Income Tax Act	30911.en.md
-2011-2768	2013 TCC 7	Cadenza Limited Partnership v. The Queen	2013-01-25	en	2011-2768(EA)I	François M. Angers	Excise Act, 2001	31070.en.md
-2011-2773	2013 TCC 125	Carver PA Corporation v. M.N.R.	2013-04-19	en	2011-2773(EI); 2011-3219(CPP)	Norris Weisman	Employment Insurance Act	31146.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-2703	2014 TCC 270	Hedges v. The Queen	2014-09-09	en	fr		2011-2703(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	73295.en.md
+2011-2705	2014 TCC 55	Connolly v. The Queen	2014-02-20	en	fr		2011-2705(IT)G	Valerie A. Miller	Income Tax Act	67014.en.md
+2011-2705	2016 TCC 139	Connolly v. The Queen	2016-06-02	en	fr		2011-2705(IT)G	Réal Favreau	Income Tax Act	144658.en.md
+2011-2718	2012 TCC 145	Bouchard v. M.N.R.	2012-06-05	en	fr	fr	2011-2718(EI); 2011-2719(EI)	François M. Angers	Employment Insurance Act	30823.en.md
+2011-2719	2012 TCC 145	Bouchard v. M.N.R.	2012-06-05	en	fr	fr	2011-2718(EI); 2011-2719(EI)	François M. Angers	Employment Insurance Act	30823.en.md
+2011-2739	2013 TCC 134	Kalib v. The Queen	2013-04-30	en	fr		2011-2739(IT)I; 2011-2740(IT)I	Theodore E. Margeson	Income Tax Act	31160.en.md
+2011-2740	2013 TCC 134	Kalib v. The Queen	2013-04-30	en	fr		2011-2739(IT)I; 2011-2740(IT)I	Theodore E. Margeson	Income Tax Act	31160.en.md
+2011-2745	2012 TCC 288	Tacilauskas v. The Queen	2012-07-31	en	fr		2011-2745(IT)I	Judith Woods	Income Tax Act	30911.en.md
+2011-2768	2013 TCC 7	Cadenza Limited Partnership v. The Queen	2013-01-25	en	fr		2011-2768(EA)I	François M. Angers	Excise Act, 2001	31070.en.md
+2011-2773	2013 TCC 125	Carver PA Corporation v. M.N.R.	2013-04-19	en	fr		2011-2773(EI); 2011-3219(CPP)	Norris Weisman	Employment Insurance Act	31146.en.md

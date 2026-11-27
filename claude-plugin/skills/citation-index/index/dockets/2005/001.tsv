@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-110	2006 TCC 207	Stawicki v. M.N.R.	2006-03-31	en	2005-110(CPP)	David W. Beaubier	Canada Pension Plan	26934.en.md
-2005-113	2006 TCC 384	Lemay c. M.R.N.	2006-07-20	en	2005-113(EI)	Alain Tardif	Employment Insurance Act	27209.en.md
-2005-117	2006 TCC 396	Fenner v. The Queen	2006-06-12	en	2005-117(IT)I	Brent Paris	Income Tax Act	72985.en.md
-2005-118	2006 TCC 632	Kjarsgaard v. The Queen	2006-12-12	en	2005-118(IT)G	Theodore E. Margeson	Income Tax Act	27422.en.md
-2005-123	2007 TCC 458	Dyck v. The Queen	2007-08-08	en	2005-123(IT)G	Eric A. Bowie	Income Tax Act	27823.en.md
-2005-125	2005 TCC 673	Carini v. The Queen	2005-10-28	en	2005-125(IT)I	Donald G.H. Bowman	Income Tax Act	27860.en.md
-2005-139	2006 TCC 84	Guay v. The Queen	2006-01-24	en	2005-139(IT)I	Alain Tardif	Income Tax Act	27432.en.md
-2005-141	2005 TCC 498	Drake v. Human Resources	2005-08-08	en	2005-141(OAS)	Eric A. Bowie	Old Age Security Act	22810.en.md
-2005-146	2005 TCC 545	DeCosta v. The Queen	2005-08-18	en	2005-146(IT)I	Donald G.H. Bowman	Income Tax Act	27502.en.md
-2005-147	2005 TCC 432	Scott Refrigeration (Manitoba) Ltd. v. M.N.R.	2005-08-16	en	2005-147(EI)	Terrence O'Connor	Employment Insurance Act	26570.en.md
-2005-170	2008 TCC 306	American Income Life Insurance Company v. The Queen	2008-05-16	en	2005-170(IT)G	Campbell J. Miller	Income Tax Act	28677.en.md
-2005-193	2007 TCC 238	Comparelli v. The Queen	2007-04-24	en	2005-193(IT)G	Cameron Hugh McArthur	Income Tax Act	27613.en.md
-2005-193	2007 TCC 277	Comparelli v. The Queen	2007-05-09	en	2005-193(IT)G	Eric A. Bowie	Income Tax Act	27641.en.md
-2005-193	2009 TCC 57	Comparelli v. The Queen	2009-01-26	en	2005-193(IT)G	Valerie A. Miller	Income Tax Act	29035.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-110	2006 TCC 207	Stawicki v. M.N.R.	2006-03-31	en	fr		2005-110(CPP)	David W. Beaubier	Canada Pension Plan	26934.en.md
+2005-113	2006 TCC 384	Lemay c. M.R.N.	2006-07-20	en	fr	fr	2005-113(EI)	Alain Tardif	Employment Insurance Act	27209.en.md
+2005-117	2006 TCC 396	Fenner v. The Queen	2006-06-12	en	fr		2005-117(IT)I	Brent Paris	Income Tax Act	72985.en.md
+2005-118	2006 TCC 632	Kjarsgaard v. The Queen	2006-12-12	en	fr		2005-118(IT)G	Theodore E. Margeson	Income Tax Act	27422.en.md
+2005-123	2007 TCC 458	Dyck v. The Queen	2007-08-08	en	fr		2005-123(IT)G	Eric A. Bowie	Income Tax Act	27823.en.md
+2005-125	2005 TCC 673	Carini v. The Queen	2005-10-28	en	fr		2005-125(IT)I	Donald G.H. Bowman	Income Tax Act	27860.en.md
+2005-139	2006 TCC 84	Guay v. The Queen	2006-01-24	en	fr	fr	2005-139(IT)I	Alain Tardif	Income Tax Act	27432.en.md
+2005-141	2005 TCC 498	Drake v. Human Resources	2005-08-08	en	fr		2005-141(OAS)	Eric A. Bowie	Old Age Security Act	22810.en.md
+2005-146	2005 TCC 545	DeCosta v. The Queen	2005-08-18	en	fr		2005-146(IT)I	Donald G.H. Bowman	Income Tax Act	27502.en.md
+2005-147	2005 TCC 432	Scott Refrigeration (Manitoba) Ltd. v. M.N.R.	2005-08-16	en	fr		2005-147(EI)	Terrence O'Connor	Employment Insurance Act	26570.en.md
+2005-170	2008 TCC 306	American Income Life Insurance Company v. The Queen	2008-05-16	en	fr		2005-170(IT)G	Campbell J. Miller	Income Tax Act	28677.en.md
+2005-193	2007 TCC 238	Comparelli v. The Queen	2007-04-24	en	fr		2005-193(IT)G	Cameron Hugh McArthur	Income Tax Act	27613.en.md
+2005-193	2007 TCC 277	Comparelli v. The Queen	2007-05-09	en	fr		2005-193(IT)G	Eric A. Bowie	Income Tax Act	27641.en.md
+2005-193	2009 TCC 57	Comparelli v. The Queen	2009-01-26	en	fr		2005-193(IT)G	Valerie A. Miller	Income Tax Act	29035.en.md

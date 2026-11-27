@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-3217	2013 TCC 316	Lazslo v. The Queen	2013-10-25	en	2012-3217(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	64467.en.md
-2012-3223	2014 TCC 121	2253787 Ontario Inc. v. The Queen	2014-04-28	en	2012-3223(GST)I	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	71350.en.md
-2012-3256	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
-2012-3273	2016 TCC 108	De Gennaro v. The Queen	2016-05-02	en	2012-3273(IT)G	John R. Owen	Income Tax Act	144186.en.md
-2012-3283	2014 TCC 62	Patterson Dental Canada Inc. v. The Queen	2013-06-06	en	2012-3283(GST)APP	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	67153.en.md
-2012-3293	2014 TCC 326	Jobin v. The Queen	2014-11-21	en	2012-3293(IT)G	Gerald J. Rip	Income Tax Act	99576.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-3217	2013 TCC 316	Lazslo v. The Queen	2013-10-25	en	fr		2012-3217(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	64467.en.md
+2012-3223	2014 TCC 121	2253787 Ontario Inc. v. The Queen	2014-04-28	en	fr		2012-3223(GST)I	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	71350.en.md
+2012-3256	2014 TCC 45	Cameco Corporation v. The Queen	2014-02-13	en	fr		2009-2430(IT)G; 2010‑3477(IT)G; 2011‑1909(IT)G; 2012‑3256(IT)G; 2013-3018(IT)G; 2013-3019(IT)G	Gerald J. Rip	Income Tax Act	66842.en.md
+2012-3273	2016 TCC 108	De Gennaro v. The Queen	2016-05-02	en	fr		2012-3273(IT)G	John R. Owen	Income Tax Act	144186.en.md
+2012-3283	2014 TCC 62	Patterson Dental Canada Inc. v. The Queen	2013-06-06	en	fr		2012-3283(GST)APP	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	67153.en.md
+2012-3293	2014 TCC 326	Jobin v. The Queen	2014-11-21	en	fr	fr	2012-3293(IT)G	Gerald J. Rip	Income Tax Act	99576.en.md

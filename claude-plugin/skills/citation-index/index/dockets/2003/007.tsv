@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-704	2003 TCC 691	Hock v. The Queen	2003-09-25	en	2003-704(IT)I	Dwayne W. Rowe	Income Tax Act	25210.en.md
-2003-705	2019 TCC 108	Exxonmobil Canada Ltd. v. The Queen	2019-05-07	en	2003-705(IT)G; 2012-1389(IT)G	John R. Owen	Income Tax Act	405691.en.md
-2003-718	2003 TCC 765	Bouchard v. M.N.R.	2003-11-18	en	2003-718(EI)	Sylvio J. Savoie	Employment Insurance Act	28149.en.md
-2003-719	2004 TCC 509	Naztron Technologies Inc. c. M.R.N.	2004-07-27	en	2003-719(EI)	Alain Tardif	Employment Insurance Act	26357.en.md
-2003-723	2004 TCC 1	Bachand v. The Queen	2004-01-14	en	2003-723(IT)I	Terrence O'Connor	Income Tax Act	27129.en.md
-2003-726	2004 TCC 51	Hay v. The Queen	2004-01-13	en	2003-726(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	25635.en.md
-2003-732	2003 TCC 803	Nowlan v. The Queen	2003-11-21	en	2003-732(IT)I	Georgette Anne Sheridan	Income Tax Act	25511.en.md
-2003-733	2003 TCC 614	Casavant v. The Queen	2003-09-04	en	2003-733(IT)I	Pierre R. Dussault	Income Tax Act	25166.en.md
-2003-744	2004 TCC 416	Roy v. M.N.R.	2004-06-25	en	2003-744(EI)	Alain Tardif	Employment Insurance Act	26026.en.md
-2003-746	2003 TCC 823	Boudreau v. M.N.R.	2003-11-24	en	2003-746(EI)	Cameron Hugh McArthur	Employment Insurance Act	25514.en.md
-2003-748	2005 TCC 149	Alcatel Canada Inc. v. The Queen	2005-02-24	en	2003-748(IT)G	Michael J. Bonner	Income Tax Act	26156.en.md
-2003-754	2006 TCC 572	Estate of Herman Gebhart v. The Queen	2006-10-31	en	2003-754(IT)G	David W. Beaubier	Income Tax Act	27338.en.md
-2003-760	2006 TCC 638	General Motors of Canada Limited v. The Queen	2006-12-01	en	2003-760(IT)G	Campbell J. Miller	Income Tax Act	27387.en.md
-2003-772	2003 TCC 791	Keefe v. The Queen	2003-11-13	en	2003-772(IT)I	Georgette Anne Sheridan	Income Tax Act	25507.en.md
-2003-775	2003 TCC 947	Stricker Oolup v. The Queen	2003-12-30	en	2003-775(IT)I	Georgette Anne Sheridan	Income Tax Act	26883.en.md
-2003-781	2006 TCC 97	Bateman v. The Queen	2006-02-15	en	2003-781(IT)G	Eric A. Bowie	Income Tax Act	27374.en.md
-2003-796	2004 TCC 47	Marchildon v. The Queen	2004-01-16	en	2003-796(IT)I; 2003-798(GST)I	Gerald J. Rip	Income Tax Act; Part IX of the Excise Tax Act (GST)	25831.en.md
-2003-797	2005 TCC 803	Chafetz v. The Queen	2005-12-20	en	2003-797(IT)G	Campbell J. Miller	Income Tax Act	27320.en.md
-2003-798	2004 TCC 47	Marchildon v. The Queen	2004-01-16	en	2003-796(IT)I; 2003-798(GST)I	Gerald J. Rip	Income Tax Act; Part IX of the Excise Tax Act (GST)	25831.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-704	2003 TCC 691	Hock v. The Queen	2003-09-25	en	fr		2003-704(IT)I	Dwayne W. Rowe	Income Tax Act	25210.en.md
+2003-705	2019 TCC 108	Exxonmobil Canada Ltd. v. The Queen	2019-05-07	en	fr		2003-705(IT)G; 2012-1389(IT)G	John R. Owen	Income Tax Act	405691.en.md
+2003-718	2003 TCC 765	Bouchard v. M.N.R.	2003-11-18	en	fr	fr	2003-718(EI)	Sylvio J. Savoie	Employment Insurance Act	28149.en.md
+2003-719	2004 TCC 509	Naztron Technologies Inc. c. M.R.N.	2004-07-27	en	fr	fr	2003-719(EI)	Alain Tardif	Employment Insurance Act	26357.en.md
+2003-723	2004 TCC 1	Bachand v. The Queen	2004-01-14	en	fr		2003-723(IT)I	Terrence O'Connor	Income Tax Act	27129.en.md
+2003-726	2004 TCC 51	Hay v. The Queen	2004-01-13	en	fr		2003-726(GST)I	Pierre Archambault	Part IX of the Excise Tax Act (GST)	25635.en.md
+2003-732	2003 TCC 803	Nowlan v. The Queen	2003-11-21	en	fr		2003-732(IT)I	Georgette Anne Sheridan	Income Tax Act	25511.en.md
+2003-733	2003 TCC 614	Casavant v. The Queen	2003-09-04	en	fr	fr	2003-733(IT)I	Pierre R. Dussault	Income Tax Act	25166.en.md
+2003-744	2004 TCC 416	Roy v. M.N.R.	2004-06-25	en	fr	fr	2003-744(EI)	Alain Tardif	Employment Insurance Act	26026.en.md
+2003-746	2003 TCC 823	Boudreau v. M.N.R.	2003-11-24	en	fr	fr	2003-746(EI)	Cameron Hugh McArthur	Employment Insurance Act	25514.en.md
+2003-748	2005 TCC 149	Alcatel Canada Inc. v. The Queen	2005-02-24	en	fr		2003-748(IT)G	Michael J. Bonner	Income Tax Act	26156.en.md
+2003-754	2006 TCC 572	Estate of Herman Gebhart v. The Queen	2006-10-31	en	fr		2003-754(IT)G	David W. Beaubier	Income Tax Act	27338.en.md
+2003-760	2006 TCC 638	General Motors of Canada Limited v. The Queen	2006-12-01	en	fr		2003-760(IT)G	Campbell J. Miller	Income Tax Act	27387.en.md
+2003-772	2003 TCC 791	Keefe v. The Queen	2003-11-13	en	fr		2003-772(IT)I	Georgette Anne Sheridan	Income Tax Act	25507.en.md
+2003-775	2003 TCC 947	Stricker Oolup v. The Queen	2003-12-30	en	fr		2003-775(IT)I	Georgette Anne Sheridan	Income Tax Act	26883.en.md
+2003-781	2006 TCC 97	Bateman v. The Queen	2006-02-15	en	fr		2003-781(IT)G	Eric A. Bowie	Income Tax Act	27374.en.md
+2003-796	2004 TCC 47	Marchildon v. The Queen	2004-01-16	en	fr	fr	2003-796(IT)I; 2003-798(GST)I	Gerald J. Rip	Income Tax Act; Part IX of the Excise Tax Act (GST)	25831.en.md
+2003-797	2005 TCC 803	Chafetz v. The Queen	2005-12-20	en	fr		2003-797(IT)G	Campbell J. Miller	Income Tax Act	27320.en.md
+2003-798	2004 TCC 47	Marchildon v. The Queen	2004-01-16	en	fr	fr	2003-796(IT)I; 2003-798(GST)I	Gerald J. Rip	Income Tax Act; Part IX of the Excise Tax Act (GST)	25831.en.md

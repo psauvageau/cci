@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-1415	2004 TCC 480	Stanfield v. The Queen	2004-07-02	en	2004-1415(IT)G	Ronald D. Bell	Income Tax Act	28410.en.md
-2004-1415	2005 TCC 759	Apolczer v. The Queen	2005-11-24	en	2004-1415(IT)G	Gerald J. Rip	Income Tax Act	26579.en.md
-2004-1415	2007 TCC 480	Stanfield v. The Queen	2007-02-07	en	2004-1415(IT)G	Gerald J. Rip	Income Tax Act	27590.en.md
-2004-1417	2004 TCC 753	Roy c. La Reine	2004-12-06	en	2004-1417(IT)I	Alain Tardif	Income Tax Act	26009.en.md
-2004-1419	2005 TCC 208	Hackett v. The Queen	2005-03-30	en	2004-1419(EI); 2004-1420(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	27873.en.md
-2004-1420	2005 TCC 208	Hackett v. The Queen	2005-03-30	en	2004-1419(EI); 2004-1420(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	27873.en.md
-2004-1427	2005 TCC 716	CIBC v. The Queen	2005-11-07	en	2004-1427(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	27775.en.md
-2004-1427	2006 TCC 336	CIBC v. The Queen	2006-07-20	en	2004-1427(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	30922.en.md
-2004-1450	2007 TCC 650	Lauger c. La Reine	2006-10-24	en	2004-1450(IT)I	Brent Paris	Income Tax Act	28051.en.md
-2004-1460	2008 TCC 265	Falkenberg v. The Queen	2008-05-02	en	2004-1460(IT)G	Leslie M. Little	Income Tax Act	28703.en.md
-2004-1469	2005 TCC 363	Leclair v. The Queen	2005-06-03	en	2004-1469(IT)I	Eric A. Bowie	Income Tax Act	23553.en.md
-2004-1477	2005 TCC 194	Connolly v. M.N.R.	2005-03-15	en	2004-1477(EI)	Eric A. Bowie	Employment Insurance Act	27186.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-1415	2004 TCC 480	Stanfield v. The Queen	2004-07-02	en	fr		2004-1415(IT)G	Ronald D. Bell	Income Tax Act	28410.en.md
+2004-1415	2005 TCC 759	Apolczer v. The Queen	2005-11-24	en	fr		2004-1415(IT)G	Gerald J. Rip	Income Tax Act	26579.en.md
+2004-1415	2007 TCC 480	Stanfield v. The Queen	2007-02-07	en	fr		2004-1415(IT)G	Gerald J. Rip	Income Tax Act	27590.en.md
+2004-1417	2004 TCC 753	Roy c. La Reine	2004-12-06	en	fr	fr	2004-1417(IT)I	Alain Tardif	Income Tax Act	26009.en.md
+2004-1419	2005 TCC 208	Hackett v. The Queen	2005-03-30	en	fr		2004-1419(EI); 2004-1420(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	27873.en.md
+2004-1420	2005 TCC 208	Hackett v. The Queen	2005-03-30	en	fr		2004-1419(EI); 2004-1420(CPP)	Eric A. Bowie	Canada Pension Plan; Employment Insurance Act	27873.en.md
+2004-1427	2005 TCC 716	CIBC v. The Queen	2005-11-07	en	fr		2004-1427(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	27775.en.md
+2004-1427	2006 TCC 336	CIBC v. The Queen	2006-07-20	en	fr		2004-1427(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	30922.en.md
+2004-1450	2007 TCC 650	Lauger c. La Reine	2006-10-24	en	fr	fr	2004-1450(IT)I	Brent Paris	Income Tax Act	28051.en.md
+2004-1460	2008 TCC 265	Falkenberg v. The Queen	2008-05-02	en	fr		2004-1460(IT)G	Leslie M. Little	Income Tax Act	28703.en.md
+2004-1469	2005 TCC 363	Leclair v. The Queen	2005-06-03	en	fr		2004-1469(IT)I	Eric A. Bowie	Income Tax Act	23553.en.md
+2004-1477	2005 TCC 194	Connolly v. M.N.R.	2005-03-15	en	fr		2004-1477(EI)	Eric A. Bowie	Employment Insurance Act	27186.en.md

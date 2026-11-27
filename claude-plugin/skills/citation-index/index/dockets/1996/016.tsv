@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1996-1607		Fimrite Oilfield Services Ltd. v. M.N.R.	1998-08-14	en	96-1607-UI; 96-67-CPP; 97-1851-UI; 97-191-CPP	Gerald J. Rip	Employment Insurance Act	23977.en.md
-1996-1620		Bernier v. M.N.R.	1997-11-27	en	96-1620-UI	Alban Garon	Employment Insurance Act	23848.en.md
-1996-1621		St-Laurent v. M.N.R.	1997-11-24	en	96-1621-UI	Andr� Pr�vost	Employment Insurance Act	23851.en.md
-1996-1621		Van Dyke v. The Queen	1998-02-13	en	96-1621-GST-G	Peter Dean Hamlyn	Part IX of the Excise Tax Act (GST)	22964.en.md
-1996-1623		Hayden v. The Queen	1998-05-08	en	96-1623-IT-I; 96-774-IT-I	Gerald J. Rip	Income Tax Act	24626.en.md
-1996-1627		Christensen v. The Queen	1998-05-08	en	96-1627-IT-G	Ronald D. Bell	Income Tax Act	24007.en.md
-1996-1628		Rioux v. M.N.R.	1997-10-28	en	96-1628-UI	Alain Tardif	Employment Insurance Act	23856.en.md
-1996-1630		Young v. The Queen	1999-01-11	en	96-1630-IT-I	Murray A. Mogan	Income Tax Act	23021.en.md
-1996-1638		Lewis v. M.N.R.	2000-07-13	en	96-1638-UI; 96-1655-UI; 96-1718-UI; 96-1741-UI; 96-1742-UI; 96-1767-UI; 96-1905-UI; 96-2096-UI; 96-2097-UI; 96-2099-UI; 96-2100-UI; 96-2101-UI; 96-2102-UI; 96-2124-UI; 96-2126-UI; 96-2167-UI; 96-2190-UI; 96-2216-UI; 96-2236-UI; 96-2252-UI; 96-2257-UI; 96-2304-UI; 96-2314-UI; 96-2315-UI; 96-2316-UI; 96-2398-UI; 96-2437-UI; 96-2442-UI; 96-2483-UI; 97-119-UI; 97-1204-UI; 97-1206-UI; 97-1465-UI; 97-1673-UI; 97-1674-UI; 97-191-UI; 97-2065-UI; 97-212-UI; 97-213-UI; 97-331-UI; 97-510-UI; 97-520-UI; 97-522-UI; 97-551-UI; 97-552-UI; 97-578-UI; 97-579-UI; 97-5-UI; 97-626-UI; 97-670-UI; 97-703-UI; 97-704-UI; 97-706-UI; 97-993-UI	Stephen Cuddihy	Employment Insurance Act	24483.en.md
-1996-1639		Bussey v. The Queen	1998-02-13	en	96-1639-IT-I	Murray A. Mogan	Income Tax Act	24021.en.md
-1996-1649		Farrah v. M.N.R.	1998-01-05	en	96-1649-UI	Pierre R. Dussault	Employment Insurance Act	24044.en.md
-1996-1655		Lewis v. M.N.R.	2000-07-13	en	96-1638-UI; 96-1655-UI; 96-1718-UI; 96-1741-UI; 96-1742-UI; 96-1767-UI; 96-1905-UI; 96-2096-UI; 96-2097-UI; 96-2099-UI; 96-2100-UI; 96-2101-UI; 96-2102-UI; 96-2124-UI; 96-2126-UI; 96-2167-UI; 96-2190-UI; 96-2216-UI; 96-2236-UI; 96-2252-UI; 96-2257-UI; 96-2304-UI; 96-2314-UI; 96-2315-UI; 96-2316-UI; 96-2398-UI; 96-2437-UI; 96-2442-UI; 96-2483-UI; 97-119-UI; 97-1204-UI; 97-1206-UI; 97-1465-UI; 97-1673-UI; 97-1674-UI; 97-191-UI; 97-2065-UI; 97-212-UI; 97-213-UI; 97-331-UI; 97-510-UI; 97-520-UI; 97-522-UI; 97-551-UI; 97-552-UI; 97-578-UI; 97-579-UI; 97-5-UI; 97-626-UI; 97-670-UI; 97-703-UI; 97-704-UI; 97-706-UI; 97-993-UI	Stephen Cuddihy	Employment Insurance Act	24483.en.md
-1996-1660		Gestion la C�dri�re Sud Inc. v. The Queen	1997-11-03	en	96-1660(GST)I	Guy Tremblay	Part IX of the Excise Tax Act (GST)	25388.en.md
-1996-1665		Excel Studio Ltd. v. M.N.R.	1998-01-22	en	96-1665-UI; 96-1666-UI	Dwayne W. Rowe	Employment Insurance Act	24088.en.md
-1996-1666		Excel Studio Ltd. v. M.N.R.	1998-01-22	en	96-1665-UI; 96-1666-UI	Dwayne W. Rowe	Employment Insurance Act	24088.en.md
-1996-1675		LeBrun v. M.N.R.	1997-11-03	en	96-1675-UI	Stephen Cuddihy	Employment Insurance Act	23951.en.md
-1996-1691		Oldford v. M.N.R.	1998-09-21	en	96-1691-UI	Stephen Cuddihy	Employment Insurance Act	24153.en.md
-1996-1699		Kamil v. The Queen	1998-02-13	en	96-1699-IT-I	Murray A. Mogan	Income Tax Act	24161.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1996-1607		Fimrite Oilfield Services Ltd. v. M.N.R.	1998-08-14	en	fr		96-1607-UI; 96-67-CPP; 97-1851-UI; 97-191-CPP	Gerald J. Rip	Employment Insurance Act	23977.en.md
+1996-1620		Bernier v. M.N.R.	1997-11-27	en	fr		96-1620-UI	Alban Garon	Employment Insurance Act	23848.en.md
+1996-1621		St-Laurent v. M.N.R.	1997-11-24	en	fr		96-1621-UI	Andr� Pr�vost	Employment Insurance Act	23851.en.md
+1996-1621		Van Dyke v. The Queen	1998-02-13	en	fr		96-1621-GST-G	Peter Dean Hamlyn	Part IX of the Excise Tax Act (GST)	22964.en.md
+1996-1623		Hayden v. The Queen	1998-05-08	en	fr		96-1623-IT-I; 96-774-IT-I	Gerald J. Rip	Income Tax Act	24626.en.md
+1996-1627		Christensen v. The Queen	1998-05-08	en	fr		96-1627-IT-G	Ronald D. Bell	Income Tax Act	24007.en.md
+1996-1628		Rioux v. M.N.R.	1997-10-28	en	fr		96-1628-UI	Alain Tardif	Employment Insurance Act	23856.en.md
+1996-1630		Young v. The Queen	1999-01-11	en	fr		96-1630-IT-I	Murray A. Mogan	Income Tax Act	23021.en.md
+1996-1638		Lewis v. M.N.R.	2000-07-13	en	fr		96-1638-UI; 96-1655-UI; 96-1718-UI; 96-1741-UI; 96-1742-UI; 96-1767-UI; 96-1905-UI; 96-2096-UI; 96-2097-UI; 96-2099-UI; 96-2100-UI; 96-2101-UI; 96-2102-UI; 96-2124-UI; 96-2126-UI; 96-2167-UI; 96-2190-UI; 96-2216-UI; 96-2236-UI; 96-2252-UI; 96-2257-UI; 96-2304-UI; 96-2314-UI; 96-2315-UI; 96-2316-UI; 96-2398-UI; 96-2437-UI; 96-2442-UI; 96-2483-UI; 97-119-UI; 97-1204-UI; 97-1206-UI; 97-1465-UI; 97-1673-UI; 97-1674-UI; 97-191-UI; 97-2065-UI; 97-212-UI; 97-213-UI; 97-331-UI; 97-510-UI; 97-520-UI; 97-522-UI; 97-551-UI; 97-552-UI; 97-578-UI; 97-579-UI; 97-5-UI; 97-626-UI; 97-670-UI; 97-703-UI; 97-704-UI; 97-706-UI; 97-993-UI	Stephen Cuddihy	Employment Insurance Act	24483.en.md
+1996-1639		Bussey v. The Queen	1998-02-13	en	fr		96-1639-IT-I	Murray A. Mogan	Income Tax Act	24021.en.md
+1996-1649		Farrah v. M.N.R.	1998-01-05	en	fr		96-1649-UI	Pierre R. Dussault	Employment Insurance Act	24044.en.md
+1996-1655		Lewis v. M.N.R.	2000-07-13	en	fr		96-1638-UI; 96-1655-UI; 96-1718-UI; 96-1741-UI; 96-1742-UI; 96-1767-UI; 96-1905-UI; 96-2096-UI; 96-2097-UI; 96-2099-UI; 96-2100-UI; 96-2101-UI; 96-2102-UI; 96-2124-UI; 96-2126-UI; 96-2167-UI; 96-2190-UI; 96-2216-UI; 96-2236-UI; 96-2252-UI; 96-2257-UI; 96-2304-UI; 96-2314-UI; 96-2315-UI; 96-2316-UI; 96-2398-UI; 96-2437-UI; 96-2442-UI; 96-2483-UI; 97-119-UI; 97-1204-UI; 97-1206-UI; 97-1465-UI; 97-1673-UI; 97-1674-UI; 97-191-UI; 97-2065-UI; 97-212-UI; 97-213-UI; 97-331-UI; 97-510-UI; 97-520-UI; 97-522-UI; 97-551-UI; 97-552-UI; 97-578-UI; 97-579-UI; 97-5-UI; 97-626-UI; 97-670-UI; 97-703-UI; 97-704-UI; 97-706-UI; 97-993-UI	Stephen Cuddihy	Employment Insurance Act	24483.en.md
+1996-1660		Gestion la C�dri�re Sud Inc. v. The Queen	1997-11-03	en	fr	fr	96-1660(GST)I	Guy Tremblay	Part IX of the Excise Tax Act (GST)	25388.en.md
+1996-1665		Excel Studio Ltd. v. M.N.R.	1998-01-22	en	fr		96-1665-UI; 96-1666-UI	Dwayne W. Rowe	Employment Insurance Act	24088.en.md
+1996-1666		Excel Studio Ltd. v. M.N.R.	1998-01-22	en	fr		96-1665-UI; 96-1666-UI	Dwayne W. Rowe	Employment Insurance Act	24088.en.md
+1996-1675		LeBrun v. M.N.R.	1997-11-03	en	fr		96-1675-UI	Stephen Cuddihy	Employment Insurance Act	23951.en.md
+1996-1691		Oldford v. M.N.R.	1998-09-21	en	fr		96-1691-UI	Stephen Cuddihy	Employment Insurance Act	24153.en.md
+1996-1699		Kamil v. The Queen	1998-02-13	en	fr		96-1699-IT-I	Murray A. Mogan	Income Tax Act	24161.en.md

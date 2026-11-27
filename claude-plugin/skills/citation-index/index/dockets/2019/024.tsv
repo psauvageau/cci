@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2019-2413	2022 TCC 97	Elegant Development Inc. v. The Queen	2022-08-31	en	2019-2413(IT)G	Randall S. Bocock	Income Tax Act	520967.en.md
-2019-2416	2026 TCC 158	Becker v. The King	2026-08-25	en	2019-2416(GST)G	Ted Cook	Part IX of the Excise Tax Act (GST)	521693.en.md
-2019-2421	2023 TCC 53	0808498 BC Ltd. v. M.N.R.	2023-05-04	en	2019-2421(CPP); 2019-2422(EI)	Don R. Sommerfeldt	Canada Pension Plan	521087.en.md
-2019-2422	2023 TCC 53	0808498 BC Ltd. v. M.N.R.	2023-05-04	en	2019-2421(CPP); 2019-2422(EI)	Don R. Sommerfeldt	Canada Pension Plan	521087.en.md
-2019-2446	2022 TCC 71	Procon Mining & Tunnelling Ltd. v. The Queen	2022-06-29	en	2017-4641(IT)G; 2019-2446(IT)G	Patrick J. Boyle	Income Tax Act	520945.en.md
-2019-2451	2022 TCC 65	Mason v. The Queen	2022-06-21	en	2019-2451(IT)I	Dominique Lafleur	Income Tax Act	520941.en.md
-2019-2458	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
-2019-2460	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
-2019-2463	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
-2019-2464	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
-2019-2467	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2019-2413	2022 TCC 97	Elegant Development Inc. v. The Queen	2022-08-31	en	fr		2019-2413(IT)G	Randall S. Bocock	Income Tax Act	520967.en.md
+2019-2416	2026 TCC 158	Becker v. The King	2026-08-25	en			2019-2416(GST)G	Ted Cook	Part IX of the Excise Tax Act (GST)	521693.en.md
+2019-2421	2023 TCC 53	0808498 BC Ltd. v. M.N.R.	2023-05-04	en	fr		2019-2421(CPP); 2019-2422(EI)	Don R. Sommerfeldt	Canada Pension Plan	521087.en.md
+2019-2422	2023 TCC 53	0808498 BC Ltd. v. M.N.R.	2023-05-04	en	fr		2019-2421(CPP); 2019-2422(EI)	Don R. Sommerfeldt	Canada Pension Plan	521087.en.md
+2019-2446	2022 TCC 71	Procon Mining & Tunnelling Ltd. v. The Queen	2022-06-29	en	fr		2017-4641(IT)G; 2019-2446(IT)G	Patrick J. Boyle	Income Tax Act	520945.en.md
+2019-2451	2022 TCC 65	Mason v. The Queen	2022-06-21	en	fr		2019-2451(IT)I	Dominique Lafleur	Income Tax Act	520941.en.md
+2019-2458	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	fr		2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
+2019-2460	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	fr		2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
+2019-2463	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	fr		2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
+2019-2464	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	fr		2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md
+2019-2467	2023 TCC 24	1048547 Ontario Inc. v. The King	2023-02-28	en	fr		2019-2458(IT)G; 2019-2460(IT)I; 2019-2463(IT)G; 2019-2464(IT)G; 2019-2467(IT)I	Dominique Lafleur	Income Tax Act	521059.en.md

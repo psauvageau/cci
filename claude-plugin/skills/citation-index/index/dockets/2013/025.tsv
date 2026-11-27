@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-2506	2015 TCC 243	Farhan v. The Queen	2015-11-25	en	2013-2506(IT)G	Réal Favreau	Income Tax Act	126842.en.md
-2013-2513	2014 TCC 107	Girard v. The Queen	2014-04-10	en	2013-2513(IT)I	Lucie Lamarre	Income Tax Act	70996.en.md
-2013-2521	2015 TCC 151	Montemarano v. The Queen	2015-06-18	en	2013-2521(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	110263.en.md
-2013-2522	2016 TCC 61	Tse-Lam v. The Queen	2016-03-10	en	2013-2522(IT)G; 2013­3099(IT)I	Randall S. Bocock	Income Tax Act	142988.en.md
-2013-2532	2014 TCC 274	Mackey v. The Queen	2014-09-16	en	2013-2532(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	73380.en.md
-2013-2554	2016 TCC 154	Poulin v. The Queen	2016-06-14	en	2013-2554(IT)G; 2013-2555(IT)G	Johanne D’Auray	Income Tax Act	145451.en.md
-2013-2555	2016 TCC 154	Poulin v. The Queen	2016-06-14	en	2013-2554(IT)G; 2013-2555(IT)G	Johanne D’Auray	Income Tax Act	145451.en.md
-2013-2562	2013 TCC 319	Chomatas v. The Queen	2013-10-03	en	2013-2562(GST)APP	Judith Woods	Part IX of the Excise Tax Act (GST)	63242.en.md
-2013-2568	2014 TCC 308	MacDonald v. The Queen	2014-10-20	en	2013-2568(IT)I	Eugene P. Rossiter	Income Tax Act	98187.en.md
-2013-2570	2014 TCC 264	McDermid v. The Queen	2014-09-03	en	2013-2570(IT)I	Judith Woods	Income Tax Act	73269.en.md
-2013-2595	2015 TCC 71	Burlington Resources Finance Company v. The Queen	2015-03-20	en	2012-2683(IT)G; 2013-2595(IT)G	Diane Campbell	Income Tax Act	108765.en.md
-2013-2595	2019 TCC 143	Burlington Resources Finance Company v. The Queen	2019-07-09	en	2012-2683(IT)G; 2013-2595(IT)G	Johanne D’Auray	Income Tax Act	418403.en.md
-2013-2595	2020 TCC 32	Burlington Resources Finance Company v. The Queen	2020-02-20	en	2012-2683(IT)G; 2013-2595(IT)G	Johanne D’Auray	Income Tax Act	461778.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-2506	2015 TCC 243	Farhan v. The Queen	2015-11-25	en	fr		2013-2506(IT)G	Réal Favreau	Income Tax Act	126842.en.md
+2013-2513	2014 TCC 107	Girard v. The Queen	2014-04-10	en	fr	fr	2013-2513(IT)I	Lucie Lamarre	Income Tax Act	70996.en.md
+2013-2521	2015 TCC 151	Montemarano v. The Queen	2015-06-18	en	fr		2013-2521(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	110263.en.md
+2013-2522	2016 TCC 61	Tse-Lam v. The Queen	2016-03-10	en	fr		2013-2522(IT)G; 2013­3099(IT)I	Randall S. Bocock	Income Tax Act	142988.en.md
+2013-2532	2014 TCC 274	Mackey v. The Queen	2014-09-16	en	fr		2013-2532(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	73380.en.md
+2013-2554	2016 TCC 154	Poulin v. The Queen	2016-06-14	en	fr	fr	2013-2554(IT)G; 2013-2555(IT)G	Johanne D’Auray	Income Tax Act	145451.en.md
+2013-2555	2016 TCC 154	Poulin v. The Queen	2016-06-14	en	fr	fr	2013-2554(IT)G; 2013-2555(IT)G	Johanne D’Auray	Income Tax Act	145451.en.md
+2013-2562	2013 TCC 319	Chomatas v. The Queen	2013-10-03	en	fr		2013-2562(GST)APP	Judith Woods	Part IX of the Excise Tax Act (GST)	63242.en.md
+2013-2568	2014 TCC 308	MacDonald v. The Queen	2014-10-20	en	fr		2013-2568(IT)I	Eugene P. Rossiter	Income Tax Act	98187.en.md
+2013-2570	2014 TCC 264	McDermid v. The Queen	2014-09-03	en	fr		2013-2570(IT)I	Judith Woods	Income Tax Act	73269.en.md
+2013-2595	2015 TCC 71	Burlington Resources Finance Company v. The Queen	2015-03-20	en	fr		2012-2683(IT)G; 2013-2595(IT)G	Diane Campbell	Income Tax Act	108765.en.md
+2013-2595	2019 TCC 143	Burlington Resources Finance Company v. The Queen	2019-07-09	en	fr		2012-2683(IT)G; 2013-2595(IT)G	Johanne D’Auray	Income Tax Act	418403.en.md
+2013-2595	2020 TCC 32	Burlington Resources Finance Company v. The Queen	2020-02-20	en	fr		2012-2683(IT)G; 2013-2595(IT)G	Johanne D’Auray	Income Tax Act	461778.en.md

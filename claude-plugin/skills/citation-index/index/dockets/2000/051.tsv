@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-5104	2009 TCC 332	Alsayegh v. The Queen	2009-06-18	en	2000-4265(IT)G; 2000-5104(IT)G	Barbara Tanasychuk	Income Tax Act	29416.en.md
-2000-5110		Crolla v. The Queen	2001-05-23	en	2000-5110-IT-I	Alexander A. Sarchuk	Income Tax Act	24464.en.md
-2000-5112		Di Modica v. The Queen	2001-09-12	en	2000-5112-IT-APP	Louise Lamarre Proulx	Income Tax Act	24680.en.md
-2000-5115		Grice v. M.N.R.	2001-11-16	en	2000-5115(EI); 2000-5116-CPP	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	22521.en.md
-2000-5116		Grice v. M.N.R.	2001-11-16	en	2000-5115(EI); 2000-5116-CPP	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	22521.en.md
-2000-5118		Girard v. The Queen	2002-09-03	en	2000-5118-IT-I	Alain Tardif	Income Tax Act	25701.en.md
-2000-5119		Champoux v. The Queen	2001-10-18	en	2000-5119-IT-I	Pierre R. Dussault	Income Tax Act	25116.en.md
-2000-5125	2003 TCC 535	Isaman v. The Queen	2003-07-30	en	2000-5125(IT)G	Alexander A. Sarchuk	Income Tax Act	25133.en.md
-2000-5127		Paquet v. The Queen	2002-03-22	en	2000-5127-GST-I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	24281.en.md
-2000-5135		Hay v. The Queen	2001-10-02	en	2000-5135-IT-I	Peter Dean Hamlyn	Income Tax Act	22632.en.md
-2000-5153		Price v. The Queen	2001-05-28	en	2000-5153-IT-I	David W. Beaubier	Income Tax Act	24353.en.md
-2000-5154	2003 TCC 188	Argyriou v. The Queen	2003-04-03	en	2000-5154(IT)I	Campbell J. Miller	Income Tax Act	26354.en.md
-2000-5156		Samson v. The Queen	2002-03-22	en	2000-5156-IT-I	Pierre R. Dussault	Income Tax Act	25138.en.md
-2000-5160		Bp Canada Energy Resources Company v. The Queen	2002-10-16	en	2000-5160-IT-G	Donald G.H. Bowman	Income Tax Act	25399.en.md
-2000-5161		Tri-Bec Inc. v. The Queen	2002-03-07	en	2000-5161-GST-I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25044.en.md
-2000-5177		Bekkers v. The Queen	2001-07-12	en	2000-5177-IT-I	Peter Dean Hamlyn	Income Tax Act	24330.en.md
-2000-5178		Keating v. The Queen	2001-07-12	en	2000-5178-IT-I	Peter Dean Hamlyn	Income Tax Act	24331.en.md
-2000-5195		Sabour v. The Queen	2001-11-22	en	2000-5195-IT-I	Eric A. Bowie	Income Tax Act	24835.en.md
-2000-5196		Meredith v. The Queen	2001-07-12	en	2000-5196-IT-I	Cameron Hugh McArthur	Income Tax Act	24871.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-5104	2009 TCC 332	Alsayegh v. The Queen	2009-06-18	en	fr		2000-4265(IT)G; 2000-5104(IT)G	Barbara Tanasychuk	Income Tax Act	29416.en.md
+2000-5110		Crolla v. The Queen	2001-05-23	en	fr		2000-5110-IT-I	Alexander A. Sarchuk	Income Tax Act	24464.en.md
+2000-5112		Di Modica v. The Queen	2001-09-12	en	fr		2000-5112-IT-APP	Louise Lamarre Proulx	Income Tax Act	24680.en.md
+2000-5115		Grice v. M.N.R.	2001-11-16	en	fr		2000-5115(EI); 2000-5116-CPP	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	22521.en.md
+2000-5116		Grice v. M.N.R.	2001-11-16	en	fr		2000-5115(EI); 2000-5116-CPP	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	22521.en.md
+2000-5118		Girard v. The Queen	2002-09-03	en	fr	fr	2000-5118-IT-I	Alain Tardif	Income Tax Act	25701.en.md
+2000-5119		Champoux v. The Queen	2001-10-18	en	fr	fr	2000-5119-IT-I	Pierre R. Dussault	Income Tax Act	25116.en.md
+2000-5125	2003 TCC 535	Isaman v. The Queen	2003-07-30	en	fr		2000-5125(IT)G	Alexander A. Sarchuk	Income Tax Act	25133.en.md
+2000-5127		Paquet v. The Queen	2002-03-22	en	fr		2000-5127-GST-I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	24281.en.md
+2000-5135		Hay v. The Queen	2001-10-02	en			2000-5135-IT-I	Peter Dean Hamlyn	Income Tax Act	22632.en.md
+2000-5153		Price v. The Queen	2001-05-28	en	fr		2000-5153-IT-I	David W. Beaubier	Income Tax Act	24353.en.md
+2000-5154	2003 TCC 188	Argyriou v. The Queen	2003-04-03	en	fr		2000-5154(IT)I	Campbell J. Miller	Income Tax Act	26354.en.md
+2000-5156		Samson v. The Queen	2002-03-22	en	fr	fr	2000-5156-IT-I	Pierre R. Dussault	Income Tax Act	25138.en.md
+2000-5160		Bp Canada Energy Resources Company v. The Queen	2002-10-16	en	fr		2000-5160-IT-G	Donald G.H. Bowman	Income Tax Act	25399.en.md
+2000-5161		Tri-Bec Inc. v. The Queen	2002-03-07	en	fr	fr	2000-5161-GST-I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25044.en.md
+2000-5177		Bekkers v. The Queen	2001-07-12	en	fr		2000-5177-IT-I	Peter Dean Hamlyn	Income Tax Act	24330.en.md
+2000-5178		Keating v. The Queen	2001-07-12	en	fr		2000-5178-IT-I	Peter Dean Hamlyn	Income Tax Act	24331.en.md
+2000-5195		Sabour v. The Queen	2001-11-22	en	fr		2000-5195-IT-I	Eric A. Bowie	Income Tax Act	24835.en.md
+2000-5196		Meredith v. The Queen	2001-07-12	en	fr		2000-5196-IT-I	Cameron Hugh McArthur	Income Tax Act	24871.en.md

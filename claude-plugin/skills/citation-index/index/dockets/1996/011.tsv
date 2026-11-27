@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1996-1111		Way v. M.N.R.	1997-10-06	en	96-1111-UI	Pierre Archambault	Employment Insurance Act	24608.en.md
-1996-1131		Koop v. The Queen	1999-04-26	en	94-1406-IT-G; 96-1131-IT-G; 96-1138-IT-G; 96-2785-IT-G; 96-2787-IT-G; 96-2789-IT-G; 96-2790-IT-G; 96-2838-IT-G; 97-465-IT-G	Donald G.H. Bowman	Income Tax Act	23931.en.md
-1996-1134		Duchesne v. M.N.R.	1998-06-10	en	96-1134-UI	Guy Tremblay	Employment Insurance Act	23281.en.md
-1996-1136		Mullin v. The Queen	1998-04-07	en	96-1136-IT-G	Cameron Hugh McArthur	Income Tax Act	22951.en.md
-1996-1138		Koop v. The Queen	1999-04-26	en	94-1406-IT-G; 96-1131-IT-G; 96-1138-IT-G; 96-2785-IT-G; 96-2787-IT-G; 96-2789-IT-G; 96-2790-IT-G; 96-2838-IT-G; 97-465-IT-G	Donald G.H. Bowman	Income Tax Act	23931.en.md
-1996-1145		Goranitou v. The Queen	1998-12-16	en	96-1145-IT-G	Cameron Hugh McArthur	Income Tax Act	23301.en.md
-1996-1166		Barnabé Estate v. The Queen	2000-10-13	en	96-1166-IT-G	Murray A. Mogan	Income Tax Act	24265.en.md
-1996-1172		Immeubles Chal Inc. v. The Queen	1998-07-20	en	96-1172-IT-G	Pierre R. Dussault	Income Tax Act	23355.en.md
-1996-1181		Martindale v. The Queen	1998-06-18	en	96-1181-IT-I	David W. Beaubier	Income Tax Act	23372.en.md
-1996-1186		Algoa Trust v. The Queen	1998-02-26	en	96-1186-IT-G	Pierre R. Dussault	Income Tax Act	23377.en.md
-1996-1195		Blum v. The Queen	1998-09-22	en	96-1195-IT-G	David W. Beaubier	Income Tax Act	23392.en.md
-1996-1196		2855-6330 Qu�bec Inc. v. The Queen	1998-11-13	en	96-1196-GST-G; 96-1197-GST-G; 96-1198-GST-G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24582.en.md
-1996-1197		2855-6330 Qu�bec Inc. v. The Queen	1998-11-13	en	96-1196-GST-G; 96-1197-GST-G; 96-1198-GST-G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24582.en.md
-1996-1198		2855-6330 Qu�bec Inc. v. The Queen	1998-11-13	en	96-1196-GST-G; 96-1197-GST-G; 96-1198-GST-G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24582.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1996-1111		Way v. M.N.R.	1997-10-06	en	fr		96-1111-UI	Pierre Archambault	Employment Insurance Act	24608.en.md
+1996-1131		Koop v. The Queen	1999-04-26	en	fr		94-1406-IT-G; 96-1131-IT-G; 96-1138-IT-G; 96-2785-IT-G; 96-2787-IT-G; 96-2789-IT-G; 96-2790-IT-G; 96-2838-IT-G; 97-465-IT-G	Donald G.H. Bowman	Income Tax Act	23931.en.md
+1996-1134		Duchesne v. M.N.R.	1998-06-10	en	fr		96-1134-UI	Guy Tremblay	Employment Insurance Act	23281.en.md
+1996-1136		Mullin v. The Queen	1998-04-07	en	fr		96-1136-IT-G	Cameron Hugh McArthur	Income Tax Act	22951.en.md
+1996-1138		Koop v. The Queen	1999-04-26	en	fr		94-1406-IT-G; 96-1131-IT-G; 96-1138-IT-G; 96-2785-IT-G; 96-2787-IT-G; 96-2789-IT-G; 96-2790-IT-G; 96-2838-IT-G; 97-465-IT-G	Donald G.H. Bowman	Income Tax Act	23931.en.md
+1996-1145		Goranitou v. The Queen	1998-12-16	en	fr		96-1145-IT-G	Cameron Hugh McArthur	Income Tax Act	23301.en.md
+1996-1166		Barnabé Estate v. The Queen	2000-10-13	en	fr		96-1166-IT-G	Murray A. Mogan	Income Tax Act	24265.en.md
+1996-1172		Immeubles Chal Inc. v. The Queen	1998-07-20	en	fr		96-1172-IT-G	Pierre R. Dussault	Income Tax Act	23355.en.md
+1996-1181		Martindale v. The Queen	1998-06-18	en	fr		96-1181-IT-I	David W. Beaubier	Income Tax Act	23372.en.md
+1996-1186		Algoa Trust v. The Queen	1998-02-26	en	fr		96-1186-IT-G	Pierre R. Dussault	Income Tax Act	23377.en.md
+1996-1195		Blum v. The Queen	1998-09-22	en	fr		96-1195-IT-G	David W. Beaubier	Income Tax Act	23392.en.md
+1996-1196		2855-6330 Qu�bec Inc. v. The Queen	1998-11-13	en	fr		96-1196-GST-G; 96-1197-GST-G; 96-1198-GST-G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24582.en.md
+1996-1197		2855-6330 Qu�bec Inc. v. The Queen	1998-11-13	en	fr		96-1196-GST-G; 96-1197-GST-G; 96-1198-GST-G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24582.en.md
+1996-1198		2855-6330 Qu�bec Inc. v. The Queen	1998-11-13	en	fr		96-1196-GST-G; 96-1197-GST-G; 96-1198-GST-G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24582.en.md

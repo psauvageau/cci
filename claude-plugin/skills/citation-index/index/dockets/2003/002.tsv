@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-210	2003 TCC 682	Poirier v. M.N.R.	2003-11-13	en	2003-210(EI)	Brent Paris	Employment Insurance Act	28120.en.md
-2003-230	2004 TCC 819	Somexpo Inc. c. M.R.N.	2004-12-21	en	2003-230(EI)	Sylvio J. Savoie	Employment Insurance Act	26027.en.md
-2003-233	2004 TCC 289	Goyette v. The Queen	2004-06-28	en	2003-233(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	28332.en.md
-2003-234	2004 TCC 666	Motel Normandie de Rimouski Inc. v. The Queen	2004-11-16	en	2003-234(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28438.en.md
-2003-235	2003 TCC 484	Scott v. M.N.R.	2003-07-14	en	2003-235(EI)	William E. MacLatchy	Canada Pension Plan; Employment Insurance Act	26205.en.md
-2003-238	2006 TCC 595	Krpan v. The Queen	2006-11-01	en	2003-238(IT)G	Murray A. Mogan	Income Tax Act	27337.en.md
-2003-238	2007 TCC 137	Krpan v. The Queen	2007-03-06	en	2003-238(IT)G	Murray A. Mogan	Income Tax Act	22434.en.md
-2003-240	2003 TCC 419	H. Graschuk Professional Corporation v. The Queen	2003-06-30	en	2003-240(IT)I	David W. Beaubier	Income Tax Act	26000.en.md
-2003-254	2005 TCC 671	Holbrook v. The Queen	2005-10-25	en	2003-254(IT)G	Eric A. Bowie	Income Tax Act	24970.en.md
-2003-260	2009 TCC 446	Country Wide Plumbing & Heating Ltd v. The Queen	2009-09-09	en	2003-260(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	29462.en.md
-2003-285	2004 TCC 138	1280659 Ontario Inc. v. M.N.R.	2004-02-18	en	2003-285(EI)	Michael J. Bonner	Employment Insurance Act	26246.en.md
-2003-287	2006 TCC 335	Longtin v. The Queen	2006-07-06	en	2003-287(IT)G	Theodore E. Margeson	Income Tax Act	27272.en.md
-2003-297	2004 TCC 267	Ottawa-Metro Towing and Recovery Inc. v. M.N.R.	2004-04-02	en	2003-297(EI)	Lucie Lamarre	Employment Insurance Act	26091.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-210	2003 TCC 682	Poirier v. M.N.R.	2003-11-13	en	fr	fr	2003-210(EI)	Brent Paris	Employment Insurance Act	28120.en.md
+2003-230	2004 TCC 819	Somexpo Inc. c. M.R.N.	2004-12-21	en	fr	fr	2003-230(EI)	Sylvio J. Savoie	Employment Insurance Act	26027.en.md
+2003-233	2004 TCC 289	Goyette v. The Queen	2004-06-28	en	fr		2003-233(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	28332.en.md
+2003-234	2004 TCC 666	Motel Normandie de Rimouski Inc. v. The Queen	2004-11-16	en	fr	fr	2003-234(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28438.en.md
+2003-235	2003 TCC 484	Scott v. M.N.R.	2003-07-14	en	fr		2003-235(EI)	William E. MacLatchy	Canada Pension Plan; Employment Insurance Act	26205.en.md
+2003-238	2006 TCC 595	Krpan v. The Queen	2006-11-01	en	fr		2003-238(IT)G	Murray A. Mogan	Income Tax Act	27337.en.md
+2003-238	2007 TCC 137	Krpan v. The Queen	2007-03-06	en	fr		2003-238(IT)G	Murray A. Mogan	Income Tax Act	22434.en.md
+2003-240	2003 TCC 419	H. Graschuk Professional Corporation v. The Queen	2003-06-30	en	fr		2003-240(IT)I	David W. Beaubier	Income Tax Act	26000.en.md
+2003-254	2005 TCC 671	Holbrook v. The Queen	2005-10-25	en	fr		2003-254(IT)G	Eric A. Bowie	Income Tax Act	24970.en.md
+2003-260	2009 TCC 446	Country Wide Plumbing & Heating Ltd v. The Queen	2009-09-09	en	fr		2003-260(GST)G	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	29462.en.md
+2003-285	2004 TCC 138	1280659 Ontario Inc. v. M.N.R.	2004-02-18	en	fr		2003-285(EI)	Michael J. Bonner	Employment Insurance Act	26246.en.md
+2003-287	2006 TCC 335	Longtin v. The Queen	2006-07-06	en	fr		2003-287(IT)G	Theodore E. Margeson	Income Tax Act	27272.en.md
+2003-297	2004 TCC 267	Ottawa-Metro Towing and Recovery Inc. v. M.N.R.	2004-04-02	en	fr		2003-297(EI)	Lucie Lamarre	Employment Insurance Act	26091.en.md

@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-1101	2004 TCC 9	Smilovici v. The Queen	2004-01-12	en	2003-1101(IT)I	Terrence O'Connor	Income Tax Act	26863.en.md
-2003-1104	2003 TCC 763	Fortier v. M.N.R.	2003-11-18	en	2003-1104(EI)	Sylvio J. Savoie	Employment Insurance Act	28148.en.md
-2003-1106	2004 TCC 752	Murray c. La Reine	2004-12-06	en	2003-1106(IT)I	Alain Tardif	Income Tax Act	26011.en.md
-2003-1107	2003 TCC 852	Leclaire c. La Reine	2003-12-12	en	2003-1107(IT)I	François M. Angers	Income Tax Act	25552.en.md
-2003-1118	2008 TCC 263	Caputo v. The Queen	2008-05-02	en	2003-1118(IT)G	Leslie M. Little	Income Tax Act	28694.en.md
-2003-1118	2011 TCC 364	Caputo v. The Queen	2011-07-22	en	2003-1118(IT)G	Leslie M. Little	Income Tax Act	30456.en.md
-2003-1122	2003 TCC 714	Marathon Electric Ltd. v. M.N.R.	2003-10-09	en	2003-1122(EI)	Dwayne W. Rowe	Employment Insurance Act	28135.en.md
-2003-1130	2005 TCC 13	Tannenbaum v. The Queen	2005-01-05	en	2003-1130(IT)I	Gerald J. Rip	Income Tax Act	26767.en.md
-2003-1147	2007 TCC 147	Construction Daniel Provencher Inc. c. La Reine	2007-03-22	en	2003-1147(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	27625.en.md
-2003-1148	2004 TCC 131	Lefebvre v. M.N.R.	2004-02-09	en	2003-1148(EI)	Lucie Lamarre	Employment Insurance Act	26161.en.md
-2003-1149	2003 TCC 857	Deschenes v. M.N.R.	2003-12-09	en	2003-1149(EI)	Sylvio J. Savoie	Employment Insurance Act	28171.en.md
-2003-1154	2004 TCC 370	À Propos, Services de Formation Linguistique Inc. c. M.R.N.	2004-05-14	en	2003-1154(EI)	Louise Lamarre Proulx	Employment Insurance Act	26311.en.md
-2003-1169	2003 TCC 820	El-chem Corrosion Inc. v. M.N.R.	2003-11-26	en	2003-1169(EI)	William E. MacLatchy	Employment Insurance Act	28159.en.md
-2003-1171	2005 TCC 38	Pearce v. The Queen	2005-01-17	en	2003-1171(IT)G	Georgette Anne Sheridan	Income Tax Act	27001.en.md
-2003-1174	2004 TCC 531	Krupa v. The Queen	2004-07-28	en	2003-1174(IT)I	Eric A. Bowie	Income Tax Act	26196.en.md
-2003-1179	2004 TCC 81	Létourneau v. M.N.R.	2004-02-10	en	2003-1179(EI)	François M. Angers	Employment Insurance Act	26356.en.md
-2003-1182	2004 TCC 286	Aliments Koyo Inc. v. The Queen	2004-04-08	en	2003-1182(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25512.en.md
-2003-1183	2003 TCC 746	Mahil v. M.N.R.	2003-10-23	en	2003-1183(EI)	Dwayne W. Rowe	Employment Insurance Act	26563.en.md
-2003-1188	2007 TCC 272	Adler v. The Queen	2007-01-12	en	2003-1188(IT)G	Dwayne W. Rowe	Income Tax Act	27662.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-1101	2004 TCC 9	Smilovici v. The Queen	2004-01-12	en	fr		2003-1101(IT)I	Terrence O'Connor	Income Tax Act	26863.en.md
+2003-1104	2003 TCC 763	Fortier v. M.N.R.	2003-11-18	en	fr	fr	2003-1104(EI)	Sylvio J. Savoie	Employment Insurance Act	28148.en.md
+2003-1106	2004 TCC 752	Murray c. La Reine	2004-12-06	en	fr	fr	2003-1106(IT)I	Alain Tardif	Income Tax Act	26011.en.md
+2003-1107	2003 TCC 852	Leclaire c. La Reine	2003-12-12	en	fr	fr	2003-1107(IT)I	François M. Angers	Income Tax Act	25552.en.md
+2003-1118	2008 TCC 263	Caputo v. The Queen	2008-05-02	en	fr		2003-1118(IT)G	Leslie M. Little	Income Tax Act	28694.en.md
+2003-1118	2011 TCC 364	Caputo v. The Queen	2011-07-22	en			2003-1118(IT)G	Leslie M. Little	Income Tax Act	30456.en.md
+2003-1122	2003 TCC 714	Marathon Electric Ltd. v. M.N.R.	2003-10-09	en	fr		2003-1122(EI)	Dwayne W. Rowe	Employment Insurance Act	28135.en.md
+2003-1130	2005 TCC 13	Tannenbaum v. The Queen	2005-01-05	en	fr		2003-1130(IT)I	Gerald J. Rip	Income Tax Act	26767.en.md
+2003-1147	2007 TCC 147	Construction Daniel Provencher Inc. c. La Reine	2007-03-22	en	fr	fr	2003-1147(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	27625.en.md
+2003-1148	2004 TCC 131	Lefebvre v. M.N.R.	2004-02-09	en	fr	fr	2003-1148(EI)	Lucie Lamarre	Employment Insurance Act	26161.en.md
+2003-1149	2003 TCC 857	Deschenes v. M.N.R.	2003-12-09	en	fr		2003-1149(EI)	Sylvio J. Savoie	Employment Insurance Act	28171.en.md
+2003-1154	2004 TCC 370	À Propos, Services de Formation Linguistique Inc. c. M.R.N.	2004-05-14	en	fr		2003-1154(EI)	Louise Lamarre Proulx	Employment Insurance Act	26311.en.md
+2003-1169	2003 TCC 820	El-chem Corrosion Inc. v. M.N.R.	2003-11-26	en	fr		2003-1169(EI)	William E. MacLatchy	Employment Insurance Act	28159.en.md
+2003-1171	2005 TCC 38	Pearce v. The Queen	2005-01-17	en	fr		2003-1171(IT)G	Georgette Anne Sheridan	Income Tax Act	27001.en.md
+2003-1174	2004 TCC 531	Krupa v. The Queen	2004-07-28	en	fr		2003-1174(IT)I	Eric A. Bowie	Income Tax Act	26196.en.md
+2003-1179	2004 TCC 81	Létourneau v. M.N.R.	2004-02-10	en	fr	fr	2003-1179(EI)	François M. Angers	Employment Insurance Act	26356.en.md
+2003-1182	2004 TCC 286	Aliments Koyo Inc. v. The Queen	2004-04-08	en	fr		2003-1182(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25512.en.md
+2003-1183	2003 TCC 746	Mahil v. M.N.R.	2003-10-23	en	fr		2003-1183(EI)	Dwayne W. Rowe	Employment Insurance Act	26563.en.md
+2003-1188	2007 TCC 272	Adler v. The Queen	2007-01-12	en	fr		2003-1188(IT)G	Dwayne W. Rowe	Income Tax Act	27662.en.md

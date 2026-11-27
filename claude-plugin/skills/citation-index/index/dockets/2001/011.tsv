@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-1102	2004 TCC 578	Colubriale c. La Reine	2004-09-24	en	2001-1102(IT)G	François M. Angers	Income Tax Act	26251.en.md
-2001-1120		Marsh v. The Queen	2001-09-18	en	2001-1120-IT-I	Terrence O'Connor	Income Tax Act	24964.en.md
-2001-1121	2003 TCC 97	Théberge v. The Queen	2003-02-28	en	2001-1121(IT)I	Pierre Archambault	Income Tax Act	26896.en.md
-2001-1123		Skory v. The Queen	2001-08-22	en	2001-1123-IT-I	Campbell J. Miller	Income Tax Act	24791.en.md
-2001-1131		Demers v. The Queen	2002-06-25	en	2001-1131-IT-I	Alban Garon	Income Tax Act	25716.en.md
-2001-1134		Ashby v. The Queen	2001-09-18	en	2001-1134-IT-I	Terrence O'Connor	Income Tax Act	24973.en.md
-2001-1139	2003 TCC 295	Commission Scolaire des Découvreurs c. La Reine	2003-04-29	en	2001-1139(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25059.en.md
-2001-1162		Janelle v. The Queen	2002-04-24	en	2001-1162-GST-I	Alain Tardif	Part IX of the Excise Tax Act (GST)	25188.en.md
-2001-1176		Brown v. The Queen	2002-04-19	en	2001-1176-IT-I	Campbell J. Miller	Income Tax Act	24923.en.md
-2001-1179		Martin v. The Queen	2002-01-23	en	2001-1179-IT-I	Campbell J. Miller	Income Tax Act	24827.en.md
-2001-1190	2007 TCC 131	882885 Ontario Limited v. The Queen	2007-03-05	en	2001-1190(IT)G	Gerald J. Rip	Income Tax Act	22433.en.md
-2001-1195		Haight-Smith v. The Queen	2002-09-23	en	2001-1195-IT-I	Leslie M. Little	Income Tax Act	25143.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-1102	2004 TCC 578	Colubriale c. La Reine	2004-09-24	en	fr	fr	2001-1102(IT)G	François M. Angers	Income Tax Act	26251.en.md
+2001-1120		Marsh v. The Queen	2001-09-18	en	fr		2001-1120-IT-I	Terrence O'Connor	Income Tax Act	24964.en.md
+2001-1121	2003 TCC 97	Théberge v. The Queen	2003-02-28	en	fr	fr	2001-1121(IT)I	Pierre Archambault	Income Tax Act	26896.en.md
+2001-1123		Skory v. The Queen	2001-08-22	en	fr		2001-1123-IT-I	Campbell J. Miller	Income Tax Act	24791.en.md
+2001-1131		Demers v. The Queen	2002-06-25	en	fr	fr	2001-1131-IT-I	Alban Garon	Income Tax Act	25716.en.md
+2001-1134		Ashby v. The Queen	2001-09-18	en	fr		2001-1134-IT-I	Terrence O'Connor	Income Tax Act	24973.en.md
+2001-1139	2003 TCC 295	Commission Scolaire des Découvreurs c. La Reine	2003-04-29	en	fr	fr	2001-1139(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25059.en.md
+2001-1162		Janelle v. The Queen	2002-04-24	en	fr	fr	2001-1162-GST-I	Alain Tardif	Part IX of the Excise Tax Act (GST)	25188.en.md
+2001-1176		Brown v. The Queen	2002-04-19	en	fr		2001-1176-IT-I	Campbell J. Miller	Income Tax Act	24923.en.md
+2001-1179		Martin v. The Queen	2002-01-23	en	fr		2001-1179-IT-I	Campbell J. Miller	Income Tax Act	24827.en.md
+2001-1190	2007 TCC 131	882885 Ontario Limited v. The Queen	2007-03-05	en	fr		2001-1190(IT)G	Gerald J. Rip	Income Tax Act	22433.en.md
+2001-1195		Haight-Smith v. The Queen	2002-09-23	en	fr		2001-1195-IT-I	Leslie M. Little	Income Tax Act	25143.en.md

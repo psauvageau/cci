@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-3000	2016 TCC 151	Hayfron-Benjamin v. The Queen	2016-06-10	en	2014-3000(IT)I	Don R. Sommerfeldt	Income Tax Act	145453.en.md
-2014-3005	2016 TCC 239	Sapi v. The Queen	2016-10-24	en	2014-3005(IT)APP; 2014-3034(IT)APP; 2014-3252(IT)APP; 2014-3508(IT)APP	Henry A. Visser	Income Tax Act	181599.en.md
-2014-3008	2020 TCC 126	Québec Fonte Inc. v. The Queen	2020-11-16	en	2014-3008(GST)G	Patrick J. Boyle	Part IX of the Excise Tax Act (GST)	488591.en.md
-2014-3034	2016 TCC 239	Sapi v. The Queen	2016-10-24	en	2014-3005(IT)APP; 2014-3034(IT)APP; 2014-3252(IT)APP; 2014-3508(IT)APP	Henry A. Visser	Income Tax Act	181599.en.md
-2014-3040	2015 TCC 235	Gaboury v. The Queen	2015-10-01	en	2014-3040(IT)I	Dominique Lafleur	Income Tax Act	120140.en.md
-2014-3075	2018 TCC 195	Cameco Corporation v. The Queen	2018-09-26	en	2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	344951.en.md
-2014-3075	2019 TCC 92	Cameco Corporation v. The Queen	2019-04-29	en	2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	405306.en.md
-2014-3081	2015 TCC 79	Davis v. The Queen	2015-03-31	en	2014-3081(IT)I	Patrick J. Boyle	Income Tax Act	108840.en.md
-2014-3096	2015 TCC 20	Rossi v. The Queen	2015-01-26	en	2014-3096(IT)G	Johanne D’Auray	Income Tax Act	100767.en.md
-2014-3099	2015 TCC 152	Curry v. The Queen	2015-06-18	en	2014-3099(IT)I	Valerie A. Miller	Income Tax Act	110265.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-3000	2016 TCC 151	Hayfron-Benjamin v. The Queen	2016-06-10	en	fr		2014-3000(IT)I	Don R. Sommerfeldt	Income Tax Act	145453.en.md
+2014-3005	2016 TCC 239	Sapi v. The Queen	2016-10-24	en	fr		2014-3005(IT)APP; 2014-3034(IT)APP; 2014-3252(IT)APP; 2014-3508(IT)APP	Henry A. Visser	Income Tax Act	181599.en.md
+2014-3008	2020 TCC 126	Québec Fonte Inc. v. The Queen	2020-11-16	en	fr	fr	2014-3008(GST)G	Patrick J. Boyle	Part IX of the Excise Tax Act (GST)	488591.en.md
+2014-3034	2016 TCC 239	Sapi v. The Queen	2016-10-24	en	fr		2014-3005(IT)APP; 2014-3034(IT)APP; 2014-3252(IT)APP; 2014-3508(IT)APP	Henry A. Visser	Income Tax Act	181599.en.md
+2014-3040	2015 TCC 235	Gaboury v. The Queen	2015-10-01	en	fr	fr	2014-3040(IT)I	Dominique Lafleur	Income Tax Act	120140.en.md
+2014-3075	2018 TCC 195	Cameco Corporation v. The Queen	2018-09-26	en	fr		2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	344951.en.md
+2014-3075	2019 TCC 92	Cameco Corporation v. The Queen	2019-04-29	en	fr		2009-2430(IT)G; 2014-3075(IT)G; 2015-1307(IT)G	John R. Owen	Income Tax Act	405306.en.md
+2014-3081	2015 TCC 79	Davis v. The Queen	2015-03-31	en	fr		2014-3081(IT)I	Patrick J. Boyle	Income Tax Act	108840.en.md
+2014-3096	2015 TCC 20	Rossi v. The Queen	2015-01-26	en	fr	fr	2014-3096(IT)G	Johanne D’Auray	Income Tax Act	100767.en.md
+2014-3099	2015 TCC 152	Curry v. The Queen	2015-06-18	en	fr		2014-3099(IT)I	Valerie A. Miller	Income Tax Act	110265.en.md

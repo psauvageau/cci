@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-106	2006 TCC 378	Bathurst Machine Shop Ltd. v. The Queen	2006-06-30	en	2003-106(IT)G	Eric A. Bowie	Income Tax Act	22409.en.md
-2003-114	2004 TCC 320	Sylvie Vallée et Louis Bouchard s/n Fiducie Sylvie Vallée c. La Reine	2004-04-30	en	2003-114(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	26918.en.md
-2003-117	2003 TCC 565	Stojak v. M.N.R.	2003-08-14	en	2003-117(CPP)	Michael J. Bonner	Canada Pension Plan	28085.en.md
-2003-122	2003 TCC 521	Wentzell v. M.N.R.	2003-09-17	en	2003-122(EI)	Michael H. Porter	Employment Insurance Act	28069.en.md
-2003-128	2003 TCC 385	3087-6452 Quebec Inc. v. M.N.R.	2003-06-03	en	2003-128(EI)	Louise Lamarre Proulx	Employment Insurance Act	27969.en.md
-2003-133	2003 TCC 662	Fontaine v. The Queen	2003-09-22	en	2003-133(IT)I	Cameron Hugh McArthur	Income Tax Act	26639.en.md
-2003-134	2003 TCC 702	Sohi v. M.N.R.	2003-11-10	en	2003-134(EI)	Cameron Hugh McArthur	Employment Insurance Act	26827.en.md
-2003-140	2007 TCC 61	Soja v. The Queen	2007-01-26	en	2003-140(IT)G	Alexander A. Sarchuk	Income Tax Act	27036.en.md
-2003-142	2003 TCC 704	Lieffertz v. M.N.R.	2003-10-03	en	2003-142(EI)	Dwayne W. Rowe	Employment Insurance Act	25267.en.md
-2003-147	2004 TCC 98	Bailey v. The Queen	2004-01-28	en	2003-147(IT)I	Joe E. Hershfield	Income Tax Act	25662.en.md
-2003-194	2004 TCC 474	729658 Alberta Ltd. v. The Queen	2004-06-29	en	2003-194(IT)G	Judith Woods	Income Tax Act	26222.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-106	2006 TCC 378	Bathurst Machine Shop Ltd. v. The Queen	2006-06-30	en	fr		2003-106(IT)G	Eric A. Bowie	Income Tax Act	22409.en.md
+2003-114	2004 TCC 320	Sylvie Vallée et Louis Bouchard s/n Fiducie Sylvie Vallée c. La Reine	2004-04-30	en	fr	fr	2003-114(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	26918.en.md
+2003-117	2003 TCC 565	Stojak v. M.N.R.	2003-08-14	en	fr		2003-117(CPP)	Michael J. Bonner	Canada Pension Plan	28085.en.md
+2003-122	2003 TCC 521	Wentzell v. M.N.R.	2003-09-17	en	fr		2003-122(EI)	Michael H. Porter	Employment Insurance Act	28069.en.md
+2003-128	2003 TCC 385	3087-6452 Quebec Inc. v. M.N.R.	2003-06-03	en	fr	fr	2003-128(EI)	Louise Lamarre Proulx	Employment Insurance Act	27969.en.md
+2003-133	2003 TCC 662	Fontaine v. The Queen	2003-09-22	en	fr		2003-133(IT)I	Cameron Hugh McArthur	Income Tax Act	26639.en.md
+2003-134	2003 TCC 702	Sohi v. M.N.R.	2003-11-10	en	fr		2003-134(EI)	Cameron Hugh McArthur	Employment Insurance Act	26827.en.md
+2003-140	2007 TCC 61	Soja v. The Queen	2007-01-26	en	fr		2003-140(IT)G	Alexander A. Sarchuk	Income Tax Act	27036.en.md
+2003-142	2003 TCC 704	Lieffertz v. M.N.R.	2003-10-03	en	fr		2003-142(EI)	Dwayne W. Rowe	Employment Insurance Act	25267.en.md
+2003-147	2004 TCC 98	Bailey v. The Queen	2004-01-28	en	fr		2003-147(IT)I	Joe E. Hershfield	Income Tax Act	25662.en.md
+2003-194	2004 TCC 474	729658 Alberta Ltd. v. The Queen	2004-06-29	en	fr		2003-194(IT)G	Judith Woods	Income Tax Act	26222.en.md

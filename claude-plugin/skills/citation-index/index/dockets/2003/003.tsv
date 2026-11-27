@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-308	2004 TCC 147	Klotz v. The Queen	2004-02-13	en	2003-308(IT)G	Donald G.H. Bowman	Income Tax Act	26074.en.md
-2003-322	2004 TCC 522	Nixon v. The Queen	2004-07-26	en	2003-322(IT)I	Eric A. Bowie	Income Tax Act	26195.en.md
-2003-323	2003 TCC 668	White v. The Queen	2003-09-17	en	2003-323(IT)I	Eric A. Bowie	Income Tax Act	25150.en.md
-2003-337	2003 TCC 753	Grande v. The Queen	2003-10-24	en	2003-337(IT)I	Leslie M. Little	Income Tax Act	25284.en.md
-2003-342	2003 TCC 435	Stengel v. The Queen	2003-09-11	en	2003-342(IT)I	Theodore E. Margeson	Income Tax Act	26874.en.md
-2003-349	2003 TCC 830	Andrews v. The Queen	2003-11-07	en	2003-349(IT)I	Judith Woods	Income Tax Act	26126.en.md
-2003-350	2004 TCC 669	Leger v. The Queen	2004-10-05	en	2003-350(IT)I	Lucie Lamarre	Income Tax Act	26507.en.md
-2003-351	2003 TCC 736	McClelland v. The Queen	2003-10-14	en	2003-351(IT)G	Alexander A. Sarchuk	Income Tax Act	26643.en.md
-2003-352	2004 TCC 74	736728 Ontario Ltd. v. The Queen	2004-01-21	en	2003-352(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25644.en.md
-2003-352	2005 TCC 679	736728 Ontario Ltd. v. The Queen	2005-10-31	en	2003-352(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	26537.en.md
-2003-359	2003 TCC 488	Virk v. M.N.R.	2003-07-14	en	2003-359(EI)	Leslie M. Little	Employment Insurance Act	28055.en.md
-2003-361	2004 TCC 151	Witzke v. The Queen	2004-02-18	en	2003-361(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27695.en.md
-2003-374	2003 TCC 652	Mercer v. M.N.R.	2003-09-22	en	2003-374(EI)	Murray F. Cain	Employment Insurance Act	26582.en.md
-2003-382	2003 TCC 598	Franklin v. The Queen	2003-09-02	en	2003-382(IT)I	David W. Beaubier	Income Tax Act	25787.en.md
-2003-384	2003 TCC 917	Painter v. The Queen	2003-12-29	en	2003-384(IT)I	Terrence O'Connor	Income Tax Act	26733.en.md
-2003-397	2003 TCC 752	Clermont c. La Reine	2003-10-21	en	2003-397(IT)I	Lucie Lamarre	Income Tax Act	27037.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-308	2004 TCC 147	Klotz v. The Queen	2004-02-13	en	fr		2003-308(IT)G	Donald G.H. Bowman	Income Tax Act	26074.en.md
+2003-322	2004 TCC 522	Nixon v. The Queen	2004-07-26	en	fr		2003-322(IT)I	Eric A. Bowie	Income Tax Act	26195.en.md
+2003-323	2003 TCC 668	White v. The Queen	2003-09-17	en	fr		2003-323(IT)I	Eric A. Bowie	Income Tax Act	25150.en.md
+2003-337	2003 TCC 753	Grande v. The Queen	2003-10-24	en	fr		2003-337(IT)I	Leslie M. Little	Income Tax Act	25284.en.md
+2003-342	2003 TCC 435	Stengel v. The Queen	2003-09-11	en	fr		2003-342(IT)I	Theodore E. Margeson	Income Tax Act	26874.en.md
+2003-349	2003 TCC 830	Andrews v. The Queen	2003-11-07	en	fr		2003-349(IT)I	Judith Woods	Income Tax Act	26126.en.md
+2003-350	2004 TCC 669	Leger v. The Queen	2004-10-05	en	fr		2003-350(IT)I	Lucie Lamarre	Income Tax Act	26507.en.md
+2003-351	2003 TCC 736	McClelland v. The Queen	2003-10-14	en	fr		2003-351(IT)G	Alexander A. Sarchuk	Income Tax Act	26643.en.md
+2003-352	2004 TCC 74	736728 Ontario Ltd. v. The Queen	2004-01-21	en	fr		2003-352(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25644.en.md
+2003-352	2005 TCC 679	736728 Ontario Ltd. v. The Queen	2005-10-31	en	fr		2003-352(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	26537.en.md
+2003-359	2003 TCC 488	Virk v. M.N.R.	2003-07-14	en	fr		2003-359(EI)	Leslie M. Little	Employment Insurance Act	28055.en.md
+2003-361	2004 TCC 151	Witzke v. The Queen	2004-02-18	en	fr		2003-361(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27695.en.md
+2003-374	2003 TCC 652	Mercer v. M.N.R.	2003-09-22	en	fr		2003-374(EI)	Murray F. Cain	Employment Insurance Act	26582.en.md
+2003-382	2003 TCC 598	Franklin v. The Queen	2003-09-02	en	fr		2003-382(IT)I	David W. Beaubier	Income Tax Act	25787.en.md
+2003-384	2003 TCC 917	Painter v. The Queen	2003-12-29	en	fr		2003-384(IT)I	Terrence O'Connor	Income Tax Act	26733.en.md
+2003-397	2003 TCC 752	Clermont c. La Reine	2003-10-21	en	fr	fr	2003-397(IT)I	Lucie Lamarre	Income Tax Act	27037.en.md

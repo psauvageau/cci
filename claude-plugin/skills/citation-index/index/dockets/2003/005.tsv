@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-500	2005 TCC 463	Poushinsky v. The Queen	2005-12-09	en	2003-500(IT)I	Theodore E. Margeson	Income Tax Act	27454.en.md
-2003-511	2004 TCC 133	Davitt v. The Queen	2004-02-09	en	2003-511(IT)G	Leslie M. Little	Income Tax Act	25678.en.md
-2003-511	2006 TCC 433	Davitt v. The Queen	2006-07-28	en	2003-511(IT)G	Leslie M. Little	Income Tax Act	27249.en.md
-2003-513	2004 TCC 533	Zubic v. The Queen	2004-09-22	en	2003-513(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	25901.en.md
-2003-516	2003 TCC 911	Littlefield v. The Queen	2003-12-09	en	2003-516(IT)I	Brent Paris	Income Tax Act	26606.en.md
-2003-521	2004 TCC 707	Bégin c. M.R.N.	2004-10-21	en	2003-521(EI)	Pierre Archambault	Canada Pension Plan	26067.en.md
-2003-529	2006 TCC 608	Greenberg v. The Queen	2006-11-06	en	2003-529(IT)G	Cameron Hugh McArthur	Income Tax Act	27350.en.md
-2003-531	2004 TCC 84	Belley (Labonté) c. La Reine	2004-05-11	en	2003-531(IT)APP	Alain Tardif	Income Tax Act	26079.en.md
-2003-534	2003 TCC 706	Cournoyer c. La Reine	2003-11-13	en	2003-534(IT)I	Paul Bédard	Income Tax Act	26555.en.md
-2003-536	2004 TCC 627	Cocks c. M.R.N.	2004-09-22	en	2003-536(EI)	Alain Tardif	Employment Insurance Act	26359.en.md
-2003-544	2003 TCC 513	Soucy v. The Queen	2003-07-31	en	2003-544(IT)I	Alain Tardif	Income Tax Act	25136.en.md
-2003-549	2004 TCC 181	Preddie v. The Queen	2004-03-30	en	2003-549(IT)I	Cameron Hugh McArthur	Income Tax Act	26797.en.md
-2003-556	2003 TCC 416	Akena v. The Queen	2003-06-30	en	2003-556(IT)I	David W. Beaubier	Income Tax Act	26004.en.md
-2003-572	2003 TCC 609	Gossifidou v. The Queen	2003-09-02	en	2003-572(IT)I	Eric A. Bowie	Income Tax Act	25152.en.md
-2003-574	2003 TCC 832	Barnes v. The Queen	2003-11-07	en	2003-574(IT)I	Lucie Lamarre	Income Tax Act	24579.en.md
-2003-579	2003 TCC 586	Seewalt v. The Queen	2003-08-14	en	2003-579(IT)I	Gerald J. Rip	Income Tax Act	25794.en.md
-2003-581	2004 TCC 310	Bissonnet c. La Reine	2004-04-20	en	2003-581(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	26433.en.md
-2003-582	2003 TCC 833	Beardwood v. The Queen	2003-11-13	en	2003-582(IT)I	Georgette Anne Sheridan	Income Tax Act	27116.en.md
-2003-586	2004 TCC 250	Sévigny c. M.R.N.	2004-04-19	en	2003-586(EI)	Sylvio J. Savoie	Employment Insurance Act	26823.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-500	2005 TCC 463	Poushinsky v. The Queen	2005-12-09	en	fr		2003-500(IT)I	Theodore E. Margeson	Income Tax Act	27454.en.md
+2003-511	2004 TCC 133	Davitt v. The Queen	2004-02-09	en	fr		2003-511(IT)G	Leslie M. Little	Income Tax Act	25678.en.md
+2003-511	2006 TCC 433	Davitt v. The Queen	2006-07-28	en	fr		2003-511(IT)G	Leslie M. Little	Income Tax Act	27249.en.md
+2003-513	2004 TCC 533	Zubic v. The Queen	2004-09-22	en	fr		2003-513(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	25901.en.md
+2003-516	2003 TCC 911	Littlefield v. The Queen	2003-12-09	en	fr		2003-516(IT)I	Brent Paris	Income Tax Act	26606.en.md
+2003-521	2004 TCC 707	Bégin c. M.R.N.	2004-10-21	en	fr	fr	2003-521(EI)	Pierre Archambault	Canada Pension Plan	26067.en.md
+2003-529	2006 TCC 608	Greenberg v. The Queen	2006-11-06	en	fr		2003-529(IT)G	Cameron Hugh McArthur	Income Tax Act	27350.en.md
+2003-531	2004 TCC 84	Belley (Labonté) c. La Reine	2004-05-11	en	fr	fr	2003-531(IT)APP	Alain Tardif	Income Tax Act	26079.en.md
+2003-534	2003 TCC 706	Cournoyer c. La Reine	2003-11-13	en	fr	fr	2003-534(IT)I	Paul Bédard	Income Tax Act	26555.en.md
+2003-536	2004 TCC 627	Cocks c. M.R.N.	2004-09-22	en	fr	fr	2003-536(EI)	Alain Tardif	Employment Insurance Act	26359.en.md
+2003-544	2003 TCC 513	Soucy v. The Queen	2003-07-31	en	fr	fr	2003-544(IT)I	Alain Tardif	Income Tax Act	25136.en.md
+2003-549	2004 TCC 181	Preddie v. The Queen	2004-03-30	en	fr		2003-549(IT)I	Cameron Hugh McArthur	Income Tax Act	26797.en.md
+2003-556	2003 TCC 416	Akena v. The Queen	2003-06-30	en	fr		2003-556(IT)I	David W. Beaubier	Income Tax Act	26004.en.md
+2003-572	2003 TCC 609	Gossifidou v. The Queen	2003-09-02	en	fr		2003-572(IT)I	Eric A. Bowie	Income Tax Act	25152.en.md
+2003-574	2003 TCC 832	Barnes v. The Queen	2003-11-07	en	fr		2003-574(IT)I	Lucie Lamarre	Income Tax Act	24579.en.md
+2003-579	2003 TCC 586	Seewalt v. The Queen	2003-08-14	en	fr		2003-579(IT)I	Gerald J. Rip	Income Tax Act	25794.en.md
+2003-581	2004 TCC 310	Bissonnet c. La Reine	2004-04-20	en	fr	fr	2003-581(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	26433.en.md
+2003-582	2003 TCC 833	Beardwood v. The Queen	2003-11-13	en	fr		2003-582(IT)I	Georgette Anne Sheridan	Income Tax Act	27116.en.md
+2003-586	2004 TCC 250	Sévigny c. M.R.N.	2004-04-19	en	fr	fr	2003-586(EI)	Sylvio J. Savoie	Employment Insurance Act	26823.en.md

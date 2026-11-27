@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-10	2018 TCC 39	Grubner v. The Queen	2018-02-23	en	2015-10(IT)G; 2015-9(IT)G	Patrick J. Boyle	Income Tax Act	306896.en.md
-2015-41	2017 TCC 192	McLeod v. The Queen	2017-09-27	en	2015-41(IT)G; 2015-42(IT)G	Frank J. Pizzitelli	Income Tax Act	235584.en.md
-2015-42	2017 TCC 192	McLeod v. The Queen	2017-09-27	en	2015-41(IT)G; 2015-42(IT)G	Frank J. Pizzitelli	Income Tax Act	235584.en.md
-2015-57	2016 TCC 68	Iqbal v. The Queen	2016-03-17	en	2015-57(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	143078.en.md
-2015-81	2017 TCC 242	Connor Financial Services International Inc. v. M.N.R.	2017-12-04	en	2014-2632(EI); 2014-2635(CPP); 2015-81(CPP); 2015-83(EI)	Patrick J. Boyle	Employment Insurance Act	301981.en.md
-2015-83	2017 TCC 242	Connor Financial Services International Inc. v. M.N.R.	2017-12-04	en	2014-2632(EI); 2014-2635(CPP); 2015-81(CPP); 2015-83(EI)	Patrick J. Boyle	Employment Insurance Act	301981.en.md
-2015-9	2018 TCC 39	Grubner v. The Queen	2018-02-23	en	2015-10(IT)G; 2015-9(IT)G	Patrick J. Boyle	Income Tax Act	306896.en.md
-2015-90	2016 TCC 74	Ilijoic v. M.N.R.	2016-03-22	en	2015-90(EI)	Valerie A. Miller	Employment Insurance Act	143108.en.md
-2015-99	2023 TCC 83	Parker v. The King	2023-06-08	en	2015-99(IT)I	Monica Biringer	Income Tax Act	521109.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-10	2018 TCC 39	Grubner v. The Queen	2018-02-23	en	fr		2015-10(IT)G; 2015-9(IT)G	Patrick J. Boyle	Income Tax Act	306896.en.md
+2015-41	2017 TCC 192	McLeod v. The Queen	2017-09-27	en	fr		2015-41(IT)G; 2015-42(IT)G	Frank J. Pizzitelli	Income Tax Act	235584.en.md
+2015-42	2017 TCC 192	McLeod v. The Queen	2017-09-27	en	fr		2015-41(IT)G; 2015-42(IT)G	Frank J. Pizzitelli	Income Tax Act	235584.en.md
+2015-57	2016 TCC 68	Iqbal v. The Queen	2016-03-17	en	fr		2015-57(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	143078.en.md
+2015-81	2017 TCC 242	Connor Financial Services International Inc. v. M.N.R.	2017-12-04	en	fr		2014-2632(EI); 2014-2635(CPP); 2015-81(CPP); 2015-83(EI)	Patrick J. Boyle	Employment Insurance Act	301981.en.md
+2015-83	2017 TCC 242	Connor Financial Services International Inc. v. M.N.R.	2017-12-04	en	fr		2014-2632(EI); 2014-2635(CPP); 2015-81(CPP); 2015-83(EI)	Patrick J. Boyle	Employment Insurance Act	301981.en.md
+2015-9	2018 TCC 39	Grubner v. The Queen	2018-02-23	en	fr		2015-10(IT)G; 2015-9(IT)G	Patrick J. Boyle	Income Tax Act	306896.en.md
+2015-90	2016 TCC 74	Ilijoic v. M.N.R.	2016-03-22	en	fr		2015-90(EI)	Valerie A. Miller	Employment Insurance Act	143108.en.md
+2015-99	2023 TCC 83	Parker v. The King	2023-06-08	en	fr		2015-99(IT)I	Monica Biringer	Income Tax Act	521109.en.md

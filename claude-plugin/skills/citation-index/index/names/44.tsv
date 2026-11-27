@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-4432002 Canada Inc. v. The Queen	2022 TCC 101	4432002 Canada Inc. v. The Queen	2022-09-07	en	2019-2559(IT)G	Gabrielle St-Hilaire	Income Tax Act	520964.en.md
-4453761 Manitoba Ltd. v. M.N.R.	2014 TCC 321	4453761 Manitoba Ltd. v. M.N.R.	2014-10-28	en	2013-3150(EI)	Randall S. Bocock	Employment Insurance Act	98321.en.md
-4456735 Manitoba Ltd. (National Home Cleaning Services) v. M.N.R.	2008 TCC 592	4456735 Manitoba Ltd. (National Home Cleaning Services) v. M.N.R.	2008-10-24	en	2008-458(EI)	David W. Beaubier	Employment Insurance Act	28942.en.md
-4490380 Canada Inc. c. Le Roi	2025 CCI 154	4490380 Canada Inc. c. Le Roi	2025-10-23	fr	2019-3561(IT)G	Sylvain Ouimet	Loi de l'impôt sur le revenu	521526.fr.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+4432002 Canada Inc. v. The Queen	2022 TCC 101	4432002 Canada Inc. v. The Queen	2022-09-07	en	fr	fr	2019-2559(IT)G	Gabrielle St-Hilaire	Income Tax Act	520964.en.md
+4453761 Manitoba Ltd. v. M.N.R.	2014 TCC 321	4453761 Manitoba Ltd. v. M.N.R.	2014-10-28	en	fr		2013-3150(EI)	Randall S. Bocock	Employment Insurance Act	98321.en.md
+4456735 Manitoba Ltd. (National Home Cleaning Services) v. M.N.R.	2008 TCC 592	4456735 Manitoba Ltd. (National Home Cleaning Services) v. M.N.R.	2008-10-24	en	fr		2008-458(EI)	David W. Beaubier	Employment Insurance Act	28942.en.md
+4490380 Canada Inc. c. Le Roi	2025 CCI 154	4490380 Canada Inc. c. Le Roi	2025-10-23	fr			2019-3561(IT)G	Sylvain Ouimet	Loi de l'impôt sur le revenu	521526.fr.md

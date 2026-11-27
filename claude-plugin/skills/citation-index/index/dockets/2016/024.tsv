@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-2402	2020 TCC 112	Sun v. The Queen	2020-10-09	en	2016-2402(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	486860.en.md
-2016-2417	2017 TCC 238	Martel v. M.N.R.	2017-11-28	en	2016-2417(EI); 2016-2423(EI); 2016-2426(EI)	Johanne D’Auray	Employment Insurance Act	304444.en.md
-2016-2423	2017 TCC 238	Martel v. M.N.R.	2017-11-28	en	2016-2417(EI); 2016-2423(EI); 2016-2426(EI)	Johanne D’Auray	Employment Insurance Act	304444.en.md
-2016-2426	2017 TCC 238	Martel v. M.N.R.	2017-11-28	en	2016-2417(EI); 2016-2423(EI); 2016-2426(EI)	Johanne D’Auray	Employment Insurance Act	304444.en.md
-2016-2456	2017 TCC 251	Kattous v. M.N.R.	2017-12-19	en	2016-2456(EI)	Alain Tardif	Employment Insurance Act	304085.en.md
-2016-2457	2019 TCC 5	Monsell v. The Queen	2019-01-30	en	2016-2457(IT)I; 2016-2466(IT)G	Johanne D’Auray	Income Tax Act	362192.en.md
-2016-2466	2019 TCC 5	Monsell v. The Queen	2019-01-30	en	2016-2457(IT)I; 2016-2466(IT)G	Johanne D’Auray	Income Tax Act	362192.en.md
-2016-2477	2016 TCC 278	Skartaris Holdings Ltd v. The Queen	2016-11-09	en	2016-2477(IT)I	Valerie A. Miller	Income Tax Act	212520.en.md
-2016-2493	2017 TCC 90	Lebrun v. The Queen	2017-06-01	en	2016-2493(IT)I; 2016-2494(GST)I	Rommel G. Masse	Income Tax Act	231659.en.md
-2016-2494	2017 TCC 90	Lebrun v. The Queen	2017-06-01	en	2016-2493(IT)I; 2016-2494(GST)I	Rommel G. Masse	Income Tax Act	231659.en.md
-2016-2496	2019 TCC 135	Black v. The Queen	2019-06-14	en	2016-2496(IT)G	Eugene P. Rossiter	Income Tax Act	417191.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-2402	2020 TCC 112	Sun v. The Queen	2020-10-09	en	fr		2016-2402(GST)I	Gaston Jorré	Part IX of the Excise Tax Act (GST)	486860.en.md
+2016-2417	2017 TCC 238	Martel v. M.N.R.	2017-11-28	en	fr	fr	2016-2417(EI); 2016-2423(EI); 2016-2426(EI)	Johanne D’Auray	Employment Insurance Act	304444.en.md
+2016-2423	2017 TCC 238	Martel v. M.N.R.	2017-11-28	en	fr	fr	2016-2417(EI); 2016-2423(EI); 2016-2426(EI)	Johanne D’Auray	Employment Insurance Act	304444.en.md
+2016-2426	2017 TCC 238	Martel v. M.N.R.	2017-11-28	en	fr	fr	2016-2417(EI); 2016-2423(EI); 2016-2426(EI)	Johanne D’Auray	Employment Insurance Act	304444.en.md
+2016-2456	2017 TCC 251	Kattous v. M.N.R.	2017-12-19	en	fr	fr	2016-2456(EI)	Alain Tardif	Employment Insurance Act	304085.en.md
+2016-2457	2019 TCC 5	Monsell v. The Queen	2019-01-30	en	fr		2016-2457(IT)I; 2016-2466(IT)G	Johanne D’Auray	Income Tax Act	362192.en.md
+2016-2466	2019 TCC 5	Monsell v. The Queen	2019-01-30	en	fr		2016-2457(IT)I; 2016-2466(IT)G	Johanne D’Auray	Income Tax Act	362192.en.md
+2016-2477	2016 TCC 278	Skartaris Holdings Ltd v. The Queen	2016-11-09	en	fr		2016-2477(IT)I	Valerie A. Miller	Income Tax Act	212520.en.md
+2016-2493	2017 TCC 90	Lebrun v. The Queen	2017-06-01	en	fr	fr	2016-2493(IT)I; 2016-2494(GST)I	Rommel G. Masse	Income Tax Act	231659.en.md
+2016-2494	2017 TCC 90	Lebrun v. The Queen	2017-06-01	en	fr	fr	2016-2493(IT)I; 2016-2494(GST)I	Rommel G. Masse	Income Tax Act	231659.en.md
+2016-2496	2019 TCC 135	Black v. The Queen	2019-06-14	en	fr		2016-2496(IT)G	Eugene P. Rossiter	Income Tax Act	417191.en.md

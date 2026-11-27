@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-S.R. v. The Queen	2003 TCC 649	S.R. v. The Queen	2003-09-02	en	2003-602(IT)I	Michael J. Bonner	Income Tax Act	22828.en.md
-SRI Homes Inc. v. The Queen	2011 TCC 386	SRI Homes Inc. v. The Queen	2011-08-18	en	2007-4061(IT)G	Leslie M. Little	Income Tax Act	30473.en.md
-SRI Homes Inc. v. The Queen	2014 TCC 180	SRI Homes Inc. v. The Queen	2014-06-05	en	2007-4061(IT)G	David E. Graham	Income Tax Act	72961.en.md
-Srogen v. The Queen		Srogen v. The Queen	2002-10-07	en	2002-1444-IT-I	Eric A. Bowie	Income Tax Act	25194.en.md
-Srougi c. La Reine	2007 TCC 186	Srougi c. La Reine	2007-04-11	en	2006-1170(IT)I	Lucie Lamarre	Income Tax Act	22436.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+S.R. v. The Queen	2003 TCC 649	S.R. v. The Queen	2003-09-02	en	fr		2003-602(IT)I	Michael J. Bonner	Income Tax Act	22828.en.md
+SRI Homes Inc. v. The Queen	2011 TCC 386	SRI Homes Inc. v. The Queen	2011-08-18	en	fr		2007-4061(IT)G	Leslie M. Little	Income Tax Act	30473.en.md
+SRI Homes Inc. v. The Queen	2014 TCC 180	SRI Homes Inc. v. The Queen	2014-06-05	en	fr		2007-4061(IT)G	David E. Graham	Income Tax Act	72961.en.md
+Srogen v. The Queen		Srogen v. The Queen	2002-10-07	en	fr		2002-1444-IT-I	Eric A. Bowie	Income Tax Act	25194.en.md
+Srougi c. La Reine	2007 TCC 186	Srougi c. La Reine	2007-04-11	en	fr	fr	2006-1170(IT)I	Lucie Lamarre	Income Tax Act	22436.en.md

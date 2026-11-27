@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-2505	2005 TCC 277	Tremblay v. The Queen	2005-10-24	en	2001-2505(IT)G	Paul Bédard	Income Tax Act	24978.en.md
-2001-2508		Mendoza v. The Queen	2002-01-24	en	2001-2508(IT)I; 2001-2509(IT)I	Theodore E. Margeson	Income Tax Act	22542.en.md
-2001-2509		Mendoza v. The Queen	2002-01-24	en	2001-2508(IT)I; 2001-2509(IT)I	Theodore E. Margeson	Income Tax Act	22542.en.md
-2001-2522		Leclair v. The Queen	2001-11-26	en	2001-2522-IT-I	David W. Beaubier	Income Tax Act	25771.en.md
-2001-2535	2003 TCC 914	Byers v. The Queen	2003-12-19	en	2001-2535(IT)G	David W. Beaubier	Income Tax Act	25907.en.md
-2001-2546	2004 TCC 691	Clemmer v. The Queen	2004-10-15	en	2001-2546(IT)G	Judith Woods	Income Tax Act	23030.en.md
-2001-2555		Jaffar v. The Queen	2002-02-04	en	2001-2555-IT-I	David W. Beaubier	Income Tax Act	25844.en.md
-2001-2556	2005 TCC 812	Sutcliffe v. The Queen	2005-12-22	en	2001-2556(IT)G	Judith Woods	Income Tax Act	25815.en.md
-2001-2556	2006 TCC 581	Sutcliffe v. The Queen	2006-10-24	en	2001-2556(IT)G	Judith Woods	Income Tax Act	27325.en.md
-2001-2568		Barthels v. The Queen	2002-05-17	en	2001-2568-IT-I	Joe E. Hershfield	Income Tax Act	25671.en.md
-2001-2572	2003 TCC 808	Kaupas v. The Queen	2003-11-07	en	2001-2572(IT)G	Judith Woods	Income Tax Act	25906.en.md
-2001-2583		Groleau v. The Queen	2002-02-28	en	2001-2583(IT)I	Gerald J. Rip	Income Tax Act	22590.en.md
-2001-2584	2004 TCC 10	Shaver v. The Queen	2004-01-06	en	2001-2584(IT)G	Lucie Lamarre	Income Tax Act	26861.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-2505	2005 TCC 277	Tremblay v. The Queen	2005-10-24	en	fr	fr	2001-2505(IT)G	Paul Bédard	Income Tax Act	24978.en.md
+2001-2508		Mendoza v. The Queen	2002-01-24	en	fr		2001-2508(IT)I; 2001-2509(IT)I	Theodore E. Margeson	Income Tax Act	22542.en.md
+2001-2509		Mendoza v. The Queen	2002-01-24	en	fr		2001-2508(IT)I; 2001-2509(IT)I	Theodore E. Margeson	Income Tax Act	22542.en.md
+2001-2522		Leclair v. The Queen	2001-11-26	en	fr		2001-2522-IT-I	David W. Beaubier	Income Tax Act	25771.en.md
+2001-2535	2003 TCC 914	Byers v. The Queen	2003-12-19	en	fr		2001-2535(IT)G	David W. Beaubier	Income Tax Act	25907.en.md
+2001-2546	2004 TCC 691	Clemmer v. The Queen	2004-10-15	en	fr		2001-2546(IT)G	Judith Woods	Income Tax Act	23030.en.md
+2001-2555		Jaffar v. The Queen	2002-02-04	en	fr		2001-2555-IT-I	David W. Beaubier	Income Tax Act	25844.en.md
+2001-2556	2005 TCC 812	Sutcliffe v. The Queen	2005-12-22	en	fr		2001-2556(IT)G	Judith Woods	Income Tax Act	25815.en.md
+2001-2556	2006 TCC 581	Sutcliffe v. The Queen	2006-10-24	en	fr		2001-2556(IT)G	Judith Woods	Income Tax Act	27325.en.md
+2001-2568		Barthels v. The Queen	2002-05-17	en	fr		2001-2568-IT-I	Joe E. Hershfield	Income Tax Act	25671.en.md
+2001-2572	2003 TCC 808	Kaupas v. The Queen	2003-11-07	en	fr		2001-2572(IT)G	Judith Woods	Income Tax Act	25906.en.md
+2001-2583		Groleau v. The Queen	2002-02-28	en	fr		2001-2583(IT)I	Gerald J. Rip	Income Tax Act	22590.en.md
+2001-2584	2004 TCC 10	Shaver v. The Queen	2004-01-06	en	fr		2001-2584(IT)G	Lucie Lamarre	Income Tax Act	26861.en.md

@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2004-2206	2005 TCC 83	Cheung v. The Queen	2005-01-31	en	2004-2206(IT)I	Dwayne W. Rowe	Income Tax Act	26984.en.md
-2004-2211	2007 TCC 89	Lafontaine c. La Reine	2007-02-28	en	2004-2211(IT)G	Alain Tardif	Income Tax Act	26279.en.md
-2004-2219	2007 TCC 90	St-Pierre c. La Reine	2007-02-28	en	2004-2219(IT)G	Alain Tardif	Income Tax Act	22431.en.md
-2004-2225	2005 TCC 446	Claveau v. M.N.R.	2005-07-28	en	2004-2225(EI)	Alain Tardif	Employment Insurance Act	27574.en.md
-2004-2227	2005 TCC 121	Gourd c. M.R.N.	2005-02-16	en	2004-2227(EI)	Sylvio J. Savoie	Employment Insurance Act	26889.en.md
-2004-2248	2005 TCC 113	Lister v. The Queen	2005-02-10	en	2004-2248(IT)I	David W. Beaubier	Income Tax Act	26207.en.md
-2004-2254	2006 TCC 393	Knittle v. The Queen	2006-06-07	en	2004-2254(IT)I	Cameron Hugh McArthur	Income Tax Act	27206.en.md
-2004-2257	2008 TCC 455	Scragg v. The Queen	2008-08-07	en	2004-2257(IT)G	Eric A. Bowie	Income Tax Act	28803.en.md
-2004-2257	2010 TCC 257	Scragg v. The Queen	2010-05-11	en	2004-2257(IT)G	Eric A. Bowie	Income Tax Act	29937.en.md
-2004-2266	2007 TCC 472	Robertson v. The Queen	2007-10-10	en	2004-2266(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	28439.en.md
-2004-2266	2011 TCC 83	Robertson v. The Queen	2011-02-17	en	2004-2266(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	30217.en.md
-2004-2266	2015 TCC 219	Robertson v. The Queen	2015-09-10	en	2004-2266(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	119834.en.md
-2004-2298	2010 TCC 429	Morrison v. The Queen	2010-08-19	en	2004-2298(IT)I	Wyman W. Webb	Income Tax Act	30028.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2004-2206	2005 TCC 83	Cheung v. The Queen	2005-01-31	en	fr		2004-2206(IT)I	Dwayne W. Rowe	Income Tax Act	26984.en.md
+2004-2211	2007 TCC 89	Lafontaine c. La Reine	2007-02-28	en	fr	fr	2004-2211(IT)G	Alain Tardif	Income Tax Act	26279.en.md
+2004-2219	2007 TCC 90	St-Pierre c. La Reine	2007-02-28	en	fr	fr	2004-2219(IT)G	Alain Tardif	Income Tax Act	22431.en.md
+2004-2225	2005 TCC 446	Claveau v. M.N.R.	2005-07-28	en	fr	fr	2004-2225(EI)	Alain Tardif	Employment Insurance Act	27574.en.md
+2004-2227	2005 TCC 121	Gourd c. M.R.N.	2005-02-16	en	fr	fr	2004-2227(EI)	Sylvio J. Savoie	Employment Insurance Act	26889.en.md
+2004-2248	2005 TCC 113	Lister v. The Queen	2005-02-10	en	fr		2004-2248(IT)I	David W. Beaubier	Income Tax Act	26207.en.md
+2004-2254	2006 TCC 393	Knittle v. The Queen	2006-06-07	en	fr		2004-2254(IT)I	Cameron Hugh McArthur	Income Tax Act	27206.en.md
+2004-2257	2008 TCC 455	Scragg v. The Queen	2008-08-07	en	fr		2004-2257(IT)G	Eric A. Bowie	Income Tax Act	28803.en.md
+2004-2257	2010 TCC 257	Scragg v. The Queen	2010-05-11	en	fr		2004-2257(IT)G	Eric A. Bowie	Income Tax Act	29937.en.md
+2004-2266	2007 TCC 472	Robertson v. The Queen	2007-10-10	en	fr	fr	2004-2266(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	28439.en.md
+2004-2266	2011 TCC 83	Robertson v. The Queen	2011-02-17	en	fr	fr	2004-2266(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	30217.en.md
+2004-2266	2015 TCC 219	Robertson v. The Queen	2015-09-10	en	fr	fr	2004-2266(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	119834.en.md
+2004-2298	2010 TCC 429	Morrison v. The Queen	2010-08-19	en	fr		2004-2298(IT)I	Wyman W. Webb	Income Tax Act	30028.en.md

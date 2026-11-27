@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-3105822 Canada Inc. v. M.N.R.	2008 TCC 305	3105822 Canada Inc. v. M.N.R.	2008-05-16	en	2007-771(EI)	Lucie Lamarre	Canada Pension Plan; Employment Insurance Act	28650.en.md
-3142774 Nova Scotia Limited v. M.N.R.	2013 TCC 129	3142774 Nova Scotia Limited v. M.N.R.	2013-04-26	en	2011-2090(EI); 2011-2094(CPP); 2011-3173(EI); 2011-3174(CPP); 2012-3162(EI); 2012-3164(CPP); 2012-3165(EI); 2012-3166(CPP); 2012-3167(EI); 2012-3169(CPP); 2012-3170(EI); 2012-3171(CPP)	Frank J. Pizzitelli	Employment Insurance Act	31156.en.md
-3143971 Nova Scotia Limited v. The King	2022 TCC 138	3143971 Nova Scotia Limited v. The King	2022-11-17	en	2019-1372(IT)G	Réal Favreau	Income Tax Act	521014.en.md
-318806 B. C. Ltd. v. The Queen		318806 B. C. Ltd. v. The Queen	2001-11-22	en	2000-1410-IT-G	Gerald J. Rip	Income Tax Act	25744.en.md
-3193099 Manitoba Ltd. v. M.N.R.	2014 TCC 310	3193099 Manitoba Ltd. v. M.N.R.	2014-10-20	en	2014-923(CPP); 2014-924(CPP); 2014-925(CPP)	Randall S. Bocock	Canada Pension Plan	98186.en.md
-3193594 Canada Inc. v. M.N.R.		3193594 Canada Inc. v. M.N.R.	2000-08-31	en	98-427-UI; 98-497-UI; 98-652-UI; 98-654-UI; 98-655-UI; 98-656-UI; 98-658-UI; 98-659-UI	Gerald Charron	Employment Insurance Act	23002.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+3105822 Canada Inc. v. M.N.R.	2008 TCC 305	3105822 Canada Inc. v. M.N.R.	2008-05-16	en	fr	fr	2007-771(EI)	Lucie Lamarre	Canada Pension Plan; Employment Insurance Act	28650.en.md
+3142774 Nova Scotia Limited v. M.N.R.	2013 TCC 129	3142774 Nova Scotia Limited v. M.N.R.	2013-04-26	en	fr		2011-2090(EI); 2011-2094(CPP); 2011-3173(EI); 2011-3174(CPP); 2012-3162(EI); 2012-3164(CPP); 2012-3165(EI); 2012-3166(CPP); 2012-3167(EI); 2012-3169(CPP); 2012-3170(EI); 2012-3171(CPP)	Frank J. Pizzitelli	Employment Insurance Act	31156.en.md
+3143971 Nova Scotia Limited v. The King	2022 TCC 138	3143971 Nova Scotia Limited v. The King	2022-11-17	en	fr	fr	2019-1372(IT)G	Réal Favreau	Income Tax Act	521014.en.md
+318806 B. C. Ltd. v. The Queen		318806 B. C. Ltd. v. The Queen	2001-11-22	en	fr		2000-1410-IT-G	Gerald J. Rip	Income Tax Act	25744.en.md
+3193099 Manitoba Ltd. v. M.N.R.	2014 TCC 310	3193099 Manitoba Ltd. v. M.N.R.	2014-10-20	en	fr		2014-923(CPP); 2014-924(CPP); 2014-925(CPP)	Randall S. Bocock	Canada Pension Plan	98186.en.md
+3193594 Canada Inc. v. M.N.R.		3193594 Canada Inc. v. M.N.R.	2000-08-31	en	fr		98-427-UI; 98-497-UI; 98-652-UI; 98-654-UI; 98-655-UI; 98-656-UI; 98-658-UI; 98-659-UI	Gerald Charron	Employment Insurance Act	23002.en.md

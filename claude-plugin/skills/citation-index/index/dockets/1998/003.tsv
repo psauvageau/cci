@@ -1,27 +1,27 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1998-307		Bartimaeus Inc. v. M.N.R.	1999-04-21	en	98-307-UI; 98-50-CPP	Jerome F. Somers	Employment Insurance Act	23111.en.md
-1998-316		Brisson v. M.N.R.	1999-12-08	en	98-316-UI; 98-54-CPP	Alexandre J. Lesage	Employment Insurance Act	23135.en.md
-1998-319		Peach Hill Management Ltd. v. The Queen	1999-02-06	en	98-178-GST-I; 98-319-GST-I; 98-321-GST-I; 98-333-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23191.en.md
-1998-321		Peach Hill Management Ltd. v. The Queen	1999-02-06	en	98-178-GST-I; 98-319-GST-I; 98-321-GST-I; 98-333-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23191.en.md
-1998-327		Hutton v. M.N.R.	1999-10-04	en	98-327-UI	Stephen Cuddihy	Employment Insurance Act	23160.en.md
-1998-333		Peach Hill Management Ltd. v. The Queen	1999-02-06	en	98-178-GST-I; 98-319-GST-I; 98-321-GST-I; 98-333-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23191.en.md
-1998-337		Gottschalk v. M.N.R.	1999-07-19	en	98-337-UI; 98-338-UI; 98-339-UI; 98-58-CPP; 98-59-CPP; 98-67-CPP	Michael H. Porter	Employment Insurance Act	23187.en.md
-1998-338		Gottschalk v. M.N.R.	1999-07-19	en	98-337-UI; 98-338-UI; 98-339-UI; 98-58-CPP; 98-59-CPP; 98-67-CPP	Michael H. Porter	Employment Insurance Act	23187.en.md
-1998-339		Badeau v. The Queen	2000-06-27	en	98-339-IT-G	Alban Garon	Income Tax Act	24492.en.md
-1998-339		Gottschalk v. M.N.R.	1999-07-19	en	98-337-UI; 98-338-UI; 98-339-UI; 98-58-CPP; 98-59-CPP; 98-67-CPP	Michael H. Porter	Employment Insurance Act	23187.en.md
-1998-341		Tremblay v. The Queen	1998-08-20	en	98-341(IT)I	Louise Lamarre Proulx	Income Tax Act	25122.en.md
-1998-347		Gordon v. The Queen	1998-10-01	en	98-347-IT-I	Cameron Hugh McArthur	Income Tax Act	23019.en.md
-1998-348		Imperial Parking Ltd. v. The Queen	1998-12-17	en	98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
-1998-350		Imperial Parking Ltd. v. The Queen	1998-12-17	en	98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
-1998-351		Imperial Parking Ltd. v. The Queen	1998-12-17	en	98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
-1998-352		Imperial Parking Ltd. v. The Queen	1998-12-17	en	98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
-1998-355		163985 Canada Inc. v. The Queen	2000-02-15	en	98-355-IT-APP	Pierre R. Dussault	Income Tax Act	23625.en.md
-1998-361		Lemmex v. The Queen	1999-10-01	en	98-361-IT-G	Lucie Lamarre	Income Tax Act	23239.en.md
-1998-362		Bowland v. The Queen	1999-09-09	en	98-362-IT-G	Peter Dean Hamlyn	Income Tax Act	23240.en.md
-1998-363		Manufacturers Life Insurance Co. v. The Queen	1999-11-08	en	98-363-IT-G	Terrence O'Connor	Income Tax Act	23241.en.md
-1998-369		Garneau v. M.N.R.	1999-12-16	en	98-369-UI	Louise Lamarre Proulx	Employment Insurance Act	23243.en.md
-1998-369		Garneau v. M.N.R.	2000-05-17	en	98-369-UI	Alain Tardif	Employment Insurance Act	24636.en.md
-1998-373		Bezan v. The Queen	1999-07-05	en	98-373(IT)I	David W. Beaubier	Income Tax Act	25446.en.md
-1998-376		Martin v. M.N.R.	1999-04-26	en	98-376-UI	Alain Tardif	Employment Insurance Act	23257.en.md
-1998-379		Lavergne v. M.N.R.	1999-09-08	en	98-379-UI	Alain Tardif	Employment Insurance Act	23259.en.md
-1998-395		Alfano v. The Queen	2000-02-11	en	98-395-IT-G	Terrence O'Connor	Income Tax Act	22875.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1998-307		Bartimaeus Inc. v. M.N.R.	1999-04-21	en	fr		98-307-UI; 98-50-CPP	Jerome F. Somers	Employment Insurance Act	23111.en.md
+1998-316		Brisson v. M.N.R.	1999-12-08	en	fr		98-316-UI; 98-54-CPP	Alexandre J. Lesage	Employment Insurance Act	23135.en.md
+1998-319		Peach Hill Management Ltd. v. The Queen	1999-02-06	en	fr		98-178-GST-I; 98-319-GST-I; 98-321-GST-I; 98-333-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23191.en.md
+1998-321		Peach Hill Management Ltd. v. The Queen	1999-02-06	en	fr		98-178-GST-I; 98-319-GST-I; 98-321-GST-I; 98-333-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23191.en.md
+1998-327		Hutton v. M.N.R.	1999-10-04	en	fr		98-327-UI	Stephen Cuddihy	Employment Insurance Act	23160.en.md
+1998-333		Peach Hill Management Ltd. v. The Queen	1999-02-06	en	fr		98-178-GST-I; 98-319-GST-I; 98-321-GST-I; 98-333-GST-I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	23191.en.md
+1998-337		Gottschalk v. M.N.R.	1999-07-19	en	fr		98-337-UI; 98-338-UI; 98-339-UI; 98-58-CPP; 98-59-CPP; 98-67-CPP	Michael H. Porter	Employment Insurance Act	23187.en.md
+1998-338		Gottschalk v. M.N.R.	1999-07-19	en	fr		98-337-UI; 98-338-UI; 98-339-UI; 98-58-CPP; 98-59-CPP; 98-67-CPP	Michael H. Porter	Employment Insurance Act	23187.en.md
+1998-339		Badeau v. The Queen	2000-06-27	en	fr		98-339-IT-G	Alban Garon	Income Tax Act	24492.en.md
+1998-339		Gottschalk v. M.N.R.	1999-07-19	en	fr		98-337-UI; 98-338-UI; 98-339-UI; 98-58-CPP; 98-59-CPP; 98-67-CPP	Michael H. Porter	Employment Insurance Act	23187.en.md
+1998-341		Tremblay v. The Queen	1998-08-20	en	fr	fr	98-341(IT)I	Louise Lamarre Proulx	Income Tax Act	25122.en.md
+1998-347		Gordon v. The Queen	1998-10-01	en	fr		98-347-IT-I	Cameron Hugh McArthur	Income Tax Act	23019.en.md
+1998-348		Imperial Parking Ltd. v. The Queen	1998-12-17	en	fr		98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
+1998-350		Imperial Parking Ltd. v. The Queen	1998-12-17	en	fr		98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
+1998-351		Imperial Parking Ltd. v. The Queen	1998-12-17	en	fr		98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
+1998-352		Imperial Parking Ltd. v. The Queen	1998-12-17	en	fr		98-348-GST-G; 98-350-GST-G; 98-351-GST-G; 98-352-GST-G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	23020.en.md
+1998-355		163985 Canada Inc. v. The Queen	2000-02-15	en	fr		98-355-IT-APP	Pierre R. Dussault	Income Tax Act	23625.en.md
+1998-361		Lemmex v. The Queen	1999-10-01	en	fr		98-361-IT-G	Lucie Lamarre	Income Tax Act	23239.en.md
+1998-362		Bowland v. The Queen	1999-09-09	en	fr		98-362-IT-G	Peter Dean Hamlyn	Income Tax Act	23240.en.md
+1998-363		Manufacturers Life Insurance Co. v. The Queen	1999-11-08	en	fr		98-363-IT-G	Terrence O'Connor	Income Tax Act	23241.en.md
+1998-369		Garneau v. M.N.R.	1999-12-16	en	fr		98-369-UI	Louise Lamarre Proulx	Employment Insurance Act	23243.en.md
+1998-369		Garneau v. M.N.R.	2000-05-17	en	fr		98-369-UI	Alain Tardif	Employment Insurance Act	24636.en.md
+1998-373		Bezan v. The Queen	1999-07-05	en	fr		98-373(IT)I	David W. Beaubier	Income Tax Act	25446.en.md
+1998-376		Martin v. M.N.R.	1999-04-26	en	fr		98-376-UI	Alain Tardif	Employment Insurance Act	23257.en.md
+1998-379		Lavergne v. M.N.R.	1999-09-08	en	fr		98-379-UI	Alain Tardif	Employment Insurance Act	23259.en.md
+1998-395		Alfano v. The Queen	2000-02-11	en	fr		98-395-IT-G	Terrence O'Connor	Income Tax Act	22875.en.md

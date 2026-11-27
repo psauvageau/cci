@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-905	2009 TCC 559	Pineau v. The Queen	2009-10-30	en	2009-905(IT)I	Réal Favreau	Income Tax Act	29502.en.md
-2009-911	2009 TCC 640	A & T Tire & Wheel Limited v. M.N.R.	2009-12-24	en	2009-911(EI); 2009-912(CPP)	Norris Weisman	Employment Insurance Act	30687.en.md
-2009-912	2009 TCC 640	A & T Tire & Wheel Limited v. M.N.R.	2009-12-24	en	2009-911(EI); 2009-912(CPP)	Norris Weisman	Employment Insurance Act	30687.en.md
-2009-930	2010 TCC 295	Suffolk v. The Queen	2010-06-03	en	2009-930(IT)I	Brent Paris	Income Tax Act	29831.en.md
-2009-938	2010 TCC 412	Roy v. The Queen	2010-08-05	en	2009-938(IT)I	Gerald J. Rip	Income Tax Act	29985.en.md
-2009-940	2011 TCC 16	Pichugin v. M.N.R.	2011-02-11	en	2009-940(CPP)	Norris Weisman	Canada Pension Plan	30212.en.md
-2009-941	2010 TCC 266	Perry v. M.N.R.	2010-05-19	en	2009-941(EI)	Dwayne W. Rowe	Employment Insurance Act	29813.en.md
-2009-942	2010 TCC 377	Anwar v. M.N.R.	2010-07-14	en	2009-942(EI)	Norris Weisman	Employment Insurance Act	29906.en.md
-2009-944	2009 TCC 440	Bensouilah v. The Queen	2009-10-07	en	2009-944(IT)I	François M. Angers	Income Tax Act	29456.en.md
-2009-977	2009 TCC 410	Consultation Next Step Inc. v. The Queen	2009-08-20	en	2009-977(IT)APP	Alain Tardif	Income Tax Act	29353.en.md
-2009-979	2009 TCC 496	Johnson v. The Queen	2009-10-01	en	2009-979(IT)APP	Judith Woods	Income Tax Act	29438.en.md
-2009-982	2011 TCC 454	Croisetière v. M.N.R.	2011-09-27	en	2009-982(EI)	Gaston Jorré	Employment Insurance Act	30520.en.md
-2009-984	2009 TCC 549	Gagné v. M.N.R.	2009-10-26	en	2009-984(EI)	Paul Bédard	Employment Insurance Act	29495.en.md
-2009-986	2010 TCC 95	Gabye v. The Queen	2010-02-16	en	2009-986(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	29645.en.md
-2009-999	2011 TCC 517	Great Lands Corporation v. The Queen	2011-11-08	en	2009-999(IT)G	Judith Woods	Income Tax Act	30683.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-905	2009 TCC 559	Pineau v. The Queen	2009-10-30	en	fr	fr	2009-905(IT)I	Réal Favreau	Income Tax Act	29502.en.md
+2009-911	2009 TCC 640	A & T Tire & Wheel Limited v. M.N.R.	2009-12-24	en	fr		2009-911(EI); 2009-912(CPP)	Norris Weisman	Employment Insurance Act	30687.en.md
+2009-912	2009 TCC 640	A & T Tire & Wheel Limited v. M.N.R.	2009-12-24	en	fr		2009-911(EI); 2009-912(CPP)	Norris Weisman	Employment Insurance Act	30687.en.md
+2009-930	2010 TCC 295	Suffolk v. The Queen	2010-06-03	en	fr		2009-930(IT)I	Brent Paris	Income Tax Act	29831.en.md
+2009-938	2010 TCC 412	Roy v. The Queen	2010-08-05	en	fr		2009-938(IT)I	Gerald J. Rip	Income Tax Act	29985.en.md
+2009-940	2011 TCC 16	Pichugin v. M.N.R.	2011-02-11	en	fr		2009-940(CPP)	Norris Weisman	Canada Pension Plan	30212.en.md
+2009-941	2010 TCC 266	Perry v. M.N.R.	2010-05-19	en	fr		2009-941(EI)	Dwayne W. Rowe	Employment Insurance Act	29813.en.md
+2009-942	2010 TCC 377	Anwar v. M.N.R.	2010-07-14	en	fr		2009-942(EI)	Norris Weisman	Employment Insurance Act	29906.en.md
+2009-944	2009 TCC 440	Bensouilah v. The Queen	2009-10-07	en	fr	fr	2009-944(IT)I	François M. Angers	Income Tax Act	29456.en.md
+2009-977	2009 TCC 410	Consultation Next Step Inc. v. The Queen	2009-08-20	en	fr	fr	2009-977(IT)APP	Alain Tardif	Income Tax Act	29353.en.md
+2009-979	2009 TCC 496	Johnson v. The Queen	2009-10-01	en	fr		2009-979(IT)APP	Judith Woods	Income Tax Act	29438.en.md
+2009-982	2011 TCC 454	Croisetière v. M.N.R.	2011-09-27	en	fr	fr	2009-982(EI)	Gaston Jorré	Employment Insurance Act	30520.en.md
+2009-984	2009 TCC 549	Gagné v. M.N.R.	2009-10-26	en	fr	fr	2009-984(EI)	Paul Bédard	Employment Insurance Act	29495.en.md
+2009-986	2010 TCC 95	Gabye v. The Queen	2010-02-16	en	fr	fr	2009-986(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	29645.en.md
+2009-999	2011 TCC 517	Great Lands Corporation v. The Queen	2011-11-08	en	fr		2009-999(IT)G	Judith Woods	Income Tax Act	30683.en.md

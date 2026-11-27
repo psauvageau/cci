@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-3101	2003 TCC 199	Nolin v. The Queen	2003-04-14	en	2002-3101(IT)I	Alain Tardif	Income Tax Act	25030.en.md
-2002-3102	2003 TCC 492	1391288 Ontario Limited v. M.N.R.	2003-07-22	en	2002-3102(EI)	William E. MacLatchy	Employment Insurance Act	28056.en.md
-2002-3111	2003 TCC 168	821743 Ontario Inc. c.o.b. Midas Muffler v. M.N.R.	2003-03-25	en	2002-3111(CPP)	Ronald D. Bell	Canada Pension Plan; Employment Insurance Act	26259.en.md
-2002-3112	2003 TCC 498	Syspro Software Ltd. v. The Queen	2003-07-15	en	2002-3112(IT)G	Alban Garon	Income Tax Act	27822.en.md
-2002-3118	2003 TCC 308	American Textiles Inc. v. The Queen	2003-05-02	en	2002-3118(IT)I	Donald G.H. Bowman	Income Tax Act	26140.en.md
-2002-3136	2003 TCC 564	Grinblats v. The Queen	2003-08-12	en	2002-3136(IT)I	Eric A. Bowie	Income Tax Act	25160.en.md
-2002-3147	2003 TCC 107	ProBed Medical Technologies Inc . v. M.N.R.	2003-04-09	en	2002-3147(EI)	Theodore E. Margeson	Employment Insurance Act	26135.en.md
-2002-3171	2003 TCC 316	Schwanz v. The Queen	2003-05-07	en	2002-3171(IT)I	Leslie M. Little	Income Tax Act	26175.en.md
-2002-3181	2003 TCC 744	Bergeron c. La Reine	2003-10-16	en	2002-3181(IT)I	Lucie Lamarre	Income Tax Act	27205.en.md
-2002-3189	2003 TCC 709	Overhead Door of Prince Albert Ltd. v. M.N.R.	2003-10-09	en	2002-3189(CPP); 2002-3860(CPP); 2002-3868(CPP); 2002-3870(CPP)	Michael H. Porter	Canada Pension Plan	28125.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-3101	2003 TCC 199	Nolin v. The Queen	2003-04-14	en	fr	fr	2002-3101(IT)I	Alain Tardif	Income Tax Act	25030.en.md
+2002-3102	2003 TCC 492	1391288 Ontario Limited v. M.N.R.	2003-07-22	en	fr		2002-3102(EI)	William E. MacLatchy	Employment Insurance Act	28056.en.md
+2002-3111	2003 TCC 168	821743 Ontario Inc. c.o.b. Midas Muffler v. M.N.R.	2003-03-25	en	fr		2002-3111(CPP)	Ronald D. Bell	Canada Pension Plan; Employment Insurance Act	26259.en.md
+2002-3112	2003 TCC 498	Syspro Software Ltd. v. The Queen	2003-07-15	en	fr		2002-3112(IT)G	Alban Garon	Income Tax Act	27822.en.md
+2002-3118	2003 TCC 308	American Textiles Inc. v. The Queen	2003-05-02	en	fr		2002-3118(IT)I	Donald G.H. Bowman	Income Tax Act	26140.en.md
+2002-3136	2003 TCC 564	Grinblats v. The Queen	2003-08-12	en	fr		2002-3136(IT)I	Eric A. Bowie	Income Tax Act	25160.en.md
+2002-3147	2003 TCC 107	ProBed Medical Technologies Inc . v. M.N.R.	2003-04-09	en	fr		2002-3147(EI)	Theodore E. Margeson	Employment Insurance Act	26135.en.md
+2002-3171	2003 TCC 316	Schwanz v. The Queen	2003-05-07	en	fr		2002-3171(IT)I	Leslie M. Little	Income Tax Act	26175.en.md
+2002-3181	2003 TCC 744	Bergeron c. La Reine	2003-10-16	en	fr	fr	2002-3181(IT)I	Lucie Lamarre	Income Tax Act	27205.en.md
+2002-3189	2003 TCC 709	Overhead Door of Prince Albert Ltd. v. M.N.R.	2003-10-09	en	fr		2002-3189(CPP); 2002-3860(CPP); 2002-3868(CPP); 2002-3870(CPP)	Michael H. Porter	Canada Pension Plan	28125.en.md

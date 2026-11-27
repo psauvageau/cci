@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-1708	2003 TCC 775	Eason v. MNR	2003-11-13	en	2001-1708(EI)	Theodore E. Margeson	Employment Insurance Act	25593.en.md
-2001-1711		Thomson Motors Co. Ltd. v. The Queen	2002-07-16	en	2001-1711(IT)G	Leslie M. Little	Income Tax Act	22657.en.md
-2001-1712	2004 TCC 168	Ambulances B.G.R. Inc. v. The Queen	2004-04-15	en	2001-1712(IT)G	Paul Bédard	Income Tax Act	25813.en.md
-2001-1719		Anderson v. M.N.R.	2002-07-25	en	2001-1719(EI)APP	Donald G.H. Bowman	Employment Insurance Act	25139.en.md
-2001-1723	2003 TCC 405	Holt v. The Queen	2003-06-17	en	2001-1723(IT)I	Cameron Hugh McArthur	Income Tax Act	30592.en.md
-2001-1743		Gestion Le Montagnais Inc. v. M.N.R.	2002-08-15	en	2001-1743(EI)	Jerome F. Somers	Employment Insurance Act	25574.en.md
-2001-1753		Bj Services Company Canada v. The Queen	2002-11-15	en	2001-1753(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22726.en.md
-2001-1764	2003 TCC 436	Trevena v. The Queen	2003-06-23	en	2001-1764(IT)I	Murray A. Mogan	Income Tax Act	27996.en.md
-2001-1769	2003 TCC 707	Epel v. The Queen	2003-10-20	en	2001-1769(IT)G	Diane Campbell	Income Tax Act	27060.en.md
-2001-1779	2003 TCC 895	Municipality of Lorraineville v. The Queen	2003-12-02	en	2001-1779(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25537.en.md
-2001-1780		Doyon v. The Queen	2002-06-19	en	2001-1780-IT-I; 2001-1781-IT-I	Louise Lamarre Proulx	Income Tax Act	25724.en.md
-2001-1781		Doyon v. The Queen	2002-06-19	en	2001-1780-IT-I; 2001-1781-IT-I	Louise Lamarre Proulx	Income Tax Act	25724.en.md
-2001-1784		106850 Canada Inc. v. The Queen	2001-12-05	en	2001-1784-GST-APP	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25760.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-1708	2003 TCC 775	Eason v. MNR	2003-11-13	en	fr		2001-1708(EI)	Theodore E. Margeson	Employment Insurance Act	25593.en.md
+2001-1711		Thomson Motors Co. Ltd. v. The Queen	2002-07-16	en	fr		2001-1711(IT)G	Leslie M. Little	Income Tax Act	22657.en.md
+2001-1712	2004 TCC 168	Ambulances B.G.R. Inc. v. The Queen	2004-04-15	en	fr	fr	2001-1712(IT)G	Paul Bédard	Income Tax Act	25813.en.md
+2001-1719		Anderson v. M.N.R.	2002-07-25	en	fr		2001-1719(EI)APP	Donald G.H. Bowman	Employment Insurance Act	25139.en.md
+2001-1723	2003 TCC 405	Holt v. The Queen	2003-06-17	en	fr		2001-1723(IT)I	Cameron Hugh McArthur	Income Tax Act	30592.en.md
+2001-1743		Gestion Le Montagnais Inc. v. M.N.R.	2002-08-15	en	fr	fr	2001-1743(EI)	Jerome F. Somers	Employment Insurance Act	25574.en.md
+2001-1753		Bj Services Company Canada v. The Queen	2002-11-15	en	fr		2001-1753(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22726.en.md
+2001-1764	2003 TCC 436	Trevena v. The Queen	2003-06-23	en	fr		2001-1764(IT)I	Murray A. Mogan	Income Tax Act	27996.en.md
+2001-1769	2003 TCC 707	Epel v. The Queen	2003-10-20	en	fr		2001-1769(IT)G	Diane Campbell	Income Tax Act	27060.en.md
+2001-1779	2003 TCC 895	Municipality of Lorraineville v. The Queen	2003-12-02	en	fr	fr	2001-1779(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25537.en.md
+2001-1780		Doyon v. The Queen	2002-06-19	en	fr	fr	2001-1780-IT-I; 2001-1781-IT-I	Louise Lamarre Proulx	Income Tax Act	25724.en.md
+2001-1781		Doyon v. The Queen	2002-06-19	en	fr	fr	2001-1780-IT-I; 2001-1781-IT-I	Louise Lamarre Proulx	Income Tax Act	25724.en.md
+2001-1784		106850 Canada Inc. v. The Queen	2001-12-05	en	fr		2001-1784-GST-APP	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	25760.en.md

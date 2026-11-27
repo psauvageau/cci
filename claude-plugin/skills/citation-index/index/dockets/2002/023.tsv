@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-2318	2003 TCC 102	Dixon v. The Queen	2003-03-12	en	2002-2318(IT)I	David W. Beaubier	Income Tax Act	26360.en.md
-2002-2324	2003 TCC 448	XinconTechnology(Canada)Inc. v. M.N.R.	2003-06-30	en	2002-2324(EI)	Michael J. Bonner	Employment Insurance Act	28006.en.md
-2002-2332	2006 TCC 117	Maege v. The Queen	2006-04-28	en	2002-2332(IT)G	Gerald J. Rip	Income Tax Act	27234.en.md
-2002-2352	2003 TCC 98	Kerr v. The Queen	2003-03-03	en	2002-2352(IT)I	Donald G.H. Bowman	Income Tax Act	26490.en.md
-2002-2354	2003 TCC 120	Scott v. M.N.R	2003-03-21	en	2002-2354(EI)	Dwayne W. Rowe	Employment Insurance Act	26824.en.md
-2002-2358	2004 TCC 715	Dupuis c. M.R.N.	2004-10-19	en	2002-2358(EI)	Alain Tardif	Employment Insurance Act	26163.en.md
-2002-2370	2003 TCC 310	Mikhail v. The Queen	2003-05-07	en	2002-2370(IT)I	Lucie Lamarre	Income Tax Act	26090.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-2318	2003 TCC 102	Dixon v. The Queen	2003-03-12	en	fr		2002-2318(IT)I	David W. Beaubier	Income Tax Act	26360.en.md
+2002-2324	2003 TCC 448	XinconTechnology(Canada)Inc. v. M.N.R.	2003-06-30	en	fr		2002-2324(EI)	Michael J. Bonner	Employment Insurance Act	28006.en.md
+2002-2332	2006 TCC 117	Maege v. The Queen	2006-04-28	en	fr		2002-2332(IT)G	Gerald J. Rip	Income Tax Act	27234.en.md
+2002-2352	2003 TCC 98	Kerr v. The Queen	2003-03-03	en	fr		2002-2352(IT)I	Donald G.H. Bowman	Income Tax Act	26490.en.md
+2002-2354	2003 TCC 120	Scott v. M.N.R	2003-03-21	en	fr		2002-2354(EI)	Dwayne W. Rowe	Employment Insurance Act	26824.en.md
+2002-2358	2004 TCC 715	Dupuis c. M.R.N.	2004-10-19	en	fr	fr	2002-2358(EI)	Alain Tardif	Employment Insurance Act	26163.en.md
+2002-2370	2003 TCC 310	Mikhail v. The Queen	2003-05-07	en	fr		2002-2370(IT)I	Lucie Lamarre	Income Tax Act	26090.en.md

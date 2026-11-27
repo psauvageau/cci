@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-1031	2005 TCC 330	Vincent v. The Queen	2005-03-31	en	2003-1031(IT)G	Pierre Archambault	Income Tax Act	26763.en.md
-2003-1041	2003 TCC 827	Magladry v. M.N.R.	2003-11-06	en	2003-1041(EI)	Gerald J. Rip	Employment Insurance Act	28162.en.md
-2003-1048	2010 TCC 357	893134 Ontario Inc. (Mega Distributors) v. The Queen	2010-06-30	en	2003-1048(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	30088.en.md
-2003-1049	2004 TCC 209	Beaupré c. La Reine	2004-03-29	en	2003-1049(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	26465.en.md
-2003-1050	2003 TCC 785	Concept D'Usinage Beauce Inc. v. M.N.R.	2003-11-18	en	2003-1050(EI)	Sylvio J. Savoie	Employment Insurance Act	28152.en.md
-2003-1052	2003 TCC 603	Miller v. The Queen	2003-10-15	en	2003-1052(IT)I	Murray A. Mogan	Income Tax Act	25180.en.md
-2003-1066	2003 TCC 853	Telus Communications (Edmonton) Inc. v. The Queen	2003-12-05	en	2003-1066(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	27685.en.md
-2003-1066	2003 TCC 907	TelusCommunications(Edmonton)Inc. v. The Queen	2003-12-05	en	2003-1066(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	26893.en.md
-2003-1066	2004 TCC 476	Telus Communications (Edmonton) Inc. v. The Queen	2004-06-30	en	2003-1066(GST)G	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	25914.en.md
-2003-1066	2008 TCC 5	Telus Communications (Edmonton) Inc v. The Queen	2008-02-13	en	2003-1066(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	28854.en.md
-2003-1071	2004 TCC 92	Cadieux c. M.R.N.	2004-01-27	en	2003-1071(EI)	Louise Lamarre Proulx	Employment Insurance Act	26371.en.md
-2003-1072	2006 TCC 450	United Parcel Service Canada Ltd v. The Queen	2006-11-30	en	2003-1072(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	28929.en.md
-2003-1079	2003 TCC 750	Park Avenue Specialties Ltd. v. M.N.R.	2003-10-27	en	2003-1079(CPP)	Cameron Hugh McArthur	Canada Pension Plan	28141.en.md
-2003-1081	2004 TCC 55	Comité des personnes assistees sociales de Pointe St.Charles v. M.N.R.	2004-01-15	en	2003-1081(EI)	Louise Lamarre Proulx	Employment Insurance Act	127259.en.md
-2003-1084	2004 TCC 749	Fradette c. M.R.N.	2004-12-06	en	2003-1084(EI)	Alain Tardif	Employment Insurance Act	26036.en.md
-2003-1093	2005 TCC 321	Daniel Adam (Syndic) pour Luc Lafontaine (failli) c. La Reine	2005-04-11	en	2003-1093(IT)G	Alain Tardif	Income Tax Act	27858.en.md
-2003-1099	2003 TCC 874	Schilling v. The Queen	2003-11-28	en	2003-1099(IT)APP	Cameron Hugh McArthur	Income Tax Act	28187.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-1031	2005 TCC 330	Vincent v. The Queen	2005-03-31	en	fr		2003-1031(IT)G	Pierre Archambault	Income Tax Act	26763.en.md
+2003-1041	2003 TCC 827	Magladry v. M.N.R.	2003-11-06	en	fr		2003-1041(EI)	Gerald J. Rip	Employment Insurance Act	28162.en.md
+2003-1048	2010 TCC 357	893134 Ontario Inc. (Mega Distributors) v. The Queen	2010-06-30	en	fr		2003-1048(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	30088.en.md
+2003-1049	2004 TCC 209	Beaupré c. La Reine	2004-03-29	en	fr	fr	2003-1049(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	26465.en.md
+2003-1050	2003 TCC 785	Concept D'Usinage Beauce Inc. v. M.N.R.	2003-11-18	en	fr	fr	2003-1050(EI)	Sylvio J. Savoie	Employment Insurance Act	28152.en.md
+2003-1052	2003 TCC 603	Miller v. The Queen	2003-10-15	en	fr		2003-1052(IT)I	Murray A. Mogan	Income Tax Act	25180.en.md
+2003-1066	2003 TCC 853	Telus Communications (Edmonton) Inc. v. The Queen	2003-12-05	en	fr		2003-1066(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	27685.en.md
+2003-1066	2003 TCC 907	TelusCommunications(Edmonton)Inc. v. The Queen	2003-12-05	en	fr		2003-1066(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	26893.en.md
+2003-1066	2004 TCC 476	Telus Communications (Edmonton) Inc. v. The Queen	2004-06-30	en	fr		2003-1066(GST)G	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	25914.en.md
+2003-1066	2008 TCC 5	Telus Communications (Edmonton) Inc v. The Queen	2008-02-13	en	fr		2003-1066(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	28854.en.md
+2003-1071	2004 TCC 92	Cadieux c. M.R.N.	2004-01-27	en	fr	fr	2003-1071(EI)	Louise Lamarre Proulx	Employment Insurance Act	26371.en.md
+2003-1072	2006 TCC 450	United Parcel Service Canada Ltd v. The Queen	2006-11-30	en	fr		2003-1072(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	28929.en.md
+2003-1079	2003 TCC 750	Park Avenue Specialties Ltd. v. M.N.R.	2003-10-27	en	fr		2003-1079(CPP)	Cameron Hugh McArthur	Canada Pension Plan	28141.en.md
+2003-1081	2004 TCC 55	Comité des personnes assistees sociales de Pointe St.Charles v. M.N.R.	2004-01-15	en	fr	fr	2003-1081(EI)	Louise Lamarre Proulx	Employment Insurance Act	127259.en.md
+2003-1084	2004 TCC 749	Fradette c. M.R.N.	2004-12-06	en	fr	fr	2003-1084(EI)	Alain Tardif	Employment Insurance Act	26036.en.md
+2003-1093	2005 TCC 321	Daniel Adam (Syndic) pour Luc Lafontaine (failli) c. La Reine	2005-04-11	en	fr	fr	2003-1093(IT)G	Alain Tardif	Income Tax Act	27858.en.md
+2003-1099	2003 TCC 874	Schilling v. The Queen	2003-11-28	en	fr		2003-1099(IT)APP	Cameron Hugh McArthur	Income Tax Act	28187.en.md

@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-1608	2007 TCC 382	Ahmad v. The Queen	2007-06-13	en	2006-1608(IT)I	Wyman W. Webb	Income Tax Act	27741.en.md
-2006-1613	2007 TCC 615	Lewko v. The Queen	2007-10-15	en	2006-1613(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	28549.en.md
-2006-1615	2007 TCC 612	Glenko Properties Inc. v. The Queen	2007-10-09	en	2006-1615(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	28041.en.md
-2006-1650	2006 TCC 686	P.R. Investments Inc. v. The Queen	2006-12-18	en	2006-1650(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27366.en.md
-2006-1654	2007 TCC 467	Boucher v. M.N.R.	2007-08-22	en	2006-1654(EI)	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28784.en.md
-2006-1655	2009 TCC 218	City Cab (Brantford-Darling St) Limited v. M.N.R.	2009-04-23	en	2006-1655(CPP)	Eric A. Bowie	Canada Pension Plan	29196.en.md
-2006-1659	2010 TCC 495	Seier v. The Queen	2010-10-06	en	2006-1659(IT)G	Judith Woods	Income Tax Act	30008.en.md
-2006-1668	2007 TCC 543	Rousseau v. M.N.R.	2007-09-11	en	2006-1668(EI)	Louise Lamarre Proulx	Employment Insurance Act	28259.en.md
-2006-1671	2007 TCC 148	Shaw v. The Queen	2007-03-15	en	2006-1671(IT)I	Joe E. Hershfield	Income Tax Act	26449.en.md
-2006-1672	2007 TCC 149	765750 Alberta Ltd o/a Sparkling-Clean Janitorial Services v. Human Resources	2007-03-14	en	2006-1672(CPP)	Georgette Anne Sheridan	Canada Pension Plan; Old Age Security Act	28215.en.md
-2006-1673	2007 TCC 333	Asadollah v. The Queen	2007-05-15	en	2006-1673(GST)I	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	27839.en.md
-2006-1674	2009 TCC 21	Leola Purdy Sons Ltd. v. The Queen	2009-01-09	en	2006-1674(IT)G	Gerald J. Rip	Income Tax Act	29011.en.md
-2006-1682	2008 TCC 567	Crone v. The Queen	2008-10-16	en	2006-1682(IT)I	Réal Favreau	Income Tax Act	28922.en.md
-2006-1684	2007 TCC 655	Arsenault Vézina c. La Reine	2007-11-16	en	2006-1684(IT)I	Pierre Archambault	Income Tax Act	28126.en.md
-2006-1685	2008 TCC 338	Currie v. The Queen	2008-06-13	en	2006-1685(IT)I	Eugene P. Rossiter	Income Tax Act	28721.en.md
-2006-1685	2012 TCC 62	Currie v. The Queen	2012-03-05	en	2006-1685(IT)I	Wyman W. Webb	Income Tax Act	30736.en.md
-2006-1697	2006 TCC 578	Hillman v. The Queen	2006-10-24	en	2006-1697(IT)I	Gerald J. Rip	Income Tax Act	27331.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-1608	2007 TCC 382	Ahmad v. The Queen	2007-06-13	en	fr		2006-1608(IT)I	Wyman W. Webb	Income Tax Act	27741.en.md
+2006-1613	2007 TCC 615	Lewko v. The Queen	2007-10-15	en	fr		2006-1613(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	28549.en.md
+2006-1615	2007 TCC 612	Glenko Properties Inc. v. The Queen	2007-10-09	en	fr		2006-1615(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	28041.en.md
+2006-1650	2006 TCC 686	P.R. Investments Inc. v. The Queen	2006-12-18	en	fr		2006-1650(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27366.en.md
+2006-1654	2007 TCC 467	Boucher v. M.N.R.	2007-08-22	en	fr	fr	2006-1654(EI)	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28784.en.md
+2006-1655	2009 TCC 218	City Cab (Brantford-Darling St) Limited v. M.N.R.	2009-04-23	en	fr		2006-1655(CPP)	Eric A. Bowie	Canada Pension Plan	29196.en.md
+2006-1659	2010 TCC 495	Seier v. The Queen	2010-10-06	en	fr		2006-1659(IT)G	Judith Woods	Income Tax Act	30008.en.md
+2006-1668	2007 TCC 543	Rousseau v. M.N.R.	2007-09-11	en	fr	fr	2006-1668(EI)	Louise Lamarre Proulx	Employment Insurance Act	28259.en.md
+2006-1671	2007 TCC 148	Shaw v. The Queen	2007-03-15	en	fr		2006-1671(IT)I	Joe E. Hershfield	Income Tax Act	26449.en.md
+2006-1672	2007 TCC 149	765750 Alberta Ltd o/a Sparkling-Clean Janitorial Services v. Human Resources	2007-03-14	en	fr		2006-1672(CPP)	Georgette Anne Sheridan	Canada Pension Plan; Old Age Security Act	28215.en.md
+2006-1673	2007 TCC 333	Asadollah v. The Queen	2007-05-15	en	fr		2006-1673(GST)I	Eugene P. Rossiter	Part IX of the Excise Tax Act (GST)	27839.en.md
+2006-1674	2009 TCC 21	Leola Purdy Sons Ltd. v. The Queen	2009-01-09	en	fr		2006-1674(IT)G	Gerald J. Rip	Income Tax Act	29011.en.md
+2006-1682	2008 TCC 567	Crone v. The Queen	2008-10-16	en	fr		2006-1682(IT)I	Réal Favreau	Income Tax Act	28922.en.md
+2006-1684	2007 TCC 655	Arsenault Vézina c. La Reine	2007-11-16	en	fr	fr	2006-1684(IT)I	Pierre Archambault	Income Tax Act	28126.en.md
+2006-1685	2008 TCC 338	Currie v. The Queen	2008-06-13	en	fr		2006-1685(IT)I	Eugene P. Rossiter	Income Tax Act	28721.en.md
+2006-1685	2012 TCC 62	Currie v. The Queen	2012-03-05	en	fr		2006-1685(IT)I	Wyman W. Webb	Income Tax Act	30736.en.md
+2006-1697	2006 TCC 578	Hillman v. The Queen	2006-10-24	en	fr		2006-1697(IT)I	Gerald J. Rip	Income Tax Act	27331.en.md

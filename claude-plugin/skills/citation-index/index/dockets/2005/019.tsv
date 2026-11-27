@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-1906	2007 TCC 239	Klaboe v. The Queen	2006-10-03	en	2005-1906(IT)G	Alexander A. Sarchuk	Income Tax Act	27656.en.md
-2005-1914	2005 TCC 798	Huskinson v. La Reine	2005-12-19	en	2005-1914(IT)I	Terrence O'Connor	Income Tax Act	26787.en.md
-2005-1930	2007 TCC 125	Teelucksingh v. The Queen	2007-03-05	en	2005-1930(IT)G	Eric A. Bowie	Income Tax Act	30349.en.md
-2005-1930	2010 TCC 94	Teelucksingh v. The Queen	2010-02-16	en	2005-1930(IT)G	Eric A. Bowie	Income Tax Act	29649.en.md
-2005-1930	2011 TCC 22	Teelucksingh v. The Queen	2011-01-13	en	2005-1930(IT)G	Campbell J. Miller	Income Tax Act	30159.en.md
-2005-1930	2011 TCC 253	Teelucksingh v. The Queen	2011-05-09	en	2005-1930(IT)G	Campbell J. Miller	Income Tax Act	27277.en.md
-2005-1958	2006 TCC 629	Karlsson v. The Queen	2006-11-20	en	2005-1958(IT)I	Campbell J. Miller	Income Tax Act	25164.en.md
-2005-1961	2006 TCC 38	Strong v. The Queen	2006-01-17	en	2005-1961(IT)I	Cameron Hugh McArthur	Income Tax Act	27050.en.md
-2005-1970	2007 TCC 498	Yates v. The Queen	2007-08-27	en	2005-1970(IT)G	Cameron Hugh McArthur	Income Tax Act	27939.en.md
-2005-1974	2006 TCC 151	Kossow v. The Queen	2006-03-14	en	2005-1974(IT)G	Donald G.H. Bowman	Income Tax Act	27246.en.md
-2005-1974	2008 TCC 422	Kossow v. The Queen	2008-07-18	en	2005-1974(IT)G	Valerie A. Miller	Income Tax Act	28778.en.md
-2005-1974	2009 TCC 304	Kossow v. The Queen	2009-05-25	en	2005-1974(IT)G	Joe E. Hershfield	Income Tax Act	29269.en.md
-2005-1974	2010 TCC 279	Kossow v. The Queen	2010-05-21	en	2005-1974(IT)G	Campbell J. Miller	Income Tax Act	29819.en.md
-2005-1974	2012 TCC 325	Kossow v. The Queen	2012-09-14	en	2005-1974(IT)G	Valerie A. Miller	Income Tax Act	30953.en.md
-2005-1984	2006 TCC 491	Hasham v. The Queen	2006-09-06	en	2005-1984(IT)I	Eric A. Bowie	Income Tax Act	27274.en.md
-2005-1988	2007 TCC 433	La Buick v. The Queen	2007-05-18	en	2005-1988(IT)G	Theodore E. Margeson	Income Tax Act	27813.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-1906	2007 TCC 239	Klaboe v. The Queen	2006-10-03	en	fr		2005-1906(IT)G	Alexander A. Sarchuk	Income Tax Act	27656.en.md
+2005-1914	2005 TCC 798	Huskinson v. La Reine	2005-12-19	en	fr		2005-1914(IT)I	Terrence O'Connor	Income Tax Act	26787.en.md
+2005-1930	2007 TCC 125	Teelucksingh v. The Queen	2007-03-05	en	fr		2005-1930(IT)G	Eric A. Bowie	Income Tax Act	30349.en.md
+2005-1930	2010 TCC 94	Teelucksingh v. The Queen	2010-02-16	en	fr		2005-1930(IT)G	Eric A. Bowie	Income Tax Act	29649.en.md
+2005-1930	2011 TCC 22	Teelucksingh v. The Queen	2011-01-13	en	fr		2005-1930(IT)G	Campbell J. Miller	Income Tax Act	30159.en.md
+2005-1930	2011 TCC 253	Teelucksingh v. The Queen	2011-05-09	en			2005-1930(IT)G	Campbell J. Miller	Income Tax Act	27277.en.md
+2005-1958	2006 TCC 629	Karlsson v. The Queen	2006-11-20	en	fr		2005-1958(IT)I	Campbell J. Miller	Income Tax Act	25164.en.md
+2005-1961	2006 TCC 38	Strong v. The Queen	2006-01-17	en	fr		2005-1961(IT)I	Cameron Hugh McArthur	Income Tax Act	27050.en.md
+2005-1970	2007 TCC 498	Yates v. The Queen	2007-08-27	en	fr		2005-1970(IT)G	Cameron Hugh McArthur	Income Tax Act	27939.en.md
+2005-1974	2006 TCC 151	Kossow v. The Queen	2006-03-14	en	fr		2005-1974(IT)G	Donald G.H. Bowman	Income Tax Act	27246.en.md
+2005-1974	2008 TCC 422	Kossow v. The Queen	2008-07-18	en	fr		2005-1974(IT)G	Valerie A. Miller	Income Tax Act	28778.en.md
+2005-1974	2009 TCC 304	Kossow v. The Queen	2009-05-25	en	fr		2005-1974(IT)G	Joe E. Hershfield	Income Tax Act	29269.en.md
+2005-1974	2010 TCC 279	Kossow v. The Queen	2010-05-21	en	fr		2005-1974(IT)G	Campbell J. Miller	Income Tax Act	29819.en.md
+2005-1974	2012 TCC 325	Kossow v. The Queen	2012-09-14	en	fr		2005-1974(IT)G	Valerie A. Miller	Income Tax Act	30953.en.md
+2005-1984	2006 TCC 491	Hasham v. The Queen	2006-09-06	en	fr		2005-1984(IT)I	Eric A. Bowie	Income Tax Act	27274.en.md
+2005-1988	2007 TCC 433	La Buick v. The Queen	2007-05-18	en	fr		2005-1988(IT)G	Theodore E. Margeson	Income Tax Act	27813.en.md

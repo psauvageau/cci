@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-4820		Isaza v. The Queen	2002-01-18	en	2000-4820-IT-I	Alain Tardif	Income Tax Act	24371.en.md
-2000-4821		Hipson v. M.N.R.	2001-07-18	en	2000-4821-EI	Jerome F. Somers	Employment Insurance Act	24309.en.md
-2000-4822	2005 TCC 67	Hexalog Ltée c. La Reine	2005-01-19	en	2000-4822(IT)G	Pierre R. Dussault	Income Tax Act	24494.en.md
-2000-4823		Lucyshyn v. The Queen	2001-08-20	en	2000-4823-IT-I	David W. Beaubier	Income Tax Act	24810.en.md
-2000-4832		Firmani v. The Queen	2001-09-06	en	2000-4832-GST-I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	24772.en.md
-2000-4846		Morris v. The Queen	2001-07-12	en	2000-4846-IT-I	Terrence O'Connor	Income Tax Act	24313.en.md
-2000-4846	2003 TCC 337	Morris v. The Queen	2003-05-14	en	2000-4846(IT)I	Eric A. Bowie	Income Tax Act	25065.en.md
-2000-4852		Cober v. The Queen	2001-05-15	en	2000-4852-IT-I	Donald G.H. Bowman	Income Tax Act	24441.en.md
-2000-4853		1146491 Ontario Ltd. v. The Queen	2002-05-10	en	2000-4853(GST)G; 2000-4854(GST)G; 2000-4855(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22538.en.md
-2000-4854		1146491 Ontario Ltd. v. The Queen	2002-05-10	en	2000-4853(GST)G; 2000-4854(GST)G; 2000-4855(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22538.en.md
-2000-4855		1146491 Ontario Ltd. v. The Queen	2002-05-10	en	2000-4853(GST)G; 2000-4854(GST)G; 2000-4855(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22538.en.md
-2000-4873	2003 TCC 912	Ellis Vision Incorporated v. The Queen	2003-12-09	en	2000-4873(IT)G	Gerald J. Rip	Income Tax Act	25613.en.md
-2000-4882		McCarthey v. The Queen	2001-04-04	en	2000-4882-GST-APP	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24703.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-4820		Isaza v. The Queen	2002-01-18	en	fr		2000-4820-IT-I	Alain Tardif	Income Tax Act	24371.en.md
+2000-4821		Hipson v. M.N.R.	2001-07-18	en	fr		2000-4821-EI	Jerome F. Somers	Employment Insurance Act	24309.en.md
+2000-4822	2005 TCC 67	Hexalog Ltée c. La Reine	2005-01-19	en	fr	fr	2000-4822(IT)G	Pierre R. Dussault	Income Tax Act	24494.en.md
+2000-4823		Lucyshyn v. The Queen	2001-08-20	en	fr		2000-4823-IT-I	David W. Beaubier	Income Tax Act	24810.en.md
+2000-4832		Firmani v. The Queen	2001-09-06	en	fr		2000-4832-GST-I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	24772.en.md
+2000-4846		Morris v. The Queen	2001-07-12	en	fr		2000-4846-IT-I	Terrence O'Connor	Income Tax Act	24313.en.md
+2000-4846	2003 TCC 337	Morris v. The Queen	2003-05-14	en	fr		2000-4846(IT)I	Eric A. Bowie	Income Tax Act	25065.en.md
+2000-4852		Cober v. The Queen	2001-05-15	en	fr		2000-4852-IT-I	Donald G.H. Bowman	Income Tax Act	24441.en.md
+2000-4853		1146491 Ontario Ltd. v. The Queen	2002-05-10	en	fr		2000-4853(GST)G; 2000-4854(GST)G; 2000-4855(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22538.en.md
+2000-4854		1146491 Ontario Ltd. v. The Queen	2002-05-10	en	fr		2000-4853(GST)G; 2000-4854(GST)G; 2000-4855(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22538.en.md
+2000-4855		1146491 Ontario Ltd. v. The Queen	2002-05-10	en	fr		2000-4853(GST)G; 2000-4854(GST)G; 2000-4855(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22538.en.md
+2000-4873	2003 TCC 912	Ellis Vision Incorporated v. The Queen	2003-12-09	en	fr		2000-4873(IT)G	Gerald J. Rip	Income Tax Act	25613.en.md
+2000-4882		McCarthey v. The Queen	2001-04-04	en	fr		2000-4882-GST-APP	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	24703.en.md

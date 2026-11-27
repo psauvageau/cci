@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-3201	2014 TCC 25	Dhillon v. The Queen	2014-01-23	en	2013-2826(IT)I; 2013-3201(IT)I	Valerie A. Miller	Income Tax Act	66564.en.md
-2013-3203	2014 TCC 153	Mills v. The Queen	2014-05-21	en	2013-3203(IT)I	Rommel G. Masse	Income Tax Act	71802.en.md
-2013-3231	2016 TCC 17	Université Laval v. The Queen	2016-01-20	en	2013-3231(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	127733.en.md
-2013-3259	2023 TCC 52	O'Hagan v. The King	2023-05-05	en	2013-3259(IT)I	Bruce Russell	Income Tax Act	521083.en.md
-2013-3290	2014 TCC 79	Sahibi v. The Queen	2014-03-11	en	2013-3290(GST)APP	Kathleen T. Lyons	Part IX of the Excise Tax Act (GST)	67219.en.md
-2013-3292	2015 TCC 328	Romanza Soins Capillaires et Corporels Inc. v. M.N.R.	2015-12-15	en	2013-3292(EI)	Patrick J. Boyle	Employment Insurance Act	127186.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-3201	2014 TCC 25	Dhillon v. The Queen	2014-01-23	en	fr		2013-2826(IT)I; 2013-3201(IT)I	Valerie A. Miller	Income Tax Act	66564.en.md
+2013-3203	2014 TCC 153	Mills v. The Queen	2014-05-21	en	fr		2013-3203(IT)I	Rommel G. Masse	Income Tax Act	71802.en.md
+2013-3231	2016 TCC 17	Université Laval v. The Queen	2016-01-20	en	fr	fr	2013-3231(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	127733.en.md
+2013-3259	2023 TCC 52	O'Hagan v. The King	2023-05-05	en	fr		2013-3259(IT)I	Bruce Russell	Income Tax Act	521083.en.md
+2013-3290	2014 TCC 79	Sahibi v. The Queen	2014-03-11	en	fr		2013-3290(GST)APP	Kathleen T. Lyons	Part IX of the Excise Tax Act (GST)	67219.en.md
+2013-3292	2015 TCC 328	Romanza Soins Capillaires et Corporels Inc. v. M.N.R.	2015-12-15	en	fr		2013-3292(EI)	Patrick J. Boyle	Employment Insurance Act	127186.en.md

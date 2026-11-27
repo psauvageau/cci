@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-528	2007 TCC 321	Nuytten v. The Queen	2007-02-26	en	2005-528(IT)G	Pierre Archambault	Income Tax Act	27785.en.md
-2005-529	2006 TCC 514	Blouin c. La Reine	2006-10-23	en	2005-529(IT)G	Paul Bédard	Income Tax Act	27329.en.md
-2005-537	2005 TCC 512	Morin c. La Reine	2005-08-26	en	2005-537(IT)I	Alain Tardif	Income Tax Act	25129.en.md
-2005-538	2005 TCC 643	Ross v. The Queen	2005-10-03	en	2005-538(IT)I	Leslie M. Little	Income Tax Act	27047.en.md
-2005-563	2005 TCC 816	Wilson v. The Queen	2005-12-23	en	2005-563(IT)I	Terrence O'Connor	Income Tax Act	27755.en.md
-2005-579	2005 TCC 394	Caron v. M.N.R.	2005-06-17	en	2005-579(EI)	Alain Tardif	Employment Insurance Act	27535.en.md
-2005-580	2005 TCC 628	3588718 Canada Inc. v. M.N.R.	2005-10-04	en	2005-580(EI)	Sylvio J. Savoie	Employment Insurance Act	27031.en.md
-2005-585	2008 TCC 292	Janzen v. The Queen	2008-05-13	en	2005-585(IT)G	Valerie A. Miller	Income Tax Act	28689.en.md
-2005-591	2005 TCC 700	Harris v. M.N.R.	2005-10-27	en	2005-591(EI)	William E. MacLatchy	Canada Pension Plan	26557.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-528	2007 TCC 321	Nuytten v. The Queen	2007-02-26	en	fr		2005-528(IT)G	Pierre Archambault	Income Tax Act	27785.en.md
+2005-529	2006 TCC 514	Blouin c. La Reine	2006-10-23	en	fr	fr	2005-529(IT)G	Paul Bédard	Income Tax Act	27329.en.md
+2005-537	2005 TCC 512	Morin c. La Reine	2005-08-26	en	fr	fr	2005-537(IT)I	Alain Tardif	Income Tax Act	25129.en.md
+2005-538	2005 TCC 643	Ross v. The Queen	2005-10-03	en	fr		2005-538(IT)I	Leslie M. Little	Income Tax Act	27047.en.md
+2005-563	2005 TCC 816	Wilson v. The Queen	2005-12-23	en	fr		2005-563(IT)I	Terrence O'Connor	Income Tax Act	27755.en.md
+2005-579	2005 TCC 394	Caron v. M.N.R.	2005-06-17	en	fr	fr	2005-579(EI)	Alain Tardif	Employment Insurance Act	27535.en.md
+2005-580	2005 TCC 628	3588718 Canada Inc. v. M.N.R.	2005-10-04	en	fr	fr	2005-580(EI)	Sylvio J. Savoie	Employment Insurance Act	27031.en.md
+2005-585	2008 TCC 292	Janzen v. The Queen	2008-05-13	en	fr		2005-585(IT)G	Valerie A. Miller	Income Tax Act	28689.en.md
+2005-591	2005 TCC 700	Harris v. M.N.R.	2005-10-27	en	fr		2005-591(EI)	William E. MacLatchy	Canada Pension Plan	26557.en.md

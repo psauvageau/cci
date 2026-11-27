@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-1208	2006 TCC 552	Rousseau c. La Reine	2006-05-05	en	2005-1208(IT)I	Brent Paris	Income Tax Act	27346.en.md
-2005-1210	2006 TCC 405	Thériault v. The Queen	2006-07-20	en	2005-1210(IT)I	Alain Tardif	Income Tax Act	22802.en.md
-2005-1224	2005 TCC 724	Simard v. The Queen	2005-11-22	en	2005-1224(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27557.en.md
-2005-1232	2008 TCC 128	Miotto v. The Queen	2008-03-06	en	2005-1232(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	28566.en.md
-2005-1235	2007 TCC 37	Chartier and Nadeau v. The Queen	2007-04-18	en	2005-1235(IT)G	Alain Tardif	Income Tax Act	27142.en.md
-2005-1239	2005 TCC 575	Desbiens c. M.R.N.	2005-09-06	en	2005-1239(EI)	Alain Tardif	Employment Insurance Act	26775.en.md
-2005-1240	2006 TCC 226	Roy v. The Queen	2006-05-02	en	2005-1240(IT)I	Pierre R. Dussault	Income Tax Act	25078.en.md
-2005-1243	2008 TCC 464	Dolbec v. The Queen	2008-08-12	en	2005-1243(IT)G	Réal Favreau	Income Tax Act	28828.en.md
-2005-1246	2008 TCC 242	Leblanc v. The Queen	2008-05-09	en	2005-1246(IT)G	Alain Tardif	Income Tax Act	28695.en.md
-2005-1261	2006 TCC 502	Morris v. The Queen	2006-09-15	en	2005-1261(IT)I	Donald G.H. Bowman	Income Tax Act	27623.en.md
-2005-1262	2006 TCC 32	Mansour v. M.N.R.	2006-02-09	en	2005-1262(EI)	Sylvio J. Savoie	Employment Insurance Act	27145.en.md
-2005-1278	2005 TCC 732	LeBlanc v. The Queen	2008-03-20	en	2005-1278(IT)I	Alain Tardif	Income Tax Act	27076.en.md
-2005-1290	2006 TCC 489	2158-3331 Québec inc. faisant affaire sous La Maison du Pêcheur c. M.R.N.	2006-08-10	en	2005-1290(EI)	Alain Tardif	Employment Insurance Act	27760.en.md
-2005-1297	2006 TCC 215	Truckbase Corporation v. The Queen	2006-03-31	en	2005-1297(IT)I	Cameron Hugh McArthur	Income Tax Act	27291.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-1208	2006 TCC 552	Rousseau c. La Reine	2006-05-05	en	fr	fr	2005-1208(IT)I	Brent Paris	Income Tax Act	27346.en.md
+2005-1210	2006 TCC 405	Thériault v. The Queen	2006-07-20	en	fr		2005-1210(IT)I	Alain Tardif	Income Tax Act	22802.en.md
+2005-1224	2005 TCC 724	Simard v. The Queen	2005-11-22	en	fr	fr	2005-1224(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27557.en.md
+2005-1232	2008 TCC 128	Miotto v. The Queen	2008-03-06	en	fr		2005-1232(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	28566.en.md
+2005-1235	2007 TCC 37	Chartier and Nadeau v. The Queen	2007-04-18	en	fr	fr	2005-1235(IT)G	Alain Tardif	Income Tax Act	27142.en.md
+2005-1239	2005 TCC 575	Desbiens c. M.R.N.	2005-09-06	en	fr	fr	2005-1239(EI)	Alain Tardif	Employment Insurance Act	26775.en.md
+2005-1240	2006 TCC 226	Roy v. The Queen	2006-05-02	en	fr		2005-1240(IT)I	Pierre R. Dussault	Income Tax Act	25078.en.md
+2005-1243	2008 TCC 464	Dolbec v. The Queen	2008-08-12	en	fr	fr	2005-1243(IT)G	Réal Favreau	Income Tax Act	28828.en.md
+2005-1246	2008 TCC 242	Leblanc v. The Queen	2008-05-09	en	fr	fr	2005-1246(IT)G	Alain Tardif	Income Tax Act	28695.en.md
+2005-1261	2006 TCC 502	Morris v. The Queen	2006-09-15	en	fr		2005-1261(IT)I	Donald G.H. Bowman	Income Tax Act	27623.en.md
+2005-1262	2006 TCC 32	Mansour v. M.N.R.	2006-02-09	en	fr		2005-1262(EI)	Sylvio J. Savoie	Employment Insurance Act	27145.en.md
+2005-1278	2005 TCC 732	LeBlanc v. The Queen	2008-03-20	en	fr	fr	2005-1278(IT)I	Alain Tardif	Income Tax Act	27076.en.md
+2005-1290	2006 TCC 489	2158-3331 Québec inc. faisant affaire sous La Maison du Pêcheur c. M.R.N.	2006-08-10	en	fr	fr	2005-1290(EI)	Alain Tardif	Employment Insurance Act	27760.en.md
+2005-1297	2006 TCC 215	Truckbase Corporation v. The Queen	2006-03-31	en	fr		2005-1297(IT)I	Cameron Hugh McArthur	Income Tax Act	27291.en.md

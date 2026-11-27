@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-4517	2019 TCC 8	Poirier v. The Queen	2019-01-14	en	2016-4517(GST)G	Guy R. Smith	Part IX of the Excise Tax Act (GST)	361235.en.md
-2016-4526	2017 TCC 129	Marples v. The Queen	2017-07-06	en	2016-4526(IT)G	Patrick J. Boyle	Income Tax Act	232841.en.md
-2016-4530	2020 TCC 100	Tremblay v. The Queen	2020-10-05	en	2016-4530(IT)G	Sylvain Ouimet	Income Tax Act	486478.en.md
-2016-4544	2018 TCC 83	HLB Smith Holdings Limited v. The Queen	2018-04-30	en	2016-2885(IT)G; 2016-4104(IT)G; 2016-4544(IT)G; 2016-4568(IT)G	Steven K. D'Arcy	Income Tax Act	309700.en.md
-2016-4561	2017 TCC 198	Horseman v. The Queen	2017-09-29	en	2016-4561(GST)APP	Bruce Russell	Part IX of the Excise Tax Act (GST)	235710.en.md
-2016-4568	2018 TCC 83	HLB Smith Holdings Limited v. The Queen	2018-04-30	en	2016-2885(IT)G; 2016-4104(IT)G; 2016-4544(IT)G; 2016-4568(IT)G	Steven K. D'Arcy	Income Tax Act	309700.en.md
-2016-4571	2026 TCC 33	Patel v. The King	2026-02-17	en	2016-4571(IT)G; 2016-4750(IT)G	Joanna Hill	Income Tax Act	521584.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-4517	2019 TCC 8	Poirier v. The Queen	2019-01-14	en	fr		2016-4517(GST)G	Guy R. Smith	Part IX of the Excise Tax Act (GST)	361235.en.md
+2016-4526	2017 TCC 129	Marples v. The Queen	2017-07-06	en	fr		2016-4526(IT)G	Patrick J. Boyle	Income Tax Act	232841.en.md
+2016-4530	2020 TCC 100	Tremblay v. The Queen	2020-10-05	en	fr	fr	2016-4530(IT)G	Sylvain Ouimet	Income Tax Act	486478.en.md
+2016-4544	2018 TCC 83	HLB Smith Holdings Limited v. The Queen	2018-04-30	en	fr		2016-2885(IT)G; 2016-4104(IT)G; 2016-4544(IT)G; 2016-4568(IT)G	Steven K. D'Arcy	Income Tax Act	309700.en.md
+2016-4561	2017 TCC 198	Horseman v. The Queen	2017-09-29	en	fr		2016-4561(GST)APP	Bruce Russell	Part IX of the Excise Tax Act (GST)	235710.en.md
+2016-4568	2018 TCC 83	HLB Smith Holdings Limited v. The Queen	2018-04-30	en	fr		2016-2885(IT)G; 2016-4104(IT)G; 2016-4544(IT)G; 2016-4568(IT)G	Steven K. D'Arcy	Income Tax Act	309700.en.md
+2016-4571	2026 TCC 33	Patel v. The King	2026-02-17	en			2016-4571(IT)G; 2016-4750(IT)G	Joanna Hill	Income Tax Act	521584.en.md

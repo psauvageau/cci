@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-4001	2013 TCC 338	Casa Blanca Homes Ltd. v. The Queen	2013-10-25	en	2011-4001(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	64470.en.md
-2011-4013	2015 TCC 210	Suncor Energy Inc. v. The Queen	2015-11-16	en	2011-4013(IT)G	Eugene P. Rossiter	Income Tax Act	111537.en.md
-2011-4027	2012 TCC 414	Priftis v. The Queen	2012-12-05	en	2011-4027(IT)I	François M. Angers	Income Tax Act	31035.en.md
-2011-4032	2013 TCC 22	Stinson v. The Queen	2013-01-18	en	2011-4032(IT)I	Judith Woods	Income Tax Act	31063.en.md
-2011-4061	2013 TCC 385	Salari Kamangar v. The Queen	2013-11-26	en	2011-4061(IT)	Valerie A. Miller	Income Tax Act	65038.en.md
-2011-4062	2013 TCC 34	Abdulnour v. The Queen	2013-02-01	en	2011-4062(GST)I; 2011-4067GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	31080.en.md
-2011-4067	2013 TCC 34	Abdulnour v. The Queen	2013-02-01	en	2011-4062(GST)I; 2011-4067GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	31080.en.md
-2011-4074	2013 TCC 255	Kérouac v. The Queen	2013-08-15	en	2011-4074(IT)G	Gaston Jorré	Income Tax Act	31269.en.md
-2011-4075	2015 TCC 17	Solutions MindReady R&D Inc. v. The Queen	2015-01-21	en	2011-4075(IT)G	Réal Favreau	Income Tax Act	100619.en.md
-2011-4095	2017 TCC 246	Kim v. The Queen	2017-12-07	en	2011-4095(IT)G; 2012-4057(IT)G	Guy R. Smith	Income Tax Act	303972.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-4001	2013 TCC 338	Casa Blanca Homes Ltd. v. The Queen	2013-10-25	en	fr		2011-4001(GST)I	Robert James Hogan	Part IX of the Excise Tax Act (GST)	64470.en.md
+2011-4013	2015 TCC 210	Suncor Energy Inc. v. The Queen	2015-11-16	en	fr		2011-4013(IT)G	Eugene P. Rossiter	Income Tax Act	111537.en.md
+2011-4027	2012 TCC 414	Priftis v. The Queen	2012-12-05	en	fr		2011-4027(IT)I	François M. Angers	Income Tax Act	31035.en.md
+2011-4032	2013 TCC 22	Stinson v. The Queen	2013-01-18	en	fr		2011-4032(IT)I	Judith Woods	Income Tax Act	31063.en.md
+2011-4061	2013 TCC 385	Salari Kamangar v. The Queen	2013-11-26	en	fr		2011-4061(IT)	Valerie A. Miller	Income Tax Act	65038.en.md
+2011-4062	2013 TCC 34	Abdulnour v. The Queen	2013-02-01	en	fr	fr	2011-4062(GST)I; 2011-4067GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	31080.en.md
+2011-4067	2013 TCC 34	Abdulnour v. The Queen	2013-02-01	en	fr	fr	2011-4062(GST)I; 2011-4067GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	31080.en.md
+2011-4074	2013 TCC 255	Kérouac v. The Queen	2013-08-15	en	fr	fr	2011-4074(IT)G	Gaston Jorré	Income Tax Act	31269.en.md
+2011-4075	2015 TCC 17	Solutions MindReady R&D Inc. v. The Queen	2015-01-21	en	fr	fr	2011-4075(IT)G	Réal Favreau	Income Tax Act	100619.en.md
+2011-4095	2017 TCC 246	Kim v. The Queen	2017-12-07	en	fr		2011-4095(IT)G; 2012-4057(IT)G	Guy R. Smith	Income Tax Act	303972.en.md

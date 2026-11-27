@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-1404		Somerville v. MNR	2001-01-25	en	2001-1404(EI)	Dwayne W. Rowe	Employment Insurance Act	25849.en.md
-2001-1410	2003 TCC 286	Bergeron c. La Reine	2003-09-19	en	2001-1410(IT)G	Alain Tardif	Income Tax Act	26778.en.md
-2001-1417	2004 TCC 70	Bacon v. M.N.R.	2004-01-21	en	2001-1417(EI)	François M. Angers	Employment Insurance Act	28310.en.md
-2001-1420	2003 TCC 680	Foley v. The Queen	2003-10-15	en	2001-1420(IT)G	David W. Beaubier	Income Tax Act	25905.en.md
-2001-1430		Nadeau c. The Queen	2002-08-14	en	2001-1430(IT)I	Pierre Archambault	Income Tax Act	24873.en.md
-2001-1433		Intria Corporation v. M.N.R.	2001-12-03	en	2001-1433-EI	Norris Weisman	Employment Insurance Act	24784.en.md
-2001-1435		Intria Corporation v. M.N.R.	2001-12-03	en	2001-1435-CPP	Norris Weisman	Canada Pension Plan	24785.en.md
-2001-1437	2007 TCC 285	Cardinal v. The Queen	2006-04-24	en	2001-1437(IT)G	Michael J. Bonner	Income Tax Act	27595.en.md
-2001-1441	2004 TCC 562	Muller v. The Queen	2004-08-13	en	2001-1441(GST)G	Ronald D. Bell	Part IX of the Excise Tax Act (GST)	25956.en.md
-2001-1450		Dion v. The Queen	2002-08-19	en	2001-1450-GST-I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	25575.en.md
-2001-1477		Christof v. The Queen	2001-12-21	en	2001-1477-IT-I	Reilley Watson	Income Tax Act	25199.en.md
-2001-1479	2004 TCC 212	Apa v. The Queen	2004-03-15	en	2001-1479(IT)G	Donald G.H. Bowman	Income Tax Act	27702.en.md
-2001-1491		Smith v. The Queen	2002-01-03	en	2001-1491-IT-I	Reilley Watson	Income Tax Act	25375.en.md
-2001-1494		Boucher v. The Queen	2002-03-06	en	2001-1494-IT-I	François M. Angers	Income Tax Act	22735.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-1404		Somerville v. MNR	2001-01-25	en	fr		2001-1404(EI)	Dwayne W. Rowe	Employment Insurance Act	25849.en.md
+2001-1410	2003 TCC 286	Bergeron c. La Reine	2003-09-19	en	fr	fr	2001-1410(IT)G	Alain Tardif	Income Tax Act	26778.en.md
+2001-1417	2004 TCC 70	Bacon v. M.N.R.	2004-01-21	en	fr	fr	2001-1417(EI)	François M. Angers	Employment Insurance Act	28310.en.md
+2001-1420	2003 TCC 680	Foley v. The Queen	2003-10-15	en	fr		2001-1420(IT)G	David W. Beaubier	Income Tax Act	25905.en.md
+2001-1430		Nadeau c. The Queen	2002-08-14	en	fr	fr	2001-1430(IT)I	Pierre Archambault	Income Tax Act	24873.en.md
+2001-1433		Intria Corporation v. M.N.R.	2001-12-03	en	fr		2001-1433-EI	Norris Weisman	Employment Insurance Act	24784.en.md
+2001-1435		Intria Corporation v. M.N.R.	2001-12-03	en	fr		2001-1435-CPP	Norris Weisman	Canada Pension Plan	24785.en.md
+2001-1437	2007 TCC 285	Cardinal v. The Queen	2006-04-24	en	fr		2001-1437(IT)G	Michael J. Bonner	Income Tax Act	27595.en.md
+2001-1441	2004 TCC 562	Muller v. The Queen	2004-08-13	en	fr		2001-1441(GST)G	Ronald D. Bell	Part IX of the Excise Tax Act (GST)	25956.en.md
+2001-1450		Dion v. The Queen	2002-08-19	en	fr	fr	2001-1450-GST-I	Pierre R. Dussault	Part IX of the Excise Tax Act (GST)	25575.en.md
+2001-1477		Christof v. The Queen	2001-12-21	en	fr		2001-1477-IT-I	Reilley Watson	Income Tax Act	25199.en.md
+2001-1479	2004 TCC 212	Apa v. The Queen	2004-03-15	en	fr		2001-1479(IT)G	Donald G.H. Bowman	Income Tax Act	27702.en.md
+2001-1491		Smith v. The Queen	2002-01-03	en	fr		2001-1491-IT-I	Reilley Watson	Income Tax Act	25375.en.md
+2001-1494		Boucher v. The Queen	2002-03-06	en	fr		2001-1494-IT-I	François M. Angers	Income Tax Act	22735.en.md

@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-421	2018 TCC 91	Metrogate Inc. v. The Queen	2018-05-11	en	2016-421(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	310269.en.md
-2016-439	2019 TCC 61	Peerenboom v. The Queen	2018-03-15	en	2016-439(IT)G	Randall S. Bocock	Income Tax Act	365827.en.md
-2016-445	2018 TCC 187	The Bank of Montreal v. The Queen	2018-09-12	en	2016-445(IT)G	David E. Graham	Income Tax Act	344337.en.md
-2016-445	2021 TCC 3	Bank of Montreal v. The Queen	2021-02-03	en	2016-445(IT)G	David E. Graham	Income Tax Act	492415.en.md
-2016-465	2017 TCC 95	Hughes v. The Queen	2017-01-20	en	2016-465(IT)I	Gaston Jorré	Income Tax Act	231583.en.md
-2016-467	2024 TCC 166	Gabriel v. The King	2024-12-19	en	2016-467(IT)G	Don R. Sommerfeldt	Income Tax Act	521374.en.md
-2016-482	2019 TCC 21	Lewin Estate v. The Queen	2019-01-30	en	2016-482(IT)G	Réal Favreau	Income Tax Act	362080.en.md
-2016-488	2016 TCC 196	Monjazeb v. M.N.R.	2016-09-13	en	2016-488(EI); 2016-489(CPP)	Campbell J. Miller	Employment Insurance Act	180248.en.md
-2016-489	2016 TCC 196	Monjazeb v. M.N.R.	2016-09-13	en	2016-488(EI); 2016-489(CPP)	Campbell J. Miller	Employment Insurance Act	180248.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-421	2018 TCC 91	Metrogate Inc. v. The Queen	2018-05-11	en	fr		2016-421(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	310269.en.md
+2016-439	2019 TCC 61	Peerenboom v. The Queen	2018-03-15	en	fr		2016-439(IT)G	Randall S. Bocock	Income Tax Act	365827.en.md
+2016-445	2018 TCC 187	The Bank of Montreal v. The Queen	2018-09-12	en	fr		2016-445(IT)G	David E. Graham	Income Tax Act	344337.en.md
+2016-445	2021 TCC 3	Bank of Montreal v. The Queen	2021-02-03	en	fr		2016-445(IT)G	David E. Graham	Income Tax Act	492415.en.md
+2016-465	2017 TCC 95	Hughes v. The Queen	2017-01-20	en	fr		2016-465(IT)I	Gaston Jorré	Income Tax Act	231583.en.md
+2016-467	2024 TCC 166	Gabriel v. The King	2024-12-19	en			2016-467(IT)G	Don R. Sommerfeldt	Income Tax Act	521374.en.md
+2016-482	2019 TCC 21	Lewin Estate v. The Queen	2019-01-30	en	fr		2016-482(IT)G	Réal Favreau	Income Tax Act	362080.en.md
+2016-488	2016 TCC 196	Monjazeb v. M.N.R.	2016-09-13	en	fr		2016-488(EI); 2016-489(CPP)	Campbell J. Miller	Employment Insurance Act	180248.en.md
+2016-489	2016 TCC 196	Monjazeb v. M.N.R.	2016-09-13	en	fr		2016-488(EI); 2016-489(CPP)	Campbell J. Miller	Employment Insurance Act	180248.en.md

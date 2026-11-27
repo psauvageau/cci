@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-200	2010 TCC 433	Lafontaine v. The Queen	2010-08-20	en	2007-200(IT)I	Wyman W. Webb	Income Tax Act	29947.en.md
-2007-206	2007 TCC 571	Spunt v. The Queen	2007-06-27	en	2007-206(IT)I	Paul Bédard	Income Tax Act	28035.en.md
-2007-207	2008 TCC 32	Dufault Hattem v. The Queen	2008-01-17	en	2007-207(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	28380.en.md
-2007-214	2009 TCC 554	9110-1568 Québec Inc. v. The Queen	2009-10-28	en	2007-214(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	29498.en.md
-2007-235	2007 TCC 570	Badia c. La Reine	2007-06-26	en	2007-235(IT)I	Paul Bédard	Income Tax Act	28036.en.md
-2007-277	2009 TCC 412	Alberta Power (2000) Ltd. v. The Queen	2009-08-21	en	2007-277(IT)G	Eugene P. Rossiter	Income Tax Act	29358.en.md
-2007-281	2008 TCC 178	Moira-Eileen Drosdovech o/p Pawsitive Veterinary Care v. M.N.R.	2008-04-01	en	2007-281(EI)	Eric A. Bowie	Employment Insurance Act	28590.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-200	2010 TCC 433	Lafontaine v. The Queen	2010-08-20	en	fr		2007-200(IT)I	Wyman W. Webb	Income Tax Act	29947.en.md
+2007-206	2007 TCC 571	Spunt v. The Queen	2007-06-27	en	fr		2007-206(IT)I	Paul Bédard	Income Tax Act	28035.en.md
+2007-207	2008 TCC 32	Dufault Hattem v. The Queen	2008-01-17	en	fr	fr	2007-207(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	28380.en.md
+2007-214	2009 TCC 554	9110-1568 Québec Inc. v. The Queen	2009-10-28	en	fr	fr	2007-214(GST)I	Paul Bédard	Part IX of the Excise Tax Act (GST)	29498.en.md
+2007-235	2007 TCC 570	Badia c. La Reine	2007-06-26	en	fr	fr	2007-235(IT)I	Paul Bédard	Income Tax Act	28036.en.md
+2007-277	2009 TCC 412	Alberta Power (2000) Ltd. v. The Queen	2009-08-21	en	fr		2007-277(IT)G	Eugene P. Rossiter	Income Tax Act	29358.en.md
+2007-281	2008 TCC 178	Moira-Eileen Drosdovech o/p Pawsitive Veterinary Care v. M.N.R.	2008-04-01	en	fr		2007-281(EI)	Eric A. Bowie	Employment Insurance Act	28590.en.md

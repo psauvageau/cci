@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2018-2611	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
-2018-2612	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
-2018-2614	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
-2018-2615	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
-2018-2616	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
-2018-2619	2019 TCC 147	Mazzaferro v. The Queen	2019-07-08	en	2018-2619(IT)I	Patrick J. Boyle	Income Tax Act	418232.en.md
-2018-2659	2019 TCC 141	Moore v. The Queen	2019-06-26	en	2018-2659(IT)I	Patrick J. Boyle	Income Tax Act	417712.en.md
-2018-2670	2022 TCC 14	Halls v. The Queen	2022-04-04	en	2018-2670(IT)I; 2020-1129(GST)I	Rommel G. Masse	Income Tax Act	520899.en.md
-2018-2699	2022 TCC 137	9158-1629 Québec Inc. v. The King	2022-11-04	en	2018-2699(IT)I	Gaston Jorré	Income Tax Act	520990.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2018-2611	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	fr		2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
+2018-2612	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	fr		2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
+2018-2614	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	fr		2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
+2018-2615	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	fr		2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
+2018-2616	2020 TCC 2	Bosveld v. M.N.R.	2020-01-08	en	fr		2018-2611(CPP); 2018-2612(EI); 2018-2614(EI); 2018-2615(CPP); 2018-2616(EI)	Jean Gilles Lebel	Canada Pension Plan	459733.en.md
+2018-2619	2019 TCC 147	Mazzaferro v. The Queen	2019-07-08	en	fr		2018-2619(IT)I	Patrick J. Boyle	Income Tax Act	418232.en.md
+2018-2659	2019 TCC 141	Moore v. The Queen	2019-06-26	en	fr		2018-2659(IT)I	Patrick J. Boyle	Income Tax Act	417712.en.md
+2018-2670	2022 TCC 14	Halls v. The Queen	2022-04-04	en	fr		2018-2670(IT)I; 2020-1129(GST)I	Rommel G. Masse	Income Tax Act	520899.en.md
+2018-2699	2022 TCC 137	9158-1629 Québec Inc. v. The King	2022-11-04	en	fr	fr	2018-2699(IT)I	Gaston Jorré	Income Tax Act	520990.en.md

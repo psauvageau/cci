@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-1556	2005 TCC 601	Camp Mini-Yo-We Inc. v. The Queen	2005-09-09	en	2003-1556(GST)G	Michael J. Bonner	Part IX of the Excise Tax Act (GST)	26843.en.md
-2003-1572	2003 TCC 821	Cuffaro v. M.N.R.	2003-11-26	en	2003-1572(EI)	William E. MacLatchy	Employment Insurance Act	28160.en.md
-2003-1576	2005 TCC 269	Thompson Trailbreakers Snowmobile Club Inc. v. The Queen	2005-06-23	en	2003-1576(GST)I	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	26206.en.md
-2003-1581	2008 TCC 23	St-Fort v. The Queen	2008-01-21	en	2003-1581(IT)G	Pierre Archambault	Income Tax Act	28393.en.md
-2003-1581	2010 TCC 446	St-Fort v. The Queen	2010-08-26	en	2003-1581(IT)G; 2003-1582(IT)G	Johanne Parent	Income Tax Act	30025.en.md
-2003-1582	2010 TCC 446	St-Fort v. The Queen	2010-08-26	en	2003-1581(IT)G; 2003-1582(IT)G	Johanne Parent	Income Tax Act	30025.en.md
-2003-1585	2003 TCC 671	Leidal v. The Queen	2003-09-15	en	2003-1585(IT)I	Donald G.H. Bowman	Income Tax Act	25173.en.md
-2003-1589	2004 TCC 484	Mitchell v. The Queen	2004-06-30	en	2003-1589(IT)I	Gerald J. Rip	Income Tax Act	26238.en.md
-2003-1595	2004 TCC 36	R 171 Enterprises Ltd. v. The Queen	2004-06-10	en	2003-1595(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	26801.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-1556	2005 TCC 601	Camp Mini-Yo-We Inc. v. The Queen	2005-09-09	en	fr		2003-1556(GST)G	Michael J. Bonner	Part IX of the Excise Tax Act (GST)	26843.en.md
+2003-1572	2003 TCC 821	Cuffaro v. M.N.R.	2003-11-26	en	fr		2003-1572(EI)	William E. MacLatchy	Employment Insurance Act	28160.en.md
+2003-1576	2005 TCC 269	Thompson Trailbreakers Snowmobile Club Inc. v. The Queen	2005-06-23	en	fr		2003-1576(GST)I	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	26206.en.md
+2003-1581	2008 TCC 23	St-Fort v. The Queen	2008-01-21	en	fr	fr	2003-1581(IT)G	Pierre Archambault	Income Tax Act	28393.en.md
+2003-1581	2010 TCC 446	St-Fort v. The Queen	2010-08-26	en	fr	fr	2003-1581(IT)G; 2003-1582(IT)G	Johanne Parent	Income Tax Act	30025.en.md
+2003-1582	2010 TCC 446	St-Fort v. The Queen	2010-08-26	en	fr	fr	2003-1581(IT)G; 2003-1582(IT)G	Johanne Parent	Income Tax Act	30025.en.md
+2003-1585	2003 TCC 671	Leidal v. The Queen	2003-09-15	en	fr		2003-1585(IT)I	Donald G.H. Bowman	Income Tax Act	25173.en.md
+2003-1589	2004 TCC 484	Mitchell v. The Queen	2004-06-30	en	fr		2003-1589(IT)I	Gerald J. Rip	Income Tax Act	26238.en.md
+2003-1595	2004 TCC 36	R 171 Enterprises Ltd. v. The Queen	2004-06-10	en	fr		2003-1595(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	26801.en.md

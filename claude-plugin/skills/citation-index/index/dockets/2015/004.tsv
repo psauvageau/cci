@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-406	2016 TCC 155	Blackwell v. The Queen	2016-06-20	en	2015-406(IT)I	Patrick J. Boyle	Income Tax Act	145576.en.md
-2015-413	2016 TCC 136	Bauer v. The Queen	2016-05-31	en	2015-413(IT)G	Kathleen T. Lyons	Income Tax Act	144654.en.md
-2015-435	2017 TCC 19	Fiducie financière Lapierre v. The Queen	2017-01-27	en	2015-435(IT)I; 2015-450(IT)G; 2015‑453(IT)I	Lucie Lamarre	Income Tax Act	218434.en.md
-2015-450	2017 TCC 19	Fiducie financière Lapierre v. The Queen	2017-01-27	en	2015-435(IT)I; 2015-450(IT)G; 2015‑453(IT)I	Lucie Lamarre	Income Tax Act	218434.en.md
-2015-453	2017 TCC 19	Fiducie financière Lapierre v. The Queen	2017-01-27	en	2015-435(IT)I; 2015-450(IT)G; 2015‑453(IT)I	Lucie Lamarre	Income Tax Act	218434.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-406	2016 TCC 155	Blackwell v. The Queen	2016-06-20	en	fr		2015-406(IT)I	Patrick J. Boyle	Income Tax Act	145576.en.md
+2015-413	2016 TCC 136	Bauer v. The Queen	2016-05-31	en	fr		2015-413(IT)G	Kathleen T. Lyons	Income Tax Act	144654.en.md
+2015-435	2017 TCC 19	Fiducie financière Lapierre v. The Queen	2017-01-27	en	fr	fr	2015-435(IT)I; 2015-450(IT)G; 2015‑453(IT)I	Lucie Lamarre	Income Tax Act	218434.en.md
+2015-450	2017 TCC 19	Fiducie financière Lapierre v. The Queen	2017-01-27	en	fr	fr	2015-435(IT)I; 2015-450(IT)G; 2015‑453(IT)I	Lucie Lamarre	Income Tax Act	218434.en.md
+2015-453	2017 TCC 19	Fiducie financière Lapierre v. The Queen	2017-01-27	en	fr	fr	2015-435(IT)I; 2015-450(IT)G; 2015‑453(IT)I	Lucie Lamarre	Income Tax Act	218434.en.md

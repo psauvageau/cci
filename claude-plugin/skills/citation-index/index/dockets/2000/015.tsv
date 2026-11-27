@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-1500		Atallah v. The Queen	2002-10-16	en	2000-1500(IT)I; 2000-1501(IT)I	Alban Garon	Income Tax Act	24847.en.md
-2000-1501		Atallah v. The Queen	2002-10-16	en	2000-1500(IT)I; 2000-1501(IT)I	Alban Garon	Income Tax Act	24847.en.md
-2000-1502		Marhraoui v. The Queen	2001-05-09	en	2000-1502-IT-I	Louise Lamarre Proulx	Income Tax Act	22734.en.md
-2000-1513		Barber v. The Queen	2001-02-06	en	2000-1513-IT-I	Theodore E. Margeson	Income Tax Act	24764.en.md
-2000-1537		Chaban v. The Queen	2001-10-19	en	2000-1537-IT-G	Campbell J. Miller	Income Tax Act	24818.en.md
-2000-1538		McCrimmon Holdings Ltd. v. M.N.R.	2000-11-24	en	2000-1538-EI; 2000-1540-CPP	Dwayne W. Rowe	Employment Insurance Act	24649.en.md
-2000-1540		McCrimmon Holdings Ltd. v. M.N.R.	2000-11-24	en	2000-1538-EI; 2000-1540-CPP	Dwayne W. Rowe	Employment Insurance Act	24649.en.md
-2000-1562		Robertson v. The Queen	2002-01-24	en	2000-1562(GST)G	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	22588.en.md
-2000-1567		Henderson v. The Queen	2000-11-17	en	2000-1567-GST-I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	23373.en.md
-2000-1594		Lau v. The Queen	2002-11-25	en	2000-1594(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22730.en.md
-2000-1594	2003 TCC 74	Lau v. The Queen	2003-01-21	en	2000-1594(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26173.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-1500		Atallah v. The Queen	2002-10-16	en	fr	fr	2000-1500(IT)I; 2000-1501(IT)I	Alban Garon	Income Tax Act	24847.en.md
+2000-1501		Atallah v. The Queen	2002-10-16	en	fr	fr	2000-1500(IT)I; 2000-1501(IT)I	Alban Garon	Income Tax Act	24847.en.md
+2000-1502		Marhraoui v. The Queen	2001-05-09	en	fr		2000-1502-IT-I	Louise Lamarre Proulx	Income Tax Act	22734.en.md
+2000-1513		Barber v. The Queen	2001-02-06	en	fr		2000-1513-IT-I	Theodore E. Margeson	Income Tax Act	24764.en.md
+2000-1537		Chaban v. The Queen	2001-10-19	en	fr		2000-1537-IT-G	Campbell J. Miller	Income Tax Act	24818.en.md
+2000-1538		McCrimmon Holdings Ltd. v. M.N.R.	2000-11-24	en	fr		2000-1538-EI; 2000-1540-CPP	Dwayne W. Rowe	Employment Insurance Act	24649.en.md
+2000-1540		McCrimmon Holdings Ltd. v. M.N.R.	2000-11-24	en	fr		2000-1538-EI; 2000-1540-CPP	Dwayne W. Rowe	Employment Insurance Act	24649.en.md
+2000-1562		Robertson v. The Queen	2002-01-24	en	fr		2000-1562(GST)G	Theodore E. Margeson	Part IX of the Excise Tax Act (GST)	22588.en.md
+2000-1567		Henderson v. The Queen	2000-11-17	en	fr		2000-1567-GST-I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	23373.en.md
+2000-1594		Lau v. The Queen	2002-11-25	en	fr		2000-1594(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	22730.en.md
+2000-1594	2003 TCC 74	Lau v. The Queen	2003-01-21	en	fr		2000-1594(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	26173.en.md

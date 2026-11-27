@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-2606	2007 TCC 740	Loh v. The Queen	2007-09-28	en	2006-2606(IT)I	Patrick J. Boyle	Income Tax Act	28314.en.md
-2006-2629	2008 TCC 638	Scott-Trask v. The Queen	2008-10-03	en	2006-2629(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	28978.en.md
-2006-2653	2009 TCC 24	Baird v. The Queen	2008-02-02	en	2006-2653(IT)G	Theodore E. Margeson	Income Tax Act	29057.en.md
-2006-2656	2008 TCC 92	Boily v. The Queen	2008-02-22	en	2006-2656(IT)G	Alain Tardif	Income Tax Act	28508.en.md
-2006-2657	2007 TCC 492	Vigeant v. The Queen	2007-06-26	en	2006-2657(IT)I	Paul Bédard	Income Tax Act	27975.en.md
-2006-2661	2008 TCC 115	Pollock v. The Queen	2008-02-21	en	2006-2661(IT)G	Diane Campbell	Income Tax Act	28513.en.md
-2006-2676	2008 TCC 352	Olver v. The Queen	2008-06-11	en	2006-2676(IT)I	Eric A. Bowie	Income Tax Act	28711.en.md
-2006-2678	2007 TCC 394	Nagy v. The Queen	2007-07-03	en	2006-2678(IT)I	Donald G.H. Bowman	Income Tax Act	27753.en.md
-2006-2681	2007 TCC 183	Provi Modern Medical International Inc. v. M.N.R.	2007-04-20	en	2006-2681(EI)	Louise Lamarre Proulx	Canada Pension Plan; Employment Insurance Act	28229.en.md
-2006-2688	2008 TCC 563	Eagle Canyon Adventures v. M.N.R.	2008-10-06	en	2006-2688(EI)	Murray A. Mogan	Employment Insurance Act	28911.en.md
-2006-2691	2008 TCC 35	64728 Manitoba Ltd. O/A Better-Buy Food Supply v. M.N.R.	2008-01-16	en	2006-2691(EI)	Wyman W. Webb	Employment Insurance Act	28488.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-2606	2007 TCC 740	Loh v. The Queen	2007-09-28	en	fr		2006-2606(IT)I	Patrick J. Boyle	Income Tax Act	28314.en.md
+2006-2629	2008 TCC 638	Scott-Trask v. The Queen	2008-10-03	en	fr		2006-2629(GST)I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	28978.en.md
+2006-2653	2009 TCC 24	Baird v. The Queen	2008-02-02	en	fr		2006-2653(IT)G	Theodore E. Margeson	Income Tax Act	29057.en.md
+2006-2656	2008 TCC 92	Boily v. The Queen	2008-02-22	en	fr	fr	2006-2656(IT)G	Alain Tardif	Income Tax Act	28508.en.md
+2006-2657	2007 TCC 492	Vigeant v. The Queen	2007-06-26	en	fr	fr	2006-2657(IT)I	Paul Bédard	Income Tax Act	27975.en.md
+2006-2661	2008 TCC 115	Pollock v. The Queen	2008-02-21	en	fr		2006-2661(IT)G	Diane Campbell	Income Tax Act	28513.en.md
+2006-2676	2008 TCC 352	Olver v. The Queen	2008-06-11	en	fr		2006-2676(IT)I	Eric A. Bowie	Income Tax Act	28711.en.md
+2006-2678	2007 TCC 394	Nagy v. The Queen	2007-07-03	en	fr		2006-2678(IT)I	Donald G.H. Bowman	Income Tax Act	27753.en.md
+2006-2681	2007 TCC 183	Provi Modern Medical International Inc. v. M.N.R.	2007-04-20	en	fr	fr	2006-2681(EI)	Louise Lamarre Proulx	Canada Pension Plan; Employment Insurance Act	28229.en.md
+2006-2688	2008 TCC 563	Eagle Canyon Adventures v. M.N.R.	2008-10-06	en	fr		2006-2688(EI)	Murray A. Mogan	Employment Insurance Act	28911.en.md
+2006-2691	2008 TCC 35	64728 Manitoba Ltd. O/A Better-Buy Food Supply v. M.N.R.	2008-01-16	en	fr		2006-2691(EI)	Wyman W. Webb	Employment Insurance Act	28488.en.md

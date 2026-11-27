@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-2201	2007 TCC 345	Cloutier-Hunt v. The Queen	2007-06-14	en	2006-2201(IT)I	Wyman W. Webb	Income Tax Act	27717.en.md
-2006-2206	2007 TCC 337	Chichkov v. The Queen	2007-06-12	en	2006-2206(IT)I	Gerald J. Rip	Income Tax Act	27713.en.md
-2006-2208	2007 TCC 46	Foote v. The Queen	2007-01-23	en	2006-2208(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27480.en.md
-2006-2221	2009 TCC 66	Carroll v. The Queen	2009-02-04	en	2006-2221(IT)G	Cameron Hugh McArthur	Income Tax Act	29075.en.md
-2006-2222	2007 TCC 119	Ouahidi c. La Reine	2007-03-22	en	2006-2222(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	27683.en.md
-2006-2238	2009 TCC 641	167849 Canada Inc. v. The Queen	2010-02-16	en	2006-2238(IT)G	Gaston Jorré	Income Tax Act	29596.en.md
-2006-2241	2009 TCC 139	Langille v. The Queen	2009-03-06	en	2006-2241(IT)G	Diane Campbell	Income Tax Act	29132.en.md
-2006-2246	2009 TCC 398	Langille v. The Queen	2009-05-05	en	2006-2246(IT)G	Patrick J. Boyle	Income Tax Act	29342.en.md
-2006-2246	2009 TCC 540	Langille v. The Queen	2009-10-23	en	2006-2246(IT)G	Patrick J. Boyle	Income Tax Act	29490.en.md
-2006-2250	2007 TCC 227	Head v. The Queen	2007-05-23	en	2006-2250(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27664.en.md
-2006-2259	2008 TCC 101	Tesainer v. The Queen	2008-02-20	en	2006-2259(IT)G	Cameron Hugh McArthur	Income Tax Act	28504.en.md
-2006-2272	2007 TCC 311	Paes v. The Queen	2007-05-30	en	2006-2272(IT)I	Terrence O'Connor	Income Tax Act	27672.en.md
-2006-2283	2007 TCC 508	Olson v. The Queen	2007-09-05	en	2006-2283(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	27954.en.md
-2006-2290	2007 TCC 264	Premier Career Management Group Corp. v. M.N.R.	2007-05-18	en	2006-2290(EI)	Terrence O'Connor	Canada Pension Plan; Employment Insurance Act	28233.en.md
-2006-2297	2008 TCC 416	Cadorette v. The Queen	2008-07-18	en	2006-2297(IT)G	Réal Favreau	Income Tax Act	28779.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-2201	2007 TCC 345	Cloutier-Hunt v. The Queen	2007-06-14	en	fr		2006-2201(IT)I	Wyman W. Webb	Income Tax Act	27717.en.md
+2006-2206	2007 TCC 337	Chichkov v. The Queen	2007-06-12	en	fr		2006-2206(IT)I	Gerald J. Rip	Income Tax Act	27713.en.md
+2006-2208	2007 TCC 46	Foote v. The Queen	2007-01-23	en	fr		2006-2208(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27480.en.md
+2006-2221	2009 TCC 66	Carroll v. The Queen	2009-02-04	en	fr		2006-2221(IT)G	Cameron Hugh McArthur	Income Tax Act	29075.en.md
+2006-2222	2007 TCC 119	Ouahidi c. La Reine	2007-03-22	en	fr	fr	2006-2222(GST)I	Réal Favreau	Part IX of the Excise Tax Act (GST)	27683.en.md
+2006-2238	2009 TCC 641	167849 Canada Inc. v. The Queen	2010-02-16	en	fr	fr	2006-2238(IT)G	Gaston Jorré	Income Tax Act	29596.en.md
+2006-2241	2009 TCC 139	Langille v. The Queen	2009-03-06	en	fr		2006-2241(IT)G	Diane Campbell	Income Tax Act	29132.en.md
+2006-2246	2009 TCC 398	Langille v. The Queen	2009-05-05	en	fr		2006-2246(IT)G	Patrick J. Boyle	Income Tax Act	29342.en.md
+2006-2246	2009 TCC 540	Langille v. The Queen	2009-10-23	en	fr		2006-2246(IT)G	Patrick J. Boyle	Income Tax Act	29490.en.md
+2006-2250	2007 TCC 227	Head v. The Queen	2007-05-23	en	fr		2006-2250(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	27664.en.md
+2006-2259	2008 TCC 101	Tesainer v. The Queen	2008-02-20	en	fr		2006-2259(IT)G	Cameron Hugh McArthur	Income Tax Act	28504.en.md
+2006-2272	2007 TCC 311	Paes v. The Queen	2007-05-30	en	fr		2006-2272(IT)I	Terrence O'Connor	Income Tax Act	27672.en.md
+2006-2283	2007 TCC 508	Olson v. The Queen	2007-09-05	en	fr		2006-2283(GST)I	Georgette Anne Sheridan	Part IX of the Excise Tax Act (GST)	27954.en.md
+2006-2290	2007 TCC 264	Premier Career Management Group Corp. v. M.N.R.	2007-05-18	en	fr		2006-2290(EI)	Terrence O'Connor	Canada Pension Plan; Employment Insurance Act	28233.en.md
+2006-2297	2008 TCC 416	Cadorette v. The Queen	2008-07-18	en	fr	fr	2006-2297(IT)G	Réal Favreau	Income Tax Act	28779.en.md

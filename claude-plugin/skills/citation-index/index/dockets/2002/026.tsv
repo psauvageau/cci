@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-2615	2004 TCC 454	Transocean Offshore Limited v. The Queen	2004-06-25	en	2002-2615(IT)G	Louise Lamarre Proulx	Income Tax Act	26905.en.md
-2002-2616	2005 TCC 383	Samson v. M.N.R.	2005-06-17	en	2002-2616(EI)	Leslie M. Little	Employment Insurance Act	23983.en.md
-2002-2632	2005 TCC 96	Leduc v. The Queen	2005-02-01	en	2002-2632(IT)G	Lucie Lamarre	Income Tax Act	26299.en.md
-2002-2638	2004 TCC 728	Chartwell Management Inc. v. The Queen	2004-11-08	en	2002-2638(IT)G	David W. Beaubier	Income Tax Act	26347.en.md
-2002-2640	2004 TCC 750	Cogema Resources Inc. v. The Queen	2004-11-09	en	2002-2640(IT)G	David W. Beaubier	Income Tax Act	28456.en.md
-2002-2644	2003 TCC 834	Jauvin v. The Queen	2003-11-14	en	2002-2644(IT)I	Alain Tardif	Income Tax Act	25504.en.md
-2002-2647		Diep v. The Queen	2003-01-15	en	2002-2647(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	22782.en.md
-2002-2647	2003 TCC 368	Diep v. The Queen	2003-05-21	en	2000-3207(IT)I; 2002-2647(GST)I	David W. Beaubier	Income Tax Act; Part IX of the Excise Tax Act (GST)	27965.en.md
-2002-2649	2004 TCC 158	Maslanka c. La Reine	2004-06-16	en	2002-2649(IT)I	Pierre Archambault	Income Tax Act	26455.en.md
-2002-2656	2005 TCC 47	1863-4725 Québec Inc. c. La Reine	2005-01-17	en	2002-2656(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	25565.en.md
-2002-2667	2004 TCC 611	Lacasse c. La Reine	2004-09-16	en	2002-2667(IT)I	Pierre R. Dussault	Income Tax Act	26331.en.md
-2002-2668	2003 TCC 816	1392644 Ontario Inc.O/A Connor Homes v. M.N.R.	2003-11-24	en	2002-2668(EI); 2002-4299(EI); 2003-825(CPP); 2003-826(CPP)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	26257.en.md
-2002-2670	2003 TCC 322	Gauthier v. M.N.R.	2003-06-04	en	2002-2670(EI)	Jerome F. Somers	Employment Insurance Act	27962.en.md
-2002-2671	2004 TCC 686	Ghaith v. The Queen	2004-10-21	en	2002-2671(IT)G	Louise Lamarre Proulx	Income Tax Act	25938.en.md
-2002-2689	2004 TCC 208	C-Mar Services (Canada) Ltd. v. M.N.R.	2004-03-09	en	2002-2689(EI)	Murray A. Mogan	Employment Insurance Act	23184.en.md
-2002-2695	2003 TCC 172	Inco Limited v. The Queen	2003-03-25	en	2002-2695(IT)G	Ronald D. Bell	Income Tax Act	25603.en.md
-2002-2695	2004 TCC 373	IncoLimited v. The Queen	2004-05-31	en	2002-2695(IT)G	Alexander A. Sarchuk	Income Tax Act	28342.en.md
-2002-2695	2004 TCC 468	Inco Limited v. The Queen	2004-10-18	en	2002-2695(IT)G	Michael J. Bonner	Income Tax Act	22843.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-2615	2004 TCC 454	Transocean Offshore Limited v. The Queen	2004-06-25	en	fr		2002-2615(IT)G	Louise Lamarre Proulx	Income Tax Act	26905.en.md
+2002-2616	2005 TCC 383	Samson v. M.N.R.	2005-06-17	en	fr		2002-2616(EI)	Leslie M. Little	Employment Insurance Act	23983.en.md
+2002-2632	2005 TCC 96	Leduc v. The Queen	2005-02-01	en	fr		2002-2632(IT)G	Lucie Lamarre	Income Tax Act	26299.en.md
+2002-2638	2004 TCC 728	Chartwell Management Inc. v. The Queen	2004-11-08	en	fr		2002-2638(IT)G	David W. Beaubier	Income Tax Act	26347.en.md
+2002-2640	2004 TCC 750	Cogema Resources Inc. v. The Queen	2004-11-09	en	fr		2002-2640(IT)G	David W. Beaubier	Income Tax Act	28456.en.md
+2002-2644	2003 TCC 834	Jauvin v. The Queen	2003-11-14	en	fr		2002-2644(IT)I	Alain Tardif	Income Tax Act	25504.en.md
+2002-2647		Diep v. The Queen	2003-01-15	en	fr		2002-2647(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	22782.en.md
+2002-2647	2003 TCC 368	Diep v. The Queen	2003-05-21	en	fr		2000-3207(IT)I; 2002-2647(GST)I	David W. Beaubier	Income Tax Act; Part IX of the Excise Tax Act (GST)	27965.en.md
+2002-2649	2004 TCC 158	Maslanka c. La Reine	2004-06-16	en	fr	fr	2002-2649(IT)I	Pierre Archambault	Income Tax Act	26455.en.md
+2002-2656	2005 TCC 47	1863-4725 Québec Inc. c. La Reine	2005-01-17	en	fr	fr	2002-2656(GST)I	François M. Angers	Part IX of the Excise Tax Act (GST)	25565.en.md
+2002-2667	2004 TCC 611	Lacasse c. La Reine	2004-09-16	en	fr	fr	2002-2667(IT)I	Pierre R. Dussault	Income Tax Act	26331.en.md
+2002-2668	2003 TCC 816	1392644 Ontario Inc.O/A Connor Homes v. M.N.R.	2003-11-24	en	fr		2002-2668(EI); 2002-4299(EI); 2003-825(CPP); 2003-826(CPP)	Cameron Hugh McArthur	Canada Pension Plan; Employment Insurance Act	26257.en.md
+2002-2670	2003 TCC 322	Gauthier v. M.N.R.	2003-06-04	en	fr	fr	2002-2670(EI)	Jerome F. Somers	Employment Insurance Act	27962.en.md
+2002-2671	2004 TCC 686	Ghaith v. The Queen	2004-10-21	en	fr		2002-2671(IT)G	Louise Lamarre Proulx	Income Tax Act	25938.en.md
+2002-2689	2004 TCC 208	C-Mar Services (Canada) Ltd. v. M.N.R.	2004-03-09	en	fr		2002-2689(EI)	Murray A. Mogan	Employment Insurance Act	23184.en.md
+2002-2695	2003 TCC 172	Inco Limited v. The Queen	2003-03-25	en	fr		2002-2695(IT)G	Ronald D. Bell	Income Tax Act	25603.en.md
+2002-2695	2004 TCC 373	IncoLimited v. The Queen	2004-05-31	en	fr		2002-2695(IT)G	Alexander A. Sarchuk	Income Tax Act	28342.en.md
+2002-2695	2004 TCC 468	Inco Limited v. The Queen	2004-10-18	en	fr		2002-2695(IT)G	Michael J. Bonner	Income Tax Act	22843.en.md

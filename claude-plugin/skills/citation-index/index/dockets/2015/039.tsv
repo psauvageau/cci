@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-3903	2019 TCC 172	Robin v. The Queen	2019-08-21	en	2015-3903(GST)G	Dominique Lafleur	Part IX of the Excise Tax Act (GST)	420545.en.md
-2015-3908	2016 TCC 215	Mpamugo v. The Queen	2016-09-28	en	2015-3908(IT)G	David E. Graham	Income Tax Act	180728.en.md
-2015-3909	2018 TCC 76	Ashworth v. The Queen	2018-04-19	en	2015-3909(IT)G	David E. Graham	Income Tax Act	309256.en.md
-2015-3927	2016 TCC 111	Yourkin v. The Queen	2016-05-03	en	2015-3927(IT)I	Patrick J. Boyle	Income Tax Act	143955.en.md
-2015-3958	2019 TCC 179	9194-2359 Québec Inc v. The Queen	2019-08-28	en	2015-3958(GST)G; 2016-2313(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	420943.en.md
-2015-3969	2017 TCC 62	Smith v. The Queen	2017-04-21	en	2015-3969(IT)I	Sylvain Ouimet	Income Tax Act	230262.en.md
-2015-3974	2022 TCC 94	Gestion ACBK Inc. v. The King	2022-09-29	en	2015-3974(IT)G	Sylvain Ouimet	Income Tax Act	521002.en.md
-2015-3982	2017 TCC 9	Westsource Group Holdings Inc. v. The Queen	2017-01-24	en	2015-3982(IT)G	Valerie A. Miller	Income Tax Act	231761.en.md
-2015-3983	2015 TCC 302	Pilgrim v. The Queen	2015-12-01	en	2015-3983(IT)APP	Don R. Sommerfeldt	Income Tax Act	126944.en.md
-2015-3994	2016 TCC 113	Ahmad v. The Queen	2016-05-03	en	2015-3994(IT)I	Patrick J. Boyle	Income Tax Act	143956.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-3903	2019 TCC 172	Robin v. The Queen	2019-08-21	en	fr	fr	2015-3903(GST)G	Dominique Lafleur	Part IX of the Excise Tax Act (GST)	420545.en.md
+2015-3908	2016 TCC 215	Mpamugo v. The Queen	2016-09-28	en	fr		2015-3908(IT)G	David E. Graham	Income Tax Act	180728.en.md
+2015-3909	2018 TCC 76	Ashworth v. The Queen	2018-04-19	en	fr		2015-3909(IT)G	David E. Graham	Income Tax Act	309256.en.md
+2015-3927	2016 TCC 111	Yourkin v. The Queen	2016-05-03	en	fr		2015-3927(IT)I	Patrick J. Boyle	Income Tax Act	143955.en.md
+2015-3958	2019 TCC 179	9194-2359 Québec Inc v. The Queen	2019-08-28	en	fr	fr	2015-3958(GST)G; 2016-2313(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	420943.en.md
+2015-3969	2017 TCC 62	Smith v. The Queen	2017-04-21	en	fr		2015-3969(IT)I	Sylvain Ouimet	Income Tax Act	230262.en.md
+2015-3974	2022 TCC 94	Gestion ACBK Inc. v. The King	2022-09-29	en	fr	fr	2015-3974(IT)G	Sylvain Ouimet	Income Tax Act	521002.en.md
+2015-3982	2017 TCC 9	Westsource Group Holdings Inc. v. The Queen	2017-01-24	en	fr		2015-3982(IT)G	Valerie A. Miller	Income Tax Act	231761.en.md
+2015-3983	2015 TCC 302	Pilgrim v. The Queen	2015-12-01	en	fr		2015-3983(IT)APP	Don R. Sommerfeldt	Income Tax Act	126944.en.md
+2015-3994	2016 TCC 113	Ahmad v. The Queen	2016-05-03	en	fr		2015-3994(IT)I	Patrick J. Boyle	Income Tax Act	143956.en.md

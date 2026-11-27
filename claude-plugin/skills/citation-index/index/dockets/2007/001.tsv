@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-114	2008 TCC 684	Ferguson-Neudorf Glass Inc v. The Queen	2008-12-19	en	2007-114(IT)G	Judith Woods	Income Tax Act	29266.en.md
-2007-131	2009 TCC 409	College Park Motor Products Ltd. v. The Queen	2008-06-26	en	2007-131(IT)G	Eric A. Bowie	Income Tax Act	29354.en.md
-2007-133	2007 TCC 668	Dow Chemical Canada Inc. v. The Queen	2007-11-01	en	2007-133(IT)G	Murray A. Mogan	Income Tax Act	28066.en.md
-2007-137	2008 TCC 609	Sanderson v. The Queen	2008-11-10	en	2007-137(IT)I	Campbell J. Miller	Income Tax Act	28960.en.md
-2007-154	2010 TCC 649	Robinson v. The Queen	2010-12-22	en	2007-154(IT)I	Dwayne W. Rowe	Income Tax Act	30143.en.md
-2007-170	2008 TCC 667	Roe v. The Queen	2008-12-05	en	2007-170(IT)I	Brent Paris	Income Tax Act	29149.en.md
-2007-196	2007 TCC 413	Labrèche c. La Reine	2007-07-18	en	2007-196(IT)I	Lucie Lamarre	Income Tax Act	27793.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-114	2008 TCC 684	Ferguson-Neudorf Glass Inc v. The Queen	2008-12-19	en	fr		2007-114(IT)G	Judith Woods	Income Tax Act	29266.en.md
+2007-131	2009 TCC 409	College Park Motor Products Ltd. v. The Queen	2008-06-26	en	fr		2007-131(IT)G	Eric A. Bowie	Income Tax Act	29354.en.md
+2007-133	2007 TCC 668	Dow Chemical Canada Inc. v. The Queen	2007-11-01	en	fr		2007-133(IT)G	Murray A. Mogan	Income Tax Act	28066.en.md
+2007-137	2008 TCC 609	Sanderson v. The Queen	2008-11-10	en	fr		2007-137(IT)I	Campbell J. Miller	Income Tax Act	28960.en.md
+2007-154	2010 TCC 649	Robinson v. The Queen	2010-12-22	en	fr		2007-154(IT)I	Dwayne W. Rowe	Income Tax Act	30143.en.md
+2007-170	2008 TCC 667	Roe v. The Queen	2008-12-05	en	fr		2007-170(IT)I	Brent Paris	Income Tax Act	29149.en.md
+2007-196	2007 TCC 413	Labrèche c. La Reine	2007-07-18	en	fr	fr	2007-196(IT)I	Lucie Lamarre	Income Tax Act	27793.en.md

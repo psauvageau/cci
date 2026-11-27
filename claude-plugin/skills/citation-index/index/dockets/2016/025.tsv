@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-2542	2017 TCC 71	Heron v. The Queen	2017-05-03	en	2016-2542(IT)G	Johanne D’Auray	Income Tax Act	230725.en.md
-2016-2556	2018 TCC 42	Hughes v. The Queen	2018-02-27	en	2016-2556(IT)I	Patrick J. Boyle	Income Tax Act	306897.en.md
-2016-2563	2017 TCC 186	Langboung v. The Queen	2017-09-22	en	2016-2563(IT)I	Bruce Russell	Income Tax Act	235317.en.md
-2016-2566	2017 TCC 232	Filiatrault v. The Queen	2017-11-22	en	2016-2566(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	301442.en.md
-2016-2580	2017 TCC 199	Zubeiru v. The Queen	2017-10-17	en	2016-2580(IT)I	Rommel G. Masse	Income Tax Act	236225.en.md
-2016-2590	2018 TCC 180	Sycheva v. The Queen	2018-08-28	en	2016-2590(IT)G; 2016-2826(IT)G	Bruce Russell	Income Tax Act	343633.en.md
-2016-2595	2017 TCC 197	Kimber v. The Queen	2017-09-28	en	2016-2595(IT)I	Bruce Russell	Income Tax Act	235607.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-2542	2017 TCC 71	Heron v. The Queen	2017-05-03	en	fr		2016-2542(IT)G	Johanne D’Auray	Income Tax Act	230725.en.md
+2016-2556	2018 TCC 42	Hughes v. The Queen	2018-02-27	en	fr		2016-2556(IT)I	Patrick J. Boyle	Income Tax Act	306897.en.md
+2016-2563	2017 TCC 186	Langboung v. The Queen	2017-09-22	en	fr		2016-2563(IT)I	Bruce Russell	Income Tax Act	235317.en.md
+2016-2566	2017 TCC 232	Filiatrault v. The Queen	2017-11-22	en	fr	fr	2016-2566(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	301442.en.md
+2016-2580	2017 TCC 199	Zubeiru v. The Queen	2017-10-17	en	fr		2016-2580(IT)I	Rommel G. Masse	Income Tax Act	236225.en.md
+2016-2590	2018 TCC 180	Sycheva v. The Queen	2018-08-28	en	fr		2016-2590(IT)G; 2016-2826(IT)G	Bruce Russell	Income Tax Act	343633.en.md
+2016-2595	2017 TCC 197	Kimber v. The Queen	2017-09-28	en	fr		2016-2595(IT)I	Bruce Russell	Income Tax Act	235607.en.md

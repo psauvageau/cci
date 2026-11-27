@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-2609	2016 TCC 160	Pirart v. The Queen	2016-06-21	en	2011-2609(IT)G	Kathleen T. Lyons	Income Tax Act	145657.en.md
-2011-2609	2016 TCC 291	Pirart v. The Queen	2016-12-20	en	2011-2609(IT)G	Kathleen T. Lyons	Income Tax Act	214326.en.md
-2011-2616	2012 TCC 316	Bruno v. The Queen	2012-09-06	en	2011-2616(IT)I	Judith Woods	Income Tax Act	30943.en.md
-2011-2622	2012 TCC 175	Baldassarra v. The Queen	2012-05-18	en	2011-2622(IT)I	Judith Woods	Income Tax Act	30806.en.md
-2011-2650	2012 TCC 81	Huang v. The Queen	2012-03-12	en	2011-2650(IT)I	Judith Woods	Income Tax Act	30743.en.md
-2011-2652	2013 TCC 287	Beauregard v. The Queen	2013-09-20	en	2011-2652(IT)I	Réal Favreau	Income Tax Act	62994.en.md
-2011-2668	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
-2011-2669	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
-2011-2681	2012 TCC 29	Jablonski v. The Queen	2012-01-20	en	2011-2681(IT)APP	Valerie A. Miller	Income Tax Act	30657.en.md
-2011-2684	2012 TCC 397	Constructions Marabella Inc. v. The Queen	2012-11-09	en	2011-2684(GST)I	Jean-Louis Batiot	Part IX of the Excise Tax Act (GST)	31020.en.md
-2011-2687	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
-2011-2688	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
-2011-2691	2012 CCI 61	Côté c. La Reine	2012-02-23	fr	2011-2691(IT)I	Gerald J. Rip	Loi de l'impôt sur le revenu	30716.fr.md
-2011-2692	2023 TCC 120	Planches murales Jenleau inc. v. The King	2023-08-17	en	2011-2692(GST)G; 2011-2695(GST)G	Guy R. Smith	Part IX of the Excise Tax Act (GST)	521143.en.md
-2011-2695	2023 TCC 120	Planches murales Jenleau inc. v. The King	2023-08-17	en	2011-2692(GST)G; 2011-2695(GST)G	Guy R. Smith	Part IX of the Excise Tax Act (GST)	521143.en.md
-2011-2697	2012 TCC 205	Chendrean v. The Queen	2012-06-08	en	2011-2697(IT)I	François M. Angers	Income Tax Act	30833.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-2609	2016 TCC 160	Pirart v. The Queen	2016-06-21	en	fr		2011-2609(IT)G	Kathleen T. Lyons	Income Tax Act	145657.en.md
+2011-2609	2016 TCC 291	Pirart v. The Queen	2016-12-20	en	fr		2011-2609(IT)G	Kathleen T. Lyons	Income Tax Act	214326.en.md
+2011-2616	2012 TCC 316	Bruno v. The Queen	2012-09-06	en	fr		2011-2616(IT)I	Judith Woods	Income Tax Act	30943.en.md
+2011-2622	2012 TCC 175	Baldassarra v. The Queen	2012-05-18	en	fr		2011-2622(IT)I	Judith Woods	Income Tax Act	30806.en.md
+2011-2650	2012 TCC 81	Huang v. The Queen	2012-03-12	en	fr		2011-2650(IT)I	Judith Woods	Income Tax Act	30743.en.md
+2011-2652	2013 TCC 287	Beauregard v. The Queen	2013-09-20	en	fr	fr	2011-2652(IT)I	Réal Favreau	Income Tax Act	62994.en.md
+2011-2668	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	fr		2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
+2011-2669	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	fr		2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
+2011-2681	2012 TCC 29	Jablonski v. The Queen	2012-01-20	en	fr		2011-2681(IT)APP	Valerie A. Miller	Income Tax Act	30657.en.md
+2011-2684	2012 TCC 397	Constructions Marabella Inc. v. The Queen	2012-11-09	en	fr	fr	2011-2684(GST)I	Jean-Louis Batiot	Part IX of the Excise Tax Act (GST)	31020.en.md
+2011-2687	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	fr		2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
+2011-2688	2015 TCC 74	Maxwell v. The Queen	2015-03-25	en	fr		2011-2668(IT)G; 2011-2669(GST)G; 2011-2687(IT)G; 2011‑2688(GST)G)	Steven K. D'Arcy	Income Tax Act	108790.en.md
+2011-2691	2012 CCI 61	Côté c. La Reine	2012-02-23	fr			2011-2691(IT)I	Gerald J. Rip	Loi de l'impôt sur le revenu	30716.fr.md
+2011-2692	2023 TCC 120	Planches murales Jenleau inc. v. The King	2023-08-17	en	fr	fr	2011-2692(GST)G; 2011-2695(GST)G	Guy R. Smith	Part IX of the Excise Tax Act (GST)	521143.en.md
+2011-2695	2023 TCC 120	Planches murales Jenleau inc. v. The King	2023-08-17	en	fr	fr	2011-2692(GST)G; 2011-2695(GST)G	Guy R. Smith	Part IX of the Excise Tax Act (GST)	521143.en.md
+2011-2697	2012 TCC 205	Chendrean v. The Queen	2012-06-08	en	fr		2011-2697(IT)I	François M. Angers	Income Tax Act	30833.en.md

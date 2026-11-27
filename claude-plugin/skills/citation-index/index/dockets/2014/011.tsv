@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-1103	2016 TCC 164	Aimurie v. The Queen	2016-07-11	en	2014-1103(IT)G	Valerie A. Miller	Income Tax Act	146054.en.md
-2014-1137	2014 TCC 311	Bekkerus v. The Queen	2014-10-20	en	2014-1137(IT)I; 2014-1489(IT)I	Randall S. Bocock	Income Tax Act	98188.en.md
-2014-1150	2016 TCC 29	Brathwaite v. The Queen	2016-02-18	en	2013-868(IT)G; 2014-1150(IT)G	Dwayne W. Rowe	Income Tax Act	135306.en.md
-2014-1159	2015 TCC 225	Great-West Life Assurance Company v. The Queen	2015-09-21	en	2013-123(GST)G; 2014-1159(GST)G	John R. Owen	Part IX of the Excise Tax Act (GST)	119970.en.md
-2014-1171	2023 TCC 3	D'Auteuil v. The King	2023-01-25	en	2014-1171(IT)G; 2014-90(IT)G	Réal Favreau	Income Tax Act	521041.en.md
-2014-1187	2016 TCC 231	Poirier v. The Queen	2016-10-14	en	2014-1187(IT)G; 2014-1188(IT)G; 2014-1818(IT)I	Johanne D’Auray	Income Tax Act	181440.en.md
-2014-1188	2016 TCC 231	Poirier v. The Queen	2016-10-14	en	2014-1187(IT)G; 2014-1188(IT)G; 2014-1818(IT)I	Johanne D’Auray	Income Tax Act	181440.en.md
-2014-1195	2015 TCC 264	Hôpital Santa-Cabrini v.. The Queen	2015-10-28	en	2014-1195(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	120722.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-1103	2016 TCC 164	Aimurie v. The Queen	2016-07-11	en	fr		2014-1103(IT)G	Valerie A. Miller	Income Tax Act	146054.en.md
+2014-1137	2014 TCC 311	Bekkerus v. The Queen	2014-10-20	en	fr		2014-1137(IT)I; 2014-1489(IT)I	Randall S. Bocock	Income Tax Act	98188.en.md
+2014-1150	2016 TCC 29	Brathwaite v. The Queen	2016-02-18	en	fr		2013-868(IT)G; 2014-1150(IT)G	Dwayne W. Rowe	Income Tax Act	135306.en.md
+2014-1159	2015 TCC 225	Great-West Life Assurance Company v. The Queen	2015-09-21	en	fr		2013-123(GST)G; 2014-1159(GST)G	John R. Owen	Part IX of the Excise Tax Act (GST)	119970.en.md
+2014-1171	2023 TCC 3	D'Auteuil v. The King	2023-01-25	en	fr	fr	2014-1171(IT)G; 2014-90(IT)G	Réal Favreau	Income Tax Act	521041.en.md
+2014-1187	2016 TCC 231	Poirier v. The Queen	2016-10-14	en	fr	fr	2014-1187(IT)G; 2014-1188(IT)G; 2014-1818(IT)I	Johanne D’Auray	Income Tax Act	181440.en.md
+2014-1188	2016 TCC 231	Poirier v. The Queen	2016-10-14	en	fr	fr	2014-1187(IT)G; 2014-1188(IT)G; 2014-1818(IT)I	Johanne D’Auray	Income Tax Act	181440.en.md
+2014-1195	2015 TCC 264	Hôpital Santa-Cabrini v.. The Queen	2015-10-28	en	fr	fr	2014-1195(GST)G	Pierre Archambault	Part IX of the Excise Tax Act (GST)	120722.en.md

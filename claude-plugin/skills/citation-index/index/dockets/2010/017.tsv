@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-1708	2010 TCC 639	Pantelidis v. The Queen	2010-12-15	en	2010-1708(IT)I	Frank J. Pizzitelli	Income Tax Act	30119.en.md
-2010-1712	2012 TCC 198	Colborne v. The Queen	2012-08-20	en	2010-1712(IT)G	François M. Angers	Income Tax Act	30928.en.md
-2010-1714	2010 TCC 524	Madhollal v. The Queen	2010-10-27	en	2010-1714(IT)I	Valerie A. Miller	Income Tax Act	30043.en.md
-2010-1715	2010 TCC 526	Taylor v. The Queen	2010-10-27	en	2010-1715(IT)I	Valerie A. Miller	Income Tax Act	30044.en.md
-2010-1719	2016 TCC 2	Lupien v. The Queen	2016-01-05	en	2010-1719(IT)G	Lucie Lamarre	Income Tax Act	127527.en.md
-2010-1728	2012 TCC 244	McDowell v. The Queen	2012-07-10	en	2010-1728(IT)G	Judith Woods	Income Tax Act	30874.en.md
-2010-1733	2012 TCC 114	SWS Communication Inc. v. The Queen	2012-04-04	en	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30985.en.md
-2010-1733	2012 TCC 377	SWS Communication Inc. v. The Queen	2012-10-25	en	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	31002.en.md
-2010-1738	2011 TCC 493	Fietz v. The Queen	2011-10-20	en	2010-1738(IT)G	Wyman W. Webb	Income Tax Act	30558.en.md
-2010-1746	2012 TCC 49	Fatima v. The Queen	2012-02-13	en	2010-1746(IT)I	Judith Woods	Income Tax Act	30699.en.md
-2010-1747	2011 TCC 169	Dierckens v. The Queen	2011-03-16	en	2010-1747(IT)I	Wyman W. Webb	Income Tax Act	30272.en.md
-2010-1756	2011 TCC 357	Hamel v. The Queen	2011-08-24	en	2010-1756(IT)G	Alain Tardif	Income Tax Act	30476.en.md
-2010-1776	2011 TCC 355	Saunders v. M.N.R.	2011-07-19	en	2010-1776(EI)	Leslie M. Little	Employment Insurance Act	30448.en.md
-2010-1799	2011 TCC 313	Zafran v. M.N.R.	2011-06-23	en	2010-1799(EI)	Georgette Anne Sheridan	Employment Insurance Act	30401.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-1708	2010 TCC 639	Pantelidis v. The Queen	2010-12-15	en	fr		2010-1708(IT)I	Frank J. Pizzitelli	Income Tax Act	30119.en.md
+2010-1712	2012 TCC 198	Colborne v. The Queen	2012-08-20	en	fr		2010-1712(IT)G	François M. Angers	Income Tax Act	30928.en.md
+2010-1714	2010 TCC 524	Madhollal v. The Queen	2010-10-27	en	fr		2010-1714(IT)I	Valerie A. Miller	Income Tax Act	30043.en.md
+2010-1715	2010 TCC 526	Taylor v. The Queen	2010-10-27	en	fr		2010-1715(IT)I	Valerie A. Miller	Income Tax Act	30044.en.md
+2010-1719	2016 TCC 2	Lupien v. The Queen	2016-01-05	en	fr	fr	2010-1719(IT)G	Lucie Lamarre	Income Tax Act	127527.en.md
+2010-1728	2012 TCC 244	McDowell v. The Queen	2012-07-10	en	fr		2010-1728(IT)G	Judith Woods	Income Tax Act	30874.en.md
+2010-1733	2012 TCC 114	SWS Communication Inc. v. The Queen	2012-04-04	en	fr		2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	30985.en.md
+2010-1733	2012 TCC 377	SWS Communication Inc. v. The Queen	2012-10-25	en	fr	fr	2009-3624(GST)G; 2009-3625(GST)G; 2010-1733(GST)G	Robert James Hogan	Part IX of the Excise Tax Act (GST)	31002.en.md
+2010-1738	2011 TCC 493	Fietz v. The Queen	2011-10-20	en	fr		2010-1738(IT)G	Wyman W. Webb	Income Tax Act	30558.en.md
+2010-1746	2012 TCC 49	Fatima v. The Queen	2012-02-13	en	fr		2010-1746(IT)I	Judith Woods	Income Tax Act	30699.en.md
+2010-1747	2011 TCC 169	Dierckens v. The Queen	2011-03-16	en	fr		2010-1747(IT)I	Wyman W. Webb	Income Tax Act	30272.en.md
+2010-1756	2011 TCC 357	Hamel v. The Queen	2011-08-24	en	fr	fr	2010-1756(IT)G	Alain Tardif	Income Tax Act	30476.en.md
+2010-1776	2011 TCC 355	Saunders v. M.N.R.	2011-07-19	en	fr		2010-1776(EI)	Leslie M. Little	Employment Insurance Act	30448.en.md
+2010-1799	2011 TCC 313	Zafran v. M.N.R.	2011-06-23	en	fr		2010-1799(EI)	Georgette Anne Sheridan	Employment Insurance Act	30401.en.md

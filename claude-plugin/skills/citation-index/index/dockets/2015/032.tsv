@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-3211	2016 TCC 193	Sistema Toronto Academy Inc. v. M.N.R.	2016-09-08	en	2015-2712(EI); 2015-2713(CPP); 2015-3211(CPP); 2015-3212(EI)	Brent Paris	Employment Insurance Act	180173.en.md
-2015-3212	2016 TCC 193	Sistema Toronto Academy Inc. v. M.N.R.	2016-09-08	en	2015-2712(EI); 2015-2713(CPP); 2015-3211(CPP); 2015-3212(EI)	Brent Paris	Employment Insurance Act	180173.en.md
-2015-3261	2023 TCC 80	John Doe v. The King	2023-05-31	en	2013-954(IT)G; 2015-3261(IT)G; 2019‑3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521111.en.md
-2015-3261	2023 TCC 92	John Doe v. The King	2023-06-21	en	2013-954(IT)G; 2015-3261(IT)G; 2019-3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521114.en.md
-2015-3261	2026 TCC 163	John Doe v. The King	2026-09-04	en	2013-954(IT)G; 2015-3261(IT)G; 2019-3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521702.en.md
-2015-3261	2026 TCC 17	John Doe v. The King	2026-01-22	en	2013-954(IT)G; 2015-3261(IT)G; 2019-3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521576.en.md
-2015-3275	2019 TCC 122	Abreo v. The Queen	2019-05-24	en	2013-3739(IT)I; 2013-4195(IT)I; 2014-2804(IT)I; 2014-379(IT)I; 2014-893(IT)I; 2015-1364(IT)I; 2015-1365(IT)I; 2015-1367(IT)I; 2015-1829(IT)I; 2015-3275(IT)I; 2015-3277(IT)I	Brent Paris	Income Tax Act	407146.en.md
-2015-3277	2019 TCC 122	Abreo v. The Queen	2019-05-24	en	2013-3739(IT)I; 2013-4195(IT)I; 2014-2804(IT)I; 2014-379(IT)I; 2014-893(IT)I; 2015-1364(IT)I; 2015-1365(IT)I; 2015-1367(IT)I; 2015-1829(IT)I; 2015-3275(IT)I; 2015-3277(IT)I	Brent Paris	Income Tax Act	407146.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-3211	2016 TCC 193	Sistema Toronto Academy Inc. v. M.N.R.	2016-09-08	en	fr		2015-2712(EI); 2015-2713(CPP); 2015-3211(CPP); 2015-3212(EI)	Brent Paris	Employment Insurance Act	180173.en.md
+2015-3212	2016 TCC 193	Sistema Toronto Academy Inc. v. M.N.R.	2016-09-08	en	fr		2015-2712(EI); 2015-2713(CPP); 2015-3211(CPP); 2015-3212(EI)	Brent Paris	Employment Insurance Act	180173.en.md
+2015-3261	2023 TCC 80	John Doe v. The King	2023-05-31	en	fr		2013-954(IT)G; 2015-3261(IT)G; 2019‑3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521111.en.md
+2015-3261	2023 TCC 92	John Doe v. The King	2023-06-21	en	fr		2013-954(IT)G; 2015-3261(IT)G; 2019-3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521114.en.md
+2015-3261	2026 TCC 163	John Doe v. The King	2026-09-04	en			2013-954(IT)G; 2015-3261(IT)G; 2019-3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521702.en.md
+2015-3261	2026 TCC 17	John Doe v. The King	2026-01-22	en			2013-954(IT)G; 2015-3261(IT)G; 2019-3239(IT)G; 2019-4191(IT)G	Sylvain Ouimet	Income Tax Act	521576.en.md
+2015-3275	2019 TCC 122	Abreo v. The Queen	2019-05-24	en	fr		2013-3739(IT)I; 2013-4195(IT)I; 2014-2804(IT)I; 2014-379(IT)I; 2014-893(IT)I; 2015-1364(IT)I; 2015-1365(IT)I; 2015-1367(IT)I; 2015-1829(IT)I; 2015-3275(IT)I; 2015-3277(IT)I	Brent Paris	Income Tax Act	407146.en.md
+2015-3277	2019 TCC 122	Abreo v. The Queen	2019-05-24	en	fr		2013-3739(IT)I; 2013-4195(IT)I; 2014-2804(IT)I; 2014-379(IT)I; 2014-893(IT)I; 2015-1364(IT)I; 2015-1365(IT)I; 2015-1367(IT)I; 2015-1829(IT)I; 2015-3275(IT)I; 2015-3277(IT)I	Brent Paris	Income Tax Act	407146.en.md

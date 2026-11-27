@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-3100	2007 TCC 680	Milkowski v. The Queen	2007-07-25	en	2006-3100(IT)I	Campbell J. Miller	Income Tax Act	28092.en.md
-2006-3130	2007 TCC 184	Tremblay v. M.N.R.	2007-04-23	en	2006-3130(EI)APP	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28226.en.md
-2006-3131	2007 TCC 614	Numa Technologies Corporation v. M.N.R.	2007-10-15	en	2006-3131(EI)	David W. Beaubier	Employment Insurance Act; Old Age Security Act	28282.en.md
-2006-3135	2007 TCC 418	Tuck v. The Queen	2007-03-26	en	2006-3135(IT)I	Georgette Anne Sheridan	Income Tax Act	27806.en.md
-2006-3151	2007 TCC 589	Kaviar International Inc. et al v. M.N.R.	2007-10-09	en	2006-3151(EI)	Réal Favreau	Employment Insurance Act	28280.en.md
-2006-3169	2008 TCC 11	Chevalier v. The Queen	2008-01-07	en	2006-3169(IT)I	Paul Bédard	Income Tax Act	28360.en.md
-2006-3172	2007 TCC 363	Donnelly v. The Queen	2007-06-18	en	2006-3172(IT)I	Terrence O'Connor	Income Tax Act	27729.en.md
-2006-3176	2007 TCC 611	Neathly v. The Queen	2007-08-13	en	2006-3176(IT)I	Valerie A. Miller	Income Tax Act	28093.en.md
-2006-3177	2008 TCC 485	Hazan v. The Queen	2008-08-29	en	2006-3177(IT)G	Lucie Lamarre	Income Tax Act	29006.en.md
-2006-3182	2007 TCC 626	Laverdière v. M.N.R.	2007-10-26	en	2006-3182(EI)	Réal Favreau	Employment Insurance Act	28785.en.md
-2006-3193	2007 TCC 533	Van de Velde v. The Queen	2007-09-06	en	2006-3193(IT)I	Valerie A. Miller	Income Tax Act	28394.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-3100	2007 TCC 680	Milkowski v. The Queen	2007-07-25	en	fr		2006-3100(IT)I	Campbell J. Miller	Income Tax Act	28092.en.md
+2006-3130	2007 TCC 184	Tremblay v. M.N.R.	2007-04-23	en	fr	fr	2006-3130(EI)APP	Sylvio J. Savoie	Canada Pension Plan; Employment Insurance Act	28226.en.md
+2006-3131	2007 TCC 614	Numa Technologies Corporation v. M.N.R.	2007-10-15	en	fr		2006-3131(EI)	David W. Beaubier	Employment Insurance Act; Old Age Security Act	28282.en.md
+2006-3135	2007 TCC 418	Tuck v. The Queen	2007-03-26	en	fr		2006-3135(IT)I	Georgette Anne Sheridan	Income Tax Act	27806.en.md
+2006-3151	2007 TCC 589	Kaviar International Inc. et al v. M.N.R.	2007-10-09	en	fr	fr	2006-3151(EI)	Réal Favreau	Employment Insurance Act	28280.en.md
+2006-3169	2008 TCC 11	Chevalier v. The Queen	2008-01-07	en	fr		2006-3169(IT)I	Paul Bédard	Income Tax Act	28360.en.md
+2006-3172	2007 TCC 363	Donnelly v. The Queen	2007-06-18	en	fr		2006-3172(IT)I	Terrence O'Connor	Income Tax Act	27729.en.md
+2006-3176	2007 TCC 611	Neathly v. The Queen	2007-08-13	en	fr		2006-3176(IT)I	Valerie A. Miller	Income Tax Act	28093.en.md
+2006-3177	2008 TCC 485	Hazan v. The Queen	2008-08-29	en	fr	fr	2006-3177(IT)G	Lucie Lamarre	Income Tax Act	29006.en.md
+2006-3182	2007 TCC 626	Laverdière v. M.N.R.	2007-10-26	en	fr	fr	2006-3182(EI)	Réal Favreau	Employment Insurance Act	28785.en.md
+2006-3193	2007 TCC 533	Van de Velde v. The Queen	2007-09-06	en	fr		2006-3193(IT)I	Valerie A. Miller	Income Tax Act	28394.en.md

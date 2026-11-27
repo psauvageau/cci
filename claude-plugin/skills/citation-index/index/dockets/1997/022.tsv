@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1997-2209		McDonald v. The Queen	1998-07-27	en	97-2209-IT-I	Gerald J. Rip	Income Tax Act	23390.en.md
-1997-2223		Bergamin v. The Queen	1999-12-09	en	97-2223-IT-G; 97-2226-IT-G; 97-2234-IT-G; 97-2363-IT-G	Pierre Archambault	Income Tax Act	23586.en.md
-1997-2224		Ravagnolo v. The Queen	2001-03-19	en	97-2224-IT-G; 97-2225-IT-G	Pierre R. Dussault	Income Tax Act	24840.en.md
-1997-2224		Ravagnolo v. The Queen	2002-12-23	en	97-2224(IT)G	Pierre R. Dussault	Income Tax Act	24919.en.md
-1997-2225		Ravagnolo v. The Queen	2001-03-19	en	97-2224-IT-G; 97-2225-IT-G	Pierre R. Dussault	Income Tax Act	24840.en.md
-1997-2226		Bergamin v. The Queen	1999-12-09	en	97-2223-IT-G; 97-2226-IT-G; 97-2234-IT-G; 97-2363-IT-G	Pierre Archambault	Income Tax Act	23586.en.md
-1997-2234		Bergamin v. The Queen	1999-12-09	en	97-2223-IT-G; 97-2226-IT-G; 97-2234-IT-G; 97-2363-IT-G	Pierre Archambault	Income Tax Act	23586.en.md
-1997-2235		Trsic v. The Queen	1998-04-14	en	97-2235-IT-I	Pierre R. Dussault	Income Tax Act	23432.en.md
-1997-2251		Amato v. The Queen	1998-06-03	en	97-2251-IT-I; 97-2252-IT-I	Gerald J. Rip	Income Tax Act	23465.en.md
-1997-2252		Amato v. The Queen	1998-06-03	en	97-2251-IT-I; 97-2252-IT-I	Gerald J. Rip	Income Tax Act	23465.en.md
-1997-2254		Godwin v. The Queen	1998-08-31	en	97-2254-IT-I	David W. Beaubier	Income Tax Act	23471.en.md
-1997-2256		Pearson v. The Queen	1998-04-27	en	97-2256(IT)I	Guy Tremblay	Income Tax Act	25104.en.md
-1997-2257		Roy v. The Queen	1998-05-07	en	97-2257-IT-I	Pierre Archambault	Income Tax Act	23474.en.md
-1997-2263		O'Connell v. The Queen	1998-07-28	en	97-2263-IT-I	Gerald J. Rip	Income Tax Act	23491.en.md
-1997-2278		Provost v. The Queen	1998-12-29	en	97-2278-IT-I	J. Albert Brul�	Income Tax Act	23509.en.md
-1997-2280		Saardi v. The Queen	1999-03-10	en	97-2280-IT-G	Lucie Lamarre	Income Tax Act	23701.en.md
-1997-2283		Henry v. The Queen	1998-07-28	en	97-2283-GST-I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	23521.en.md
-1997-2286		McLean v. The Queen	1998-05-29	en	97-2286-GST-I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	23527.en.md
-1997-2289		Jones v. The Queen	1998-12-02	en	97-2289-IT-G	Michael J. Bonner	Income Tax Act	23532.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1997-2209		McDonald v. The Queen	1998-07-27	en	fr		97-2209-IT-I	Gerald J. Rip	Income Tax Act	23390.en.md
+1997-2223		Bergamin v. The Queen	1999-12-09	en	fr		97-2223-IT-G; 97-2226-IT-G; 97-2234-IT-G; 97-2363-IT-G	Pierre Archambault	Income Tax Act	23586.en.md
+1997-2224		Ravagnolo v. The Queen	2001-03-19	en	fr		97-2224-IT-G; 97-2225-IT-G	Pierre R. Dussault	Income Tax Act	24840.en.md
+1997-2224		Ravagnolo v. The Queen	2002-12-23	en	fr	fr	97-2224(IT)G	Pierre R. Dussault	Income Tax Act	24919.en.md
+1997-2225		Ravagnolo v. The Queen	2001-03-19	en	fr		97-2224-IT-G; 97-2225-IT-G	Pierre R. Dussault	Income Tax Act	24840.en.md
+1997-2226		Bergamin v. The Queen	1999-12-09	en	fr		97-2223-IT-G; 97-2226-IT-G; 97-2234-IT-G; 97-2363-IT-G	Pierre Archambault	Income Tax Act	23586.en.md
+1997-2234		Bergamin v. The Queen	1999-12-09	en	fr		97-2223-IT-G; 97-2226-IT-G; 97-2234-IT-G; 97-2363-IT-G	Pierre Archambault	Income Tax Act	23586.en.md
+1997-2235		Trsic v. The Queen	1998-04-14	en	fr		97-2235-IT-I	Pierre R. Dussault	Income Tax Act	23432.en.md
+1997-2251		Amato v. The Queen	1998-06-03	en	fr		97-2251-IT-I; 97-2252-IT-I	Gerald J. Rip	Income Tax Act	23465.en.md
+1997-2252		Amato v. The Queen	1998-06-03	en	fr		97-2251-IT-I; 97-2252-IT-I	Gerald J. Rip	Income Tax Act	23465.en.md
+1997-2254		Godwin v. The Queen	1998-08-31	en	fr		97-2254-IT-I	David W. Beaubier	Income Tax Act	23471.en.md
+1997-2256		Pearson v. The Queen	1998-04-27	en	fr	fr	97-2256(IT)I	Guy Tremblay	Income Tax Act	25104.en.md
+1997-2257		Roy v. The Queen	1998-05-07	en	fr		97-2257-IT-I	Pierre Archambault	Income Tax Act	23474.en.md
+1997-2263		O'Connell v. The Queen	1998-07-28	en	fr		97-2263-IT-I	Gerald J. Rip	Income Tax Act	23491.en.md
+1997-2278		Provost v. The Queen	1998-12-29	en	fr		97-2278-IT-I	J. Albert Brul�	Income Tax Act	23509.en.md
+1997-2280		Saardi v. The Queen	1999-03-10	en	fr		97-2280-IT-G	Lucie Lamarre	Income Tax Act	23701.en.md
+1997-2283		Henry v. The Queen	1998-07-28	en	fr		97-2283-GST-I	Cameron Hugh McArthur	Part IX of the Excise Tax Act (GST)	23521.en.md
+1997-2286		McLean v. The Queen	1998-05-29	en	fr		97-2286-GST-I	Terrence O'Connor	Part IX of the Excise Tax Act (GST)	23527.en.md
+1997-2289		Jones v. The Queen	1998-12-02	en	fr		97-2289-IT-G	Michael J. Bonner	Income Tax Act	23532.en.md

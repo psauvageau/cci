@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-2613	2018 TCC 97	Emjo Holdings Ltd. v. The Queen	2018-05-22	en	2017-2613(IT)I	Guy R. Smith	Income Tax Act	310465.en.md
-2017-2616	2020 TCC 139	Dow Chemical Canada ULC v. The Queen	2020-12-18	en	2017-2616(IT)G	Siobhan Monaghan	Income Tax Act	490512.en.md
-2017-2636	2020 TCC 118	Kloppers v. The Queen	2020-10-29	en	2017-2636(IT)G; 2017-3970(IT)G	David E. Graham	Income Tax Act	487946.en.md
-2017-2663	2018 TCC 221	St-Sauveur v. Canada (Employment and Social Development)	2018-12-12	en	2017-2663(OAS)	Réal Favreau	Old Age Security Act	356217.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-2613	2018 TCC 97	Emjo Holdings Ltd. v. The Queen	2018-05-22	en	fr		2017-2613(IT)I	Guy R. Smith	Income Tax Act	310465.en.md
+2017-2616	2020 TCC 139	Dow Chemical Canada ULC v. The Queen	2020-12-18	en	fr		2017-2616(IT)G	Siobhan Monaghan	Income Tax Act	490512.en.md
+2017-2636	2020 TCC 118	Kloppers v. The Queen	2020-10-29	en	fr		2017-2636(IT)G; 2017-3970(IT)G	David E. Graham	Income Tax Act	487946.en.md
+2017-2663	2018 TCC 221	St-Sauveur v. Canada (Employment and Social Development)	2018-12-12	en	fr	fr	2017-2663(OAS)	Réal Favreau	Old Age Security Act	356217.en.md

@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-3407	2015 TCC 325	Dicosmo v. The Queen	2015-12-11	en	2011-3407(IT)G	Judith Woods	Income Tax Act	127184.en.md
-2011-3409	2017 CCI 196	Elander c. La Reine	2017-09-28	fr	2011-3409(IT)G	Frank J. Pizzitelli	Loi de l'impôt sur le revenu	307692.fr.md
-2011-3409	2017 TCC 196	Elander v. The Queen	2017-09-28	en	2011-3409(IT)G; 2011-3775(IT)I	Frank J. Pizzitelli	Income Tax Act	235565.en.md
-2011-3416	2012 TCC 278	delaSalle v. The Queen	2012-07-26	en	2011-3416(IT)I	Diane Campbell	Income Tax Act	30902.en.md
-2011-3420	2015 TCC 278	Cartier House Care Centre Ltd. v. The Queen	2015-11-05	en	2011-3420(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	126402.en.md
-2011-3441	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
-2011-3443	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
-2011-3444	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
-2011-3446	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
-2011-3459	2012 TCC 381	Toupin v. The Queen	2012-11-06	en	2011-3459(GST)I	Jean-Louis Batiot	Part IX of the Excise Tax Act (GST)	31012.en.md
-2011-3464	2012 TCC 167	Legal v. The Queen	2012-05-16	en	2011-3464(EA)I	Joe E. Hershfield	Excise Act, 2001	30886.en.md
-2011-3473	2013 TCC 384	Zielinski v. The Queen	2013-12-03	en	2011-3473(IT)I	Valerie A. Miller	Income Tax Act	65037.en.md
-2011-3489	2015 TCC 42	George Weston Limited v. The Queen	2015-02-19	en	2011-3489(IT)G	Lucie Lamarre	Income Tax Act	108150.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-3407	2015 TCC 325	Dicosmo v. The Queen	2015-12-11	en	fr		2011-3407(IT)G	Judith Woods	Income Tax Act	127184.en.md
+2011-3409	2017 CCI 196	Elander c. La Reine	2017-09-28	fr		en	2011-3409(IT)G	Frank J. Pizzitelli	Loi de l'impôt sur le revenu	307692.fr.md
+2011-3409	2017 TCC 196	Elander v. The Queen	2017-09-28	en			2011-3409(IT)G; 2011-3775(IT)I	Frank J. Pizzitelli	Income Tax Act	235565.en.md
+2011-3416	2012 TCC 278	delaSalle v. The Queen	2012-07-26	en	fr		2011-3416(IT)I	Diane Campbell	Income Tax Act	30902.en.md
+2011-3420	2015 TCC 278	Cartier House Care Centre Ltd. v. The Queen	2015-11-05	en	fr		2011-3420(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	126402.en.md
+2011-3441	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	fr		2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
+2011-3443	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	fr		2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
+2011-3444	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	fr		2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
+2011-3446	2012 TCC 234	Gutierrez v. M.N.R.	2012-06-28	en	fr		2011-3441(CPP); 2011-3443(EI); 2011-3444(CPP); 2011-3446(EI)	Judith Woods	Canada Pension Plan	30864.en.md
+2011-3459	2012 TCC 381	Toupin v. The Queen	2012-11-06	en	fr	fr	2011-3459(GST)I	Jean-Louis Batiot	Part IX of the Excise Tax Act (GST)	31012.en.md
+2011-3464	2012 TCC 167	Legal v. The Queen	2012-05-16	en	fr		2011-3464(EA)I	Joe E. Hershfield	Excise Act, 2001	30886.en.md
+2011-3473	2013 TCC 384	Zielinski v. The Queen	2013-12-03	en	fr		2011-3473(IT)I	Valerie A. Miller	Income Tax Act	65037.en.md
+2011-3489	2015 TCC 42	George Weston Limited v. The Queen	2015-02-19	en	fr		2011-3489(IT)G	Lucie Lamarre	Income Tax Act	108150.en.md

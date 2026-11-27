@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-2710	2018 TCC 254	Eusebe v. The Queen	2018-12-14	en	2016-1781(IT)I; 2016-2645(IT)I; 2016-2646(IT)I; 2016-2710(IT)I; 2016-2736(IT)I; 2016-2793(IT)I; 2016-2814(IT)I; 2016-3210(IT)I; 2016-3225(IT)I; 2016-3280(IT)I; 2016-3284(IT)I; 2016-3811(IT)I; 2016-3812(IT)I; 2016-4350(IT)I	Randall S. Bocock	Income Tax Act	356704.en.md
-2016-2714	2018 TCC 36	Margolin v. The Queen	2018-02-21	en	2016-2714(GST)I	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	306570.en.md
-2016-2715	2017 TCC 165	Chiang v. The Queen	2017-08-31	en	2016-2715(IT)I	Don R. Sommerfeldt	Income Tax Act	234578.en.md
-2016-2716	2018 TCC 185	McCartie v. The Queen	2018-09-19	en	2016-2716(IT)G; 2016-2717(GST)G	Randall S. Bocock	Income Tax Act	344907.en.md
-2016-2716	2024 TCC 114	McCartie v. The King	2024-10-10	en	2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act	521319.en.md
-2016-2716	2024 TCC 16	McCartie v. The King	2024-02-06	en	2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act; Part IX of the Excise Tax Act (GST)	521214.en.md
-2016-2717	2018 TCC 185	McCartie v. The Queen	2018-09-19	en	2016-2716(IT)G; 2016-2717(GST)G	Randall S. Bocock	Income Tax Act	344907.en.md
-2016-2717	2024 TCC 114	McCartie v. The King	2024-10-10	en	2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act	521319.en.md
-2016-2717	2024 TCC 16	McCartie v. The King	2024-02-06	en	2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act; Part IX of the Excise Tax Act (GST)	521214.en.md
-2016-2736	2018 TCC 254	Eusebe v. The Queen	2018-12-14	en	2016-1781(IT)I; 2016-2645(IT)I; 2016-2646(IT)I; 2016-2710(IT)I; 2016-2736(IT)I; 2016-2793(IT)I; 2016-2814(IT)I; 2016-3210(IT)I; 2016-3225(IT)I; 2016-3280(IT)I; 2016-3284(IT)I; 2016-3811(IT)I; 2016-3812(IT)I; 2016-4350(IT)I	Randall S. Bocock	Income Tax Act	356704.en.md
-2016-2743	2019 TCC 127	MWW Enterprises Inc. v. M.N.R.	2019-05-31	en	2016-2743(EI)	Lucie Lamarre	Employment Insurance Act	407107.en.md
-2016-2749	2017 TCC 24	Bailey v. The Queen	2017-02-13	en	2016-2749(IT)I	Valerie A. Miller	Income Tax Act	218861.en.md
-2016-2754	2025 CCI 197	Mercier c. Le Roi	2025-12-31	fr	2015-3642(GST)G; 2016-2754(GST)G	Jean Marc Gagnon	Partie IX de la Loi sur la taxe d'accise (TPS)	521559.fr.md
-2016-2767	2020 TCC 67	Soulliere v. The Queen	2020-07-23	en	2016-2677(GST)I; 2016-2767(IT)G	Gaston Jorré	Income Tax Act	482878.en.md
-2016-2774	2017 TCC 107	Bobic v. The Queen	2017-06-21	en	2016-2774(IT)I	Gaston Jorré	Income Tax Act	231875.en.md
-2016-2786	2018 TCC 121	Frobb v. The Queen	2018-06-27	en	2016-2786(IT)I	Diane Campbell	Income Tax Act	312184.en.md
-2016-2793	2018 TCC 254	Eusebe v. The Queen	2018-12-14	en	2016-1781(IT)I; 2016-2645(IT)I; 2016-2646(IT)I; 2016-2710(IT)I; 2016-2736(IT)I; 2016-2793(IT)I; 2016-2814(IT)I; 2016-3210(IT)I; 2016-3225(IT)I; 2016-3280(IT)I; 2016-3284(IT)I; 2016-3811(IT)I; 2016-3812(IT)I; 2016-4350(IT)I	Randall S. Bocock	Income Tax Act	356704.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-2710	2018 TCC 254	Eusebe v. The Queen	2018-12-14	en	fr		2016-1781(IT)I; 2016-2645(IT)I; 2016-2646(IT)I; 2016-2710(IT)I; 2016-2736(IT)I; 2016-2793(IT)I; 2016-2814(IT)I; 2016-3210(IT)I; 2016-3225(IT)I; 2016-3280(IT)I; 2016-3284(IT)I; 2016-3811(IT)I; 2016-3812(IT)I; 2016-4350(IT)I	Randall S. Bocock	Income Tax Act	356704.en.md
+2016-2714	2018 TCC 36	Margolin v. The Queen	2018-02-21	en	fr		2016-2714(GST)I	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	306570.en.md
+2016-2715	2017 TCC 165	Chiang v. The Queen	2017-08-31	en	fr		2016-2715(IT)I	Don R. Sommerfeldt	Income Tax Act	234578.en.md
+2016-2716	2018 TCC 185	McCartie v. The Queen	2018-09-19	en	fr		2016-2716(IT)G; 2016-2717(GST)G	Randall S. Bocock	Income Tax Act	344907.en.md
+2016-2716	2024 TCC 114	McCartie v. The King	2024-10-10	en			2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act	521319.en.md
+2016-2716	2024 TCC 16	McCartie v. The King	2024-02-06	en			2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act; Part IX of the Excise Tax Act (GST)	521214.en.md
+2016-2717	2018 TCC 185	McCartie v. The Queen	2018-09-19	en	fr		2016-2716(IT)G; 2016-2717(GST)G	Randall S. Bocock	Income Tax Act	344907.en.md
+2016-2717	2024 TCC 114	McCartie v. The King	2024-10-10	en			2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act	521319.en.md
+2016-2717	2024 TCC 16	McCartie v. The King	2024-02-06	en			2016-2716(IT)G; 2016-2717(GST)G	Patrick J. Boyle	Income Tax Act; Part IX of the Excise Tax Act (GST)	521214.en.md
+2016-2736	2018 TCC 254	Eusebe v. The Queen	2018-12-14	en	fr		2016-1781(IT)I; 2016-2645(IT)I; 2016-2646(IT)I; 2016-2710(IT)I; 2016-2736(IT)I; 2016-2793(IT)I; 2016-2814(IT)I; 2016-3210(IT)I; 2016-3225(IT)I; 2016-3280(IT)I; 2016-3284(IT)I; 2016-3811(IT)I; 2016-3812(IT)I; 2016-4350(IT)I	Randall S. Bocock	Income Tax Act	356704.en.md
+2016-2743	2019 TCC 127	MWW Enterprises Inc. v. M.N.R.	2019-05-31	en	fr		2016-2743(EI)	Lucie Lamarre	Employment Insurance Act	407107.en.md
+2016-2749	2017 TCC 24	Bailey v. The Queen	2017-02-13	en	fr		2016-2749(IT)I	Valerie A. Miller	Income Tax Act	218861.en.md
+2016-2754	2025 CCI 197	Mercier c. Le Roi	2025-12-31	fr			2015-3642(GST)G; 2016-2754(GST)G	Jean Marc Gagnon	Partie IX de la Loi sur la taxe d'accise (TPS)	521559.fr.md
+2016-2767	2020 TCC 67	Soulliere v. The Queen	2020-07-23	en	fr		2016-2677(GST)I; 2016-2767(IT)G	Gaston Jorré	Income Tax Act	482878.en.md
+2016-2774	2017 TCC 107	Bobic v. The Queen	2017-06-21	en	fr		2016-2774(IT)I	Gaston Jorré	Income Tax Act	231875.en.md
+2016-2786	2018 TCC 121	Frobb v. The Queen	2018-06-27	en	fr		2016-2786(IT)I	Diane Campbell	Income Tax Act	312184.en.md
+2016-2793	2018 TCC 254	Eusebe v. The Queen	2018-12-14	en	fr		2016-1781(IT)I; 2016-2645(IT)I; 2016-2646(IT)I; 2016-2710(IT)I; 2016-2736(IT)I; 2016-2793(IT)I; 2016-2814(IT)I; 2016-3210(IT)I; 2016-3225(IT)I; 2016-3280(IT)I; 2016-3284(IT)I; 2016-3811(IT)I; 2016-3812(IT)I; 2016-4350(IT)I	Randall S. Bocock	Income Tax Act	356704.en.md

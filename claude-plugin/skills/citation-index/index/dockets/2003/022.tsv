@@ -1,18 +1,18 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-2218	2005 TCC 410	Déziel v. The Queen	2005-07-25	en	2003-2218(IT)I	Pierre R. Dussault	Income Tax Act	27511.en.md
-2003-2219	2005 TCC 32	Adéquat Service Informatique Inc. c. M.R.N.	2005-01-31	en	2003-2219(EI)	Brent Paris	Employment Insurance Act	26129.en.md
-2003-2230	2004 TCC 400	Khedaioui c. La Reine	2004-04-19	en	2003-2230(IT)I	Cameron Hugh McArthur	Income Tax Act	25903.en.md
-2003-2232	2004 TCC 656	Agneau de l'Est Inc. c. M.R.N.	2004-10-13	en	2003-2232(EI)	François M. Angers	Employment Insurance Act	26280.en.md
-2003-2236	2004 TCC 257	Construction St-Anselme Ltée c. M.R.N.	2004-04-13	en	2003-2236(EI)	Sylvio J. Savoie	Employment Insurance Act	26496.en.md
-2003-2243	2004 TCC 238	Armoires G. Baron Inc. v. M.N.R.	2004-04-13	en	2003-2243(EI)	Sylvio J. Savoie	Employment Insurance Act	26100.en.md
-2003-2245	2006 TCC 551	The National Life Assurance Company of Canada v. The Queen	2006-10-13	en	2003-2245(IT)G	Joe E. Hershfield	Income Tax Act	26520.en.md
-2003-2250	2007 TCC 411	Alessandro v. The Queen	2006-11-27	en	2003-2250(IT)G	Gerald J. Rip	Income Tax Act	27772.en.md
-2003-2253	2005 TCC 563	Brown c. La Reine	2005-09-09	en	2003-2253(IT)G	Pierre R. Dussault	Income Tax Act	26840.en.md
-2003-2261	2004 TCC 520	Lepage v. The Queen	2004-07-23	en	2003-2261(IT)I	Louise Lamarre Proulx	Income Tax Act	25929.en.md
-2003-2263	2004 TCC 352	Côté v. M.N.R.	2004-05-20	en	2003-2263(EI)	Sylvio J. Savoie	Employment Insurance Act	26055.en.md
-2003-2265	2004 TCC 253	The Estate of Bela Miklosi v. The Queen	2004-05-03	en	2003-2265(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	28329.en.md
-2003-2267	2004 TCC 770	Cowan v. The Queen	2004-12-06	en	2003-2267(IT)I	Cameron Hugh McArthur	Income Tax Act	26463.en.md
-2003-2282	2004 TCC 787	Harkins v. The Queen	2004-12-01	en	2003-2282(IT)I	Campbell J. Miller	Income Tax Act	26543.en.md
-2003-2292	2004 TCC 126	Dalisay v. The Queen	2004-02-06	en	2003-2292(IT)I	Gerald J. Rip	Income Tax Act	26015.en.md
-2003-2293	2005 TCC 156	Mohinder Bains and Harbhajan Bains v. The Queen	2005-02-24	en	2003-2293(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	26782.en.md
-2003-2294	2003 TCC 806	Lazarescu-King v. The Queen	2003-11-13	en	2003-2294(IT)I	Georgette Anne Sheridan	Income Tax Act	26575.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-2218	2005 TCC 410	Déziel v. The Queen	2005-07-25	en	fr	fr	2003-2218(IT)I	Pierre R. Dussault	Income Tax Act	27511.en.md
+2003-2219	2005 TCC 32	Adéquat Service Informatique Inc. c. M.R.N.	2005-01-31	en	fr	fr	2003-2219(EI)	Brent Paris	Employment Insurance Act	26129.en.md
+2003-2230	2004 TCC 400	Khedaioui c. La Reine	2004-04-19	en	fr	fr	2003-2230(IT)I	Cameron Hugh McArthur	Income Tax Act	25903.en.md
+2003-2232	2004 TCC 656	Agneau de l'Est Inc. c. M.R.N.	2004-10-13	en	fr	fr	2003-2232(EI)	François M. Angers	Employment Insurance Act	26280.en.md
+2003-2236	2004 TCC 257	Construction St-Anselme Ltée c. M.R.N.	2004-04-13	en	fr	fr	2003-2236(EI)	Sylvio J. Savoie	Employment Insurance Act	26496.en.md
+2003-2243	2004 TCC 238	Armoires G. Baron Inc. v. M.N.R.	2004-04-13	en	fr	fr	2003-2243(EI)	Sylvio J. Savoie	Employment Insurance Act	26100.en.md
+2003-2245	2006 TCC 551	The National Life Assurance Company of Canada v. The Queen	2006-10-13	en	fr		2003-2245(IT)G	Joe E. Hershfield	Income Tax Act	26520.en.md
+2003-2250	2007 TCC 411	Alessandro v. The Queen	2006-11-27	en	fr		2003-2250(IT)G	Gerald J. Rip	Income Tax Act	27772.en.md
+2003-2253	2005 TCC 563	Brown c. La Reine	2005-09-09	en	fr	fr	2003-2253(IT)G	Pierre R. Dussault	Income Tax Act	26840.en.md
+2003-2261	2004 TCC 520	Lepage v. The Queen	2004-07-23	en	fr	fr	2003-2261(IT)I	Louise Lamarre Proulx	Income Tax Act	25929.en.md
+2003-2263	2004 TCC 352	Côté v. M.N.R.	2004-05-20	en	fr	fr	2003-2263(EI)	Sylvio J. Savoie	Employment Insurance Act	26055.en.md
+2003-2265	2004 TCC 253	The Estate of Bela Miklosi v. The Queen	2004-05-03	en	fr	fr	2003-2265(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	28329.en.md
+2003-2267	2004 TCC 770	Cowan v. The Queen	2004-12-06	en	fr		2003-2267(IT)I	Cameron Hugh McArthur	Income Tax Act	26463.en.md
+2003-2282	2004 TCC 787	Harkins v. The Queen	2004-12-01	en	fr		2003-2282(IT)I	Campbell J. Miller	Income Tax Act	26543.en.md
+2003-2292	2004 TCC 126	Dalisay v. The Queen	2004-02-06	en	fr		2003-2292(IT)I	Gerald J. Rip	Income Tax Act	26015.en.md
+2003-2293	2005 TCC 156	Mohinder Bains and Harbhajan Bains v. The Queen	2005-02-24	en	fr		2003-2293(GST)I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	26782.en.md
+2003-2294	2003 TCC 806	Lazarescu-King v. The Queen	2003-11-13	en	fr		2003-2294(IT)I	Georgette Anne Sheridan	Income Tax Act	26575.en.md

@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2009-1203	2011 TCC 69	Presseault v. The Queen	2011-02-07	en	2009-1203(IT)I	Lucie Lamarre	Income Tax Act	30194.en.md
-2009-1213	2012 TCC 389	Ouellet v. M.N.R.	2012-11-07	en	2009-1213(EI); 2009-1222(EI); 2009-1223(EI)	François M. Angers	Employment Insurance Act	31011.en.md
-2009-1220	2009 TCC 476	Klem v. M.N.R.	2009-09-21	en	2009-1220(EI)	Patrick J. Boyle	Employment Insurance Act	29422.en.md
-2009-1222	2012 TCC 389	Ouellet v. M.N.R.	2012-11-07	en	2009-1213(EI); 2009-1222(EI); 2009-1223(EI)	François M. Angers	Employment Insurance Act	31011.en.md
-2009-1223	2012 TCC 389	Ouellet v. M.N.R.	2012-11-07	en	2009-1213(EI); 2009-1222(EI); 2009-1223(EI)	François M. Angers	Employment Insurance Act	31011.en.md
-2009-1242	2010 TCC 38	MacLeod v. The Queen	2010-01-20	en	2009-1242(IT)I	Valerie A. Miller	Income Tax Act	29609.en.md
-2009-1261	2010 TCC 453	Quinn v. Human Resources	2010-08-30	en	2009-1261(OAS)	Judith Woods	Old Age Security Act	29964.en.md
-2009-1264	2010 TCC 5	Moskal v. Human Resources	2010-01-07	en	2009-1264(OAS)	Judith Woods	Old Age Security Act	29597.en.md
-2009-1271	2009 TCC 612	McKay v. The Queen	2009-12-07	en	2009-1271(IT)I	Wyman W. Webb	Income Tax Act	29561.en.md
-2009-1272	2010 TCC 112	Veinot v. The Queen	2010-02-25	en	2009-1272(IT)I	Judith Woods	Income Tax Act	29662.en.md
-2009-1277	2011 TCC 227	Bailey v. The Queen	2011-04-28	en	2009-1277(IT)I	Leslie M. Little	Income Tax Act	30338.en.md
-2009-1282	2011 TCC 59	Elliott v. The Queen	2011-01-28	en	2009-1282(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	30182.en.md
-2009-1287	2011 TCC 442	Gainor v. The Queen	2011-09-21	en	2009-1287(IT)G	Robert James Hogan	Income Tax Act	30509.en.md
-2009-1296	2009 TCC 634	Horvath v. The Queen	2009-10-21	en	2009-1296(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	29594.en.md
-2009-1297	2010 TCC 246	Taylor v. The Queen	2010-05-05	en	2009-1297(IT)G	Judith Woods	Income Tax Act	29788.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2009-1203	2011 TCC 69	Presseault v. The Queen	2011-02-07	en	fr		2009-1203(IT)I	Lucie Lamarre	Income Tax Act	30194.en.md
+2009-1213	2012 TCC 389	Ouellet v. M.N.R.	2012-11-07	en	fr	fr	2009-1213(EI); 2009-1222(EI); 2009-1223(EI)	François M. Angers	Employment Insurance Act	31011.en.md
+2009-1220	2009 TCC 476	Klem v. M.N.R.	2009-09-21	en	fr		2009-1220(EI)	Patrick J. Boyle	Employment Insurance Act	29422.en.md
+2009-1222	2012 TCC 389	Ouellet v. M.N.R.	2012-11-07	en	fr	fr	2009-1213(EI); 2009-1222(EI); 2009-1223(EI)	François M. Angers	Employment Insurance Act	31011.en.md
+2009-1223	2012 TCC 389	Ouellet v. M.N.R.	2012-11-07	en	fr	fr	2009-1213(EI); 2009-1222(EI); 2009-1223(EI)	François M. Angers	Employment Insurance Act	31011.en.md
+2009-1242	2010 TCC 38	MacLeod v. The Queen	2010-01-20	en	fr		2009-1242(IT)I	Valerie A. Miller	Income Tax Act	29609.en.md
+2009-1261	2010 TCC 453	Quinn v. Human Resources	2010-08-30	en	fr		2009-1261(OAS)	Judith Woods	Old Age Security Act	29964.en.md
+2009-1264	2010 TCC 5	Moskal v. Human Resources	2010-01-07	en	fr		2009-1264(OAS)	Judith Woods	Old Age Security Act	29597.en.md
+2009-1271	2009 TCC 612	McKay v. The Queen	2009-12-07	en	fr		2009-1271(IT)I	Wyman W. Webb	Income Tax Act	29561.en.md
+2009-1272	2010 TCC 112	Veinot v. The Queen	2010-02-25	en	fr		2009-1272(IT)I	Judith Woods	Income Tax Act	29662.en.md
+2009-1277	2011 TCC 227	Bailey v. The Queen	2011-04-28	en	fr		2009-1277(IT)I	Leslie M. Little	Income Tax Act	30338.en.md
+2009-1282	2011 TCC 59	Elliott v. The Queen	2011-01-28	en	fr		2009-1282(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	30182.en.md
+2009-1287	2011 TCC 442	Gainor v. The Queen	2011-09-21	en	fr		2009-1287(IT)G	Robert James Hogan	Income Tax Act	30509.en.md
+2009-1296	2009 TCC 634	Horvath v. The Queen	2009-10-21	en	fr		2009-1296(GST)I	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	29594.en.md
+2009-1297	2010 TCC 246	Taylor v. The Queen	2010-05-05	en	fr		2009-1297(IT)G	Judith Woods	Income Tax Act	29788.en.md

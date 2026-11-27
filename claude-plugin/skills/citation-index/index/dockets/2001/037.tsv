@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-3700		Steele v. The Queen	2002-06-24	en	2001-3700(IT)I	Campbell J. Miller	Income Tax Act	22500.en.md
-2001-3708		Armstrong v. The Queen	2002-04-29	en	2001-3708(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	22499.en.md
-2001-3709	2004 TCC 419	Kew v. The Queen	2004-06-29	en	2001-3709(IT)G	Cameron Hugh McArthur	Income Tax Act	26348.en.md
-2001-3710	2004 TCC 809	Moussa Reza Alavian Esmat Roboby v. The Queen	2004-12-14	en	2001-3710(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25159.en.md
-2001-3717		Beaudoin v. The Queen	2002-06-19	en	2001-3717-IT-I	Louise Lamarre Proulx	Income Tax Act	25721.en.md
-2001-3719		Ricciuti v. The Queen	2002-07-03	en	2001-3719(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	22486.en.md
-2001-3723		Bender v. The Queen	2002-09-19	en	2001-3723(IT)I	David W. Beaubier	Income Tax Act	22668.en.md
-2001-3726	2003 TCC 113	Patterson v. M.N.R.	2003-03-28	en	2001-3726(EI)	Sylvio J. Savoie	Employment Insurance Act	27930.en.md
-2001-3728		St-Jean v. MNR	2002-08-26	en	2001-3728(EI)	Sylvio J. Savoie	Employment Insurance Act	25850.en.md
-2001-3730		Yates v. The Queen	2002-02-26	en	2001-3730(IT)APP	Cameron Hugh McArthur	Income Tax Act	22558.en.md
-2001-3739	2005 TCC 135	Benoît v. La Reine	2005-02-16	en	2001-3739(IT)G	Brent Paris	Income Tax Act	26185.en.md
-2001-3747	2003 TCC 339	Moreau v. M.N.R.	2003-06-06	en	2001-3747(EI)	Alain Tardif	Employment Insurance Act	27964.en.md
-2001-3756		Reid v. M.N.R.	2002-12-20	en	2001-3756(EI)	Donald G.H. Bowman	Employment Insurance Act	25247.en.md
-2001-3774		Meers v. The Queen	2002-06-25	en	2001-3774(IT)I	Leslie M. Little	Income Tax Act	22491.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-3700		Steele v. The Queen	2002-06-24	en	fr		2001-3700(IT)I	Campbell J. Miller	Income Tax Act	22500.en.md
+2001-3708		Armstrong v. The Queen	2002-04-29	en	fr		2001-3708(GST)I	Eric A. Bowie	Part IX of the Excise Tax Act (GST)	22499.en.md
+2001-3709	2004 TCC 419	Kew v. The Queen	2004-06-29	en	fr		2001-3709(IT)G	Cameron Hugh McArthur	Income Tax Act	26348.en.md
+2001-3710	2004 TCC 809	Moussa Reza Alavian Esmat Roboby v. The Queen	2004-12-14	en	fr		2001-3710(GST)G	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25159.en.md
+2001-3717		Beaudoin v. The Queen	2002-06-19	en	fr	fr	2001-3717-IT-I	Louise Lamarre Proulx	Income Tax Act	25721.en.md
+2001-3719		Ricciuti v. The Queen	2002-07-03	en	fr		2001-3719(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	22486.en.md
+2001-3723		Bender v. The Queen	2002-09-19	en	fr		2001-3723(IT)I	David W. Beaubier	Income Tax Act	22668.en.md
+2001-3726	2003 TCC 113	Patterson v. M.N.R.	2003-03-28	en	fr	fr	2001-3726(EI)	Sylvio J. Savoie	Employment Insurance Act	27930.en.md
+2001-3728		St-Jean v. MNR	2002-08-26	en	fr	fr	2001-3728(EI)	Sylvio J. Savoie	Employment Insurance Act	25850.en.md
+2001-3730		Yates v. The Queen	2002-02-26	en	fr		2001-3730(IT)APP	Cameron Hugh McArthur	Income Tax Act	22558.en.md
+2001-3739	2005 TCC 135	Benoît v. La Reine	2005-02-16	en	fr	fr	2001-3739(IT)G	Brent Paris	Income Tax Act	26185.en.md
+2001-3747	2003 TCC 339	Moreau v. M.N.R.	2003-06-06	en	fr	fr	2001-3747(EI)	Alain Tardif	Employment Insurance Act	27964.en.md
+2001-3756		Reid v. M.N.R.	2002-12-20	en	fr		2001-3756(EI)	Donald G.H. Bowman	Employment Insurance Act	25247.en.md
+2001-3774		Meers v. The Queen	2002-06-25	en	fr		2001-3774(IT)I	Leslie M. Little	Income Tax Act	22491.en.md

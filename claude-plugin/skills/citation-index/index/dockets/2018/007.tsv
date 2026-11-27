@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2018-720	2019 CCI 208	D'Anjou c. La Reine	2019-10-04	fr	2018-720(IT)I	Réal Favreau	Loi de l'impôt sur le revenu	422794.fr.md
-2018-770	2018 TCC 204	Phénix v. The Queen	2018-10-16	en	2018-770(IT)I	Patrick J. Boyle	Income Tax Act	346359.en.md
-2018-777	2022 TCC 107	WCT Productions MCT Ltd. v. M.N.R.	2022-09-22	en	2018-777(EI); 2018-778(CPP)	Monica Biringer	Employment Insurance Act	520966.en.md
-2018-778	2022 TCC 107	WCT Productions MCT Ltd. v. M.N.R.	2022-09-22	en	2018-777(EI); 2018-778(CPP)	Monica Biringer	Employment Insurance Act	520966.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2018-720	2019 CCI 208	D'Anjou c. La Reine	2019-10-04	fr			2018-720(IT)I	Réal Favreau	Loi de l'impôt sur le revenu	422794.fr.md
+2018-770	2018 TCC 204	Phénix v. The Queen	2018-10-16	en	fr		2018-770(IT)I	Patrick J. Boyle	Income Tax Act	346359.en.md
+2018-777	2022 TCC 107	WCT Productions MCT Ltd. v. M.N.R.	2022-09-22	en	fr		2018-777(EI); 2018-778(CPP)	Monica Biringer	Employment Insurance Act	520966.en.md
+2018-778	2022 TCC 107	WCT Productions MCT Ltd. v. M.N.R.	2022-09-22	en	fr		2018-777(EI); 2018-778(CPP)	Monica Biringer	Employment Insurance Act	520966.en.md

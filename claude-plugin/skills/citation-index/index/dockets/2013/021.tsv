@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2013-2108	2013 TCC 334	Konecny v. The Queen	2013-09-12	en	2013-2108(IT)I	Diane Campbell	Income Tax Act	64344.en.md
-2013-2108	2014 TCC 114	Konecny v. The Queen	2014-04-11	en	2013-2108(IT)I	Randall S. Bocock	Income Tax Act	71003.en.md
-2013-2113	2013 TCC 340	Han v. M.N.R.	2013-10-28	en	2013-2113(EI)	Judith Woods	Employment Insurance Act	64469.en.md
-2013-2117	2016 TCC 181	Granofsky v. The Queen	2016-08-17	en	2013-2117(IT)G	Johanne D’Auray	Income Tax Act	169519.en.md
-2013-2131	2014 TCC 158	Chiasson v. The Queen	2014-05-20	en	2013-2131(IT)I	Johanne D’Auray	Income Tax Act	71804.en.md
-2013-2175	2016 TCC 53	Ivan Cassell Limited v. The Queen	2016-03-03	en	2013-2175(IT)G	John R. Owen	Income Tax Act	142825.en.md
-2013-2186	2016 TCC 94	Cawthorne v. The Queen	2016-05-24	en	2013-2186(IT)G	Brent Paris	Income Tax Act	143691.en.md
-2013-2193	2016 TCC 98	Sam v. The Queen	2015-11-24	en	2013-2193(IT)G	Dwayne W. Rowe	Income Tax Act	143688.en.md
-2013-2195	2026 TCC 168	Kane v. The King	2026-09-09	en	2013-2195(IT)G	Perry Derksen	Income Tax Act	521705.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2013-2108	2013 TCC 334	Konecny v. The Queen	2013-09-12	en	fr		2013-2108(IT)I	Diane Campbell	Income Tax Act	64344.en.md
+2013-2108	2014 TCC 114	Konecny v. The Queen	2014-04-11	en	fr		2013-2108(IT)I	Randall S. Bocock	Income Tax Act	71003.en.md
+2013-2113	2013 TCC 340	Han v. M.N.R.	2013-10-28	en	fr		2013-2113(EI)	Judith Woods	Employment Insurance Act	64469.en.md
+2013-2117	2016 TCC 181	Granofsky v. The Queen	2016-08-17	en	fr		2013-2117(IT)G	Johanne D’Auray	Income Tax Act	169519.en.md
+2013-2131	2014 TCC 158	Chiasson v. The Queen	2014-05-20	en	fr		2013-2131(IT)I	Johanne D’Auray	Income Tax Act	71804.en.md
+2013-2175	2016 TCC 53	Ivan Cassell Limited v. The Queen	2016-03-03	en	fr		2013-2175(IT)G	John R. Owen	Income Tax Act	142825.en.md
+2013-2186	2016 TCC 94	Cawthorne v. The Queen	2016-05-24	en	fr	fr	2013-2186(IT)G	Brent Paris	Income Tax Act	143691.en.md
+2013-2193	2016 TCC 98	Sam v. The Queen	2015-11-24	en	fr		2013-2193(IT)G	Dwayne W. Rowe	Income Tax Act	143688.en.md
+2013-2195	2026 TCC 168	Kane v. The King	2026-09-09	en			2013-2195(IT)G	Perry Derksen	Income Tax Act	521705.en.md

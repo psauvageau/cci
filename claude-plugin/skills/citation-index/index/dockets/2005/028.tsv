@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-2801	2006 TCC 140	Rabb v. The Queen	2006-03-09	en	2005-2801(IT)I	Lucie Lamarre	Income Tax Act	27242.en.md
-2005-2844	2006 TCC 351	Duchesne c. M.R.N.	2006-06-30	en	2005-2844(EI)	Sylvio J. Savoie	Employment Insurance Act	27046.en.md
-2005-2885	2006 TCC 81	Bergeron v. The Queen	2006-02-24	en	2005-2885(IT)I	Alain Tardif	Income Tax Act	27073.en.md
-2005-2887	2007 TCC 440	Zaenker v. The Queen	2007-06-18	en	2005-2887(IT)G	Campbell J. Miller	Income Tax Act	27810.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-2801	2006 TCC 140	Rabb v. The Queen	2006-03-09	en	fr		2005-2801(IT)I	Lucie Lamarre	Income Tax Act	27242.en.md
+2005-2844	2006 TCC 351	Duchesne c. M.R.N.	2006-06-30	en	fr	fr	2005-2844(EI)	Sylvio J. Savoie	Employment Insurance Act	27046.en.md
+2005-2885	2006 TCC 81	Bergeron v. The Queen	2006-02-24	en	fr	fr	2005-2885(IT)I	Alain Tardif	Income Tax Act	27073.en.md
+2005-2887	2007 TCC 440	Zaenker v. The Queen	2007-06-18	en	fr		2005-2887(IT)G	Campbell J. Miller	Income Tax Act	27810.en.md

@@ -1,13 +1,13 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2007-4406	2008 TCC 290	Kiefer v. The Queen	2008-05-22	en	2007-4406(IT)I	Theodore E. Margeson	Income Tax Act	28675.en.md
-2007-4430	2011 TCC 456	9067-9051 Québec Inc., Vincent v. The Queen	2011-09-28	en	2007-4430(IT)G	Robert James Hogan	Income Tax Act	30518.en.md
-2007-4441	2009 TCC 431	Campbell v. The Queen	2009-09-09	en	2007-4441(IT)G	Diane Campbell	Income Tax Act	29386.en.md
-2007-4466	2008 TCC 382	Reid v. The Queen	2008-06-26	en	2007-4466(IT)I	Murray A. Mogan	Income Tax Act	28745.en.md
-2007-4469	2008 TCC 687	1517719 Ontario Ltd. (Experience Works) v. M.N.R.	2008-10-27	en	2007-4469(CPP)	Norris Weisman	Canada Pension Plan; Employment Insurance Act	29758.en.md
-2007-4471	2008 TCC 520	Les Placages Roy inc. v. M.N.R.	2008-10-02	en	2007-4471(EI)	Alain Tardif	Employment Insurance Act	28902.en.md
-2007-4472	2010 TCC 169	Williamson v. The Queen	2010-03-25	en	2007-4472(IT)G	Joe E. Hershfield	Income Tax Act	29700.en.md
-2007-4476	2008 TCC 356	Bashir v. The Queen	2008-06-23	en	2007-4476(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	28732.en.md
-2007-4478	2008 TCC 502	Monuments B.M. Inc. v. M.N.R.	2008-09-17	en	2007-4478(EI)	François M. Angers	Employment Insurance Act	28891.en.md
-2007-4483	2008 TCC 376	Ménard v. The Queen	2008-07-04	en	2007-4483(IT)I	Alain Tardif	Income Tax Act	28752.en.md
-2007-4486	2009 TCC 199	Baudais v. The Queen	2009-03-13	en	2007-4486(IT)I; 2008-1828(IT)I	Diane Campbell; Alain Tardif	Income Tax Act	29307.en.md
-2007-4497	2008 TCC 210	Barton v. M.N.R.	2008-04-11	en	2007-4497(CPP)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28589.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2007-4406	2008 TCC 290	Kiefer v. The Queen	2008-05-22	en	fr		2007-4406(IT)I	Theodore E. Margeson	Income Tax Act	28675.en.md
+2007-4430	2011 TCC 456	9067-9051 Québec Inc., Vincent v. The Queen	2011-09-28	en	fr	fr	2007-4430(IT)G	Robert James Hogan	Income Tax Act	30518.en.md
+2007-4441	2009 TCC 431	Campbell v. The Queen	2009-09-09	en	fr		2007-4441(IT)G	Diane Campbell	Income Tax Act	29386.en.md
+2007-4466	2008 TCC 382	Reid v. The Queen	2008-06-26	en	fr		2007-4466(IT)I	Murray A. Mogan	Income Tax Act	28745.en.md
+2007-4469	2008 TCC 687	1517719 Ontario Ltd. (Experience Works) v. M.N.R.	2008-10-27	en	fr		2007-4469(CPP)	Norris Weisman	Canada Pension Plan; Employment Insurance Act	29758.en.md
+2007-4471	2008 TCC 520	Les Placages Roy inc. v. M.N.R.	2008-10-02	en	fr	fr	2007-4471(EI)	Alain Tardif	Employment Insurance Act	28902.en.md
+2007-4472	2010 TCC 169	Williamson v. The Queen	2010-03-25	en	fr		2007-4472(IT)G	Joe E. Hershfield	Income Tax Act	29700.en.md
+2007-4476	2008 TCC 356	Bashir v. The Queen	2008-06-23	en	fr		2007-4476(GST)I	Valerie A. Miller	Part IX of the Excise Tax Act (GST)	28732.en.md
+2007-4478	2008 TCC 502	Monuments B.M. Inc. v. M.N.R.	2008-09-17	en	fr	fr	2007-4478(EI)	François M. Angers	Employment Insurance Act	28891.en.md
+2007-4483	2008 TCC 376	Ménard v. The Queen	2008-07-04	en	fr	fr	2007-4483(IT)I	Alain Tardif	Income Tax Act	28752.en.md
+2007-4486	2009 TCC 199	Baudais v. The Queen	2009-03-13	en	fr		2007-4486(IT)I; 2008-1828(IT)I	Diane Campbell; Alain Tardif	Income Tax Act	29307.en.md
+2007-4497	2008 TCC 210	Barton v. M.N.R.	2008-04-11	en	fr		2007-4497(CPP)	Wyman W. Webb	Canada Pension Plan; Employment Insurance Act	28589.en.md

@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-1802	2011 TCC 551	Kerr v. The Queen	2011-12-01	en	2011-1802(IT)I	Valerie A. Miller	Income Tax Act	30627.en.md
-2011-1804	2012 TCC 174	Benedict v. The Queen	2012-05-18	en	2011-1804(IT)I	Judith Woods	Income Tax Act	30809.en.md
-2011-1810	2014 TCC 192	Henco Industries Limited v. The Queen	2014-05-09	en	2011-1810(IT)G	Campbell J. Miller	Income Tax Act	71987.en.md
-2011-1810	2014 TCC 278	Henco Industries Limited v. The Queen	2014-05-18	en	2011-1810(IT)G	Campbell J. Miller	Income Tax Act	73491.en.md
-2011-1818	2012 TCC 23	Willis (Arbeau) v. The Queen	2012-01-11	en	2011-1818(IT)I	Diane Campbell	Income Tax Act	30672.en.md
-2011-1854	2013 TCC 8	9183-2899 Québec Inc. v. The Queen	2013-01-11	en	2011-1854(GST)I	Jean-Louis Batiot	Part IX of the Excise Tax Act (GST)	31055.en.md
-2011-1857	2012 TCC 42	Christensen v. The Queen	2012-02-01	en	2011-1857(IT)I	Georgette Anne Sheridan	Income Tax Act	30695.en.md
-2011-1861	2011 TCC 577	Letendre v. The Queen	2011-12-14	en	2011-1861(IT)APP	Judith Woods	Income Tax Act	30651.en.md
-2011-1863	2011 TCC 558	Mehta v. M.N.R.	2011-10-27	en	2011-1863(EI)	Diane Campbell	Employment Insurance Act	30684.en.md
-2011-1872	2014 TCC 36	Salaison Lévesque Inc. v. The Queen	2014-02-04	en	2011-1872(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	66736.en.md
-2011-1872	2015 TCC 247	Salaison Lévesque inc. v. The Queen	2015-10-21	en	2011-1872(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	120611.en.md
-2011-1874	2013 TCC 309	Mast v. The Queen	2013-10-28	en	2011-1874(IT)G	François M. Angers	Income Tax Act	64464.en.md
-2011-1876	2012 TCC 82	Jacques v. M.N.R.	2012-03-29	en	2011-1876(EI)	François M. Angers	Employment Insurance Act	30755.en.md
-2011-1884	2012 TCC 304	Emond v. The Queen	2012-08-24	en	2011-1884(IT)I	Lucie Lamarre	Income Tax Act	30933.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-1802	2011 TCC 551	Kerr v. The Queen	2011-12-01	en	fr		2011-1802(IT)I	Valerie A. Miller	Income Tax Act	30627.en.md
+2011-1804	2012 TCC 174	Benedict v. The Queen	2012-05-18	en	fr		2011-1804(IT)I	Judith Woods	Income Tax Act	30809.en.md
+2011-1810	2014 TCC 192	Henco Industries Limited v. The Queen	2014-05-09	en	fr		2011-1810(IT)G	Campbell J. Miller	Income Tax Act	71987.en.md
+2011-1810	2014 TCC 278	Henco Industries Limited v. The Queen	2014-05-18	en	fr		2011-1810(IT)G	Campbell J. Miller	Income Tax Act	73491.en.md
+2011-1818	2012 TCC 23	Willis (Arbeau) v. The Queen	2012-01-11	en	fr		2011-1818(IT)I	Diane Campbell	Income Tax Act	30672.en.md
+2011-1854	2013 TCC 8	9183-2899 Québec Inc. v. The Queen	2013-01-11	en	fr	fr	2011-1854(GST)I	Jean-Louis Batiot	Part IX of the Excise Tax Act (GST)	31055.en.md
+2011-1857	2012 TCC 42	Christensen v. The Queen	2012-02-01	en	fr		2011-1857(IT)I	Georgette Anne Sheridan	Income Tax Act	30695.en.md
+2011-1861	2011 TCC 577	Letendre v. The Queen	2011-12-14	en	fr		2011-1861(IT)APP	Judith Woods	Income Tax Act	30651.en.md
+2011-1863	2011 TCC 558	Mehta v. M.N.R.	2011-10-27	en	fr		2011-1863(EI)	Diane Campbell	Employment Insurance Act	30684.en.md
+2011-1872	2014 TCC 36	Salaison Lévesque Inc. v. The Queen	2014-02-04	en	fr	fr	2011-1872(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	66736.en.md
+2011-1872	2015 TCC 247	Salaison Lévesque inc. v. The Queen	2015-10-21	en	fr	fr	2011-1872(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	120611.en.md
+2011-1874	2013 TCC 309	Mast v. The Queen	2013-10-28	en	fr		2011-1874(IT)G	François M. Angers	Income Tax Act	64464.en.md
+2011-1876	2012 TCC 82	Jacques v. M.N.R.	2012-03-29	en	fr	fr	2011-1876(EI)	François M. Angers	Employment Insurance Act	30755.en.md
+2011-1884	2012 TCC 304	Emond v. The Queen	2012-08-24	en	fr		2011-1884(IT)I	Lucie Lamarre	Income Tax Act	30933.en.md

@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-4700		Learning Loft v. M.N.R.	2001-06-08	en	2000-4700-EI	Gerald J. Rip	Employment Insurance Act	24283.en.md
-2000-4710		Lemieux v. The Queen	2001-09-21	en	2000-4710-IT-I	Alain Tardif	Income Tax Act	24983.en.md
-2000-4726		Grove Acceptance Ltd. v. The Queen	2002-10-30	en	2000-4726(IT)G	Terrence O'Connor	Income Tax Act	22717.en.md
-2000-4733		Taylor v. The Queen	2001-05-04	en	2000-4733-IT-I	Theodore E. Margeson	Income Tax Act	24463.en.md
-2000-4736		O'Neill v. The Queen	2001-06-27	en	2000-4736-IT-I	Gerald J. Rip	Income Tax Act	24341.en.md
-2000-4739		Simard v. M.N.R.	2002-09-09	en	2000-4739(EI)	Sylvio J. Savoie	Employment Insurance Act	25588.en.md
-2000-4747		Kendall v. The Queen	2002-03-19	en	2000-4747-IT-I	Alain Tardif	Income Tax Act	25727.en.md
-2000-4756		9072-6019 Québec Inc. v. The Queen	2001-10-24	en	2000-4756-IT-I	Pierre R. Dussault	Income Tax Act	25381.en.md
-2000-4773		Therrien v. The Queen	2002-01-18	en	2000-4773-IT-I	Alain Tardif	Income Tax Act	24365.en.md
-2000-4791		Maysky v. The Queen	2001-08-22	en	2000-4791-IT-I	Campbell J. Miller	Income Tax Act	24444.en.md
-2000-4791	2003 TCC 387	Maysky v. The Queen	2003-06-05	en	2000-4791(IT)I	Campbell J. Miller	Income Tax Act	26065.en.md
-2000-4792		Laflèche v. The Queen	2002-01-18	en	2000-4792-IT-I	Alain Tardif	Income Tax Act	24366.en.md
-2000-4797		Richter v. The Queen	2001-06-26	en	2000-4797-IT-I	Campbell J. Miller	Income Tax Act	24342.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-4700		Learning Loft v. M.N.R.	2001-06-08	en	fr		2000-4700-EI	Gerald J. Rip	Employment Insurance Act	24283.en.md
+2000-4710		Lemieux v. The Queen	2001-09-21	en	fr	fr	2000-4710-IT-I	Alain Tardif	Income Tax Act	24983.en.md
+2000-4726		Grove Acceptance Ltd. v. The Queen	2002-10-30	en	fr		2000-4726(IT)G	Terrence O'Connor	Income Tax Act	22717.en.md
+2000-4733		Taylor v. The Queen	2001-05-04	en	fr		2000-4733-IT-I	Theodore E. Margeson	Income Tax Act	24463.en.md
+2000-4736		O'Neill v. The Queen	2001-06-27	en	fr		2000-4736-IT-I	Gerald J. Rip	Income Tax Act	24341.en.md
+2000-4739		Simard v. M.N.R.	2002-09-09	en	fr	fr	2000-4739(EI)	Sylvio J. Savoie	Employment Insurance Act	25588.en.md
+2000-4747		Kendall v. The Queen	2002-03-19	en	fr	fr	2000-4747-IT-I	Alain Tardif	Income Tax Act	25727.en.md
+2000-4756		9072-6019 Québec Inc. v. The Queen	2001-10-24	en	fr	fr	2000-4756-IT-I	Pierre R. Dussault	Income Tax Act	25381.en.md
+2000-4773		Therrien v. The Queen	2002-01-18	en	fr		2000-4773-IT-I	Alain Tardif	Income Tax Act	24365.en.md
+2000-4791		Maysky v. The Queen	2001-08-22	en	fr		2000-4791-IT-I	Campbell J. Miller	Income Tax Act	24444.en.md
+2000-4791	2003 TCC 387	Maysky v. The Queen	2003-06-05	en	fr		2000-4791(IT)I	Campbell J. Miller	Income Tax Act	26065.en.md
+2000-4792		Laflèche v. The Queen	2002-01-18	en	fr		2000-4792-IT-I	Alain Tardif	Income Tax Act	24366.en.md
+2000-4797		Richter v. The Queen	2001-06-26	en	fr		2000-4797-IT-I	Campbell J. Miller	Income Tax Act	24342.en.md

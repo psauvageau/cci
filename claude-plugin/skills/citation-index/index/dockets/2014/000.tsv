@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-1	2014 TCC 302	1336440 Ontario Limited v. The Queen	2014-10-08	en	2014-1(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	98045.en.md
-2014-11	2014 TCC 359	Goodwin v. M.N.R.	2014-11-28	en	2014-11(EI)	John R. Owen	Employment Insurance Act	99800.en.md
-2014-16	2015 TCC 148	Coombs v. The Queen	2015-06-15	en	2013-4882(IT)I; 2013-4883(IT)I; 2014-16(IT)I	Robert James Hogan	Income Tax Act	110219.en.md
-2014-17	2014 TCC 122	Breathe E-Z Homes Ltd. v. M.N.R.	2014-04-25	en	2014-17(CPP); 2014-18(EI)APP	Randall S. Bocock	Canada Pension Plan	71345.en.md
-2014-17	2014 TCC 201	Breathe E-Z Homes Ltd. v. M.N.R.	2014-06-19	en	2014-17(CPP)APP; 2014-18(EI)APP	Randall S. Bocock	Employment Insurance Act	72401.en.md
-2014-18	2014 TCC 122	Breathe E-Z Homes Ltd. v. M.N.R.	2014-04-25	en	2014-17(CPP); 2014-18(EI)APP	Randall S. Bocock	Canada Pension Plan	71345.en.md
-2014-18	2014 TCC 201	Breathe E-Z Homes Ltd. v. M.N.R.	2014-06-19	en	2014-17(CPP)APP; 2014-18(EI)APP	Randall S. Bocock	Employment Insurance Act	72401.en.md
-2014-40	2017 TCC 168	Tang v. The Queen	2017-09-07	en	2014-40(IT)G	Dominique Lafleur	Income Tax Act	234804.en.md
-2014-60	2014 TCC 380	Szymczyk v. The Queen	2014-12-30	en	2014-60(IT)I	Judith Woods	Income Tax Act	100176.en.md
-2014-79	2017 TCC 13	GEM Health Care Group Limited v. The Queen	2017-02-06	en	2014-79(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	218322.en.md
-2014-83	2015 TCC 121	Tan v. The Queen	2015-05-12	en	2014-83(GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	109814.en.md
-2014-84	2016 TCC 208	9124-0515 Québec Inc. v. The Queen	2016-04-19	en	2014-84(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	180619.en.md
-2014-85	2015 TCC 202	Basic v. The Queen	2015-08-11	en	2012-578(GST)I; 2014-85(IT)I	Diane Campbell	Part IX of the Excise Tax Act (GST)	111242.en.md
-2014-90	2023 TCC 3	D'Auteuil v. The King	2023-01-25	en	2014-1171(IT)G; 2014-90(IT)G	Réal Favreau	Income Tax Act	521041.en.md
-2014-94	2015 TCC 61	Presidential MSH Corporation v. The Queen	2015-03-20	en	2014-94(IT)G	David E. Graham	Income Tax Act	108764.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-1	2014 TCC 302	1336440 Ontario Limited v. The Queen	2014-10-08	en	fr		2014-1(GST)I	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	98045.en.md
+2014-11	2014 TCC 359	Goodwin v. M.N.R.	2014-11-28	en	fr		2014-11(EI)	John R. Owen	Employment Insurance Act	99800.en.md
+2014-16	2015 TCC 148	Coombs v. The Queen	2015-06-15	en	fr		2013-4882(IT)I; 2013-4883(IT)I; 2014-16(IT)I	Robert James Hogan	Income Tax Act	110219.en.md
+2014-17	2014 TCC 122	Breathe E-Z Homes Ltd. v. M.N.R.	2014-04-25	en	fr		2014-17(CPP); 2014-18(EI)APP	Randall S. Bocock	Canada Pension Plan	71345.en.md
+2014-17	2014 TCC 201	Breathe E-Z Homes Ltd. v. M.N.R.	2014-06-19	en	fr		2014-17(CPP)APP; 2014-18(EI)APP	Randall S. Bocock	Employment Insurance Act	72401.en.md
+2014-18	2014 TCC 122	Breathe E-Z Homes Ltd. v. M.N.R.	2014-04-25	en	fr		2014-17(CPP); 2014-18(EI)APP	Randall S. Bocock	Canada Pension Plan	71345.en.md
+2014-18	2014 TCC 201	Breathe E-Z Homes Ltd. v. M.N.R.	2014-06-19	en	fr		2014-17(CPP)APP; 2014-18(EI)APP	Randall S. Bocock	Employment Insurance Act	72401.en.md
+2014-40	2017 TCC 168	Tang v. The Queen	2017-09-07	en	fr		2014-40(IT)G	Dominique Lafleur	Income Tax Act	234804.en.md
+2014-60	2014 TCC 380	Szymczyk v. The Queen	2014-12-30	en	fr		2014-60(IT)I	Judith Woods	Income Tax Act	100176.en.md
+2014-79	2017 TCC 13	GEM Health Care Group Limited v. The Queen	2017-02-06	en	fr		2014-79(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	218322.en.md
+2014-83	2015 TCC 121	Tan v. The Queen	2015-05-12	en	fr		2014-83(GST)I	Rommel G. Masse	Part IX of the Excise Tax Act (GST)	109814.en.md
+2014-84	2016 TCC 208	9124-0515 Québec Inc. v. The Queen	2016-04-19	en	fr	fr	2014-84(GST)I	Guy R. Smith	Part IX of the Excise Tax Act (GST)	180619.en.md
+2014-85	2015 TCC 202	Basic v. The Queen	2015-08-11	en	fr		2012-578(GST)I; 2014-85(IT)I	Diane Campbell	Part IX of the Excise Tax Act (GST)	111242.en.md
+2014-90	2023 TCC 3	D'Auteuil v. The King	2023-01-25	en	fr	fr	2014-1171(IT)G; 2014-90(IT)G	Réal Favreau	Income Tax Act	521041.en.md
+2014-94	2015 TCC 61	Presidential MSH Corporation v. The Queen	2015-03-20	en	fr		2014-94(IT)G	David E. Graham	Income Tax Act	108764.en.md

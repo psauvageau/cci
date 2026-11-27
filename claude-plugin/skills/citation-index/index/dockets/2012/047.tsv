@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-4718	2015 TCC 134	Laliberté v. The Queen	2015-06-02	en	2012-4718(IT)I; 2012-4719(IT)G	Lucie Lamarre	Income Tax Act	109975.en.md
-2012-4719	2015 TCC 134	Laliberté v. The Queen	2015-06-02	en	2012-4718(IT)I; 2012-4719(IT)G	Lucie Lamarre	Income Tax Act	109975.en.md
-2012-4731	2016 TCC 205	Van der Steen v. The Queen	2016-09-19	en	2012-4731(IT)G	Don R. Sommerfeldt	Income Tax Act	180613.en.md
-2012-4731	2019 TCC 23	Van Der Steen v. The Queen	2019-01-23	en	2012-4731(IT)G	Don R. Sommerfeldt	Income Tax Act	361652.en.md
-2012-4735	2014 TCC 224	Villeneuve v. M.N.R.	2014-07-15	en	2012-4735(EI)	Rommel G. Masse	Employment Insurance Act	72952.en.md
-2012-4740	2016 TCC 87	Di Mauro v. The Queen	2016-04-12	en	2012-4740(IT)G; 2012-4742(IT)G	Patrick J. Boyle	Income Tax Act	143537.en.md
-2012-4742	2016 TCC 87	Di Mauro v. The Queen	2016-04-12	en	2012-4740(IT)G; 2012-4742(IT)G	Patrick J. Boyle	Income Tax Act	143537.en.md
-2012-4744	2019 TCC 1	Bradshaw v. The Queen	2019-01-03	en	2012-4744(IT)G	Johanne D’Auray	Income Tax Act	357150.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-4718	2015 TCC 134	Laliberté v. The Queen	2015-06-02	en	fr	fr	2012-4718(IT)I; 2012-4719(IT)G	Lucie Lamarre	Income Tax Act	109975.en.md
+2012-4719	2015 TCC 134	Laliberté v. The Queen	2015-06-02	en	fr	fr	2012-4718(IT)I; 2012-4719(IT)G	Lucie Lamarre	Income Tax Act	109975.en.md
+2012-4731	2016 TCC 205	Van der Steen v. The Queen	2016-09-19	en	fr		2012-4731(IT)G	Don R. Sommerfeldt	Income Tax Act	180613.en.md
+2012-4731	2019 TCC 23	Van Der Steen v. The Queen	2019-01-23	en	fr		2012-4731(IT)G	Don R. Sommerfeldt	Income Tax Act	361652.en.md
+2012-4735	2014 TCC 224	Villeneuve v. M.N.R.	2014-07-15	en	fr	fr	2012-4735(EI)	Rommel G. Masse	Employment Insurance Act	72952.en.md
+2012-4740	2016 TCC 87	Di Mauro v. The Queen	2016-04-12	en	fr		2012-4740(IT)G; 2012-4742(IT)G	Patrick J. Boyle	Income Tax Act	143537.en.md
+2012-4742	2016 TCC 87	Di Mauro v. The Queen	2016-04-12	en	fr		2012-4740(IT)G; 2012-4742(IT)G	Patrick J. Boyle	Income Tax Act	143537.en.md
+2012-4744	2019 TCC 1	Bradshaw v. The Queen	2019-01-03	en	fr		2012-4744(IT)G	Johanne D’Auray	Income Tax Act	357150.en.md

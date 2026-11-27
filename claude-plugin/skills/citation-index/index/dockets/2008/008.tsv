@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2008-804	2009 TCC 15	Bradley v. The Queen	2009-01-28	en	2008-804(IT)I	Theodore E. Margeson	Income Tax Act	29040.en.md
-2008-805	2008 TCC 499	Corbett v. The Queen	2008-09-11	en	2008-805(IT)I	Valerie A. Miller	Income Tax Act	28874.en.md
-2008-825	2009 TCC 147	Ziu v. The Queen	2009-03-12	en	2008-825(IT)I	Judith Woods	Income Tax Act	29140.en.md
-2008-830	2009 CCI 86	Villanueva v. The Queen	2008-12-12	en	2008-830(IT)I	Brent Paris	Income Tax Act	29508.en.md
-2008-831	2009 TCC 85	Vasquez v. The Queen	2008-12-10	en	2008-831(IT)I	Brent Paris	Income Tax Act	29361.en.md
-2008-851	2018 TCC 62	Goheen v. The Queen	2018-03-26	en	2008-851(IT)G	Kathleen T. Lyons	Income Tax Act	307967.en.md
-2008-854	2009 TCC 208	F. Ménard inc. v. M.N.R.	2009-04-24	en	2008-854(EI)	Alain Tardif	Employment Insurance Act	29201.en.md
-2008-855	2009 TCC 260	Chobotar v. The Queen	2009-05-14	en	2008-855(IT)I	David W. Beaubier	Income Tax Act	29226.en.md
-2008-879	2010 TCC 63	Fraser International College Limited v. The Queen	2010-02-03	en	2008-879(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	29636.en.md
-2008-880	2009 TCC 585	Provost v. The Queen	2009-09-21	en	2008-880(IT)G	Cameron Hugh McArthur	Income Tax Act	29557.en.md
-2008-884	2008 TCC 599	Shah v. The Queen	2008-11-04	en	2008-884(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	28943.en.md
-2008-889	2008 TCC 626	D.W. Thomas Holdings Inc. v. M.N.R.	2008-11-26	en	2008-889(CPP)	Valerie A. Miller	Canada Pension Plan	28983.en.md
-2008-891	2009 TCC 144	Quadra Planning Consultants Ltd v. M.N.R.	2009-02-19	en	2008-891(CPP)	Diane Campbell	Canada Pension Plan	29589.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2008-804	2009 TCC 15	Bradley v. The Queen	2009-01-28	en	fr		2008-804(IT)I	Theodore E. Margeson	Income Tax Act	29040.en.md
+2008-805	2008 TCC 499	Corbett v. The Queen	2008-09-11	en	fr		2008-805(IT)I	Valerie A. Miller	Income Tax Act	28874.en.md
+2008-825	2009 TCC 147	Ziu v. The Queen	2009-03-12	en	fr		2008-825(IT)I	Judith Woods	Income Tax Act	29140.en.md
+2008-830	2009 CCI 86	Villanueva v. The Queen	2008-12-12	en	fr		2008-830(IT)I	Brent Paris	Income Tax Act	29508.en.md
+2008-831	2009 TCC 85	Vasquez v. The Queen	2008-12-10	en	fr		2008-831(IT)I	Brent Paris	Income Tax Act	29361.en.md
+2008-851	2018 TCC 62	Goheen v. The Queen	2018-03-26	en	fr		2008-851(IT)G	Kathleen T. Lyons	Income Tax Act	307967.en.md
+2008-854	2009 TCC 208	F. Ménard inc. v. M.N.R.	2009-04-24	en	fr	fr	2008-854(EI)	Alain Tardif	Employment Insurance Act	29201.en.md
+2008-855	2009 TCC 260	Chobotar v. The Queen	2009-05-14	en	fr		2008-855(IT)I	David W. Beaubier	Income Tax Act	29226.en.md
+2008-879	2010 TCC 63	Fraser International College Limited v. The Queen	2010-02-03	en	fr		2008-879(GST)G	Brent Paris	Part IX of the Excise Tax Act (GST)	29636.en.md
+2008-880	2009 TCC 585	Provost v. The Queen	2009-09-21	en	fr		2008-880(IT)G	Cameron Hugh McArthur	Income Tax Act	29557.en.md
+2008-884	2008 TCC 599	Shah v. The Queen	2008-11-04	en	fr		2008-884(GST)I	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	28943.en.md
+2008-889	2008 TCC 626	D.W. Thomas Holdings Inc. v. M.N.R.	2008-11-26	en	fr		2008-889(CPP)	Valerie A. Miller	Canada Pension Plan	28983.en.md
+2008-891	2009 TCC 144	Quadra Planning Consultants Ltd v. M.N.R.	2009-02-19	en	fr		2008-891(CPP)	Diane Campbell	Canada Pension Plan	29589.en.md

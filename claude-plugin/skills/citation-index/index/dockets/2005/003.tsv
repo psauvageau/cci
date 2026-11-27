@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-303	2006 TCC 352	Claveau v. M.N.R.	2006-06-30	en	2005-303(EI)	Sylvio J. Savoie	Employment Insurance Act	27175.en.md
-2005-309	2007 TCC 3	Lépine c. La Reine	2007-01-05	en	2005-309(IT)I	Louise Lamarre Proulx	Income Tax Act	22819.en.md
-2005-310	2006 TCC 681	Tolhoek v. The Queen	2006-12-15	en	2005-310(IT)I	Diane Campbell	Income Tax Act	27375.en.md
-2005-312	2006 TCC 169	Brunet v. The Queen	2005-11-23	en	2005-312(IT)I	Pierre Archambault	Income Tax Act	22839.en.md
-2005-315	2009 TCC 103	Burstein v. The Queen	2009-02-20	en	2005-315(IT)G	François M. Angers	Income Tax Act	29113.en.md
-2005-322	2006 TCC 565	Lansdowne Equity Ventures Ltd. v. The Queen	2006-10-18	en	2005-322(IT)G	Ronald D. Bell	Income Tax Act	27322.en.md
-2005-325	2005 TCC 449	Fortin v. M.N.R.	2005-07-27	en	2005-325(EI)	Alain Tardif	Employment Insurance Act	27556.en.md
-2005-329	2008 TCC 215	Boualleg v. The Queen	2008-05-07	en	2005-329(IT)G	Alain Tardif	Income Tax Act	28699.en.md
-2005-354	2005 TCC 691	Jahangiry v. M.N.R.	2005-10-27	en	2005-354(EI)	William E. MacLatchy	Canada Pension Plan; Employment Insurance Act	26558.en.md
-2005-363	2006 TCC 62	Boucher v. The Queen	2005-12-06	en	2005-363(IT)I	Diane Campbell	Income Tax Act	27759.en.md
-2005-366	2005 TCC 562	Saati v. M.N.R.	2005-08-26	en	2005-366(EI)	Pierre R. Dussault	Employment Insurance Act	26698.en.md
-2005-377	2005 TCC 462	Nagle v. The Queen	2005-07-21	en	2005-377(IT)APP	Judith Woods	Income Tax Act	22840.en.md
-2005-394	2007 TCC 336	Richmond (Ville) c. The Queen	2007-08-09	en	2005-394(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	30623.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-303	2006 TCC 352	Claveau v. M.N.R.	2006-06-30	en	fr		2005-303(EI)	Sylvio J. Savoie	Employment Insurance Act	27175.en.md
+2005-309	2007 TCC 3	Lépine c. La Reine	2007-01-05	en	fr	fr	2005-309(IT)I	Louise Lamarre Proulx	Income Tax Act	22819.en.md
+2005-310	2006 TCC 681	Tolhoek v. The Queen	2006-12-15	en	fr		2005-310(IT)I	Diane Campbell	Income Tax Act	27375.en.md
+2005-312	2006 TCC 169	Brunet v. The Queen	2005-11-23	en	fr	fr	2005-312(IT)I	Pierre Archambault	Income Tax Act	22839.en.md
+2005-315	2009 TCC 103	Burstein v. The Queen	2009-02-20	en	fr	fr	2005-315(IT)G	François M. Angers	Income Tax Act	29113.en.md
+2005-322	2006 TCC 565	Lansdowne Equity Ventures Ltd. v. The Queen	2006-10-18	en	fr		2005-322(IT)G	Ronald D. Bell	Income Tax Act	27322.en.md
+2005-325	2005 TCC 449	Fortin v. M.N.R.	2005-07-27	en	fr	fr	2005-325(EI)	Alain Tardif	Employment Insurance Act	27556.en.md
+2005-329	2008 TCC 215	Boualleg v. The Queen	2008-05-07	en	fr	fr	2005-329(IT)G	Alain Tardif	Income Tax Act	28699.en.md
+2005-354	2005 TCC 691	Jahangiry v. M.N.R.	2005-10-27	en	fr		2005-354(EI)	William E. MacLatchy	Canada Pension Plan; Employment Insurance Act	26558.en.md
+2005-363	2006 TCC 62	Boucher v. The Queen	2005-12-06	en	fr		2005-363(IT)I	Diane Campbell	Income Tax Act	27759.en.md
+2005-366	2005 TCC 562	Saati v. M.N.R.	2005-08-26	en	fr	fr	2005-366(EI)	Pierre R. Dussault	Employment Insurance Act	26698.en.md
+2005-377	2005 TCC 462	Nagle v. The Queen	2005-07-21	en	fr		2005-377(IT)APP	Judith Woods	Income Tax Act	22840.en.md
+2005-394	2007 TCC 336	Richmond (Ville) c. The Queen	2007-08-09	en	fr	fr	2005-394(GST)G	Alain Tardif	Part IX of the Excise Tax Act (GST)	30623.en.md

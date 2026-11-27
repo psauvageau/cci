@@ -1,20 +1,20 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2012-3401	2016 TCC 149	Club Intrawest v. The Queen	2016-06-09	en	2012-3401(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	145454.en.md
-2012-3408	2013 TCC 44	FP Newspapers Inc. v. The Queen	2013-02-05	en	2012-3408(GST)I	Frank J. Pizzitelli	Part IX of the Excise Tax Act (GST)	31084.en.md
-2012-3414	2015 TCC 135	Hardtke v. The Queen	2015-06-03	en	2012-3414(IT)G	Valerie A. Miller	Income Tax Act	109995.en.md
-2012-3416	2013 TCC 77	Bolduc v. The Queen	2013-03-06	en	2012-3416(GST)APP	Brent Paris	Part IX of the Excise Tax Act (GST)	31116.en.md
-2012-3429	2013 TCC 238	Armstrong v. The Queen	2013-07-24	en	2012-3429(IT)I	François M. Angers	Income Tax Act	31249.en.md
-2012-3442	2013 TCC 301	Sandberg v. M.N.R.	2013-09-24	en	2012-3442(EI)	Judith Woods	Employment Insurance Act	62999.en.md
-2012-3454	2013 TCC 366	Silverman v. The Queen	2013-11-21	en	2012-3454(IT)I	Réal Favreau	Income Tax Act	64766.en.md
-2012-3459	2025 TCC 66	Porisky v. The King	2025-05-01	en	2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
-2012-3460	2024 TCC 84	Porisky v. The King	2024-06-07	en	2012-3460(IT)G; 2012-3462(GST)G; 2012-3782(IT)G	Susan Wong	Income Tax Act	521290.en.md
-2012-3460	2025 TCC 66	Porisky v. The King	2025-05-01	en	2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
-2012-3461	2025 TCC 66	Porisky v. The King	2025-05-01	en	2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
-2012-3462	2024 TCC 84	Porisky v. The King	2024-06-07	en	2012-3460(IT)G; 2012-3462(GST)G; 2012-3782(IT)G	Susan Wong	Income Tax Act	521290.en.md
-2012-3462	2025 TCC 66	Porisky v. The King	2025-05-01	en	2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
-2012-3463	2025 TCC 66	Porisky v. The King	2025-05-01	en	2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
-2012-3473	2013 TCC 241	Nijaf Enterprises Inc. v. The Queen	2013-07-29	en	2012-3473(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	31257.en.md
-2012-3486	2013 TCC 175	Islam v. The Queen	2013-05-28	en	2012-3486(IT)I	Lucie Lamarre	Income Tax Act	31189.en.md
-2012-3489	2013 TCC 305	Pavao v. M.N.R.	2013-09-27	en	2012-3489(EI)	Judith Woods	Employment Insurance Act	63020.en.md
-2012-3495	2014 TCC 200	Martin v. The Queen	2014-06-19	en	2012-3495(IT)G	Patrick J. Boyle	Income Tax Act	72187.en.md
-2012-3495	2014 TCC 57	Martin v. The Queen	2014-06-19	en	2012-3495(IT)G	Gaston Jorré	Income Tax Act	66928.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2012-3401	2016 TCC 149	Club Intrawest v. The Queen	2016-06-09	en	fr		2012-3401(GST)G	Steven K. D'Arcy	Part IX of the Excise Tax Act (GST)	145454.en.md
+2012-3408	2013 TCC 44	FP Newspapers Inc. v. The Queen	2013-02-05	en	fr		2012-3408(GST)I	Frank J. Pizzitelli	Part IX of the Excise Tax Act (GST)	31084.en.md
+2012-3414	2015 TCC 135	Hardtke v. The Queen	2015-06-03	en	fr		2012-3414(IT)G	Valerie A. Miller	Income Tax Act	109995.en.md
+2012-3416	2013 TCC 77	Bolduc v. The Queen	2013-03-06	en	fr	fr	2012-3416(GST)APP	Brent Paris	Part IX of the Excise Tax Act (GST)	31116.en.md
+2012-3429	2013 TCC 238	Armstrong v. The Queen	2013-07-24	en	fr		2012-3429(IT)I	François M. Angers	Income Tax Act	31249.en.md
+2012-3442	2013 TCC 301	Sandberg v. M.N.R.	2013-09-24	en	fr		2012-3442(EI)	Judith Woods	Employment Insurance Act	62999.en.md
+2012-3454	2013 TCC 366	Silverman v. The Queen	2013-11-21	en	fr		2012-3454(IT)I	Réal Favreau	Income Tax Act	64766.en.md
+2012-3459	2025 TCC 66	Porisky v. The King	2025-05-01	en			2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
+2012-3460	2024 TCC 84	Porisky v. The King	2024-06-07	en	fr		2012-3460(IT)G; 2012-3462(GST)G; 2012-3782(IT)G	Susan Wong	Income Tax Act	521290.en.md
+2012-3460	2025 TCC 66	Porisky v. The King	2025-05-01	en			2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
+2012-3461	2025 TCC 66	Porisky v. The King	2025-05-01	en			2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
+2012-3462	2024 TCC 84	Porisky v. The King	2024-06-07	en	fr		2012-3460(IT)G; 2012-3462(GST)G; 2012-3782(IT)G	Susan Wong	Income Tax Act	521290.en.md
+2012-3462	2025 TCC 66	Porisky v. The King	2025-05-01	en			2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
+2012-3463	2025 TCC 66	Porisky v. The King	2025-05-01	en			2012-3459(IT)G; 2012-3460(IT)G; 2012-3461(GST)G; 2012‑3462(GST)G; 2012-3463(GST)G	Susan Wong	Income Tax Act	521438.en.md
+2012-3473	2013 TCC 241	Nijaf Enterprises Inc. v. The Queen	2013-07-29	en	fr		2012-3473(GST)I	Judith Woods	Part IX of the Excise Tax Act (GST)	31257.en.md
+2012-3486	2013 TCC 175	Islam v. The Queen	2013-05-28	en	fr		2012-3486(IT)I	Lucie Lamarre	Income Tax Act	31189.en.md
+2012-3489	2013 TCC 305	Pavao v. M.N.R.	2013-09-27	en	fr		2012-3489(EI)	Judith Woods	Employment Insurance Act	63020.en.md
+2012-3495	2014 TCC 200	Martin v. The Queen	2014-06-19	en	fr	fr	2012-3495(IT)G	Patrick J. Boyle	Income Tax Act	72187.en.md
+2012-3495	2014 TCC 57	Martin v. The Queen	2014-06-19	en	fr	fr	2012-3495(IT)G	Gaston Jorré	Income Tax Act	66928.en.md

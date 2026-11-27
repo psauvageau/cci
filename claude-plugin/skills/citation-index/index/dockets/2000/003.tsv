@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-301		Redvers Activity Centre Inc. v. M.N.R.	2000-07-06	en	2000-301-EI	David W. Beaubier	Employment Insurance Act	24641.en.md
-2000-317	2003 TCC 612	Cortbaoui c. La Reine	2003-09-04	en	2000-317(IT)G	Louise Lamarre Proulx	Income Tax Act	27059.en.md
-2000-317	2005 TCC 348	Cortbaoui v. The Queen	2003-09-04	en	2000-317(IT)G	Raynald Chartrand	Income Tax Act	25648.en.md
-2000-332		Boivin c. La Reine	2003-01-24	en	2000-332(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25473.en.md
-2000-335		Arnold v. The Queen	2002-01-25	en	2000-335(IT)G	Campbell J. Miller	Income Tax Act	22572.en.md
-2000-338		Ciebien v. The Queen	2002-04-19	en	2000-338(IT)G	Louise Lamarre Proulx	Income Tax Act	22552.en.md
-2000-346		McDougall v. The Queen	2000-11-15	en	2000-346(IT)I	David W. Beaubier	Income Tax Act	25710.en.md
-2000-350		Lallier v. The Queen	2000-07-20	en	1999-3925-IT-I; 2000-350-IT-I	Pierre Archambault	Income Tax Act	22524.en.md
-2000-353		Oxciano v. The Queen	2000-10-11	en	2000-353-IT-I; 2000-355-IT-I	Gerald J. Rip	Income Tax Act	24714.en.md
-2000-355		Oxciano v. The Queen	2000-10-11	en	2000-353-IT-I; 2000-355-IT-I	Gerald J. Rip	Income Tax Act	24714.en.md
-2000-356		Earnshaw v. The Queen	2000-08-22	en	2000-356-GST-I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	24090.en.md
-2000-364		Douziech v. The Queen	2000-05-15	en	2000-364-IT-I	Eric A. Bowie	Income Tax Act	24110.en.md
-2000-366		Merhi v. The Queen	2001-04-03	en	2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
-2000-381		Gagné v. The Queen	2002-01-29	en	2000-381-IT-G	Alain Tardif	Income Tax Act	25714.en.md
-2000-382	2003 TCC 505	Blier c. La Reine	2003-07-16	en	2000-382(IT)I	Louise Lamarre Proulx	Income Tax Act	27009.en.md
-2000-383		Fallis v. The Queen	2001-12-14	en	2000-383-IT-G	Cameron Hugh McArthur	Income Tax Act	24864.en.md
-2000-386	2003 TCC 601	Corporation de l'École Polytechnique c. La Reine	2003-09-02	en	2000-386(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25161.en.md
-2000-389	2003 TCC 109	Bousquet c. La Reine	2003-03-24	en	2000-389(IT)G	François M. Angers	Income Tax Act	27017.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-301		Redvers Activity Centre Inc. v. M.N.R.	2000-07-06	en	fr		2000-301-EI	David W. Beaubier	Employment Insurance Act	24641.en.md
+2000-317	2003 TCC 612	Cortbaoui c. La Reine	2003-09-04	en	fr	fr	2000-317(IT)G	Louise Lamarre Proulx	Income Tax Act	27059.en.md
+2000-317	2005 TCC 348	Cortbaoui v. The Queen	2003-09-04	en	fr	fr	2000-317(IT)G	Raynald Chartrand	Income Tax Act	25648.en.md
+2000-332		Boivin c. La Reine	2003-01-24	en	fr		2000-332(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25473.en.md
+2000-335		Arnold v. The Queen	2002-01-25	en	fr		2000-335(IT)G	Campbell J. Miller	Income Tax Act	22572.en.md
+2000-338		Ciebien v. The Queen	2002-04-19	en	fr		2000-338(IT)G	Louise Lamarre Proulx	Income Tax Act	22552.en.md
+2000-346		McDougall v. The Queen	2000-11-15	en	fr		2000-346(IT)I	David W. Beaubier	Income Tax Act	25710.en.md
+2000-350		Lallier v. The Queen	2000-07-20	en	fr		1999-3925-IT-I; 2000-350-IT-I	Pierre Archambault	Income Tax Act	22524.en.md
+2000-353		Oxciano v. The Queen	2000-10-11	en	fr		2000-353-IT-I; 2000-355-IT-I	Gerald J. Rip	Income Tax Act	24714.en.md
+2000-355		Oxciano v. The Queen	2000-10-11	en	fr		2000-353-IT-I; 2000-355-IT-I	Gerald J. Rip	Income Tax Act	24714.en.md
+2000-356		Earnshaw v. The Queen	2000-08-22	en	fr		2000-356-GST-I	Alexander A. Sarchuk	Part IX of the Excise Tax Act (GST)	24090.en.md
+2000-364		Douziech v. The Queen	2000-05-15	en	fr		2000-364-IT-I	Eric A. Bowie	Income Tax Act	24110.en.md
+2000-366		Merhi v. The Queen	2001-04-03	en	fr		2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
+2000-381		Gagné v. The Queen	2002-01-29	en	fr	fr	2000-381-IT-G	Alain Tardif	Income Tax Act	25714.en.md
+2000-382	2003 TCC 505	Blier c. La Reine	2003-07-16	en	fr	fr	2000-382(IT)I	Louise Lamarre Proulx	Income Tax Act	27009.en.md
+2000-383		Fallis v. The Queen	2001-12-14	en	fr		2000-383-IT-G	Cameron Hugh McArthur	Income Tax Act	24864.en.md
+2000-386	2003 TCC 601	Corporation de l'École Polytechnique c. La Reine	2003-09-02	en	fr	fr	2000-386(GST)G	Louise Lamarre Proulx	Part IX of the Excise Tax Act (GST)	25161.en.md
+2000-389	2003 TCC 109	Bousquet c. La Reine	2003-03-24	en	fr		2000-389(IT)G	François M. Angers	Income Tax Act	27017.en.md

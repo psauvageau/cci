@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-3100	2006 TCC 129	Burton v. The Queen	2006-03-06	en	2005-3100(IT)I	David W. Beaubier	Income Tax Act	27243.en.md
-2005-3107	2006 TCC 182	Association Chasse et Peche de la Desert Inc. v. M.N.R.	2006-03-20	en	2005-3107(EI); 2005-3108(EI)	Lucie Lamarre	Employment Insurance Act	27165.en.md
-2005-3108	2006 TCC 182	Association Chasse et Peche de la Desert Inc. v. M.N.R.	2006-03-20	en	2005-3107(EI); 2005-3108(EI)	Lucie Lamarre	Employment Insurance Act	27165.en.md
-2005-3109	2008 TCC 560	Knee v. M.N.R.	2008-10-02	en	2005-3109(EI)	Wyman W. Webb	Employment Insurance Act	28906.en.md
-2005-3113	2006 TCC 331	DRL Group Ltd. v. M.N.R.	2006-06-15	en	2005-3113(EI)	Leslie M. Little	Employment Insurance Act	27113.en.md
-2005-3119	2006 TCC 536	Galbraith v. The Queen	2006-10-03	en	2005-3119(IT)I	Donald G.H. Bowman	Income Tax Act	27309.en.md
-2005-3124	2006 TCC 222	Estate of Charles R. H. Kieling v. The Queen	2006-04-10	en	2005-3124(IT)I	David W. Beaubier	Income Tax Act	27497.en.md
-2005-3133	2006 TCC 203	Meunier v. M.N.R.	2006-04-12	en	2005-3133(EI)	Sylvio J. Savoie	Employment Insurance Act	25649.en.md
-2005-3134	2006 TCC 237	Pelletier v. The Queen	2006-04-13	en	2005-3134(IT)I	Louise Lamarre Proulx	Income Tax Act	26546.en.md
-2005-3136	2007 TCC 129	Blanchette c. La Reine	2007-03-05	en	2005-3136(IT)G	Lucie Lamarre	Income Tax Act	26499.en.md
-2005-3149	2007 TCC 17	173122 Canada inc. c. La Reine	2007-02-07	en	2005-3149(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	27495.en.md
-2005-3150	2006 TCC 126	Barbeau v. The Queen	2006-03-28	en	2005-3150(IT)I	Paul Bédard	Income Tax Act	27184.en.md
-2005-3157	2008 TCC 20	Robert Glegg Investment Inc. v. The Queen	2008-01-09	en	2005-3157(IT)G	Campbell J. Miller	Income Tax Act	28367.en.md
-2005-3159	2007 TCC 293	Hougassian v. The Queen	2007-05-08	en	2005-3159(IT)G	Wyman W. Webb	Income Tax Act	27650.en.md
-2005-3160	2006 TCC 273	Misir v. The Queen	2006-05-05	en	2005-3160(IT)I	Eric A. Bowie	Income Tax Act	25998.en.md
-2005-3161	2008 TCC 58	Brownco Inc. v. The Queen	2007-01-25	en	2005-3161(IT)G	Brent Paris	Income Tax Act	28420.en.md
-2005-3175	2006 TCC 242	Drapeau v. M.N.R.	2006-04-19	en	2005-3175(EI)	Louise Lamarre Proulx	Employment Insurance Act	26828.en.md
-2005-3186	2008 TCC 208	Pechet v. The Queen	2008-04-11	en	2005-3186(IT)G	Diane Campbell	Income Tax Act	28602.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-3100	2006 TCC 129	Burton v. The Queen	2006-03-06	en	fr		2005-3100(IT)I	David W. Beaubier	Income Tax Act	27243.en.md
+2005-3107	2006 TCC 182	Association Chasse et Peche de la Desert Inc. v. M.N.R.	2006-03-20	en	fr	fr	2005-3107(EI); 2005-3108(EI)	Lucie Lamarre	Employment Insurance Act	27165.en.md
+2005-3108	2006 TCC 182	Association Chasse et Peche de la Desert Inc. v. M.N.R.	2006-03-20	en	fr	fr	2005-3107(EI); 2005-3108(EI)	Lucie Lamarre	Employment Insurance Act	27165.en.md
+2005-3109	2008 TCC 560	Knee v. M.N.R.	2008-10-02	en	fr		2005-3109(EI)	Wyman W. Webb	Employment Insurance Act	28906.en.md
+2005-3113	2006 TCC 331	DRL Group Ltd. v. M.N.R.	2006-06-15	en	fr		2005-3113(EI)	Leslie M. Little	Employment Insurance Act	27113.en.md
+2005-3119	2006 TCC 536	Galbraith v. The Queen	2006-10-03	en	fr		2005-3119(IT)I	Donald G.H. Bowman	Income Tax Act	27309.en.md
+2005-3124	2006 TCC 222	Estate of Charles R. H. Kieling v. The Queen	2006-04-10	en	fr		2005-3124(IT)I	David W. Beaubier	Income Tax Act	27497.en.md
+2005-3133	2006 TCC 203	Meunier v. M.N.R.	2006-04-12	en	fr		2005-3133(EI)	Sylvio J. Savoie	Employment Insurance Act	25649.en.md
+2005-3134	2006 TCC 237	Pelletier v. The Queen	2006-04-13	en	fr	fr	2005-3134(IT)I	Louise Lamarre Proulx	Income Tax Act	26546.en.md
+2005-3136	2007 TCC 129	Blanchette c. La Reine	2007-03-05	en	fr	fr	2005-3136(IT)G	Lucie Lamarre	Income Tax Act	26499.en.md
+2005-3149	2007 TCC 17	173122 Canada inc. c. La Reine	2007-02-07	en	fr	fr	2005-3149(GST)I	Alain Tardif	Part IX of the Excise Tax Act (GST)	27495.en.md
+2005-3150	2006 TCC 126	Barbeau v. The Queen	2006-03-28	en	fr		2005-3150(IT)I	Paul Bédard	Income Tax Act	27184.en.md
+2005-3157	2008 TCC 20	Robert Glegg Investment Inc. v. The Queen	2008-01-09	en	fr		2005-3157(IT)G	Campbell J. Miller	Income Tax Act	28367.en.md
+2005-3159	2007 TCC 293	Hougassian v. The Queen	2007-05-08	en	fr		2005-3159(IT)G	Wyman W. Webb	Income Tax Act	27650.en.md
+2005-3160	2006 TCC 273	Misir v. The Queen	2006-05-05	en	fr		2005-3160(IT)I	Eric A. Bowie	Income Tax Act	25998.en.md
+2005-3161	2008 TCC 58	Brownco Inc. v. The Queen	2007-01-25	en	fr		2005-3161(IT)G	Brent Paris	Income Tax Act	28420.en.md
+2005-3175	2006 TCC 242	Drapeau v. M.N.R.	2006-04-19	en	fr	fr	2005-3175(EI)	Louise Lamarre Proulx	Employment Insurance Act	26828.en.md
+2005-3186	2008 TCC 208	Pechet v. The Queen	2008-04-11	en	fr		2005-3186(IT)G	Diane Campbell	Income Tax Act	28602.en.md

@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1999-3411		Girard v. M.N.R.	2001-01-29	en	1999-3411(EI)	Gerald Charron	Employment Insurance Act	25569.en.md
-1999-3411	2003 TCC 643	Girard v. M.N.R.	2003-09-17	en	1999-3411(EI)	Brent Paris	Canada Pension Plan; Employment Insurance Act	26210.en.md
-1999-3413		Vallerand v. The Queen	2000-08-24	en	1999-3413-IT-I	Alain Tardif	Income Tax Act	24697.en.md
-1999-3421		Joncas v. The Queen	2002-11-28	en	1999-3421-IT-G	Louise Lamarre Proulx	Income Tax Act	25825.en.md
-1999-3424		Trela v. The Queen	2000-08-14	en	1999-3424(IT)I	Eric A. Bowie	Income Tax Act	25493.en.md
-1999-3427		Matt Harris & Son Ltd. v. The Queen	2000-12-06	en	1999-3427-IT-I	Gerald J. Rip	Income Tax Act	24590.en.md
-1999-3446		Turmel v. The Queen	2001-03-28	en	1999-3446-IT-I	Louise Lamarre Proulx	Income Tax Act	24821.en.md
-1999-3452		Latchman v. The Queen	2000-06-15	en	1999-3452-IT-I	Alexander A. Sarchuk	Income Tax Act	24194.en.md
-1999-3465		Spence v. The Queen	2000-04-04	en	1999-3465-GST-I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	24015.en.md
-1999-3477		Cirillo v. The Queen	2000-10-30	en	1999-3477(IT)I	Murray A. Mogan	Income Tax Act	25521.en.md
-1999-3482		Mailloux v. The Queen	2002-01-30	en	1999-3482-IT-G	Alain Tardif	Income Tax Act	25641.en.md
-1999-3485		Brooks Cosmo Hair Studio (1981) Ltd. v. M.N.R.	2000-04-13	en	1999-3485-EI	Gerald J. Rip	Employment Insurance Act	24199.en.md
-1999-3494		Jazra v. M.N.R.	2001-06-28	en	1999-3494-EI; 1999-3495-EI; 1999-3496-EI	Gerald Charron	Employment Insurance Act	25319.en.md
-1999-3495		Jazra v. M.N.R.	2001-06-28	en	1999-3494-EI; 1999-3495-EI; 1999-3496-EI	Gerald Charron	Employment Insurance Act	25319.en.md
-1999-3496		Jazra v. M.N.R.	2001-06-28	en	1999-3494-EI; 1999-3495-EI; 1999-3496-EI	Gerald Charron	Employment Insurance Act	25319.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1999-3411		Girard v. M.N.R.	2001-01-29	en	fr	fr	1999-3411(EI)	Gerald Charron	Employment Insurance Act	25569.en.md
+1999-3411	2003 TCC 643	Girard v. M.N.R.	2003-09-17	en	fr	fr	1999-3411(EI)	Brent Paris	Canada Pension Plan; Employment Insurance Act	26210.en.md
+1999-3413		Vallerand v. The Queen	2000-08-24	en	fr		1999-3413-IT-I	Alain Tardif	Income Tax Act	24697.en.md
+1999-3421		Joncas v. The Queen	2002-11-28	en	fr	fr	1999-3421-IT-G	Louise Lamarre Proulx	Income Tax Act	25825.en.md
+1999-3424		Trela v. The Queen	2000-08-14	en	fr		1999-3424(IT)I	Eric A. Bowie	Income Tax Act	25493.en.md
+1999-3427		Matt Harris & Son Ltd. v. The Queen	2000-12-06	en	fr		1999-3427-IT-I	Gerald J. Rip	Income Tax Act	24590.en.md
+1999-3446		Turmel v. The Queen	2001-03-28	en	fr		1999-3446-IT-I	Louise Lamarre Proulx	Income Tax Act	24821.en.md
+1999-3452		Latchman v. The Queen	2000-06-15	en	fr		1999-3452-IT-I	Alexander A. Sarchuk	Income Tax Act	24194.en.md
+1999-3465		Spence v. The Queen	2000-04-04	en	fr		1999-3465-GST-I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	24015.en.md
+1999-3477		Cirillo v. The Queen	2000-10-30	en	fr		1999-3477(IT)I	Murray A. Mogan	Income Tax Act	25521.en.md
+1999-3482		Mailloux v. The Queen	2002-01-30	en	fr	fr	1999-3482-IT-G	Alain Tardif	Income Tax Act	25641.en.md
+1999-3485		Brooks Cosmo Hair Studio (1981) Ltd. v. M.N.R.	2000-04-13	en	fr		1999-3485-EI	Gerald J. Rip	Employment Insurance Act	24199.en.md
+1999-3494		Jazra v. M.N.R.	2001-06-28	en	fr	fr	1999-3494-EI; 1999-3495-EI; 1999-3496-EI	Gerald Charron	Employment Insurance Act	25319.en.md
+1999-3495		Jazra v. M.N.R.	2001-06-28	en	fr	fr	1999-3494-EI; 1999-3495-EI; 1999-3496-EI	Gerald Charron	Employment Insurance Act	25319.en.md
+1999-3496		Jazra v. M.N.R.	2001-06-28	en	fr	fr	1999-3494-EI; 1999-3495-EI; 1999-3496-EI	Gerald Charron	Employment Insurance Act	25319.en.md

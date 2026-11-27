@@ -1,16 +1,16 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2011-3018	2013 TCC 177	177398 Canada Ltd v. M.N.R.	2013-05-31	en	2011-3018(CPP); 2011-3019(EI)	Gaston Jorré	Employment Insurance Act	31193.en.md
-2011-3019	2013 TCC 177	177398 Canada Ltd v. M.N.R.	2013-05-31	en	2011-3018(CPP); 2011-3019(EI)	Gaston Jorré	Employment Insurance Act	31193.en.md
-2011-3026	2012 TCC 177	Johnston v. The Queen	2012-05-29	en	2011-3026(IT)I	Patrick J. Boyle	Income Tax Act	30813.en.md
-2011-3033	2012 TCC 268	Ruparel v. The Queen	2012-07-24	en	2011-3033(IT)I	Wyman W. Webb	Income Tax Act	30893.en.md
-2011-3047	2011 TCC 573	Michaud v. The Queen	2011-12-23	en	2011-3047(IT)APP	Judith Woods	Income Tax Act	30648.en.md
-2011-3056	2014 TCC 13	Kosma-Kare Canada Inc. v. The Queen	2014-01-14	en	2011-3056(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	66382.en.md
-2011-3056	2015 TCC 182	Kosma-Kare Canada Inc. v. The Queen	2015-07-15	en	2011-3056(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	110782.en.md
-2011-3058	2015 TCC 228	Lavoie v. The Queen	2015-09-24	en	2011-3058(IT)G; 2012-382(IT)G	Gaston Jorré	Income Tax Act	119994.en.md
-2011-3068	2012 TCC 115	Tokarski v. The Queen	2012-04-05	en	2011-3068(IT)I	Joe E. Hershfield	Income Tax Act	30768.en.md
-2011-3070	2012 TCC 286	Maple Elect Zoltan v. M.N.R.	2012-08-08	en	2011-3070(EI); 2011-3072(CPP)	Robert James Hogan	Employment Insurance Act	30916.en.md
-2011-3072	2012 TCC 286	Maple Elect Zoltan v. M.N.R.	2012-08-08	en	2011-3070(EI); 2011-3072(CPP)	Robert James Hogan	Employment Insurance Act	30916.en.md
-2011-3077	2014 TCC 186	Arstall v. The Queen	2014-06-04	en	2011-3077(IT)G	Randall S. Bocock	Income Tax Act	72206.en.md
-2011-3079	2012 TCC 151	Luscher v. The Queen	2012-05-09	en	2011-3079(IT)I	Wyman W. Webb	Income Tax Act	30795.en.md
-2011-3089	2012 TCC 197	Dionne v. The Queen	2012-06-08	en	2011-3089(IT)I	Wyman W. Webb	Income Tax Act	30836.en.md
-2011-3091	2012 TCC 73	Douglas v. The Queen	2012-03-05	en	2011-3091(IT)I	Judith Woods	Income Tax Act	30735.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2011-3018	2013 TCC 177	177398 Canada Ltd v. M.N.R.	2013-05-31	en	fr		2011-3018(CPP); 2011-3019(EI)	Gaston Jorré	Employment Insurance Act	31193.en.md
+2011-3019	2013 TCC 177	177398 Canada Ltd v. M.N.R.	2013-05-31	en	fr		2011-3018(CPP); 2011-3019(EI)	Gaston Jorré	Employment Insurance Act	31193.en.md
+2011-3026	2012 TCC 177	Johnston v. The Queen	2012-05-29	en	fr		2011-3026(IT)I	Patrick J. Boyle	Income Tax Act	30813.en.md
+2011-3033	2012 TCC 268	Ruparel v. The Queen	2012-07-24	en	fr		2011-3033(IT)I	Wyman W. Webb	Income Tax Act	30893.en.md
+2011-3047	2011 TCC 573	Michaud v. The Queen	2011-12-23	en	fr		2011-3047(IT)APP	Judith Woods	Income Tax Act	30648.en.md
+2011-3056	2014 TCC 13	Kosma-Kare Canada Inc. v. The Queen	2014-01-14	en	fr	fr	2011-3056(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	66382.en.md
+2011-3056	2015 TCC 182	Kosma-Kare Canada Inc. v. The Queen	2015-07-15	en	fr	fr	2011-3056(GST)G	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	110782.en.md
+2011-3058	2015 TCC 228	Lavoie v. The Queen	2015-09-24	en	fr	fr	2011-3058(IT)G; 2012-382(IT)G	Gaston Jorré	Income Tax Act	119994.en.md
+2011-3068	2012 TCC 115	Tokarski v. The Queen	2012-04-05	en	fr		2011-3068(IT)I	Joe E. Hershfield	Income Tax Act	30768.en.md
+2011-3070	2012 TCC 286	Maple Elect Zoltan v. M.N.R.	2012-08-08	en	fr		2011-3070(EI); 2011-3072(CPP)	Robert James Hogan	Employment Insurance Act	30916.en.md
+2011-3072	2012 TCC 286	Maple Elect Zoltan v. M.N.R.	2012-08-08	en	fr		2011-3070(EI); 2011-3072(CPP)	Robert James Hogan	Employment Insurance Act	30916.en.md
+2011-3077	2014 TCC 186	Arstall v. The Queen	2014-06-04	en	fr		2011-3077(IT)G	Randall S. Bocock	Income Tax Act	72206.en.md
+2011-3079	2012 TCC 151	Luscher v. The Queen	2012-05-09	en	fr		2011-3079(IT)I	Wyman W. Webb	Income Tax Act	30795.en.md
+2011-3089	2012 TCC 197	Dionne v. The Queen	2012-06-08	en	fr		2011-3089(IT)I	Wyman W. Webb	Income Tax Act	30836.en.md
+2011-3091	2012 TCC 73	Douglas v. The Queen	2012-03-05	en	fr		2011-3091(IT)I	Judith Woods	Income Tax Act	30735.en.md

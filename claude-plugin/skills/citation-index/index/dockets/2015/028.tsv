@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2015-2825	2017 TCC 177	Elbaz v. The Queen	2017-09-08	en	2015-2825(IT)G	Guy R. Smith	Income Tax Act	234961.en.md
-2015-2842	2024 TCC 149	Laprairie v. The King	2024-11-26	en	2015-2842(IT)I; 2015-5475(IT)I	Susan Wong	Income Tax Act	521358.en.md
-2015-2873	2019 TCC 7	BH Parkway Place Ltd. v. The Queen	2019-01-14	en	2015-2873(GST)I	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	361236.en.md
-2015-2874	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
-2015-2879	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
-2015-2884	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
-2015-2890	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2015-2825	2017 TCC 177	Elbaz v. The Queen	2017-09-08	en	fr	fr	2015-2825(IT)G	Guy R. Smith	Income Tax Act	234961.en.md
+2015-2842	2024 TCC 149	Laprairie v. The King	2024-11-26	en	fr		2015-2842(IT)I; 2015-5475(IT)I	Susan Wong	Income Tax Act	521358.en.md
+2015-2873	2019 TCC 7	BH Parkway Place Ltd. v. The Queen	2019-01-14	en	fr		2015-2873(GST)I	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	361236.en.md
+2015-2874	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	fr		2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
+2015-2879	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	fr		2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
+2015-2884	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	fr		2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md
+2015-2890	2019 TCC 9	Gratl v. The Queen	2019-01-14	en	fr		2015-2778(IT)G; 2015-2874(IT)G; 2015-2879(IT)G; 2015-2884(IT)G; 2015-2890(IT)G; 2015-3018(IT)G; 2015-3021(IT)G; 2015-3028(IT)G	Johanne D’Auray	Income Tax Act	361737.en.md

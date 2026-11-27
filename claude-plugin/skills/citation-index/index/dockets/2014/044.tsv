@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-4411	2025 TCC 96	Takacs v. The King	2025-07-17	en	2014-4411(IT)I	Joanna Hill	Income Tax Act	521466.en.md
-2014-4440	2021 TCC 30	Grenon v. The Queen	2021-04-27	en	2014-3401(IT)G; 2014-4440(IT)G	Guy R. Smith	Income Tax Act	495390.en.md
-2014-4440	2021 TCC 89	Grenon v. The Queen	2021-12-01	en	2014-3401(IT)G; 2014-4440(IT)G; 2017-486(IT)G; 2017-605(IT)G; 2017-606(IT)G	Guy R. Smith	Income Tax Act	516992.en.md
-2014-4442	2020 TCC 26	Lin v. The Queen	2020-02-12	en	2014-4442(IT)G; 2014-4486(IT)G; 2014-4488(IT)G; 2014-4729(IT)G	Randall S. Bocock	Income Tax Act	521027.en.md
-2014-4453	2015 TCC 165	Andaluz v. The Queen	2015-06-26	en	2014-4453(IT)I	Valerie A. Miller	Income Tax Act	110420.en.md
-2014-4486	2020 TCC 26	Lin v. The Queen	2020-02-12	en	2014-4442(IT)G; 2014-4486(IT)G; 2014-4488(IT)G; 2014-4729(IT)G	Randall S. Bocock	Income Tax Act	521027.en.md
-2014-4488	2020 TCC 26	Lin v. The Queen	2020-02-12	en	2014-4442(IT)G; 2014-4486(IT)G; 2014-4488(IT)G; 2014-4729(IT)G	Randall S. Bocock	Income Tax Act	521027.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-4411	2025 TCC 96	Takacs v. The King	2025-07-17	en			2014-4411(IT)I	Joanna Hill	Income Tax Act	521466.en.md
+2014-4440	2021 TCC 30	Grenon v. The Queen	2021-04-27	en	fr		2014-3401(IT)G; 2014-4440(IT)G	Guy R. Smith	Income Tax Act	495390.en.md
+2014-4440	2021 TCC 89	Grenon v. The Queen	2021-12-01	en	fr		2014-3401(IT)G; 2014-4440(IT)G; 2017-486(IT)G; 2017-605(IT)G; 2017-606(IT)G	Guy R. Smith	Income Tax Act	516992.en.md
+2014-4442	2020 TCC 26	Lin v. The Queen	2020-02-12	en	fr		2014-4442(IT)G; 2014-4486(IT)G; 2014-4488(IT)G; 2014-4729(IT)G	Randall S. Bocock	Income Tax Act	521027.en.md
+2014-4453	2015 TCC 165	Andaluz v. The Queen	2015-06-26	en	fr		2014-4453(IT)I	Valerie A. Miller	Income Tax Act	110420.en.md
+2014-4486	2020 TCC 26	Lin v. The Queen	2020-02-12	en	fr		2014-4442(IT)G; 2014-4486(IT)G; 2014-4488(IT)G; 2014-4729(IT)G	Randall S. Bocock	Income Tax Act	521027.en.md
+2014-4488	2020 TCC 26	Lin v. The Queen	2020-02-12	en	fr		2014-4442(IT)G; 2014-4486(IT)G; 2014-4488(IT)G; 2014-4729(IT)G	Randall S. Bocock	Income Tax Act	521027.en.md

@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-Cyr Beaulieu c. M.R.N.	2004 TCC 105	Cyr Beaulieu c. M.R.N.	2004-04-15	en	2003-2065(EI)	Paul Bédard	Employment Insurance Act	27034.en.md
-Cyr Chevrier c. M.R.N.	2004 TCC 568	Cyr Chevrier c. M.R.N.	2004-10-29	en	2003-4495(EI)	Paul Bédard	Canada Pension Plan	22790.en.md
-Cyr c. La Reine	2006 TCC 567	Cyr c. La Reine	2007-05-14	en	2004-4325(IT)G	François M. Angers	Income Tax Act	27226.en.md
-Cyr v. M.N.R.		Cyr v. M.N.R.	1998-08-18	en	96-1241-UI	Alain Tardif	Employment Insurance Act	23902.en.md
-Cyr v. M.N.R.	2012 TCC 170	Cyr v. M.N.R.	2012-05-29	en	2010-2064(EI); 2010-3124(EI); 2010-3125(EI)	Alain Tardif	Employment Insurance Act	30817.en.md
-Cyr v. M.N.R.	2017 TCC 25	Cyr v. M.N.R.	2017-02-13	en	2015-1199(EI)	Gaston Jorré	Employment Insurance Act	218854.en.md
-Cyr v. The Queen	2018 TCC 4	Cyr v. The Queen	2018-01-05	en	2016-5215(IT)I; 2016-5217(IT)I	Alain Tardif	Income Tax Act	304413.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+Cyr Beaulieu c. M.R.N.	2004 TCC 105	Cyr Beaulieu c. M.R.N.	2004-04-15	en	fr	fr	2003-2065(EI)	Paul Bédard	Employment Insurance Act	27034.en.md
+Cyr Chevrier c. M.R.N.	2004 TCC 568	Cyr Chevrier c. M.R.N.	2004-10-29	en	fr	fr	2003-4495(EI)	Paul Bédard	Canada Pension Plan	22790.en.md
+Cyr c. La Reine	2006 TCC 567	Cyr c. La Reine	2007-05-14	en	fr	fr	2004-4325(IT)G	François M. Angers	Income Tax Act	27226.en.md
+Cyr v. M.N.R.		Cyr v. M.N.R.	1998-08-18	en	fr		96-1241-UI	Alain Tardif	Employment Insurance Act	23902.en.md
+Cyr v. M.N.R.	2012 TCC 170	Cyr v. M.N.R.	2012-05-29	en	fr	fr	2010-2064(EI); 2010-3124(EI); 2010-3125(EI)	Alain Tardif	Employment Insurance Act	30817.en.md
+Cyr v. M.N.R.	2017 TCC 25	Cyr v. M.N.R.	2017-02-13	en	fr		2015-1199(EI)	Gaston Jorré	Employment Insurance Act	218854.en.md
+Cyr v. The Queen	2018 TCC 4	Cyr v. The Queen	2018-01-05	en	fr	fr	2016-5215(IT)I; 2016-5217(IT)I	Alain Tardif	Income Tax Act	304413.en.md

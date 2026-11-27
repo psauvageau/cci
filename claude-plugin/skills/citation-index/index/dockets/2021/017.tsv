@@ -1,6 +1,6 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2021-1701	2025 TCC 173	Éléments Chauffants Tempora Inc. v. The King	2025-11-20	en	2021-1701(IT)G; 2021-1703(IT)G	Dominique Lafleur	Income Tax Act	521540.en.md
-2021-1703	2025 TCC 173	Éléments Chauffants Tempora Inc. v. The King	2025-11-20	en	2021-1701(IT)G; 2021-1703(IT)G	Dominique Lafleur	Income Tax Act	521540.en.md
-2021-1719	2023 TCC 67	Garg Investments Inc. v. The King	2023-05-17	en	2021-1719(GST)I	Ronald MacPhee	Part IX of the Excise Tax Act (GST)	521097.en.md
-2021-1759	2023 TCC 147	Desgagnés Marine St-Laurent Inc. v. M.N.R.	2023-11-01	en	2021-1759(EI); 2021-1761(EI)	Jean Marc Gagnon	Employment Insurance Act	521174.en.md
-2021-1761	2023 TCC 147	Desgagnés Marine St-Laurent Inc. v. M.N.R.	2023-11-01	en	2021-1759(EI); 2021-1761(EI)	Jean Marc Gagnon	Employment Insurance Act	521174.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2021-1701	2025 TCC 173	Éléments Chauffants Tempora Inc. v. The King	2025-11-20	en	fr		2021-1701(IT)G; 2021-1703(IT)G	Dominique Lafleur	Income Tax Act	521540.en.md
+2021-1703	2025 TCC 173	Éléments Chauffants Tempora Inc. v. The King	2025-11-20	en	fr		2021-1701(IT)G; 2021-1703(IT)G	Dominique Lafleur	Income Tax Act	521540.en.md
+2021-1719	2023 TCC 67	Garg Investments Inc. v. The King	2023-05-17	en	fr		2021-1719(GST)I	Ronald MacPhee	Part IX of the Excise Tax Act (GST)	521097.en.md
+2021-1759	2023 TCC 147	Desgagnés Marine St-Laurent Inc. v. M.N.R.	2023-11-01	en	fr	fr	2021-1759(EI); 2021-1761(EI)	Jean Marc Gagnon	Employment Insurance Act	521174.en.md
+2021-1761	2023 TCC 147	Desgagnés Marine St-Laurent Inc. v. M.N.R.	2023-11-01	en	fr	fr	2021-1759(EI); 2021-1761(EI)	Jean Marc Gagnon	Employment Insurance Act	521174.en.md

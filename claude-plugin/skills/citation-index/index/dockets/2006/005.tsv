@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-500	2009 TCC 154	Landry v. The Queen	2009-03-17	en	2006-500(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29150.en.md
-2006-500	2009 TCC 49	Landry v. The Queen	2009-03-17	en	2006-500(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29583.en.md
-2006-502	2009 TCC 72	Comber v. The Queen	2009-02-05	en	2006-502(IT)G	Georgette Anne Sheridan	Income Tax Act	29079.en.md
-2006-513	2007 TCC 59	Leng v. The Queen	2007-01-24	en	2006-513(IT)I	Gerald J. Rip	Income Tax Act	27468.en.md
-2006-516	2008 TCC 309	Savard v. The Queen	2007-06-13	en	2006-516(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28720.en.md
-2006-527	2006 TCC 442	Westlake v. The Queen	2006-08-04	en	2006-527(IT)I	Georgette Anne Sheridan	Income Tax Act	25289.en.md
-2006-558	2007 TCC 26	DeForest v. The Queen	2007-01-19	en	2006-558(IT)I	Georgette Anne Sheridan	Income Tax Act	26856.en.md
-2006-573	2006 TCC 545	Zador v. The Queen	2006-10-06	en	2006-573(IT)I	Campbell J. Miller	Income Tax Act	28559.en.md
-2006-577	2006 TCC 541	Moxsom v. The Queen	2006-10-06	en	2006-577(IT)I	Georgette Anne Sheridan	Income Tax Act	28406.en.md
-2006-586	2007 TCC 309	Shirafkan v. The Queen	2007-02-07	en	2006-586(IT)I	Eric A. Bowie	Income Tax Act	27666.en.md
-2006-589	2006 TCC 624	Kuwalek v. The Queen	2006-11-10	en	2006-589(IT)I	Georgette Anne Sheridan	Income Tax Act	27670.en.md
-2006-590	2008 TCC 81	Frigstad v. The Queen	2008-02-04	en	2006-590(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	28449.en.md
-2006-599	2006 TCC 522	Andersen v. The Queen	2006-09-29	en	2006-599(IT)I	Judith Woods	Income Tax Act	27307.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-500	2009 TCC 154	Landry v. The Queen	2009-03-17	en	fr	fr	2006-500(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29150.en.md
+2006-500	2009 TCC 49	Landry v. The Queen	2009-03-17	en	fr	fr	2006-500(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29583.en.md
+2006-502	2009 TCC 72	Comber v. The Queen	2009-02-05	en	fr		2006-502(IT)G	Georgette Anne Sheridan	Income Tax Act	29079.en.md
+2006-513	2007 TCC 59	Leng v. The Queen	2007-01-24	en	fr		2006-513(IT)I	Gerald J. Rip	Income Tax Act	27468.en.md
+2006-516	2008 TCC 309	Savard v. The Queen	2007-06-13	en	fr	fr	2006-516(GST)G	François M. Angers	Part IX of the Excise Tax Act (GST)	28720.en.md
+2006-527	2006 TCC 442	Westlake v. The Queen	2006-08-04	en	fr		2006-527(IT)I	Georgette Anne Sheridan	Income Tax Act	25289.en.md
+2006-558	2007 TCC 26	DeForest v. The Queen	2007-01-19	en	fr		2006-558(IT)I	Georgette Anne Sheridan	Income Tax Act	26856.en.md
+2006-573	2006 TCC 545	Zador v. The Queen	2006-10-06	en	fr		2006-573(IT)I	Campbell J. Miller	Income Tax Act	28559.en.md
+2006-577	2006 TCC 541	Moxsom v. The Queen	2006-10-06	en	fr		2006-577(IT)I	Georgette Anne Sheridan	Income Tax Act	28406.en.md
+2006-586	2007 TCC 309	Shirafkan v. The Queen	2007-02-07	en	fr		2006-586(IT)I	Eric A. Bowie	Income Tax Act	27666.en.md
+2006-589	2006 TCC 624	Kuwalek v. The Queen	2006-11-10	en	fr		2006-589(IT)I	Georgette Anne Sheridan	Income Tax Act	27670.en.md
+2006-590	2008 TCC 81	Frigstad v. The Queen	2008-02-04	en	fr		2006-590(GST)G	Judith Woods	Part IX of the Excise Tax Act (GST)	28449.en.md
+2006-599	2006 TCC 522	Andersen v. The Queen	2006-09-29	en	fr		2006-599(IT)I	Judith Woods	Income Tax Act	27307.en.md

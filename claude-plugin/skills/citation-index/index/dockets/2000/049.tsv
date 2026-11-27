@@ -1,7 +1,7 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-4906		Kovarik v. The Queen	2001-03-27	en	2000-4906-IT-I	Donald G.H. Bowman	Income Tax Act	24741.en.md
-2000-4907		Supreme Tractor Services v. M.N.R.	2001-08-24	en	2000-4907-EI	Michael H. Porter	Employment Insurance Act	24955.en.md
-2000-4926		Lessard v. The Queen	2002-01-11	en	2000-4926-IT-I	Louise Lamarre Proulx	Income Tax Act	25042.en.md
-2000-4969		Trudeau v. The Queen	2002-01-22	en	2000-4969-IT-I	François M. Angers	Income Tax Act	25339.en.md
-2000-4970		Bordeleau v. M.N.R.	2001-09-10	en	2000-4970-EI	Jerome F. Somers	Employment Insurance Act	24247.en.md
-2000-4979	2004 TCC 411	Tozer v. The Queen	2004-06-22	en	2000-4979(IT)I	François M. Angers	Income Tax Act	26341.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-4906		Kovarik v. The Queen	2001-03-27	en	fr		2000-4906-IT-I	Donald G.H. Bowman	Income Tax Act	24741.en.md
+2000-4907		Supreme Tractor Services v. M.N.R.	2001-08-24	en	fr		2000-4907-EI	Michael H. Porter	Employment Insurance Act	24955.en.md
+2000-4926		Lessard v. The Queen	2002-01-11	en	fr	fr	2000-4926-IT-I	Louise Lamarre Proulx	Income Tax Act	25042.en.md
+2000-4969		Trudeau v. The Queen	2002-01-22	en	fr	fr	2000-4969-IT-I	François M. Angers	Income Tax Act	25339.en.md
+2000-4970		Bordeleau v. M.N.R.	2001-09-10	en	fr		2000-4970-EI	Jerome F. Somers	Employment Insurance Act	24247.en.md
+2000-4979	2004 TCC 411	Tozer v. The Queen	2004-06-22	en	fr		2000-4979(IT)I	François M. Angers	Income Tax Act	26341.en.md

@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-1800		Gélinas v. M.N.R.	2001-04-19	en	2000-1800-EI	Jerome F. Somers	Employment Insurance Act	24876.en.md
-2000-1805	2003 TCC 171	Estate of Myrth May Stuart v. The Queen	2003-03-26	en	2000-1805(IT)G	Gerald J. Rip	Income Tax Act	26884.en.md
-2000-1812	2004 TCC 432	Bérubé c. La Reine	2004-07-30	en	2000-1812(IT)G	Brent Paris	Income Tax Act	26295.en.md
-2000-1817		Bossy v. The Queen	2002-04-30	en	2000-1817(IT)G; 2000-1818(IT)G	David W. Beaubier	Income Tax Act	22549.en.md
-2000-1818		Bossy v. The Queen	2002-04-30	en	2000-1817(IT)G; 2000-1818(IT)G	David W. Beaubier	Income Tax Act	22549.en.md
-2000-1839	2003 TCC 306	Clark v. The Queen	2003-05-09	en	2000-1839(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26116.en.md
-2000-1846		Rhéaume v. The Queen	2002-01-10	en	2000-1846-IT-G	Louise Lamarre Proulx	Income Tax Act	25728.en.md
-2000-1848		Merhi v. The Queen	2001-04-03	en	2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
-2000-1849		Wright v. The Queen	2002-12-05	en	2000-1849(IT)G; 2000-1850(IT)G	Valerie A. Miller	Income Tax Act	22747.en.md
-2000-1850		Wright v. The Queen	2002-12-05	en	2000-1849(IT)G; 2000-1850(IT)G	Valerie A. Miller	Income Tax Act	22747.en.md
-2000-1860		Loyer v. The Queen	2001-02-01	en	2000-1860-IT-I	Lucie Lamarre	Income Tax Act	24800.en.md
-2000-1865		Buchanan v. The Queen	2001-06-08	en	2000-1865-IT-I	Diane Campbell	Income Tax Act	24880.en.md
-2000-1871		Anderson v. The Queen	2001-10-04	en	2000-1871-IT-I	Terrence O'Connor	Income Tax Act	25354.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-1800		Gélinas v. M.N.R.	2001-04-19	en	fr		2000-1800-EI	Jerome F. Somers	Employment Insurance Act	24876.en.md
+2000-1805	2003 TCC 171	Estate of Myrth May Stuart v. The Queen	2003-03-26	en	fr		2000-1805(IT)G	Gerald J. Rip	Income Tax Act	26884.en.md
+2000-1812	2004 TCC 432	Bérubé c. La Reine	2004-07-30	en	fr		2000-1812(IT)G	Brent Paris	Income Tax Act	26295.en.md
+2000-1817		Bossy v. The Queen	2002-04-30	en	fr		2000-1817(IT)G; 2000-1818(IT)G	David W. Beaubier	Income Tax Act	22549.en.md
+2000-1818		Bossy v. The Queen	2002-04-30	en	fr		2000-1817(IT)G; 2000-1818(IT)G	David W. Beaubier	Income Tax Act	22549.en.md
+2000-1839	2003 TCC 306	Clark v. The Queen	2003-05-09	en	fr		2000-1839(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	26116.en.md
+2000-1846		Rhéaume v. The Queen	2002-01-10	en	fr	fr	2000-1846-IT-G	Louise Lamarre Proulx	Income Tax Act	25728.en.md
+2000-1848		Merhi v. The Queen	2001-04-03	en	fr		2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
+2000-1849		Wright v. The Queen	2002-12-05	en	fr		2000-1849(IT)G; 2000-1850(IT)G	Valerie A. Miller	Income Tax Act	22747.en.md
+2000-1850		Wright v. The Queen	2002-12-05	en	fr		2000-1849(IT)G; 2000-1850(IT)G	Valerie A. Miller	Income Tax Act	22747.en.md
+2000-1860		Loyer v. The Queen	2001-02-01	en	fr		2000-1860-IT-I	Lucie Lamarre	Income Tax Act	24800.en.md
+2000-1865		Buchanan v. The Queen	2001-06-08	en	fr		2000-1865-IT-I	Diane Campbell	Income Tax Act	24880.en.md
+2000-1871		Anderson v. The Queen	2001-10-04	en	fr		2000-1871-IT-I	Terrence O'Connor	Income Tax Act	25354.en.md

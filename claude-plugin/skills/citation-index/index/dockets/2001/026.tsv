@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-2604	2006 TCC 553	Waters v. The Queen	2006-10-11	en	2001-2604(IT)I	Cameron Hugh McArthur	Income Tax Act	27318.en.md
-2001-2615		Panagakos v. The Queen	2002-11-01	en	2001-2615(IT)I	Louise Lamarre Proulx	Income Tax Act	22720.en.md
-2001-2641	2005 TCC 76	Hevey v. The Queen	2005-01-21	en	2001-2641(IT)G	Eric A. Bowie	Income Tax Act	26312.en.md
-2001-2649	2003 TCC 642	Brunet c. La Reine	2003-10-07	en	2001-2649(IT)I	Pierre Archambault	Income Tax Act	27041.en.md
-2001-2666		Moulton v. The Queen	2002-02-08	en	2001-2666-IT-I	Donald G.H. Bowman	Income Tax Act	24918.en.md
-2001-2693		Connolly v. The Queen	2002-04-23	en	2001-2693(IT)I	Alban Garon	Income Tax Act	22639.en.md
-2001-2696	2006 TCC 603	Hamilton v. The Queen	2006-11-03	en	2001-2696(IT)G	Eric A. Bowie	Income Tax Act	27345.en.md
-2001-2698		Grossman v. The Queen	2002-07-18	en	2001-2698(IT)I	Cameron Hugh McArthur	Income Tax Act	22652.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-2604	2006 TCC 553	Waters v. The Queen	2006-10-11	en	fr		2001-2604(IT)I	Cameron Hugh McArthur	Income Tax Act	27318.en.md
+2001-2615		Panagakos v. The Queen	2002-11-01	en	fr		2001-2615(IT)I	Louise Lamarre Proulx	Income Tax Act	22720.en.md
+2001-2641	2005 TCC 76	Hevey v. The Queen	2005-01-21	en	fr		2001-2641(IT)G	Eric A. Bowie	Income Tax Act	26312.en.md
+2001-2649	2003 TCC 642	Brunet c. La Reine	2003-10-07	en	fr	fr	2001-2649(IT)I	Pierre Archambault	Income Tax Act	27041.en.md
+2001-2666		Moulton v. The Queen	2002-02-08	en	fr		2001-2666-IT-I	Donald G.H. Bowman	Income Tax Act	24918.en.md
+2001-2693		Connolly v. The Queen	2002-04-23	en	fr		2001-2693(IT)I	Alban Garon	Income Tax Act	22639.en.md
+2001-2696	2006 TCC 603	Hamilton v. The Queen	2006-11-03	en	fr		2001-2696(IT)G	Eric A. Bowie	Income Tax Act	27345.en.md
+2001-2698		Grossman v. The Queen	2002-07-18	en	fr		2001-2698(IT)I	Cameron Hugh McArthur	Income Tax Act	22652.en.md

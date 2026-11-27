@@ -1,10 +1,10 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2002-1002	2004 TCC 738	GLP NT Corporation (Formerly Varitech Investors Corporation) v. The Queen	2004-12-13	en	2002-1002(IT)G	Leslie M. Little	Income Tax Act	26193.en.md
-2002-1022	2004 TCC 190	Pate v. The Queen	2004-03-01	en	2002-1022(IT)I	Murray A. Mogan	Income Tax Act	25693.en.md
-2002-1024		Boyle v. The Queen	2002-11-07	en	2002-1024(IT)I	Eric A. Bowie	Income Tax Act	22724.en.md
-2002-1036	2003 TCC 177	Lucas v. The Queen	2003-03-28	en	2002-1036(IT)I	Ronald D. Bell	Income Tax Act	25803.en.md
-2002-1052		Pyne v. The Queen	2002-10-04	en	2002-1052(IT)I	Alexander A. Sarchuk	Income Tax Act	22676.en.md
-2002-1058		Barefoot v. The Queen	2003-01-09	en	2002-1058(IT)I	Lucie Lamarre	Income Tax Act	22779.en.md
-2002-1067	2003 TCC 697	P&D Investments Ltd. v. M.N.R. v. M.N.R.	2003-10-04	en	2002-1067(EI)	Michael H. Porter	Employment Insurance Act	28122.en.md
-2002-1086	2003 TCC 72	Khan v. The Queen	2003-02-20	en	2002-1086(IT)I	Leslie M. Little	Income Tax Act	26471.en.md
-2002-1092	2004 TCC 724	Parenteau v. The Queen	2004-11-10	en	2002-1092(IT)G	François M. Angers	Income Tax Act	26098.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2002-1002	2004 TCC 738	GLP NT Corporation (Formerly Varitech Investors Corporation) v. The Queen	2004-12-13	en	fr		2002-1002(IT)G	Leslie M. Little	Income Tax Act	26193.en.md
+2002-1022	2004 TCC 190	Pate v. The Queen	2004-03-01	en	fr		2002-1022(IT)I	Murray A. Mogan	Income Tax Act	25693.en.md
+2002-1024		Boyle v. The Queen	2002-11-07	en	fr		2002-1024(IT)I	Eric A. Bowie	Income Tax Act	22724.en.md
+2002-1036	2003 TCC 177	Lucas v. The Queen	2003-03-28	en	fr		2002-1036(IT)I	Ronald D. Bell	Income Tax Act	25803.en.md
+2002-1052		Pyne v. The Queen	2002-10-04	en	fr		2002-1052(IT)I	Alexander A. Sarchuk	Income Tax Act	22676.en.md
+2002-1058		Barefoot v. The Queen	2003-01-09	en	fr		2002-1058(IT)I	Lucie Lamarre	Income Tax Act	22779.en.md
+2002-1067	2003 TCC 697	P&D Investments Ltd. v. M.N.R. v. M.N.R.	2003-10-04	en	fr		2002-1067(EI)	Michael H. Porter	Employment Insurance Act	28122.en.md
+2002-1086	2003 TCC 72	Khan v. The Queen	2003-02-20	en	fr		2002-1086(IT)I	Leslie M. Little	Income Tax Act	26471.en.md
+2002-1092	2004 TCC 724	Parenteau v. The Queen	2004-11-10	en	fr	fr	2002-1092(IT)G	François M. Angers	Income Tax Act	26098.en.md

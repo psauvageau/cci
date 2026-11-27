@@ -1,21 +1,21 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2001-4406	2005 TCC 597	Toews v. The Queen	2005-09-06	en	2001-4406(IT)G	Eric A. Bowie	Income Tax Act	27140.en.md
-2001-4409	2003 TCC 374	Prociuk v. The Queen	2003-06-06	en	2001-4409(IT)I	Terrence O'Connor	Income Tax Act	26120.en.md
-2001-4415		Groulx v. M.N.R.	2002-05-03	en	2001-4415(EI)	Donald G.H. Bowman	Canada Pension Plan; Employment Insurance Act	22733.en.md
-2001-4434	2003 TCC 22	Hurley v. The Queen	2003-02-05	en	2001-4434(IT)I	Theodore E. Margeson	Income Tax Act	26235.en.md
-2001-4435	2003 TCC 514	Boulianne v. The Queen	2003-07-31	en	2001-4435(IT)I	Alain Tardif	Income Tax Act	25135.en.md
-2001-4448	2006 TCC 288	Tsuruda v. The Queen	2006-07-07	en	2001-4448(IT)G	Ronald D. Bell	Income Tax Act	27182.en.md
-2001-4452	2003 TCC 301	Mike Hamblin (A proprietorship operating as Mike's Towing) v. MNR	2003-05-23	en	2001-4452(EI)	Michael H. Porter	Employment Insurance Act	25837.en.md
-2001-4454		Warren v. The Queen	2002-07-23	en	2001-4454(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	22689.en.md
-2001-4454	2003 TCC 357	Warren v. The Queen	2003-05-21	en	2001-4454(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	25083.en.md
-2001-4456	2004 TCC 333	Lorraine Mullin Executrix of the Estate of Audrey MacDonald v. The Queen	2004-05-10	en	2001-4456(IT)G	Terrence O'Connor	Income Tax Act	25868.en.md
-2001-4479		Darling v. The Queen	2002-09-24	en	2001-4479(IT)I	Cameron Hugh McArthur	Income Tax Act	22722.en.md
-2001-4481	2003 TCC 585	Plourde v. M.N.R.	2003-09-11	en	2001-4481(EI)	Jerome F. Somers	Employment Insurance Act	28103.en.md
-2001-4483		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
-2001-4485		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
-2001-4488	2004 TCC 142	Richard c. La Reine	2004-06-14	en	2001-4488(IT)G	Pierre Archambault	Income Tax Act	26453.en.md
-2001-4494	2003 TCC 81	Centre de Langues de Trois-Rivieres Inc. v. M.N.R.	2003-03-31	en	2001-4494(EI)	Alain Tardif	Employment Insurance Act	27926.en.md
-2001-4495		Petrowsky v. The Queen	2002-12-09	en	2001-4495(IT)I	Leslie M. Little	Income Tax Act	22759.en.md
-2001-4495	2003 TCC 434	Petrowsky v. The Queen	2003-06-27	en	2001-4495(IT)I	Leslie M. Little	Income Tax Act	25910.en.md
-2001-4498	2003 TCC 9	Benarroch v. The Queen	2003-02-03	en	2001-4498(IT)I	Donald G.H. Bowman	Income Tax Act	26620.en.md
-2001-4499		Wood v. The Queen	2002-09-12	en	2001-4499(IT)I	Gerald J. Rip	Income Tax Act	22698.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2001-4406	2005 TCC 597	Toews v. The Queen	2005-09-06	en	fr		2001-4406(IT)G	Eric A. Bowie	Income Tax Act	27140.en.md
+2001-4409	2003 TCC 374	Prociuk v. The Queen	2003-06-06	en	fr		2001-4409(IT)I	Terrence O'Connor	Income Tax Act	26120.en.md
+2001-4415		Groulx v. M.N.R.	2002-05-03	en	fr		2001-4415(EI)	Donald G.H. Bowman	Canada Pension Plan; Employment Insurance Act	22733.en.md
+2001-4434	2003 TCC 22	Hurley v. The Queen	2003-02-05	en	fr		2001-4434(IT)I	Theodore E. Margeson	Income Tax Act	26235.en.md
+2001-4435	2003 TCC 514	Boulianne v. The Queen	2003-07-31	en	fr	fr	2001-4435(IT)I	Alain Tardif	Income Tax Act	25135.en.md
+2001-4448	2006 TCC 288	Tsuruda v. The Queen	2006-07-07	en	fr		2001-4448(IT)G	Ronald D. Bell	Income Tax Act	27182.en.md
+2001-4452	2003 TCC 301	Mike Hamblin (A proprietorship operating as Mike's Towing) v. MNR	2003-05-23	en	fr		2001-4452(EI)	Michael H. Porter	Employment Insurance Act	25837.en.md
+2001-4454		Warren v. The Queen	2002-07-23	en	fr		2001-4454(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	22689.en.md
+2001-4454	2003 TCC 357	Warren v. The Queen	2003-05-21	en	fr		2001-4454(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	25083.en.md
+2001-4456	2004 TCC 333	Lorraine Mullin Executrix of the Estate of Audrey MacDonald v. The Queen	2004-05-10	en	fr		2001-4456(IT)G	Terrence O'Connor	Income Tax Act	25868.en.md
+2001-4479		Darling v. The Queen	2002-09-24	en	fr		2001-4479(IT)I	Cameron Hugh McArthur	Income Tax Act	22722.en.md
+2001-4481	2003 TCC 585	Plourde v. M.N.R.	2003-09-11	en	fr	fr	2001-4481(EI)	Jerome F. Somers	Employment Insurance Act	28103.en.md
+2001-4483		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	fr		2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
+2001-4485		American Income Life Insurance Company v. M.N.R.	2002-07-18	en	fr		2001-3601(EI); 2001-3602(CPP); 2001-4483(EI); 2001-4485(CPP)	Dwayne W. Rowe	Canada Pension Plan; Employment Insurance Act	28846.en.md
+2001-4488	2004 TCC 142	Richard c. La Reine	2004-06-14	en	fr	fr	2001-4488(IT)G	Pierre Archambault	Income Tax Act	26453.en.md
+2001-4494	2003 TCC 81	Centre de Langues de Trois-Rivieres Inc. v. M.N.R.	2003-03-31	en	fr		2001-4494(EI)	Alain Tardif	Employment Insurance Act	27926.en.md
+2001-4495		Petrowsky v. The Queen	2002-12-09	en	fr		2001-4495(IT)I	Leslie M. Little	Income Tax Act	22759.en.md
+2001-4495	2003 TCC 434	Petrowsky v. The Queen	2003-06-27	en	fr		2001-4495(IT)I	Leslie M. Little	Income Tax Act	25910.en.md
+2001-4498	2003 TCC 9	Benarroch v. The Queen	2003-02-03	en	fr		2001-4498(IT)I	Donald G.H. Bowman	Income Tax Act	26620.en.md
+2001-4499		Wood v. The Queen	2002-09-12	en	fr		2001-4499(IT)I	Gerald J. Rip	Income Tax Act	22698.en.md

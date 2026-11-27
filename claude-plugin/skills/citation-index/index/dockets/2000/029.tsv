@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-2935		SkyLink Aviation Inc. v. M.N.R.	2001-04-09	en	2000-2935-EI; 2000-2936-CPP	Louise Lamarre Proulx	Employment Insurance Act	24431.en.md
-2000-2936		SkyLink Aviation Inc. v. M.N.R.	2001-04-09	en	2000-2935-EI; 2000-2936-CPP	Louise Lamarre Proulx	Employment Insurance Act	24431.en.md
-2000-2945		Hani v. The Queen	2000-01-23	en	2000-2945(IT)APP	Gerald J. Rip	Income Tax Act	28822.en.md
-2000-2948		Bouzghaya v. The Queen	2001-08-02	en	2000-2948-IT-I	Lucie Lamarre	Income Tax Act	25328.en.md
-2000-2966		SMX Shopping Centre Ltd. v. The Queen	2003-01-23	en	2000-2966(IT)G	Cameron Hugh McArthur	Income Tax Act	25455.en.md
-2000-2967		Beaudoin v. The Queen	2001-04-23	en	2000-2967-IT-I	Alain Tardif	Income Tax Act	24891.en.md
-2000-2975		Whiffin v. M.N.R.	2001-02-19	en	2000-2975-EI	Dwayne W. Rowe	Employment Insurance Act	24423.en.md
-2000-2977		Erdmann v. The Queen	2001-01-30	en	2000-2977-IT-I; 2000-3566-GST-I	David W. Beaubier	Income Tax Act	24568.en.md
-2000-2981		Martel v. The Queen	2001-07-27	en	2000-2981(IT)I	Alain Tardif	Income Tax Act	25471.en.md
-2000-2990		Nadeau v. The Queen	2001-04-10	en	2000-2990-IT-I	Alain Tardif	Income Tax Act	24850.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-2935		SkyLink Aviation Inc. v. M.N.R.	2001-04-09	en	fr		2000-2935-EI; 2000-2936-CPP	Louise Lamarre Proulx	Employment Insurance Act	24431.en.md
+2000-2936		SkyLink Aviation Inc. v. M.N.R.	2001-04-09	en	fr		2000-2935-EI; 2000-2936-CPP	Louise Lamarre Proulx	Employment Insurance Act	24431.en.md
+2000-2945		Hani v. The Queen	2000-01-23	en	fr		2000-2945(IT)APP	Gerald J. Rip	Income Tax Act	28822.en.md
+2000-2948		Bouzghaya v. The Queen	2001-08-02	en	fr	fr	2000-2948-IT-I	Lucie Lamarre	Income Tax Act	25328.en.md
+2000-2966		SMX Shopping Centre Ltd. v. The Queen	2003-01-23	en	fr		2000-2966(IT)G	Cameron Hugh McArthur	Income Tax Act	25455.en.md
+2000-2967		Beaudoin v. The Queen	2001-04-23	en	fr		2000-2967-IT-I	Alain Tardif	Income Tax Act	24891.en.md
+2000-2975		Whiffin v. M.N.R.	2001-02-19	en	fr		2000-2975-EI	Dwayne W. Rowe	Employment Insurance Act	24423.en.md
+2000-2977		Erdmann v. The Queen	2001-01-30	en	fr		2000-2977-IT-I; 2000-3566-GST-I	David W. Beaubier	Income Tax Act	24568.en.md
+2000-2981		Martel v. The Queen	2001-07-27	en	fr	fr	2000-2981(IT)I	Alain Tardif	Income Tax Act	25471.en.md
+2000-2990		Nadeau v. The Queen	2001-04-10	en	fr		2000-2990-IT-I	Alain Tardif	Income Tax Act	24850.en.md

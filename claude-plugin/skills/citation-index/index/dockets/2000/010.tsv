@@ -1,17 +1,17 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-1007		Sher v. M.N.R.	2000-09-26	en	2000-1007-EI; 2000-1010-CPP	Norris Weisman	Employment Insurance Act	24656.en.md
-2000-1010		Sher v. M.N.R.	2000-09-26	en	2000-1007-EI; 2000-1010-CPP	Norris Weisman	Employment Insurance Act	24656.en.md
-2000-1011		Troy v. The Queen	2001-05-18	en	2000-1011-IT-I	Reilley Watson	Income Tax Act	24402.en.md
-2000-1023	2005 TCC 186	Montréal Timbres et Monnaies Champagne Inc. v. The Queen	2005-06-10	en	2000-1023(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	25153.en.md
-2000-1044		D'Angelo v. The Queen	2001-01-25	en	2000-1044-IT-I	Eric A. Bowie	Income Tax Act	27784.en.md
-2000-1045		Tilden v. The Queen	2002-09-03	en	2000-1045(IT)I	Eric A. Bowie	Income Tax Act	22665.en.md
-2000-1049		Chisholm v. M.N.R.	2001-04-17	en	2000-1049-EI	Donald G.H. Bowman	Employment Insurance Act	22607.en.md
-2000-1055		Tawil v. The Queen	2003-01-13	en	2000-1055(IT)I	François M. Angers	Income Tax Act	24928.en.md
-2000-1066		Szczerba v. The Queen	2000-08-23	en	2000-1066(GST)APP	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25531.en.md
-2000-1070		Leclerc v. The Queen	2001-05-28	en	2000-1070-IT-I	Louise Lamarre Proulx	Income Tax Act	25651.en.md
-2000-1079		Dargham v. The Queen	2001-08-14	en	2000-1079-IT-I	Alain Tardif	Income Tax Act	25312.en.md
-2000-1081		Merhi v. The Queen	2001-04-03	en	2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
-2000-1082		Merhi v. The Queen	2001-04-03	en	2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
-2000-1084		Janssen Jr. v. The Queen	2001-10-23	en	2000-1084-IT-I	Gordon Teskey	Income Tax Act	25352.en.md
-2000-1088		Serbey v. The Queen	2001-03-09	en	2000-1088-IT-I	Pierre Archambault	Income Tax Act	22619.en.md
-2000-1099		Randhawa v. The Queen	2001-05-14	en	2000-1099-IT-I	Donald G.H. Bowman	Income Tax Act	24445.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-1007		Sher v. M.N.R.	2000-09-26	en	fr		2000-1007-EI; 2000-1010-CPP	Norris Weisman	Employment Insurance Act	24656.en.md
+2000-1010		Sher v. M.N.R.	2000-09-26	en	fr		2000-1007-EI; 2000-1010-CPP	Norris Weisman	Employment Insurance Act	24656.en.md
+2000-1011		Troy v. The Queen	2001-05-18	en	fr		2000-1011-IT-I	Reilley Watson	Income Tax Act	24402.en.md
+2000-1023	2005 TCC 186	Montréal Timbres et Monnaies Champagne Inc. v. The Queen	2005-06-10	en	fr		2000-1023(GST)G	Donald G.H. Bowman	Part IX of the Excise Tax Act (GST)	25153.en.md
+2000-1044		D'Angelo v. The Queen	2001-01-25	en	fr		2000-1044-IT-I	Eric A. Bowie	Income Tax Act	27784.en.md
+2000-1045		Tilden v. The Queen	2002-09-03	en	fr		2000-1045(IT)I	Eric A. Bowie	Income Tax Act	22665.en.md
+2000-1049		Chisholm v. M.N.R.	2001-04-17	en	fr		2000-1049-EI	Donald G.H. Bowman	Employment Insurance Act	22607.en.md
+2000-1055		Tawil v. The Queen	2003-01-13	en	fr	fr	2000-1055(IT)I	François M. Angers	Income Tax Act	24928.en.md
+2000-1066		Szczerba v. The Queen	2000-08-23	en	fr		2000-1066(GST)APP	David W. Beaubier	Part IX of the Excise Tax Act (GST)	25531.en.md
+2000-1070		Leclerc v. The Queen	2001-05-28	en	fr		2000-1070-IT-I	Louise Lamarre Proulx	Income Tax Act	25651.en.md
+2000-1079		Dargham v. The Queen	2001-08-14	en	fr	fr	2000-1079-IT-I	Alain Tardif	Income Tax Act	25312.en.md
+2000-1081		Merhi v. The Queen	2001-04-03	en	fr		2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
+2000-1082		Merhi v. The Queen	2001-04-03	en	fr		2000-1081-IT-I; 2000-1082-IT-I; 2000-1848-IT-I; 2000-366-IT-I	Lucie Lamarre	Income Tax Act	24427.en.md
+2000-1084		Janssen Jr. v. The Queen	2001-10-23	en	fr		2000-1084-IT-I	Gordon Teskey	Income Tax Act	25352.en.md
+2000-1088		Serbey v. The Queen	2001-03-09	en	fr		2000-1088-IT-I	Pierre Archambault	Income Tax Act	22619.en.md
+2000-1099		Randhawa v. The Queen	2001-05-14	en	fr		2000-1099-IT-I	Donald G.H. Bowman	Income Tax Act	24445.en.md

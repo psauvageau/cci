@@ -1,5 +1,5 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2017-1715	2019 TCC 117	Canada Sun Education Inc. v. M.N.R.	2019-05-15	en	2017-1715(CPP); 2017-1717(EI)	Rommel G. Masse	Canada Pension Plan	406308.en.md
-2017-1717	2019 TCC 117	Canada Sun Education Inc. v. M.N.R.	2019-05-15	en	2017-1715(CPP); 2017-1717(EI)	Rommel G. Masse	Canada Pension Plan	406308.en.md
-2017-1737	2018 TCC 210	Stewart v. The Queen	2018-11-02	en	2017-1737(IT)I	Jean Gilles Lebel	Income Tax Act	349041.en.md
-2017-1753	2022 TCC 114	Leduc Society for Christian Education v. The King	2022-10-05	en	2017-1753(IT)G	Susan Wong	Income Tax Act	520980.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2017-1715	2019 TCC 117	Canada Sun Education Inc. v. M.N.R.	2019-05-15	en	fr		2017-1715(CPP); 2017-1717(EI)	Rommel G. Masse	Canada Pension Plan	406308.en.md
+2017-1717	2019 TCC 117	Canada Sun Education Inc. v. M.N.R.	2019-05-15	en	fr		2017-1715(CPP); 2017-1717(EI)	Rommel G. Masse	Canada Pension Plan	406308.en.md
+2017-1737	2018 TCC 210	Stewart v. The Queen	2018-11-02	en	fr		2017-1737(IT)I	Jean Gilles Lebel	Income Tax Act	349041.en.md
+2017-1753	2022 TCC 114	Leduc Society for Christian Education v. The King	2022-10-05	en	fr		2017-1753(IT)G	Susan Wong	Income Tax Act	520980.en.md

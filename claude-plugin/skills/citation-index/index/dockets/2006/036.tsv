@@ -1,14 +1,14 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2006-3600	2011 TCC 435	Delso Restoration Ltd. v. The Queen	2009-09-20	en	2006-3599(IT)I; 2006-3600(IT)G; 2006-3801(GST)I; 2006-3802(IT)G	Gaston Jorré	Income Tax Act	30516.en.md
-2006-3607	2007 TCC 439	Troyer v. The Queen	2007-05-07	en	2006-3607(IT)I	Leslie M. Little	Income Tax Act	27818.en.md
-2006-3611	2009 TCC 73	Ansorger v. The Queen	2009-02-06	en	2006-3611(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29084.en.md
-2006-3621	2011 TCC 350	Pascoal v. The Queen	2011-07-12	en	2006-3621(GST)G; 2006-3622(IT)G; 2006-3638(IT)G	Cameron Hugh McArthur	Income Tax Act	30436.en.md
-2006-3622	2009 TCC 608	Pascoal v. The Queen	2009-12-02	en	2006-3622(IT)G	Cameron Hugh McArthur	Income Tax Act	29556.en.md
-2006-3622	2011 TCC 350	Pascoal v. The Queen	2011-07-12	en	2006-3621(GST)G; 2006-3622(IT)G; 2006-3638(IT)G	Cameron Hugh McArthur	Income Tax Act	30436.en.md
-2006-3638	2011 TCC 350	Pascoal v. The Queen	2011-07-12	en	2006-3621(GST)G; 2006-3622(IT)G; 2006-3638(IT)G	Cameron Hugh McArthur	Income Tax Act	30436.en.md
-2006-3644	2007 TCC 602	Plus Que Noel Inc. v. M.N.R.	2007-11-26	en	2006-3644(EI)	Paul Bédard	Employment Insurance Act	28176.en.md
-2006-3654	2007 TCC 446	Chamczuk v. The Queen	2007-07-30	en	2006-3654(IT)I	Leslie M. Little	Income Tax Act	27888.en.md
-2006-3665	2007 TCC 739	Schoeb v. The Queen	2007-11-26	en	2006-3665(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	28318.en.md
-2006-3672	2009 TCC 95	Pauwels v. The Queen	2009-02-12	en	2006-3672(GST)I	Murray A. Mogan	Part IX of the Excise Tax Act (GST)	29100.en.md
-2006-3682	2009 TCC 469	McIvor v. The Queen	2009-09-17	en	2006-3682(IT)I	Georgette Anne Sheridan	Income Tax Act	29410.en.md
-2006-3695	2007 TCC 287	Friesen v. The Queen	2007-05-09	en	2006-3695(IT)G	David W. Beaubier	Income Tax Act	27602.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2006-3600	2011 TCC 435	Delso Restoration Ltd. v. The Queen	2009-09-20	en	fr		2006-3599(IT)I; 2006-3600(IT)G; 2006-3801(GST)I; 2006-3802(IT)G	Gaston Jorré	Income Tax Act	30516.en.md
+2006-3607	2007 TCC 439	Troyer v. The Queen	2007-05-07	en	fr		2006-3607(IT)I	Leslie M. Little	Income Tax Act	27818.en.md
+2006-3611	2009 TCC 73	Ansorger v. The Queen	2009-02-06	en	fr		2006-3611(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	29084.en.md
+2006-3621	2011 TCC 350	Pascoal v. The Queen	2011-07-12	en			2006-3621(GST)G; 2006-3622(IT)G; 2006-3638(IT)G	Cameron Hugh McArthur	Income Tax Act	30436.en.md
+2006-3622	2009 TCC 608	Pascoal v. The Queen	2009-12-02	en	fr		2006-3622(IT)G	Cameron Hugh McArthur	Income Tax Act	29556.en.md
+2006-3622	2011 TCC 350	Pascoal v. The Queen	2011-07-12	en			2006-3621(GST)G; 2006-3622(IT)G; 2006-3638(IT)G	Cameron Hugh McArthur	Income Tax Act	30436.en.md
+2006-3638	2011 TCC 350	Pascoal v. The Queen	2011-07-12	en			2006-3621(GST)G; 2006-3622(IT)G; 2006-3638(IT)G	Cameron Hugh McArthur	Income Tax Act	30436.en.md
+2006-3644	2007 TCC 602	Plus Que Noel Inc. v. M.N.R.	2007-11-26	en	fr	fr	2006-3644(EI)	Paul Bédard	Employment Insurance Act	28176.en.md
+2006-3654	2007 TCC 446	Chamczuk v. The Queen	2007-07-30	en	fr		2006-3654(IT)I	Leslie M. Little	Income Tax Act	27888.en.md
+2006-3665	2007 TCC 739	Schoeb v. The Queen	2007-11-26	en	fr	fr	2006-3665(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	28318.en.md
+2006-3672	2009 TCC 95	Pauwels v. The Queen	2009-02-12	en	fr		2006-3672(GST)I	Murray A. Mogan	Part IX of the Excise Tax Act (GST)	29100.en.md
+2006-3682	2009 TCC 469	McIvor v. The Queen	2009-09-17	en	fr		2006-3682(IT)I	Georgette Anne Sheridan	Income Tax Act	29410.en.md
+2006-3695	2007 TCC 287	Friesen v. The Queen	2007-05-09	en	fr		2006-3695(IT)G	David W. Beaubier	Income Tax Act	27602.en.md

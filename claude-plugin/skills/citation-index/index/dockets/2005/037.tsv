@@ -1,11 +1,11 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2005-3701	2007 TCC 657	Rose v. The Queen	2007-11-01	en	2005-3701(IT)G	Georgette Anne Sheridan	Income Tax Act	28851.en.md
-2005-3705	2008 TCC 112	Ehrhardt v. The Queen	2008-02-20	en	2005-3705(IT)G	Cameron Hugh McArthur	Income Tax Act	28484.en.md
-2005-3717	2007 TCC 328	Bergeron c. La Reine	2007-05-11	en	2005-3717(IT)G	François M. Angers	Income Tax Act	28297.en.md
-2005-3718	2008 TCC 238	Kwok v. The Queen	2008-04-25	en	2005-3718(IT)G	Valerie A. Miller	Income Tax Act	28627.en.md
-2005-3721	2007 TCC 73	Mi Sask Industries Ltd. v. The Queen	2007-02-07	en	2005-3721(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27069.en.md
-2005-3722	2006 TCC 379	McAndrew v. The Queen	2006-06-30	en	2005-3722(IT)I	Judith Woods	Income Tax Act	27121.en.md
-2005-3723	2006 TCC 507	Art City in St. James Town v. M.N.R.	2006-08-29	en	2005-3723(CPP)	Joe E. Hershfield	Canada Pension Plan	27751.en.md
-2005-3791	2007 TCC 40	Perry v. The Queen	2007-01-22	en	2005-3791(IT)I	Leslie M. Little	Income Tax Act	27438.en.md
-2005-3792	2007 TCC 101	6236251 Canada Inc. v. M.N.R.	2007-02-16	en	2005-3792(EI)	Michael H. Porter	Canada Pension Plan; Employment Insurance Act	28210.en.md
-2005-3794	2006 TCC 600	Biniaz v. The Queen	2006-11-08	en	2005-3794(IT)I	Georgette Anne Sheridan	Income Tax Act	27352.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2005-3701	2007 TCC 657	Rose v. The Queen	2007-11-01	en	fr		2005-3701(IT)G	Georgette Anne Sheridan	Income Tax Act	28851.en.md
+2005-3705	2008 TCC 112	Ehrhardt v. The Queen	2008-02-20	en	fr		2005-3705(IT)G	Cameron Hugh McArthur	Income Tax Act	28484.en.md
+2005-3717	2007 TCC 328	Bergeron c. La Reine	2007-05-11	en	fr	fr	2005-3717(IT)G	François M. Angers	Income Tax Act	28297.en.md
+2005-3718	2008 TCC 238	Kwok v. The Queen	2008-04-25	en	fr		2005-3718(IT)G	Valerie A. Miller	Income Tax Act	28627.en.md
+2005-3721	2007 TCC 73	Mi Sask Industries Ltd. v. The Queen	2007-02-07	en	fr		2005-3721(GST)I	David W. Beaubier	Part IX of the Excise Tax Act (GST)	27069.en.md
+2005-3722	2006 TCC 379	McAndrew v. The Queen	2006-06-30	en	fr		2005-3722(IT)I	Judith Woods	Income Tax Act	27121.en.md
+2005-3723	2006 TCC 507	Art City in St. James Town v. M.N.R.	2006-08-29	en	fr		2005-3723(CPP)	Joe E. Hershfield	Canada Pension Plan	27751.en.md
+2005-3791	2007 TCC 40	Perry v. The Queen	2007-01-22	en	fr		2005-3791(IT)I	Leslie M. Little	Income Tax Act	27438.en.md
+2005-3792	2007 TCC 101	6236251 Canada Inc. v. M.N.R.	2007-02-16	en	fr		2005-3792(EI)	Michael H. Porter	Canada Pension Plan; Employment Insurance Act	28210.en.md
+2005-3794	2006 TCC 600	Biniaz v. The Queen	2006-11-08	en	fr		2005-3794(IT)I	Georgette Anne Sheridan	Income Tax Act	27352.en.md

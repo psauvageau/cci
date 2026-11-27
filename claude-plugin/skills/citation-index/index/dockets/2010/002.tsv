@@ -1,15 +1,15 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2010-202	2012 TCC 254	Stasiw v. M.N.R.	2012-07-13	en	2010-202(EI)	Robert James Hogan	Employment Insurance Act	30880.en.md
-2010-216	2010 TCC 390	Spectrol Inc. v. The Queen	2010-07-22	en	2010-216(IT)APP	Wyman W. Webb	Income Tax Act	29993.en.md
-2010-247	2011 TCC 363	Chaput v. The Queen	2011-07-15	en	2010-247(IT)I	Alain Tardif	Income Tax Act	30450.en.md
-2010-250	2011 TCC 408	Manotas v. The Queen	2011-08-29	en	2010-250(IT)I	Eric A. Bowie	Income Tax Act	30481.en.md
-2010-256	2011 TCC 199	MacKenzie v. M.N.R.	2011-04-06	en	2010-256(EI)	Patrick J. Boyle	Employment Insurance Act	30298.en.md
-2010-258	2011 TCC 484	Sumner v. The Queen	2011-10-17	en	2010-258(IT)G	Valerie A. Miller	Income Tax Act	30551.en.md
-2010-261	2011 TCC 215	Wiseman v. The Queen	2011-04-18	en	2010-261(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	30315.en.md
-2010-265	2011 TCC 2	Vickers v. The Queen	2011-01-04	en	2010-265(IT)I	Robert James Hogan	Income Tax Act	30147.en.md
-2010-271	2011 TCC 531	Griffin v. The Queen	2011-11-21	en	2010-271(IT)I	Gaston Jorré	Income Tax Act	30614.en.md
-2010-277	2010 TCC 381	Thompson v. The Queen	2010-07-19	en	2010-277(IT)I	Wyman W. Webb	Income Tax Act	29905.en.md
-2010-281	2011 TCC 228	Ramos Romo v. M.N.R.	2011-05-02	en	2010-281(EI)	Gerald J. Rip	Employment Insurance Act	30333.en.md
-2010-282	2011 TCC 67	Pilon v. The Queen	2011-02-04	en	2010-282(IT)I	Brent Paris	Income Tax Act	30189.en.md
-2010-285	2011 TCC 142	Emond v. The Queen	2011-03-10	en	2010-285(IT)I	Brent Paris	Income Tax Act	30258.en.md
-2010-298	2011 TCC 196	Snively v. The Queen	2011-05-03	en	2010-298(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	30334.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2010-202	2012 TCC 254	Stasiw v. M.N.R.	2012-07-13	en	fr		2010-202(EI)	Robert James Hogan	Employment Insurance Act	30880.en.md
+2010-216	2010 TCC 390	Spectrol Inc. v. The Queen	2010-07-22	en	fr		2010-216(IT)APP	Wyman W. Webb	Income Tax Act	29993.en.md
+2010-247	2011 TCC 363	Chaput v. The Queen	2011-07-15	en	fr	fr	2010-247(IT)I	Alain Tardif	Income Tax Act	30450.en.md
+2010-250	2011 TCC 408	Manotas v. The Queen	2011-08-29	en	fr		2010-250(IT)I	Eric A. Bowie	Income Tax Act	30481.en.md
+2010-256	2011 TCC 199	MacKenzie v. M.N.R.	2011-04-06	en	fr		2010-256(EI)	Patrick J. Boyle	Employment Insurance Act	30298.en.md
+2010-258	2011 TCC 484	Sumner v. The Queen	2011-10-17	en	fr		2010-258(IT)G	Valerie A. Miller	Income Tax Act	30551.en.md
+2010-261	2011 TCC 215	Wiseman v. The Queen	2011-04-18	en	fr		2010-261(GST)I	Leslie M. Little	Part IX of the Excise Tax Act (GST)	30315.en.md
+2010-265	2011 TCC 2	Vickers v. The Queen	2011-01-04	en	fr		2010-265(IT)I	Robert James Hogan	Income Tax Act	30147.en.md
+2010-271	2011 TCC 531	Griffin v. The Queen	2011-11-21	en	fr		2010-271(IT)I	Gaston Jorré	Income Tax Act	30614.en.md
+2010-277	2010 TCC 381	Thompson v. The Queen	2010-07-19	en	fr		2010-277(IT)I	Wyman W. Webb	Income Tax Act	29905.en.md
+2010-281	2011 TCC 228	Ramos Romo v. M.N.R.	2011-05-02	en	fr	fr	2010-281(EI)	Gerald J. Rip	Employment Insurance Act	30333.en.md
+2010-282	2011 TCC 67	Pilon v. The Queen	2011-02-04	en	fr	fr	2010-282(IT)I	Brent Paris	Income Tax Act	30189.en.md
+2010-285	2011 TCC 142	Emond v. The Queen	2011-03-10	en	fr	fr	2010-285(IT)I	Brent Paris	Income Tax Act	30258.en.md
+2010-298	2011 TCC 196	Snively v. The Queen	2011-05-03	en	fr		2010-298(GST)I	Brent Paris	Part IX of the Excise Tax Act (GST)	30334.en.md

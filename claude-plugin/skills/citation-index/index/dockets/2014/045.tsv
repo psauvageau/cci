@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2014-4503	2016 TCC 36	William B. Huxham Inc. v. The Queen	2016-02-12	en	2014-4503(IT)I	Valerie A. Miller	Income Tax Act	142517.en.md
-2014-4504	2022 TCC 82	Coopers Park Real Estate Development Corporation v. The Queen	2022-07-15	en	2014-4504(IT)G	John R. Owen	Income Tax Act	520958.en.md
-2014-4504	2024 TCC 122	Coopers Park Real Estate Development Corporation v. The King	2024-09-20	en	2014-4504(IT)G	Joanna Hill	Income Tax Act	521331.en.md
-2014-4517	2016 TCC 199	Kvas v. The Queen	2016-09-15	en	2014-4517(IT)G	Randall S. Bocock	Income Tax Act	180337.en.md
-2014-4563	2016 TCC 293	Triple M Metal LP v. The Queen	2016-12-23	en	2014-4563(GST)G	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	214332.en.md
-2014-4581	2024 TCC 160	Canadian Imperial Bank of Commerce v. The King	2024-12-18	en	2014-4581(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521373.en.md
-2014-4590	2015 TCC 125	Olumide v. The Queen	2015-05-19	en	2014-4590(GST)APP	Judith Woods	Part IX of the Excise Tax Act (GST)	109834.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2014-4503	2016 TCC 36	William B. Huxham Inc. v. The Queen	2016-02-12	en	fr		2014-4503(IT)I	Valerie A. Miller	Income Tax Act	142517.en.md
+2014-4504	2022 TCC 82	Coopers Park Real Estate Development Corporation v. The Queen	2022-07-15	en	fr		2014-4504(IT)G	John R. Owen	Income Tax Act	520958.en.md
+2014-4504	2024 TCC 122	Coopers Park Real Estate Development Corporation v. The King	2024-09-20	en			2014-4504(IT)G	Joanna Hill	Income Tax Act	521331.en.md
+2014-4517	2016 TCC 199	Kvas v. The Queen	2016-09-15	en	fr		2014-4517(IT)G	Randall S. Bocock	Income Tax Act	180337.en.md
+2014-4563	2016 TCC 293	Triple M Metal LP v. The Queen	2016-12-23	en	fr		2014-4563(GST)G	Randall S. Bocock	Part IX of the Excise Tax Act (GST)	214332.en.md
+2014-4581	2024 TCC 160	Canadian Imperial Bank of Commerce v. The King	2024-12-18	en			2014-4581(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521373.en.md
+2014-4590	2015 TCC 125	Olumide v. The Queen	2015-05-19	en	fr		2014-4590(GST)APP	Judith Woods	Part IX of the Excise Tax Act (GST)	109834.en.md

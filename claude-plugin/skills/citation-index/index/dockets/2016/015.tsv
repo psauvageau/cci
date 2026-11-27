@@ -1,8 +1,8 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-1515	2017 TCC 106	Sud v. The Queen	2017-06-08	en	2016-1515(GST)I	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	231876.en.md
-2016-1522	2018 TCC 147	THD Inc. v. The Queen	2018-07-19	en	2016-1522(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	316428.en.md
-2016-1539	2017 TCC 8	Netten v. M.N.R.	2017-02-03	en	2016-1539(CPP)	Lucie Lamarre	Canada Pension Plan	218673.en.md
-2016-1542	2020 TCC 35	Zomaron Inc. v. The Queen	2020-03-13	en	2016-1542(GST)G	Kathleen T. Lyons	Part IX of the Excise Tax Act (GST)	462225.en.md
-2016-1566	2020 TCC 115	Swift v. The Queen	2020-10-20	en	2016-1566(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	487245.en.md
-2016-1580	2017 TCC 32	Clermont v. The Queen	2017-03-16	en	2016-1580(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	228698.en.md
-2016-1588	2024 TCC 156	ONR Limited Partnership v. The King	2024-12-11	en	2016-1588(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521368.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-1515	2017 TCC 106	Sud v. The Queen	2017-06-08	en	fr		2016-1515(GST)I	Johanne D’Auray	Part IX of the Excise Tax Act (GST)	231876.en.md
+2016-1522	2018 TCC 147	THD Inc. v. The Queen	2018-07-19	en	fr	fr	2016-1522(GST)G	Réal Favreau	Part IX of the Excise Tax Act (GST)	316428.en.md
+2016-1539	2017 TCC 8	Netten v. M.N.R.	2017-02-03	en	fr		2016-1539(CPP)	Lucie Lamarre	Canada Pension Plan	218673.en.md
+2016-1542	2020 TCC 35	Zomaron Inc. v. The Queen	2020-03-13	en	fr		2016-1542(GST)G	Kathleen T. Lyons	Part IX of the Excise Tax Act (GST)	462225.en.md
+2016-1566	2020 TCC 115	Swift v. The Queen	2020-10-20	en	fr		2016-1566(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	487245.en.md
+2016-1580	2017 TCC 32	Clermont v. The Queen	2017-03-16	en	fr	fr	2016-1580(GST)I	Lucie Lamarre	Part IX of the Excise Tax Act (GST)	228698.en.md
+2016-1588	2024 TCC 156	ONR Limited Partnership v. The King	2024-12-11	en			2016-1588(GST)G	Don R. Sommerfeldt	Part IX of the Excise Tax Act (GST)	521368.en.md

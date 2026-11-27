@@ -1,23 +1,23 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-1997-806		Singh v. M.N.R.	1999-02-26	en	97-806-UI	Michael H. Porter	Employment Insurance Act	23255.en.md
-1997-807		St-Louis v. M.N.R.	1998-06-17	en	97-807-UI	Louise Lamarre Proulx	Employment Insurance Act	23084.en.md
-1997-812		Slobodrian v. The Queen	1998-05-15	en	97-812-IT-I	Louise Lamarre Proulx	Income Tax Act	23110.en.md
-1997-819		Angoss International Ltd. v. The Queen	1999-02-05	en	97-819-IT-G	Donald G.H. Bowman	Income Tax Act	22950.en.md
-1997-824		Equinox Realty Ltd. v. The Queen	1997-11-14	en	97-824-GST-I	Murray A. Mogan	Part IX of the Excise Tax Act (GST)	24136.en.md
-1997-826		SDC Sterling Development Corp. v. The Queen	1997-11-19	en	97-826-GST-I	Donald H. Christie	Part IX of the Excise Tax Act (GST)	24139.en.md
-1997-833		Auclair v. M.N.R.	1997-11-24	en	97-833-UI	Guy Tremblay	Employment Insurance Act	22968.en.md
-1997-839		Information Communication Services (ICS) v. M.N.R.	1999-01-05	en	97-839-UI; 97-841-UI	Dwayne W. Rowe	Employment Insurance Act	23297.en.md
-1997-840		Bélova v. M.N.R.	1999-03-16	en	96-2322-UI; 97-1115-UI; 97-1116-UI; 97-337-UI; 97-840-UI; 97-842-UI	Jerome F. Somers	Employment Insurance Act	24119.en.md
-1997-840		Weatherby v. M.N.R.	1999-07-19	en	97-840-UI	Michael H. Porter	Employment Insurance Act	23939.en.md
-1997-841		Information Communication Services (ICS) v. M.N.R.	1999-01-05	en	97-839-UI; 97-841-UI	Dwayne W. Rowe	Employment Insurance Act	23297.en.md
-1997-842		Bélova v. M.N.R.	1999-03-16	en	96-2322-UI; 97-1115-UI; 97-1116-UI; 97-337-UI; 97-840-UI; 97-842-UI	Jerome F. Somers	Employment Insurance Act	24119.en.md
-1997-844		Bolduc v. M.N.R.	1999-07-13	en	97-844-UI	Alain Tardif	Employment Insurance Act	23313.en.md
-1997-849		Services Multi-Groupes inc. v. M.N.R.	1997-12-22	en	97-849-UI	Alain Tardif	Employment Insurance Act	23001.en.md
-1997-851		Tsimerman v. M.N.R.	1998-11-19	en	97-851-UI; 97-95-CPP	Peter Dean Hamlyn	Employment Insurance Act	23208.en.md
-1997-854		Stroud v. M.N.R.	1998-10-27	en	97-854-UI	Theodore E. Margeson	Employment Insurance Act	23210.en.md
-1997-890		BJ Kane Electric Ltd. v. M.N.R.	1998-07-27	en	97-1025-UI; 97-673-UI; 97-890-UI; 97-891-UI; 97-892-UI	Lucie Lamarre	Employment Insurance Act	24610.en.md
-1997-891		BJ Kane Electric Ltd. v. M.N.R.	1998-07-27	en	97-1025-UI; 97-673-UI; 97-890-UI; 97-891-UI; 97-892-UI	Lucie Lamarre	Employment Insurance Act	24610.en.md
-1997-891		McRae v. The Queen	1998-03-18	en	97-891-IT-I	Michael J. Bonner	Income Tax Act	22949.en.md
-1997-892		BJ Kane Electric Ltd. v. M.N.R.	1998-07-27	en	97-1025-UI; 97-673-UI; 97-890-UI; 97-891-UI; 97-892-UI	Lucie Lamarre	Employment Insurance Act	24610.en.md
-1997-894		222044 Ontario Ltd. v. The Queen	1998-10-09	en	97-219-IT-I; 97-894-IT-I	Lucie Lamarre	Income Tax Act	24027.en.md
-1997-897		Erin Mills Coiffures Ltd. v. M.N.R.	1999-03-17	en	97-101-CPP; 97-897-UI	Michael H. Porter	Employment Insurance Act	22933.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+1997-806		Singh v. M.N.R.	1999-02-26	en	fr		97-806-UI	Michael H. Porter	Employment Insurance Act	23255.en.md
+1997-807		St-Louis v. M.N.R.	1998-06-17	en	fr		97-807-UI	Louise Lamarre Proulx	Employment Insurance Act	23084.en.md
+1997-812		Slobodrian v. The Queen	1998-05-15	en	fr		97-812-IT-I	Louise Lamarre Proulx	Income Tax Act	23110.en.md
+1997-819		Angoss International Ltd. v. The Queen	1999-02-05	en	fr		97-819-IT-G	Donald G.H. Bowman	Income Tax Act	22950.en.md
+1997-824		Equinox Realty Ltd. v. The Queen	1997-11-14	en	fr		97-824-GST-I	Murray A. Mogan	Part IX of the Excise Tax Act (GST)	24136.en.md
+1997-826		SDC Sterling Development Corp. v. The Queen	1997-11-19	en	fr		97-826-GST-I	Donald H. Christie	Part IX of the Excise Tax Act (GST)	24139.en.md
+1997-833		Auclair v. M.N.R.	1997-11-24	en	fr		97-833-UI	Guy Tremblay	Employment Insurance Act	22968.en.md
+1997-839		Information Communication Services (ICS) v. M.N.R.	1999-01-05	en	fr		97-839-UI; 97-841-UI	Dwayne W. Rowe	Employment Insurance Act	23297.en.md
+1997-840		Bélova v. M.N.R.	1999-03-16	en	fr		96-2322-UI; 97-1115-UI; 97-1116-UI; 97-337-UI; 97-840-UI; 97-842-UI	Jerome F. Somers	Employment Insurance Act	24119.en.md
+1997-840		Weatherby v. M.N.R.	1999-07-19	en	fr		97-840-UI	Michael H. Porter	Employment Insurance Act	23939.en.md
+1997-841		Information Communication Services (ICS) v. M.N.R.	1999-01-05	en	fr		97-839-UI; 97-841-UI	Dwayne W. Rowe	Employment Insurance Act	23297.en.md
+1997-842		Bélova v. M.N.R.	1999-03-16	en	fr		96-2322-UI; 97-1115-UI; 97-1116-UI; 97-337-UI; 97-840-UI; 97-842-UI	Jerome F. Somers	Employment Insurance Act	24119.en.md
+1997-844		Bolduc v. M.N.R.	1999-07-13	en	fr		97-844-UI	Alain Tardif	Employment Insurance Act	23313.en.md
+1997-849		Services Multi-Groupes inc. v. M.N.R.	1997-12-22	en	fr		97-849-UI	Alain Tardif	Employment Insurance Act	23001.en.md
+1997-851		Tsimerman v. M.N.R.	1998-11-19	en	fr		97-851-UI; 97-95-CPP	Peter Dean Hamlyn	Employment Insurance Act	23208.en.md
+1997-854		Stroud v. M.N.R.	1998-10-27	en	fr		97-854-UI	Theodore E. Margeson	Employment Insurance Act	23210.en.md
+1997-890		BJ Kane Electric Ltd. v. M.N.R.	1998-07-27	en	fr		97-1025-UI; 97-673-UI; 97-890-UI; 97-891-UI; 97-892-UI	Lucie Lamarre	Employment Insurance Act	24610.en.md
+1997-891		BJ Kane Electric Ltd. v. M.N.R.	1998-07-27	en	fr		97-1025-UI; 97-673-UI; 97-890-UI; 97-891-UI; 97-892-UI	Lucie Lamarre	Employment Insurance Act	24610.en.md
+1997-891		McRae v. The Queen	1998-03-18	en	fr		97-891-IT-I	Michael J. Bonner	Income Tax Act	22949.en.md
+1997-892		BJ Kane Electric Ltd. v. M.N.R.	1998-07-27	en	fr		97-1025-UI; 97-673-UI; 97-890-UI; 97-891-UI; 97-892-UI	Lucie Lamarre	Employment Insurance Act	24610.en.md
+1997-894		222044 Ontario Ltd. v. The Queen	1998-10-09	en	fr		97-219-IT-I; 97-894-IT-I	Lucie Lamarre	Income Tax Act	24027.en.md
+1997-897		Erin Mills Coiffures Ltd. v. M.N.R.	1999-03-17	en	fr		97-101-CPP; 97-897-UI	Michael H. Porter	Employment Insurance Act	22933.en.md

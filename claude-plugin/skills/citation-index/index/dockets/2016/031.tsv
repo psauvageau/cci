@@ -1,9 +1,9 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2016-3127	2017 TCC 211	Meberatu v. The Queen	2017-10-20	en	2016-3127(IT)I	David E. Graham	Income Tax Act	236493.en.md
-2016-3142	2019 TCC 14	9081-2769 Québec inc. v. The Queen	2019-01-17	en	2016-3142(IT)I	Dominique Lafleur	Income Tax Act	361425.en.md
-2016-3153	2018 TCC 31	Okafor v. The Queen	2018-03-20	en	2016-3153(IT)I	Rommel G. Masse	Income Tax Act	306553.en.md
-2016-3167	2019 TCC 88	Colitto v. The Queen	2019-04-26	en	2016-3167(IT)G; 2016-3168(IT)G	Henry A. Visser	Income Tax Act	405303.en.md
-2016-3168	2019 TCC 88	Colitto v. The Queen	2019-04-26	en	2016-3167(IT)G; 2016-3168(IT)G	Henry A. Visser	Income Tax Act	405303.en.md
-2016-3189	2017 TCC 96	Archibald v. The Queen	2017-05-30	en	2016-3189(IT)I	Patrick J. Boyle	Income Tax Act	231654.en.md
-2016-3191	2019 TCC 196	Wise v. The Queen	2019-09-24	en	2016-3191(IT)G	Guy R. Smith	Income Tax Act	421941.en.md
-2016-3196	2017 TCC 88	Renaud v. The Queen	2017-04-28	en	2016-3196(IT)I	Gaston Jorré	Income Tax Act	231841.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2016-3127	2017 TCC 211	Meberatu v. The Queen	2017-10-20	en			2016-3127(IT)I	David E. Graham	Income Tax Act	236493.en.md
+2016-3142	2019 TCC 14	9081-2769 Québec inc. v. The Queen	2019-01-17	en	fr	fr	2016-3142(IT)I	Dominique Lafleur	Income Tax Act	361425.en.md
+2016-3153	2018 TCC 31	Okafor v. The Queen	2018-03-20	en	fr		2016-3153(IT)I	Rommel G. Masse	Income Tax Act	306553.en.md
+2016-3167	2019 TCC 88	Colitto v. The Queen	2019-04-26	en	fr		2016-3167(IT)G; 2016-3168(IT)G	Henry A. Visser	Income Tax Act	405303.en.md
+2016-3168	2019 TCC 88	Colitto v. The Queen	2019-04-26	en	fr		2016-3167(IT)G; 2016-3168(IT)G	Henry A. Visser	Income Tax Act	405303.en.md
+2016-3189	2017 TCC 96	Archibald v. The Queen	2017-05-30	en	fr		2016-3189(IT)I	Patrick J. Boyle	Income Tax Act	231654.en.md
+2016-3191	2019 TCC 196	Wise v. The Queen	2019-09-24	en	fr		2016-3191(IT)G	Guy R. Smith	Income Tax Act	421941.en.md
+2016-3196	2017 TCC 88	Renaud v. The Queen	2017-04-28	en	fr	fr	2016-3196(IT)I	Gaston Jorré	Income Tax Act	231841.en.md

@@ -1,19 +1,19 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2003-2614	2004 TCC 18	Selent v. The Queen	2004-01-08	en	2003-2614(IT)I	David W. Beaubier	Income Tax Act	25792.en.md
-2003-2619	2004 TCC 507	Marrone v. The Queen	2004-07-15	en	2003-2619(IT)I	Alexander A. Sarchuk	Income Tax Act	26236.en.md
-2003-2625	2004 TCC 664	Mort-An-Son Plumbing Ltd. v. The Queen	2004-10-14	en	2003-2625(GST)I	Gordon Teskey	Part IX of the Excise Tax Act (GST)	26542.en.md
-2003-2632	2004 TCC 155	Endres v. M.N.R.	2004-03-19	en	2003-2632(EI)	Judith Woods	Employment Insurance Act	25973.en.md
-2003-2648	2003 TCC 867	Fenton Group Investment Co. Limited v. The Queen	2003-11-28	en	2003-2648(GST)APP	Leslie M. Little	Part IX of the Excise Tax Act (GST)	28183.en.md
-2003-2652	2004 TCC 639	Laframboise v. The Queen	2004-09-17	en	2003-2652(IT)I	Lucie Lamarre	Income Tax Act	27371.en.md
-2003-2663	2005 TCC 419	Miller v. The Queen	2005-06-30	en	2003-2663(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22844.en.md
-2003-2667	2004 TCC 392	Aircotech International Inc. c. M.R.N.	2004-06-08	en	2003-2667(EI)	François M. Angers	Employment Insurance Act	26148.en.md
-2003-2668	2004 TCC 135	Mathieu c. La Reine	2004-06-28	en	2003-2668(IT)I	Paul Bédard	Income Tax Act	26636.en.md
-2003-2671	2005 TCC 640	Yaskiel v. The Queen	2005-10-14	en	2003-2671(IT)I	Theodore E. Margeson	Income Tax Act	26624.en.md
-2003-2676	2004 TCC 396	Fonds d'emprunt communautaire de la Gaspesie et des Iles v. M.N.R.	2004-06-08	en	2003-2676(EI)	Alain Tardif	Employment Insurance Act	26010.en.md
-2003-2678	2003 TCC 855	Lemieux v. The Queen	2003-12-15	en	2003-2678(IT)APP	Brent Paris	Income Tax Act	28169.en.md
-2003-2680	2003 TCC 858	Frechette c. La Reine	2003-12-12	en	2003-2680(IT)I	François M. Angers	Income Tax Act	26655.en.md
-2003-2683	2004 TCC 277	Wagner v. M.N.R.	2004-04-27	en	2003-2683(EI)	Sylvio J. Savoie	Employment Insurance Act	26869.en.md
-2003-2685	2006 TCC 68	Sziklai v. The Queen	2006-04-05	en	2003-2685(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	26742.en.md
-2003-2687	2004 TCC 177	Ménard Audet c. M.R.N.	2004-03-17	en	2003-2687(EI)	Alain Tardif	Employment Insurance Act	26431.en.md
-2003-2694	2004 TCC 408	Muhammedi v. The Queen	2004-06-23	en	2003-2694(IT)I	Terrence O'Connor	Income Tax Act	25908.en.md
-2003-2695	2007 TCC 586	Mazerolle v. M.N.R.	2007-10-16	en	2003-2695(EI)	François M. Angers	Employment Insurance Act; Old Age Security Act	28283.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2003-2614	2004 TCC 18	Selent v. The Queen	2004-01-08	en	fr		2003-2614(IT)I	David W. Beaubier	Income Tax Act	25792.en.md
+2003-2619	2004 TCC 507	Marrone v. The Queen	2004-07-15	en	fr		2003-2619(IT)I	Alexander A. Sarchuk	Income Tax Act	26236.en.md
+2003-2625	2004 TCC 664	Mort-An-Son Plumbing Ltd. v. The Queen	2004-10-14	en	fr		2003-2625(GST)I	Gordon Teskey	Part IX of the Excise Tax Act (GST)	26542.en.md
+2003-2632	2004 TCC 155	Endres v. M.N.R.	2004-03-19	en	fr		2003-2632(EI)	Judith Woods	Employment Insurance Act	25973.en.md
+2003-2648	2003 TCC 867	Fenton Group Investment Co. Limited v. The Queen	2003-11-28	en	fr		2003-2648(GST)APP	Leslie M. Little	Part IX of the Excise Tax Act (GST)	28183.en.md
+2003-2652	2004 TCC 639	Laframboise v. The Queen	2004-09-17	en	fr		2003-2652(IT)I	Lucie Lamarre	Income Tax Act	27371.en.md
+2003-2663	2005 TCC 419	Miller v. The Queen	2005-06-30	en	fr		2003-2663(GST)G	Campbell J. Miller	Part IX of the Excise Tax Act (GST)	22844.en.md
+2003-2667	2004 TCC 392	Aircotech International Inc. c. M.R.N.	2004-06-08	en	fr	fr	2003-2667(EI)	François M. Angers	Employment Insurance Act	26148.en.md
+2003-2668	2004 TCC 135	Mathieu c. La Reine	2004-06-28	en	fr	fr	2003-2668(IT)I	Paul Bédard	Income Tax Act	26636.en.md
+2003-2671	2005 TCC 640	Yaskiel v. The Queen	2005-10-14	en	fr		2003-2671(IT)I	Theodore E. Margeson	Income Tax Act	26624.en.md
+2003-2676	2004 TCC 396	Fonds d'emprunt communautaire de la Gaspesie et des Iles v. M.N.R.	2004-06-08	en	fr	fr	2003-2676(EI)	Alain Tardif	Employment Insurance Act	26010.en.md
+2003-2678	2003 TCC 855	Lemieux v. The Queen	2003-12-15	en	fr	fr	2003-2678(IT)APP	Brent Paris	Income Tax Act	28169.en.md
+2003-2680	2003 TCC 858	Frechette c. La Reine	2003-12-12	en	fr	fr	2003-2680(IT)I	François M. Angers	Income Tax Act	26655.en.md
+2003-2683	2004 TCC 277	Wagner v. M.N.R.	2004-04-27	en	fr	fr	2003-2683(EI)	Sylvio J. Savoie	Employment Insurance Act	26869.en.md
+2003-2685	2006 TCC 68	Sziklai v. The Queen	2006-04-05	en	fr		2003-2685(GST)G	Joe E. Hershfield	Part IX of the Excise Tax Act (GST)	26742.en.md
+2003-2687	2004 TCC 177	Ménard Audet c. M.R.N.	2004-03-17	en	fr	fr	2003-2687(EI)	Alain Tardif	Employment Insurance Act	26431.en.md
+2003-2694	2004 TCC 408	Muhammedi v. The Queen	2004-06-23	en	fr		2003-2694(IT)I	Terrence O'Connor	Income Tax Act	25908.en.md
+2003-2695	2007 TCC 586	Mazerolle v. M.N.R.	2007-10-16	en	fr	fr	2003-2695(EI)	François M. Angers	Employment Insurance Act; Old Age Security Act	28283.en.md

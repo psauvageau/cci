@@ -1,12 +1,12 @@
-key	citation	case_name	decision_date	language	dockets	judges	subjects	file_name
-2000-2300	2003 TCC 305	Ferguson c. M.R.N.	2003-05-08	en	2000-2300(EI)	François M. Angers	Employment Insurance Act	26811.en.md
-2000-2309	2004 TCC 516	Ménard c. La Reine	2004-08-19	en	2000-2309(IT)G	Paul Bédard	Income Tax Act	26452.en.md
-2000-2310	2003 TCC 29	Auclair v. M.N.R.	2003-03-31	en	2000-2310(EI)	Alain Tardif	Employment Insurance Act	26264.en.md
-2000-2354	2005 TCC 24	Kang v. M.N.R.	2005-01-12	en	2000-2354(EI)	Dwayne W. Rowe	Employment Insurance Act	26321.en.md
-2000-2373		Miller v. M.N.R.	2001-01-19	en	2000-2373-EI	Dwayne W. Rowe	Employment Insurance Act	24635.en.md
-2000-2382	2009 TCC 222	Williamson v. The Queen	2009-04-23	en	2000-2382(IT)G	Judith Woods	Income Tax Act	29197.en.md
-2000-2384		Drolet v. The Queen	2001-07-27	en	2000-2384-IT-I	Alain Tardif	Income Tax Act	25325.en.md
-2000-2388		Pak v. The Queen	2000-11-28	en	2000-2268-IT-I; 2000-2388-IT-I	David W. Beaubier	Income Tax Act	24717.en.md
-2000-2392		Kiprenko v. The Queen	2000-11-09	en	2000-2392(IT)I	David W. Beaubier	Income Tax Act	25703.en.md
-2000-2396		Kirouac v. The Queen	2001-03-19	en	2000-2396-IT-I	Alain Tardif	Income Tax Act	24691.en.md
-2000-2398	2003 TCC 6	Thibeault v. The Queen	2003-02-21	en	2000-2398(IT)G	Alain Tardif	Income Tax Act	26897.en.md
+key	citation	case_name	decision_date	language	other_versions	translated_from	dockets	judges	subjects	file_name
+2000-2300	2003 TCC 305	Ferguson c. M.R.N.	2003-05-08	en	fr	fr	2000-2300(EI)	François M. Angers	Employment Insurance Act	26811.en.md
+2000-2309	2004 TCC 516	Ménard c. La Reine	2004-08-19	en	fr	fr	2000-2309(IT)G	Paul Bédard	Income Tax Act	26452.en.md
+2000-2310	2003 TCC 29	Auclair v. M.N.R.	2003-03-31	en	fr		2000-2310(EI)	Alain Tardif	Employment Insurance Act	26264.en.md
+2000-2354	2005 TCC 24	Kang v. M.N.R.	2005-01-12	en			2000-2354(EI)	Dwayne W. Rowe	Employment Insurance Act	26321.en.md
+2000-2373		Miller v. M.N.R.	2001-01-19	en	fr		2000-2373-EI	Dwayne W. Rowe	Employment Insurance Act	24635.en.md
+2000-2382	2009 TCC 222	Williamson v. The Queen	2009-04-23	en	fr		2000-2382(IT)G	Judith Woods	Income Tax Act	29197.en.md
+2000-2384		Drolet v. The Queen	2001-07-27	en	fr	fr	2000-2384-IT-I	Alain Tardif	Income Tax Act	25325.en.md
+2000-2388		Pak v. The Queen	2000-11-28	en	fr		2000-2268-IT-I; 2000-2388-IT-I	David W. Beaubier	Income Tax Act	24717.en.md
+2000-2392		Kiprenko v. The Queen	2000-11-09	en	fr		2000-2392(IT)I	David W. Beaubier	Income Tax Act	25703.en.md
+2000-2396		Kirouac v. The Queen	2001-03-19	en	fr		2000-2396-IT-I	Alain Tardif	Income Tax Act	24691.en.md
+2000-2398	2003 TCC 6	Thibeault v. The Queen	2003-02-21	en	fr	fr	2000-2398(IT)G	Alain Tardif	Income Tax Act	26897.en.md
