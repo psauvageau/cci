@@ -104,7 +104,8 @@ Claude environment. It provides the `CCI` connector and research skills:
 - `claude-plugin/.mcp.json` — the `CCI` HTTP MCP server, authenticated with the header
   `authorization: Bearer ${user_config.api_key}`.
 - `claude-plugin/skills/` — `research`, `case-brief`, `compare-facts`, `verify-citations`, and
-  `citation-index`, which holds the exact lookup the other skills depend on.
+  `citation-index`, which holds the exact lookup the other skills depend on and `french.md`
+  (French rules and glossary). Skills stay in English and answer in the user's language.
 - `claude-plugin/skills/citation-index/index/` — generated; do not edit by hand. Rebuild it
   with `cci citation-index` whenever the collection changes.
 

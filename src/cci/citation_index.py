@@ -32,6 +32,8 @@ COLUMNS: Final[tuple[str, ...]] = (
     "case_name",
     "decision_date",
     "language",
+    "other_versions",
+    "translated_from",
     "dockets",
     "judges",
     "subjects",
@@ -45,6 +47,15 @@ _CITATION: Final[re.Pattern[str]] = re.compile(r"^(\d{4}) (?:TCC|CCI) (\d+)$")
 # Docket numbers are irregular: 2012-4373(IT)G, 98-707-IT-I, 2014 3359(EI), 2015‑393(IT)I.
 _DOCKET: Final[re.Pattern[str]] = re.compile(r"(?<!\d)(\d{4}|\d{2})[^\dA-Za-z]{1,3}(\d{1,6})(?!\d)")
 _FIRST_CENTURY_YEAR: Final[int] = 50
+
+# A label on its own line near the top of a decision marks it as a translation.
+_TRANSLATION_LABELS: Final[dict[str, tuple[re.Pattern[str], str]]] = {
+    "en": (re.compile(r"^\s*\[\s*(?:OFFICIAL )?ENGLISH TRAN\w*LATION\s*\]\s*$", re.MULTILINE), "fr"),
+    "fr": (re.compile(r"^\s*\[\s*TRADUCTION FRANÇAISE(?: OFFICIELLE)?\s*\]\s*$", re.MULTILINE), "en"),
+}
+_TRANSLATION_LABEL_SEARCH_LENGTH: Final[int] = 3000
+_LANGUAGES: Final[tuple[str, ...]] = ("en", "fr")
+_DECISION_BASE_URL: Final[str] = "https://decision.tcc-cci.ca/tcc-cci/decisions"
 
 
 def citation_key(citation: str) -> tuple[str, int] | None:
@@ -92,13 +103,50 @@ def _join(values: Iterable[str]) -> str:
     return "; ".join(_clean(value) for value in values)
 
 
-def _row(key: str, metadata: MetadataSchema, file_name: str) -> tuple[str, ...]:
+def language_fields(content: str, metadata: MetadataSchema) -> tuple[str, str]:
+    """
+    Return the other published languages of a decision and the language it was translated from.
+
+    A language is listed only if its link has the expected form, as documents are untrusted.
+    """
+    end = content.find("\n---", 3)
+    if not content.startswith("---") or end == -1:
+        return "", ""
+
+    front_matter = yaml.safe_load(content[3:end])
+    links = front_matter.get("other_languages") if isinstance(front_matter, dict) else None
+    other_versions: list[str] = []
+    if isinstance(links, dict):
+        for language in _LANGUAGES:
+            expected = f"{_DECISION_BASE_URL}/{language}/item/{metadata.item_id}/index.do"
+            if language != metadata.language and links.get(language) == expected:
+                other_versions.append(language)
+
+    translated_from = ""
+    label = _TRANSLATION_LABELS.get(metadata.language)
+    if label is not None:
+        pattern, source_language = label
+        if pattern.search(content, end, end + _TRANSLATION_LABEL_SEARCH_LENGTH):
+            translated_from = source_language
+
+    return "; ".join(other_versions), translated_from
+
+
+def _row(
+    key: str,
+    metadata: MetadataSchema,
+    file_name: str,
+    other_versions: str,
+    translated_from: str,
+) -> tuple[str, ...]:
     return (
         key,
         _clean(metadata.neutral_citation or ""),
         _clean(metadata.case_name),
         _clean(metadata.decision_date),
         _clean(metadata.language),
+        other_versions,
+        translated_from,
         _join(metadata.docket_numbers),
         _join(metadata.judges),
         _join(metadata.subjects),
@@ -135,13 +183,17 @@ def build_citation_index(input_dir: Path, output_dir: Path) -> int:
             continue
         count += 1
 
+        content = path.read_text(encoding="utf-8", errors="replace")
+        other_versions, translated_from = language_fields(content, metadata)
+
+        def make_row(key: str) -> tuple[str, ...]:
+            return _row(key, metadata, path.name, other_versions, translated_from)
+
         shards[Path("names") / f"{name_shard(metadata.case_name)}.tsv"].add(
-            _row(_clean(metadata.case_name), metadata, path.name)
+            make_row(_clean(metadata.case_name))
         )
 
-        shards[Path("files") / f"{metadata.item_id % 100:02d}.tsv"].add(
-            _row(path.name, metadata, path.name)
-        )
+        shards[Path("files") / f"{metadata.item_id % 100:02d}.tsv"].add(make_row(path.name))
 
         if metadata.neutral_citation:
             parsed = citation_key(metadata.neutral_citation)
@@ -150,12 +202,12 @@ def build_citation_index(input_dir: Path, output_dir: Path) -> int:
             else:
                 key, number = parsed
                 shard = Path("citations") / key[:4] / f"{number // 100:03d}.tsv"
-                shards[shard].add(_row(key, metadata, path.name))
+                shards[shard].add(make_row(key))
 
         for docket in metadata.docket_numbers:
             for key, number in docket_keys(docket):
                 shard = Path("dockets") / key[:4] / f"{number // 100:03d}.tsv"
-                shards[shard].add(_row(key, metadata, path.name))
+                shards[shard].add(make_row(key))
 
     for subdirectory in _SUBDIRECTORIES:
         shutil.rmtree(output_dir / subdirectory, ignore_errors=True)

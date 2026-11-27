@@ -126,6 +126,41 @@ class TestBuild(unittest.TestCase):
         line = (self.output_dir / "citations/2020/000.tsv").read_text(encoding="utf-8").splitlines()[1]
         self.assertEqual(len(line.split("\t")), len(COLUMNS))
 
+    def _first_row(self) -> dict[str, str]:
+        lines = (self.output_dir / "files/01.tsv").read_text(encoding="utf-8").splitlines()
+        return dict(zip(COLUMNS, lines[1].split("\t")))
+
+    def test_records_french_version_and_translation(self) -> None:
+        link = "https://decision.tcc-cci.ca/tcc-cci/decisions/fr/item/1/index.do"
+        content = _document(1, "Burley v. The Queen", "2020 TCC 1", "2019-1(IT)I")
+        content = content.replace("court:", f"other_languages:\n  fr: {link}\ncourt:", 1)
+        content = content.replace("# Body", "# Body\n\n[OFFICIAL ENGLISH TRANSLATION]")
+        self._write("1.en.md", content)
+
+        build_citation_index(self.input_dir, self.output_dir)
+
+        row = self._first_row()
+        self.assertEqual(row["other_versions"], "fr")
+        self.assertEqual(row["translated_from"], "fr")
+
+    def test_ignores_unexpected_language_link(self) -> None:
+        content = _document(1, "Burley v. The Queen", "2020 TCC 1", "2019-1(IT)I")
+        content = content.replace("court:", "other_languages:\n  fr: https://example.com/x\ncourt:", 1)
+        self._write("1.en.md", content)
+
+        build_citation_index(self.input_dir, self.output_dir)
+
+        self.assertEqual(self._first_row()["other_versions"], "")
+
+    def test_inline_translation_note_is_not_a_translated_decision(self) -> None:
+        content = _document(1, "Burley v. The Queen", "2020 TCC 1", "2019-1(IT)I")
+        content = content.replace("# Body", "# Body\n\n[TRANSLATION] In practice, one looks for indicia.")
+        self._write("1.en.md", content)
+
+        build_citation_index(self.input_dir, self.output_dir)
+
+        self.assertEqual(self._first_row()["translated_from"], "")
+
     def test_missing_input_raises(self) -> None:
         with self.assertRaises(NotADirectoryError):
             build_citation_index(self.input_dir / "missing", self.output_dir)
